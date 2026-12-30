@@ -1,0 +1,1259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ezNQV+MmlcuGu5ehhb7LJ5IApEI</id>
+  <title>arXiv Query: search_query=cat:cs.CV&amp;id_list=&amp;start=80&amp;max_results=40</title>
+  <updated>2026-12-29T17:26:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CV&amp;start=80&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>221777</opensearch:totalResults>
+  <opensearch:startIndex>80</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44502v1</id>
+    <title>TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting</title>
+    <updated>2026-12-28T08:46:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.44502v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44502v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>4D Gaussian Splatting (4DGS) enables real-time rendering of complex dynamic scenes with high fidelity, but its trajectory representation remains expensive to store. Recent rate-distortion optimized methods substantially reduce this cost, yet important dynamic components remain largely uncompressed. In particular, position wavelet approximation coefficients and rotation keyframes account for over 30% of the total bitstream. The key challenge is not simply to quantize these trajectory attributes, but to first put them into a form that can be quantized effectively. In their native form, these signals carry structure that is benign for representation but detrimental to codebook learning: wavelet approximation coefficient magnitudes vary by orders of magnitude across Gaussians, from near-static to fast-moving points, risking severe gradient imbalance during quantization-aware training if not explicitly conditioned, while absolute rotations and positions retain predictable temporal variation. We present TAC-4DGS, a trajectory-aware compression method that reparameterizes these components before quantization. A data-adaptive logarithmic companding transform balances wavelet approximation coefficient scales and enables stable end-to-end codebook training, while inter-frame delta rotation coding and reference-frame position subtraction remove predictable structure before quantization. TAC-4DGS achieves 41.9% average bitstream reduction on N3V and 33.8% on Technicolor relative to state-of-the-art 4DGS compression, with PSNR differences of only -0.31 dB and +0.40 dB respectively. As a coding-level extension requiring no changes to the underlying rendering pipeline, TAC-4DGS achieves a 93.6-99.1% total size reduction relative to the uncompressed 4DGS representation. The project page can be found here with accompanying code: https://stefanmschulz.github.io/TAC4DGS</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:46:41Z</published>
+    <arxiv:comment>Accepted at WACV 2027. Project page: https://stefanmschulz.github.io/TAC-4DGS_webpage/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <arxiv:journal_ref>Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), January 2027, pp. 5735-5744</arxiv:journal_ref>
+    <author>
+      <name>Stefan Schulz</name>
+    </author>
+    <author>
+      <name>Fernando Edelstein</name>
+    </author>
+    <author>
+      <name>Hannah Dröge</name>
+    </author>
+    <author>
+      <name>Reinhard Klein</name>
+    </author>
+    <author>
+      <name>Markus Plack</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44499v1</id>
+    <title>Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation</title>
+    <updated>2026-12-28T08:45:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.44499v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44499v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often become available sequentially across different regions, requiring models to jointly acquire new classes, retain historical knowledge, and generalize across regions. This motivates bidirectional cross-domain class-incremental segmentation, where old classes must be recognized in new regions and newly learned classes in earlier regions. To address this challenge, we propose Dual-Timescale Bidirectional Cross-Domain (DTBC), a replay-free framework that couples rapid class acquisition with gradual semantic consolidation. DTBC consists of Bidirectional Semantic Consolidation (BSC), which consolidates short-term predictions in a long-term network under complementary and joint feature masking while preserving historical knowledge, and Progressive Class Differentiation (PCD), which progressively differentiates the unknown representation into new-class queries while protecting historical queries and reducing interference from incomplete annotations. Experiments on the AUGS2BER and KHA2KIP benchmarks demonstrate state-of-the-art performance in bidirectional cross-domain class-incremental segmentation, supporting cross-region class recognition while mitigating catastrophic forgetting.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:45:00Z</published>
+    <arxiv:comment>14 pages, including 5 pages of supplementary material</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Lulu Shi</name>
+    </author>
+    <author>
+      <name>Yaqi Shang</name>
+    </author>
+    <author>
+      <name>Chunchao Li</name>
+    </author>
+    <author>
+      <name>Xudong Kang</name>
+    </author>
+    <author>
+      <name>Puhong Duan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44491v1</id>
+    <title>QRFusion: Low-Intrusion QR Code Embedding into Existing Visual Designs</title>
+    <updated>2026-12-28T08:36:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.44491v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44491v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>QR codes provide a ubiquitous scan-to-access interface, yet their high-contrast module patterns often disrupt existing visual designs when inserted as standalone overlays. Existing aesthetic QR methods mainly generate QR-centric images rather than integrate codes into existing visual designs. We therefore formulate low-intrusion QR code embedding: given an image with a standard QR code pasted in a user-specified region, the goal is to preserve its decodability while integrating it into the local visual context with minimal disruption. To this end, we present QRFusion, a diffusion-based image editing framework. QRFusion follows a two-stage adaptation strategy: it first learns to reconstruct coherent local content in regions covered by pasted QR codes, and then learns to fuse a QR structure carrying the target payload into the scene. We further introduce a scanner-validated gated QR module loss that reduces structural constraints once the generated code becomes decodable, leaving greater flexibility for visual integration. To improve generalization, we construct diverse training pairs spanning varied image layouts, QR payloads and specifications, and embedding locations. Experiments show that QRFusion better preserves host-image appearance and reduces visual disruption while maintaining reliable direct decoding with off-the-shelf QR scanners.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:36:53Z</published>
+    <arxiv:comment>Accepted at AAAI 2027. Project URL: https://github.com/hanbin92381/QRFusion</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Bin Han</name>
+    </author>
+    <author>
+      <name>Jinming Chen</name>
+    </author>
+    <author>
+      <name>Songhua Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44471v1</id>
+    <title>LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models</title>
+    <updated>2026-12-28T08:27:13Z</updated>
+    <link href="https://arxiv.org/abs/2612.44471v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44471v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Answer correctness and description-driven localization do not establish whether medical multimodal large language models (MLLMs) can discover all required lesions and support their judgments with complete 3D evidence. We introduce LeGend-Bench to close this evaluation gap through complete organ-scoped lesion discovery and joint assessment of judgments and their spatial evidence. Shared lesion-instance annotations connect discovery, referring localization, report linking, and verification across 13,643 organ-scoped CT records and 38,047 question-answer pairs spanning nine anatomical categories. We develop LeGend-3D for direct, query-conditioned prediction of 3D lesion sets through supervised fine-tuning (SFT), and introduce Set-GRPO, a GRPO-based method that optimizes localization and target coverage using one-to-one 3D matching and set-size-normalized overlap rewards. SFT raises overall target mIoU across the three localization tasks from 0.41% to 33.83%. LeGend-3D substantially outperforms the evaluated generalist and medical MLLMs and surpasses the fully supervised nnDetection baseline in overall localization and complete-set recovery on the shared discovery cohort. Set-GRPO further outperforms the compared post-training strategies in small-target recall and multi-target recovery on the evaluated discovery subset. LeGend-Bench reveals a pronounced judgment-evidence gap: despite 98.19% verdict accuracy on Supported verification queries, LeGend-3D achieves only 43.26% joint verdict-grounding success. Cross-query analysis additionally exposes predictions that localize real but unrequested lesions, demonstrating the importance of evaluating query-specific target selection alongside localization accuracy.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:27:13Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Wenzhuo Xu</name>
+    </author>
+    <author>
+      <name>Yan-Jie Zhou</name>
+    </author>
+    <author>
+      <name>Tianyi Liu</name>
+    </author>
+    <author>
+      <name>Jing Xu</name>
+    </author>
+    <author>
+      <name>Heng Guo</name>
+    </author>
+    <author>
+      <name>Yujian Hu</name>
+    </author>
+    <author>
+      <name>Jianfeng Zhang</name>
+    </author>
+    <author>
+      <name>Hongkun Zhang</name>
+    </author>
+    <author>
+      <name>Minfeng Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44466v1</id>
+    <title>Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields</title>
+    <updated>2026-12-28T08:24:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.44466v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44466v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Labels for 3D object detection are expensive, and self-supervised pretraining on neural radiance fields can reduce the number of labels needed. NeRF-MAE, a masked autoencoder for radiance fields, reconstructs occupancy and color with equal weight, although the two signals carry different information: occupancy describes the geometric structure of a scene, and color describes its appearance. We study how the color loss should be weighted when pretraining an encoder for detection. We vary only this weight and find that a low color weight early in pretraining yields representations that transfer better with few labels. With 10% of the Front3D labels (twelve scenes), a constant color weight of 0.1 improves average precision (AP@50) from 0.109 with equal weighting to 0.171. A structure-first schedule, which starts with occupancy only and gradually introduces color, achieves 0.149, and with 50% of the labels it matches the performance of training from scratch with 100%. The timing of color supervision also matters: with 100% of the labels, the schedule outperforms a constant weight equal to its mean. Pretraining with a randomly shuffled occupancy target performs worse than training from scratch, so the gain from pretraining depends on the spatial structure of this target. On the real-world ScanNet dataset with 100% of the labels, pretraining improves detection and semantic voxel labeling, with similar gains for equal weighting, the constant weight of 0.1 and the schedule.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:24:10Z</published>
+    <arxiv:comment>15 pages, 7 figures, 12 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Kohsuke Ide</name>
+    </author>
+    <author>
+      <name>Ryousuke Yamada</name>
+    </author>
+    <author>
+      <name>Yue Qiu</name>
+    </author>
+    <author>
+      <name>Yoshihiro Fukuhara</name>
+    </author>
+    <author>
+      <name>Hirokatsu Kataoka</name>
+    </author>
+    <author>
+      <name>Yutaka Satoh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44455v1</id>
+    <title>When Local Matches Conflict: Rethinking Feature Reuse in Diffusion Style Transfer</title>
+    <updated>2026-12-28T08:20:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.44455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diffusion-based style transfer has achieved impressive visual results, especially with training-free methods that match and inject local features from a style reference. However, existing methods often ignore how reference features are reused across content regions. When multiple content regions select the same reference feature, the appearance of a dominant reference region can spread across object boundaries and suppress subtle local styles. We propose C$^2$Style, a lightweight training-free framework that rethinks feature reuse in diffusion style transfer. At its core is Calibrated and Consistent Matching (CCM), which combines Conflict-Aware Matching (CAM) and Position-Consistent Matching (PCM). CAM reduces the scores of reference features that match many content locations and penalizes dissimilar content regions for choosing the same feature, while PCM encourages each reference feature to reappear near its previous location in later stylization rounds. The selected match determines which feature is injected, and its original cosine similarity determines the injection strength. Extensive experiments on diverse content-style pairs demonstrate that C$^2$Style reduces texture leakage, improves spatial consistency, and outperforms representative training-free style transfer methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:20:29Z</published>
+    <arxiv:comment>Code: https://github.com/zli147783/C-2Style</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zihan Li</name>
+    </author>
+    <author>
+      <name>Jiahao Kong</name>
+    </author>
+    <author>
+      <name>Zhihan Ren</name>
+    </author>
+    <author>
+      <name>Zhihao Zhao</name>
+    </author>
+    <author>
+      <name>Lijun He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44450v1</id>
+    <title>Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality</title>
+    <updated>2026-12-28T08:17:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.44450v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44450v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The increasing demand for immersive VR environments has heightened the need for 360-degree video in which every sound comes from where, and when, its source is seen. However, 360-degree video generators produce no audio or only non-spatial audio, video-to-ambisonics methods require an existing video and paired training data, and training-free cascades rely on external segmenters and video-to-audio models that estimate the location and timing of each sound apart from the generation. We propose OmniEnv360, a training-free method that generates a looping 360-degree video together with object-level first-order ambisonics (FOA) from text with a single pretrained joint audio-video diffusion model (LTX-2.3). Our key observation is that, for generated content, the generator itself knows where and when each object sounds. We read the video-to-text attention of the model and aggregate it on the sphere, obtaining masks of the sounding objects without a detector. We then introduce in-generation object audio branches, in which the audio of each object attends through video-to-audio attention only to its own video tokens, so that every track follows the timing of its object while the video stays bit-identical; each track is encoded into FOA toward the direction where its object is seen. We also extend the latent shift of Mobius to both stages and to audio with a common physical time, and make every other module whose receptive field crosses the loop boundary periodic, so that the video and the FOA loop with the same 5-second period. Experiments show that our masks locate sounding objects with 42% lower error than a segmenter, and that our FOA lowers the direction error of OmniAudio by 41% and its audio-video desynchronization by 35%, and the desynchronization of a segmenter-based cascade by 21%, offering a training-free solution for immersive audio-visual scene creation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:17:37Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Minjae Kim</name>
+    </author>
+    <author>
+      <name>Sanghyun Seo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44445v1</id>
+    <title>Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding</title>
+    <updated>2026-12-28T08:14:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.44445v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44445v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Video Large Language Models (Video LLMs) pair visual frames with symbolic timestamps or temporal embeddings to ground reasoning in physical time. Evaluating nine open-weight models (2B-27B across three families, including reinforcement-learned Time-R1-7B), we uncover a sharp dissociation: explicit-timestamp models read a wall clock reliably, scaling total duration ($E_t = 0.91\text{--}1.02$) and event midpoints ($E_t = 0.79\text{--}0.97$) linearly with timestamps, but fail to run a stopwatch for interval widths ($E_t = 0.17\text{--}0.46$ across all six models tested once total-length cues are controlled). This failure persists at 27B scale, on reannotated boundaries, under genuine 2x slow-motion, and with 8K-token thinking, yet disappears on pure-text timelines (interval-width $E_t \ge 0.94$). Interventional probes (verb-prior regression, timestamp shuffling, and selective timestamp-token substitution) trace the gap to multimodal duration priors and non-localized length cues overriding event-span timestamps. We propose Counterfactual Temporal Supervised Fine-Tuning (SFT), combining global and background-spliced speed counterfactuals with explicit boundary-arithmetic supervision. Across five Video LLMs at matched budgets, it raises fixed-length interval elasticity to $0.28\text{--}0.52$ (up to 2.15x over 1x matched controls and 1.62x-1.63x over dynamically spliced 1x controls, $p &lt; 0.001$) and improves fixed-length grounding over 1x matched controls across all five models without harming general benchmarks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:14:28Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shaojun Zhou</name>
+    </author>
+    <author>
+      <name>Pengyu Wang</name>
+    </author>
+    <author>
+      <name>Chenkun Tan</name>
+    </author>
+    <author>
+      <name>Qirui Zhou</name>
+    </author>
+    <author>
+      <name>Yanxin Chen</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44439v1</id>
+    <title>Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction</title>
+    <updated>2026-12-28T08:08:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.44439v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44439v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model "Crumble", which jointly predicts whole-body human and object poses, along with an interaction distance field, from a single image. On the challenging Open3DHOI in-the-wild benchmark, it outperforms all optimization-based and initialization-free learning-based methods without any initialization or test-time optimization. We also show successful transfer results on the standard in-lab BEHAVE benchmark. Beyond reconstruction, probing Crumble's frozen features sets a new state of the art for dense 3D human contact estimation on the DAMON and 3DIR benchmarks, surpassing all specialized methods. Our data, code, and models will be publicly released on the project page: https://crumble.abenetatos.com.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:08:33Z</published>
+    <arxiv:comment>Preprint. Project page: https://crumble.abenetatos.com</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Alexandros Benetatos</name>
+    </author>
+    <author>
+      <name>Ilya A. Petrov</name>
+    </author>
+    <author>
+      <name>Gerard Pons-Moll</name>
+    </author>
+    <author>
+      <name>Gül Varol</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44438v1</id>
+    <title>Fixed-Group Temporal Compression Breaks Cross-Shot Binding</title>
+    <updated>2026-12-28T08:08:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.44438v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44438v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Video-language models (Video-VLMs) compress consecutive frames into shared visual tokens to bound sequence length. While Zhao et al. (2026) (ESSENCE) traced pixel-level double exposure in Layer-0 3D-Patch convolutions to symmetric sum-difference kernels, we show that compositional visual-language binding across shot cuts degrades across three temporal compression paradigms, driven by cross-frame averaging that persists even when temporal order is preserved. In the key-only Post-ViT 3D-Resampler (MiniCPM-V-4.5), temporal embeddings are added only to keys while values remain untagged, yielding near-symmetric pooling (cos = 0.997) that erases frame differences and drops cross-shot binding by 14.7 pts (20.4 pts on split pairs) on our human-verified DE-Bench (n = 197). In VideoChat3-4B, pre-pooling 4-frame chunk attention preserves intra-clip order (87.8% synthetic), yet subsequent unweighted temporal mean pooling still causes a 13.2-pt binding collapse dominated by cross-shot swap errors. Existence and shared-attribute controls confirm that global attribute visibility stays largely intact, while standard generic-video post-training fails to close the gap. Finally, Optimal Contiguous Partitioning (OCP) at matched 1x tokens recovers 75.9% of MiniCPM's binding gap, while our public-benchmark analysis reveals real-video cut-crossing rates alongside the spatial-temporal tradeoff on rigid t = 2 encoders.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T08:08:33Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shaojun Zhou</name>
+    </author>
+    <author>
+      <name>Pengyu Wang</name>
+    </author>
+    <author>
+      <name>Chenkun Tan</name>
+    </author>
+    <author>
+      <name>Qirui Zhou</name>
+    </author>
+    <author>
+      <name>Yanxin Chen</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44427v1</id>
+    <title>SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement</title>
+    <updated>2026-12-28T07:51:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.44427v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44427v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>2D pixel-art sprite animation is essential to 2D game development, yet frame-by-frame hand-drawing scales poorly for growing indie teams. To improve indie art production, we train models to animate an artist-approved initial frame from a text motion prompt. Existing methods face trade-offs: rigging limits non-rigid motion, 3D-to-2D pixelation adds overhead, and diffusion can drift in palette and alpha. We present SABER, a macro-to-micro framework that recasts sprite animation as vision-language model (VLM) code generation plus discrete-palette 2D refinement. For training, instead of pure pixel supervision, a multimodal coding agent inspects each animation, writes verified Python block-editing scripts, and isolates remaining differences as localized pixel-edit labels. At inference, SABER recursively bisects frames from the midpoint: a VLM writes a short script for reusable structure, and PixelPainter (a 200M-parameter CNN-Transformer-U-Net editor) refines non-rigid details via an edit gate and discrete palette pointer. On an 11-game benchmark, SABER beats strong baselines by +24.8 points on average, generating an animation in just 1.17 s (8B VLM) on one RTX 3090, dozens of times faster than commercial APIs.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:51:59Z</published>
+    <arxiv:comment>21 pages (8 pages main paper, plus references and appendix)</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiashu Pu</name>
+    </author>
+    <author>
+      <name>Ling Cheng</name>
+    </author>
+    <author>
+      <name>Qian Shao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44411v1</id>
+    <title>RenderMark: Watermarking Provenance from LLM-Generated Code to Video</title>
+    <updated>2026-12-28T07:37:07Z</updated>
+    <link href="https://arxiv.org/abs/2612.44411v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44411v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models increasingly produce explainer videos and animated charts by writing programs that a renderer executes. After rendering, only the video circulates, so a watermark in the source code that leaves the frames unchanged cannot be checked. Post-hoc pixel watermarks remain applicable, but they add spatial residuals to the flat fills and sharp edges that dominate this content, and in our tests one pass of super-resolution erases nearly all of them. To address this, we propose RenderMark, a training-free framework that embeds a keyed 32-bit identifier during rendering. RenderMark uses the renderer's knowledge of object identity to assign foreground objects to two groups of similar area, and shifts the paint colors of the two groups in opposite directions over time without repainting the backdrop. A blind split-pilot detector finds both groups and decodes the identifier from the video and the key alone. We theoretically analyze when the opposed contrast survives region-level distortion and temporal filtering, show that held-out pilot scores have zero mean under wrong keys at every fixed phase, and derive how many null draws suffice for a speed search. On 30 HTML and Manim scenes under 11 attacks, RenderMark verifies 291 of 330 attacked clips, against 226 for the strongest post-hoc baseline, and adds no measured variance to flat regions in 24 of 29 scenes. On ten further scenes from Blender, Three.js, and Manim, it verifies 77 of 80 transformed clips. Overall, RenderMark offers practical provenance for code-rendered video, and the analysis explains where it fails.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:37:07Z</published>
+    <arxiv:comment>34 pages, 11 figures, 19 tables. Code: https://github.com/Reckl4ss/RenderMark; Project page: https://reckl4ss.github.io/rendermark-page/</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zhenyu Liu</name>
+    </author>
+    <author>
+      <name>Zheng Gao</name>
+    </author>
+    <author>
+      <name>Xiaoyu Li</name>
+    </author>
+    <author>
+      <name>Feng Xu</name>
+    </author>
+    <author>
+      <name>Xun Li</name>
+    </author>
+    <author>
+      <name>Jiaojiao Jiang</name>
+    </author>
+    <author>
+      <name>Yulei Sui</name>
+    </author>
+    <author>
+      <name>Zhenchang Xing</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44408v1</id>
+    <title>Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark</title>
+    <updated>2026-12-28T07:34:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.44408v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44408v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tracking adversarial unmanned aerial vehicles (UAVs) from a moving pursuer UAV is critical for low-altitude security, yet existing benchmarks are largely restricted to single-modality RGB inputs or assume perfectly aligned multi-modal sensors. In real-world aerial deployment, relying solely on RGB fails under adverse lighting such as night and strong glare, while independent dual-sensor systems inevitably produce spatially misaligned RGB and thermal infrared (TIR) streams due to heterogeneous resolutions, field-of-view discrepancies, and dynamic parallax. To bridge this gap, we introduce \emph{U3-RGBT}, a benchmark dedicated to unaligned RGBT air-to-air tracking. Captured by two dual-sensor UAV platforms (DJI Matrice 30T and DJI Matrice 4TD) without manual pre-alignment, U3-RGBT comprises 210 paired RGB-TIR video sequences totaling 282 K frames across diverse backgrounds, the full diurnal cycle, and complex evasive maneuvers. Each sequence is annotated with axis-aligned bounding boxes, natural language prompts, and 15 tracking attributes. We further evaluate 60 representative trackers spanning visual-based, vision-language, RGBT-based, RGB-X, and SAM-based paradigms, revealing substantial performance bottlenecks under dual-dynamic motion and cross-modal misalignment. The complete dataset, along with codes and tracking results, will be publicly accessible at \href{https://github.com/983632847/Awesome-Multimodal-Object-Tracking}{\color{magenta}{here}}.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:34:11Z</published>
+    <arxiv:comment>Preprint. Work in Progress</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Chunhui Zhang</name>
+    </author>
+    <author>
+      <name>Zhilong Zhang</name>
+    </author>
+    <author>
+      <name>Chengwei Li</name>
+    </author>
+    <author>
+      <name>Xiaoyang Lin</name>
+    </author>
+    <author>
+      <name>Jiajun Zhu</name>
+    </author>
+    <author>
+      <name>Dawei Lu</name>
+    </author>
+    <author>
+      <name>Yong Wang</name>
+    </author>
+    <author>
+      <name>Hongqi Fan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44398v1</id>
+    <title>Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence</title>
+    <updated>2026-12-28T07:25:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.44398v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44398v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across synchronized camera views, lack action and state interfaces, and remain too slow for real-time control. We show that scaling causal next-frame prediction yields a generalist world model for simulation and emergent zero-shot robot control. We introduce Mochi 2, a 45-billion-parameter sparse mixture-of-experts model trained on video that includes egocentric and robot video and covers more than 70 human and robot embodiments. We train it with a pure next-frame objective on action-free video and synchronized robot trajectories, using structured language to specify behavior. Mochi 2 simulates supplied action trajectories or decodes robot commands directly from backbone features with a lightweight inverse-dynamics action head, without rendering pixels. We propose distribution-matching self-distillation (DMSD), a joint alignment and distillation objective that transfers privileged teacher conditioning into a few-step student for real-time inference. Mochi 2 ranks first among nine frontier video models on WorldJudge, a blind pairwise benchmark for bimanual robot manipulation. It tracks held-out YAM trajectories with 1.2 cm median end-effector error after two minutes of self-forced simulation. On MolmoSpaces, Mochi 2 is the top end-to-end robot policy at 59.6% zero-shot success, 10 points above the next learned policy and 20.6 points above the best world action model on the leaderboard. It also controls bimanual YAM and Unitree G1 robots zero-shot across more than 70 physical tasks, without target-task demonstrations or task- or embodiment-specific fine-tuning. Mochi 2 marks a zero-shot moment for robotics: scaled next-frame prediction provides a foundation for generalist robot simulation and control.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:25:42Z</published>
+    <arxiv:comment>Project page and videos at https://www.genmo.ai/blog/mochi2</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name> Genmo Team</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44383v1</id>
+    <title>CineCodeBench: A Fine-Grained, Checklist-Grounded Benchmark for Programmatic Video Recreation and Controlled Adaptation</title>
+    <updated>2026-12-28T07:14:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.44383v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44383v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Coding agents can now write code to render playable videos, yet do they master dynamic visual direction or merely assemble animated slideshows? We introduce CineCodeBench, built from 137 clips, 411 aligned tasks, and 16,923 verifiable checks. Across prompt-guided recreation, pure-video recreation, and controlled theme adaptation, it evaluates six complementary dimensions spanning choreography, semantics, and rendering quality. Among seven frontier agents, even the strongest reaches only 59.1 under dimension-level strict scoring, while visual effects remain the hardest checklist dimension under continuous scoring. Diagnostic analysis reveals heavy open-weight reliance on explicit text guidance. Removing text sharply degrades pure-video recreation; even during adaptation, open-weight models follow explicit replacement rules well yet struggle with visual alignment and motion choreography from frames. Auditing the trajectories of all 2,772 verified runs shows that they do inspect rendered frames and pick suitable rendering tools. Yet they struggle to turn visual flaws into code fixes, and still lack continuous motion modeling and visual craft inside those tools. Cross-judge and human blind audits at 95.9\% agreement confirm protocol reliability.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:14:50Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Xingyang He</name>
+    </author>
+    <author>
+      <name>Pengyu Wang</name>
+    </author>
+    <author>
+      <name>Changtai Zhu</name>
+    </author>
+    <author>
+      <name>Jie Liu</name>
+    </author>
+    <author>
+      <name>Pengfei Wang</name>
+    </author>
+    <author>
+      <name>Jijun Cheng</name>
+    </author>
+    <author>
+      <name>Jie Liu</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44374v1</id>
+    <title>Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning</title>
+    <updated>2026-12-28T07:08:34Z</updated>
+    <link href="https://arxiv.org/abs/2612.44374v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44374v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Identifying traffic hazards requires understanding which scene entities matter to the ego vehicle, how each affects driving safety, on which side, and how urgently. Existing traffic scene graphs either enumerate numerous triplets that obscure safety-critical hazards, or reduce relations to generic spatial positions and scalar distance weights. HATS highlights ego-centric, hazard-aware relations, yet operates on a single image and leaves motion cues unobserved. We propose T-HATS, incorporating preceding clip frames to construct explicit, traffic-specific relational representations for interpretable hazard identification and prioritization. It encodes each reference entity with heterogeneous descriptors, fusing them across time via reference-anchored attention to decode severity level and, for relevant entities, effect mechanism and relative side. We augment 1500 Cityscapes sequences with 37528 entity-level severity annotations (19320 relevant entities with additional relational attributes) via an interactive web portal combining adaptive suggestions and mask-based verification. T-HATS matches HATS on relevance classification while substantially improving fine-grained reasoning. It raises prominence F1 from 84.1% to 91.6%, hazard-prioritization MRR@1 from 90.1% to 97.1%, relevant-entity scene-graph detection R@50 from 39.7% to 65.3% (62.3% mR@50), and relation-prediction R@1 by 9.7--15.7 points across mechanism, side, and severity. Ablations confirm the contribution of each component and show that wider temporal span outweighs higher frame density. Additionally, a lightweight risk head on frozen outputs remains competitive on drive-disjoint Honda-571 (AUC 0.908) and leads on syn-1043 (AUC 0.988). These findings demonstrate that reference-anchored temporal context enables interpretable, transferable hazard reasoning and risk assessment. Code and annotations will be released upon acceptance.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T07:08:34Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yaoqi Huang</name>
+    </author>
+    <author>
+      <name>Julie Stephany Berrio Perez</name>
+    </author>
+    <author>
+      <name>Mao Shan</name>
+    </author>
+    <author>
+      <name>Stewart Worrall</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44351v1</id>
+    <title>Many-to-Many Relationship between Semantics and Hyperspectral Reflectance</title>
+    <updated>2026-12-28T06:54:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.44351v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44351v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Humans understand scenes through semantic concepts, and computer vision has long studied semantic understanding from RGB images. Hyperspectral reflectance (HSR) images, which record a dense reflectance spectrum at every pixel, have instead been used to analyze material properties without relying on semantics. Semantic concepts and HSR are related many-to-many---a concept exhibits diverse spectra, and a spectrum may correspond to several concepts---yet their relation remains largely unexplored, especially in the wild. To study this semantic--HSR relation, we introduce a dataset, an analysis framework, and a library built from them. The dataset consists of 871 outdoor scenes captured with a portable snapshot hyperspectral platform, each with hyperspectral reflectance and radiance images and an illumination spectrum, along with capture metadata. The framework retrieves the HSRs of image regions described by text and, conversely, finds regions whose spectra resemble an input spectrum, together with their semantic labels. Applying this framework to the dataset, with human verification, we build a semantic--HSR library of 1,884 spectral groups (spectrally uniform regions), each stored with its semantic label, pseudo-material label, and representative HSR. Analyzing this library, we find that this many-to-many relation is closely tied to material. The dataset, library, and framework support research on spectrum-aware open-vocabulary segmentation, material-aware scene understanding, and spectral retrieval.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T06:54:21Z</published>
+    <arxiv:comment>27 pages, including supplementary material</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Juhyung Choi</name>
+    </author>
+    <author>
+      <name>Seokjun Choi</name>
+    </author>
+    <author>
+      <name>Suhyun Shin</name>
+    </author>
+    <author>
+      <name>Hoon-Gyu Chung</name>
+    </author>
+    <author>
+      <name>Sohyun Lee</name>
+    </author>
+    <author>
+      <name>Suha Kwak</name>
+    </author>
+    <author>
+      <name>Seung-Hwan Baek</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44342v1</id>
+    <title>DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency</title>
+    <updated>2026-12-28T06:47:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.44342v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44342v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual grounding requires models to localize image regions according to language instructions and is a fundamental capability of vision-language models (VLMs). While supervised fine-tuning and reinforcement learning have advanced this capability, they still rely on additional annotations to adapt VLMs to new scenarios. Test-time reinforcement learning (TTRL) offers a label-free alternative, yet extending it to visual grounding remains challenging because continuous coordinate outputs are incompatible with standard consensus-based methods, and spatial agreement alone does not guarantee semantic alignment with the instruction. To address these challenges, we propose DualCon-VG, a TTRL framework that leverages the reciprocal tasks of visual grounding and visual referring to evaluate dual consistency for reliable pseudo-label selection. From the visual grounding perspective, we introduce a Spatial Consistency Score measuring each candidate's agreement with spatial consensus. From the visual referring perspective, we design a Semantic Consistency Score measuring how strongly each candidate region supports the instruction via visual information gain. DualCon-VG combines the two scores to select a pseudo-label from the sampled candidates, which then provides localization rewards for policy optimization. Experiments on general visual grounding (GVG) and Graphical User Interface (GUI) grounding benchmarks show that DualCon-VG delivers consistent improvements across both domains. In particular, it achieves steady gains on GVG using only 256 unlabeled samples, including a 4.0% accuracy improvement on GroundingSuite. On GUI grounding, it surpasses the base model by 6.68% on ScreenSpot-v2. These results demonstrate the potential of TTRL for visual grounding, establishing DualCon-VG as a data-efficient, label-free adaptation framework.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T06:47:48Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jinyang Du</name>
+    </author>
+    <author>
+      <name>Guoqing Li</name>
+    </author>
+    <author>
+      <name>Hongkun Dou</name>
+    </author>
+    <author>
+      <name>Hongjue Li</name>
+    </author>
+    <author>
+      <name>Yue Deng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44318v1</id>
+    <title>HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue</title>
+    <updated>2026-12-28T06:19:46Z</updated>
+    <link href="https://arxiv.org/abs/2612.44318v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44318v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Proactive streaming video-language models decide every frame whether to stay silent or speak, though silent frames vastly outnumber triggers. Assuming unweighted cross-entropy (Standard CE) fails under this imbalance, prior systems adopt per-frame reweighting or subsampling, recovering alerts at the cost of frequent false alarms and commentary loops. Wait-horizon analysis reveals that Standard CE already preserves strong trigger-silence separation and fails mainly from horizon miscalibration. Adding a parameter-free wait-horizon bias to frozen Standard CE therefore matches focal reweighting without retraining. To enable threshold-free rollout without routing or cooldowns, we introduce HoldFire, a second-stage objective combining smooth-max silent-interval pooling, query-arrival and post-trigger silence guards, and reply-closing end-of-sequence supervision. Across seven streaming benchmarks on Qwen3-VL-4B and 8B, HoldFire keeps commentary duplication below 5%, limits premature query-arrival replies to roughly 2%, halves 8B negative-stream false alarms, and gains roughly 7 points over focal reweighting, with top averages even excluding commentary.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T06:19:46Z</published>
+    <arxiv:comment>21 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Chenkun Tan</name>
+    </author>
+    <author>
+      <name>Pengyu Wang</name>
+    </author>
+    <author>
+      <name>Shaojun Zhou</name>
+    </author>
+    <author>
+      <name>Zhan Huang</name>
+    </author>
+    <author>
+      <name>Botian Jiang</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44317v1</id>
+    <title>PaceKV: Progressive Coding of Shared Activations for Autoregressive Video Diffusion</title>
+    <updated>2026-12-28T06:19:17Z</updated>
+    <link href="https://arxiv.org/abs/2612.44317v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44317v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In autoregressive video diffusion, a fixed key-value (KV) cache budget leaves less space per block as history grows. Higher precision in early reads can improve the fidelity of later frames even after the extra bits are discarded. On Self Forcing, delaying four-bit quantization at fixed peak cache size reduces LPIPS to the BF16 reference by 43.8% over the 84 frames in which both schedules read four-bit history. PaceKV retains the shared input to the key and value projections at full precision while space permits, then encodes each version of a block once and progressively truncates its bitstream. The leading bits account for most of the cross-frame prediction gain, which varies by channel. For each channel, PaceKV selects how many leading bits to encode jointly across frames. Subsequent bits refine each frame independently. Given a byte budget, PaceKV requires no training, target-model calibration, or advance knowledge of video length. Across three backbones, PaceKV-D reduces LPIPS by 56.4-62.8% relative to XQuant-2 at matched peak cache sizes. PaceKV-C uses 67.4-83.1% less peak cache memory than VAR-Q-6 while improving PSNR by 4.07-5.18 dB.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T06:19:17Z</published>
+    <arxiv:comment>25 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jun Ouyang</name>
+    </author>
+    <author>
+      <name>Shankai Chen</name>
+    </author>
+    <author>
+      <name>Feng Ding</name>
+    </author>
+    <author>
+      <name>Haisheng Fu</name>
+    </author>
+    <author>
+      <name>Siyu Zhu</name>
+    </author>
+    <author>
+      <name>Jie Liang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44315v1</id>
+    <title>Manipulable Visual Tokens for Multimodal Language Models</title>
+    <updated>2026-12-28T06:17:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.44315v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44315v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A visual plan is useful only if a model can act on its own marks. We introduce S+A, a visual tokenizer that pairs position-centered semantics with conditional local appearance in a persistent grid. A language model reads this grid alongside text, generates an action and overwrites only selected slots in place, reading the updated grid directly on the next turn while fixed decoders render pixels only on demand. On 1,098 natural photographs, exchanging image bands before encoding yields 96.1% spatial accuracy with S+A and 95.3% with LatentUM codes under matched 0.6B readers, whereas direct token exchange yields 95.5% and 52.2%, respectively (and drops LatentUM's own frozen 4B reader to 32.9%--33.4%). Replacing the source-site mean with the destination-site mean lifts UniCom from 46.7% to 83.9% and LatentUM from 52.2% to 87.0% without retraining. Across 96 jointly rendered photographs, both diffusion pipelines place exchanged objects accurately in all 96 cases, yet all three matched readers recover both question orders on 88/96 photos with S+A versus 39/96 with LatentUM (rising to 73/96 after position correction). Across ten consecutive updates, direct S+A updates hold 96.5% spatial accuracy against 82.8% for pixel round trips. Finally, trained on mazes up to $6\times6$, a 0.6B planner writes and follows its own arrows in the visual grid to solve 92.5% of 800 larger detour mazes, and follows externally altered arrows in 99 of 100 causal interventions.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T06:17:00Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ziyue Zeng</name>
+    </author>
+    <author>
+      <name>Yiyan Wang</name>
+    </author>
+    <author>
+      <name>Haoyuan Liu</name>
+    </author>
+    <author>
+      <name>Xun Su</name>
+    </author>
+    <author>
+      <name>Feiran Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44310v1</id>
+    <title>Tomographic supervision expands what models learn from chest radiographs</title>
+    <updated>2026-12-28T06:07:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.44310v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44310v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Radiographs can contain findings that their reports omit. Yet chest-radiograph models typically learn from, and are tested against, radiologists' readings. Here we use same-patient computed tomography (CT) as a teacher during training only. We trained LUCAS on 167,427 real radiographs paired within 1 day with CT volumes and reports, changing only the supervision (same radiographs, network and training); deployment needs only the radiograph. Prediction rules fitted at one hospital were applied unchanged in seven external cohorts in two countries, against pathology, calcium scores, densitometry and recorded follow-up events. LUCAS-Tri, supervised by CT volumes and reports, significantly outperformed a radiograph-report-supervised model on all 15 lung, cardiovascular and skeletal comparisons and improved the pooled concordance index for lung cancer risk by 0.050 (95% confidence interval 0.040 to 0.060). With 16,777 pairs, it ranked above a model trained on 1.34 million radiographs on all 15, significantly on 13. With all pairs, it ranked above whichever of six public foundation models was strongest in each comparison, on all 15, significantly on 13.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T06:07:57Z</published>
+    <arxiv:comment>36 pages, 4 figures, 5 extended data figures, 5 extended data tables, 6 supplementary tables. Code: https://github.com/lukeingawesome/LUCAS. Model weights: https://huggingface.co/lukeingawesome/LUCAS-Tri</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hanbin Ko</name>
+    </author>
+    <author>
+      <name>Sung Hye Kong</name>
+    </author>
+    <author>
+      <name>Gyeonghyun Cho</name>
+    </author>
+    <author>
+      <name>Yisak Kim</name>
+    </author>
+    <author>
+      <name>Changi Kim</name>
+    </author>
+    <author>
+      <name>Jin Hwan Kim</name>
+    </author>
+    <author>
+      <name>Dongheon Lee</name>
+    </author>
+    <author>
+      <name>Chang Min Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44294v1</id>
+    <title>CityGRASP: Agent-Driven Geo-Reasoning with Adaptive Spatial Programming for Open-Vocabulary Urban 3D Grounding</title>
+    <updated>2026-12-28T05:49:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.44294v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44294v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open-vocabulary city-scale 3D grounding localizes objects and regions described in natural language beyond a predefined set of categories. The appropriate search region and geometric tests often become clear only after the system identifies landmarks and observes local geometry. Early filtering can therefore exclude the target. We formulate city-scale grounding as adaptive spatial programming, in which search and geometric computation evolve together as evidence accumulates, and earlier decisions can be revised. We present CityGRASP, an agent-driven geo-reasoning framework. Starting from a query-guided memory of open-vocabulary entities, progressive scene-program co-planning adapts the search scope and the order of subproblems as the agent resolves contextual references. Scene-conditioned geo-code synthesis composes point-cloud and geographic primitives into executable tests tailored to local geometry. The results guide subsequent planning. Reversible grounding certification checks query requirements and competing hypotheses, tracks their dependencies, and restores excluded alternatives when the underlying evidence changes, reusing computations that remain valid. On CityRefer, CityAnchor, and CitySTAR-3D, CityGRASP improves Acc@0.50 over CitySTAR by 2.29 to 17.73 percentage points across five settings.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:49:52Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Shuai Zhang</name>
+    </author>
+    <author>
+      <name>Qinghe Liu</name>
+    </author>
+    <author>
+      <name>Zhuoxiao Li</name>
+    </author>
+    <author>
+      <name>Jing Ou</name>
+    </author>
+    <author>
+      <name>Hongye Hou</name>
+    </author>
+    <author>
+      <name>Tongyan Hua</name>
+    </author>
+    <author>
+      <name>Dongli Wu</name>
+    </author>
+    <author>
+      <name>Yuan Liu</name>
+    </author>
+    <author>
+      <name>Wufan Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44292v1</id>
+    <title>AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search</title>
+    <updated>2026-12-28T05:48:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.44292v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44292v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient aerial search for human-specified goals requires anticipating what each move will reveal. Content next to the current view is often predictable even when distant regions are not, yet existing agents remain limited in turning such local foresight into better actions. We introduce AeroEVA (Envision, Verify, and Act), a vision-language model (VLM) agent that uses transition prediction in two roles: as a training signal, and as evidence checked before each move. To envision, its vision tower learns to predict features of the nearest patches in the neighboring region under each action, and textual transition targets supervise the decoder alongside actions. To verify, AeroEVA reuses this predictor to score each candidate move against an aerial-image goal. To act, the policy judges when these one-step scores are relevant and combines them with observations and history. Imitation learning alone surpasses prior search agents, and multi-turn reinforcement learning widens the margin to nearly 20 points in success rate. Without retraining, AeroEVA also leads prior methods in unseen regions, with ground-photo and text goals, under disaster-induced appearance change, and on finer grids. We further introduce AeroTask, 696 search tasks across 13 application scenarios whose language goals state task requirements rather than target appearance. Code, model weights, and the dataset are released at https://humblegamer.github.io/aeroeva/ .</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:48:28Z</published>
+    <arxiv:comment>Accepted at ICLR 2027. Project page: https://humblegamer.github.io/aeroeva/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Tianyi Gao</name>
+    </author>
+    <author>
+      <name>Danielle Beaulieu</name>
+    </author>
+    <author>
+      <name>Chih-Chuan Hsu</name>
+    </author>
+    <author>
+      <name>Brian Wei</name>
+    </author>
+    <author>
+      <name>Xiaohan Zhang</name>
+    </author>
+    <author>
+      <name>Srikumar Sastry</name>
+    </author>
+    <author>
+      <name>Nathan Jacobs</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44289v1</id>
+    <title>Efficient Gaussian Image Initialization with Optimal Transport</title>
+    <updated>2026-12-28T05:45:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.44289v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44289v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Anime post-production demands faithful preservation of fine line art and clean color boundaries. Gaussian image representations offer a continuous model of such content, yet efficient Gaussian image fitting requires allocating a limited primitive budget across smooth regions and fine contours. Importance sampling adapts this allocation to image content, but leaves the local arrangement of primitives unconstrained, allowing clusters and gaps to persist. We present an optimal transport (OT)-based initialization that jointly determines Gaussian positions and shapes through a single geometric map. A regular grid is transported towards an image importance density: its vertices define Gaussian centers, while the local deformation determines their scales and orientations. The map is computed using entropic OT on a coarse grid, without external training data or pretrained networks. We evaluate reconstruction quality and fitting efficiency on anime, illustration, and photographic benchmarks, together with controlled comparisons of initial layouts. Our results demonstrate that an established Gaussian rendering pipeline can still match the state-of-the-art reconstruction quality through improved initialization strategies.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:45:30Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hao Wang</name>
+    </author>
+    <author>
+      <name>Ashish Bastola</name>
+    </author>
+    <author>
+      <name>Xin Li</name>
+    </author>
+    <author>
+      <name>Chaoyi Zhou</name>
+    </author>
+    <author>
+      <name>Xi Liu</name>
+    </author>
+    <author>
+      <name>Run Wang</name>
+    </author>
+    <author>
+      <name>Nanxiang Wang</name>
+    </author>
+    <author>
+      <name>Qian Jiang</name>
+    </author>
+    <author>
+      <name>Siyu Huang</name>
+    </author>
+    <author>
+      <name>Yalin Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44286v1</id>
+    <title>TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters</title>
+    <updated>2026-12-28T05:41:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.44286v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44286v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>TickCUA is a real-time computer-use agent with just 0.2M parameters. Given one of four commands on a fixed-column job list, it watches the screen at 10 Hz on one CPU core, remembers a brief alert and finds the right job after sorting. In live Chromium trials with two inference threads, it opens 1,151 of 1,152 requested reports. We train TickCUA and Qwen3-VL-2B on the same 256 lists, giving TickCUA extra position, event, identity and memory labels. We test on 512 new lists. In each of 2,048 pairs, reversing the alerts changes the correct click on an identical final screen. Across three fits, TickCUA solves both orders within 600 ms of activation in 97.51% of pairs, compared with 98.86% for Qwen. TickCUA uses 1/9,869 as many parameters and averages 1.89 ms per matched frame on the GPU, compared with 19.37 ms for Qwen.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:41:04Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sungguk Cha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44284v1</id>
+    <title>Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations</title>
+    <updated>2026-12-28T05:38:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.44284v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44284v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Blind super-resolution requires restoring low-resolution images produced by unknown degradations. Conventional approaches build robustness during training by fitting a single set of weights to a broad distribution of degradations. This robustness has a price, paid in particular on clean bicubic input, while the model's internal assumptions about a degradation remain largely opaque. In this work, we investigate an alternative paradigm, weight-space programming, where a large language model (GPT-6.2 Astra in our experiments) adapts an already deployed network by modifying its parameters. Given a small set of unpaired low-resolution images from an unknown source, the LLM writes a single weight-space program comprising three components: a diagnosis that expresses the source's imaging pipeline as executable code, a weight edit that updates a bicubic-trained network based on that diagnosis, and an internal check that verifies the outcome. The loss on clean input is explicitly bounded, and because the diagnosis is written as code, it can be inspected, executed independently, and measured against the true pipeline. Across ten imaging pipelines, the edited models adapt to the target source at an average clean-input cost under 0.5 dB, compared with roughly 2.5 dB for blind networks sharing the same architecture, while matching or outperforming the strongest of six blind baselines on unknown blur kernels and higher-order degradations. The effectiveness of an edit tracks diagnostic accuracy, which currently remains unreliable for colour-processing stages.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:38:57Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhuangzi Li</name>
+    </author>
+    <author>
+      <name>Xu Gong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44283v1</id>
+    <title>Native Spatio-temporal 4D Variational AutoEncoder</title>
+    <updated>2026-12-28T05:38:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.44283v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44283v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dynamic 3D content representation is crucial for generating moving 3D objects and scene. Existing 4D variational autoencoders (VAEs) are mainly based on projected 2D pointmaps, which are only incomplete and view-dependent observations that do not model the native 4D positional relations between points. This often leads to projection-induced distortions and irreversible token dislocation. In this paper, we introduce a novel 4D VAE that operates directly in native 4D space, that is dynamic colored voxel space, without 2D projection. This preserves explicit spatio-temporal coordinates throughout the learned encoder and decoder, enabling both partial and complete 4D content encoding. To support a flexible temporal compression ratio, we also design a novel spatio-temporal window attention module that performs attention within local 4D windows. Additionally, we propose a differentiable voxel rendering loss based on sparse voxel rasterization to improve the geometry and color reconstruction quality. On 4D reconstruction tasks, our approach improves reconstruction fidelity over pointmap VAEs and flow-based VAEs while learning a more structurally consistent latent space. We further demonstrate the generative potential of our method by training a video-conditioned 4D diffusion model.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:38:42Z</published>
+    <arxiv:comment>Fix the table header errors</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Lihe Ding</name>
+    </author>
+    <author>
+      <name>Weicai Ye</name>
+    </author>
+    <author>
+      <name>Shaocong Dong</name>
+    </author>
+    <author>
+      <name>Xintao Wang</name>
+    </author>
+    <author>
+      <name>Pengfei Wan</name>
+    </author>
+    <author>
+      <name>Kun Gai</name>
+    </author>
+    <author>
+      <name>Tianfan Xue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44269v1</id>
+    <title>SynthGD: Leveraging Image Generation for Synthetic Graphic Design Data</title>
+    <updated>2026-12-28T05:22:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.44269v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44269v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graphic design can be encountered in a variety of situations in our daily lives, where it is used to attract attention, advertise products, or simply communicate information. Recent generative models have shown promising results in creating graphic designs, but they heavily rely on large amounts of closed-source data. Unlike simple raster images, graphic design data is layered, consisting of an arrangement of various elements, such as images, shapes, or text, which makes it more difficult to collect at scale. Public datasets are small, whereas crawling design templates online is constrained by permission and copyright restrictions. To address this limitation, we propose a data pipeline that leverages state-of-the-art image generation models to create synthetic, structured graphic design data. Specifically, we process raster images of graphic designs created by an image generation model and use an image-to-layer model to decompose the designs into raster elements. After classifying each element as an image, shape or text, we reconstruct text elements by detecting fonts and fitting them with a text renderer. Quantitative and qualitative evaluations, including user studies, confirm that our synthetic data generation approach produces graphic designs on par with real-world references. We further validate that training on our synthetic data improves performance on a downstream task, namely, layout generation. The dataset and code are publicly available at https://julianguerreiro.github.io/synthgd.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:22:42Z</published>
+    <arxiv:comment>Accepted to WACV 2027. Project page: https://julianguerreiro.github.io/synthgd</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Julian Jorge Andrade Guerreiro</name>
+    </author>
+    <author>
+      <name>Hideki Nakayama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44265v1</id>
+    <title>Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation</title>
+    <updated>2026-12-28T05:19:23Z</updated>
+    <link href="https://arxiv.org/abs/2612.44265v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44265v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present $γ_0$, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. $γ_0$ operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2. We train $γ_0$ on over 11,000 hours of egocentric manipulation demonstrations with varying levels of motion annotation. Extensive evaluations on LocoManiLab and HumanoidArena demonstrate the competitive performance of $γ_0$ across diverse humanoid loco-manipulation tasks, particularly those requiring sustained coordination between locomotion and object manipulation. In real-world experiments on the physical robot, $γ_0$ outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:19:23Z</published>
+    <arxiv:comment>Tech report, 21 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jiakun Zheng</name>
+    </author>
+    <author>
+      <name>Zehao Yu</name>
+    </author>
+    <author>
+      <name>Feng Jian</name>
+    </author>
+    <author>
+      <name>Jiyuan Shi</name>
+    </author>
+    <author>
+      <name>Chenjia Bai</name>
+    </author>
+    <author>
+      <name>Xuelong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44261v1</id>
+    <title>Knowing the Time Is Not Keeping Time: Temporal Commitments for Streaming Video-Language Models</title>
+    <updated>2026-12-28T05:12:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.44261v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44261v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Streaming video-language models process continuous video streams in real time, so they must not only answer questions about elapsed time but also act at requested future moments: "remind me in two minutes," "report every 30 seconds," or "once the pan is on the stove, wait ten seconds." We introduce StreamClock, a bilingual (English and Chinese) benchmark that organizes streaming temporal abilities into five tiers (telling elapsed time, timing visual events, acting on regular beats, acting at computed future moments, and following revisions), paired with delay sweeps, frame-rate shifts outside timed training, and event-anchored timers in real videos. Five recent open streaming models largely fail at scheduled actions, completing at most 10% of a 100-item subset even with stream timestamps provided in context. Fine-tuning one of them (MOSS-VL-Realtime 8B) on timed data teaches it to tell time almost perfectly (99.9%) and to act on regular beats (98.3%), yet it averages only 25.8% on tasks requiring action at computed future moments and collapses at out-of-range frame rates as if counting frames. We propose TimeCommit, a minimal supervision change (0.86% of rendered training text tokens) that trains the model to state explicit target times when acknowledging or updating a timed request. Trained on the same examples with the same schedule, TimeCommit raises computed-time actions to 98.5%, maintains accuracy at 4 and 8 fps (+82.9 points over TimeFT), lifts real-video event-then-wait success from 2.9% to 39.7% (conditional reminder timing given event detection: 4.8% to 57.4%), and follows user revisions (99.6%). Controlled interventions show that written commitments function as readable, symmetrically editable state, while error diagnostics identify remaining visual-timing latency and cancellation bottlenecks.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:12:16Z</published>
+    <arxiv:comment>14 pages, 5 figures. Code: https://github.com/OpenMOSS/StreamClock ; Dataset: https://huggingface.co/datasets/OpenMOSS-Team/StreamClock</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Chenkun Tan</name>
+    </author>
+    <author>
+      <name>Pengyu Wang</name>
+    </author>
+    <author>
+      <name>Shaojun Zhou</name>
+    </author>
+    <author>
+      <name>Qirui Zhou</name>
+    </author>
+    <author>
+      <name>Botian Jiang</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44258v1</id>
+    <title>Beyond Simplified Scenarios: Diagnosing Commonsense Violations in Production-Oriented Video Generation</title>
+    <updated>2026-12-28T05:05:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.44258v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44258v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As text-to-video (T2V) models advance toward production applications, existing benchmarks primarily focus on isolated actions or local interactions, leaving complex, multi-event and multi-shot scenarios underexplored. To address this gap, we introduce ProVIDBench, a novel Production-oriented benchmark for fine-grained Video Issue Diagnosis. ProVIDBench comprises 180 videos generated by three leading T2V models using complex, shot-structured prompts across four production domains, with over 600 human-annotated issues and their temporal intervals. We further develop ProVIDScope, an evidence-grounded agentic framework that verifies candidate issues through neutral questions on localized clips and iteratively refines inconclusive findings. ProVIDScope surpasses closed-source models under direct evaluation settings, achieving 78.5% of human performance. For efficient diagnosis, we construct ProVID-Train, a dataset comprising over 3k generated videos annotated by ProVIDScope, and use it to post-train a compact critic model. We further introduce Global-Local Policy Optimization, which couples trajectory-level rewards with issue-aware credit assignment. The resulting ProVIDCritic-9B improves over the baseline model by 25.95% on ProVIDBench and 6.8% on Spotlight in overall $F_1$ and $M$-score, respectively.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T05:05:03Z</published>
+    <arxiv:comment>11 pages, 8 figures. Project page: https://alibabaresearch.github.io/ProVIDBench-Project_Page/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Shubo Lin</name>
+    </author>
+    <author>
+      <name>Yuyang Wanyan</name>
+    </author>
+    <author>
+      <name>Shanshan Zhao</name>
+    </author>
+    <author>
+      <name>Shiyin Lu</name>
+    </author>
+    <author>
+      <name>Weiming Hu</name>
+    </author>
+    <author>
+      <name>Qing-Guo Chen</name>
+    </author>
+    <author>
+      <name>Zhao Xu</name>
+    </author>
+    <author>
+      <name>Weihua Luo</name>
+    </author>
+    <author>
+      <name>Jin Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44226v1</id>
+    <title>HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images</title>
+    <updated>2026-12-28T04:26:15Z</updated>
+    <link href="https://arxiv.org/abs/2612.44226v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44226v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Feed-Forward Novel View Synthesis from unposed images has recently benefited from pretrained visual geometry models, which provide strong camera and dense geometry priors for Gaussian reconstruction. Nevertheless, the resulting Gaussian predictions can remain inconsistent across views, while errors in the estimated cameras often lead to ghosting and blurred details. We introduce HiFiNVS, a backbone-agnostic NVS framework that exploits predicted geometry not only for reconstruction, but also to establish explicit cross-view constraints for feature adaptation and camera refinement. Specifically, our Reprojection-Grounded Graph Attention constructs a patch graph by reprojecting 3D points across images and propagates information along geometrically grounded correspondence edges, thereby improving the cross-view consistency of Gaussian predictions. We further introduce a feed-forward camera refiner that updates the predicted cameras using rendering feedback from the initial Gaussian scene. Rerunning our reconstruction once with the refined cameras effectively suppresses rendering artifacts. HiFiNVS keeps the visual geometry backbone frozen and can be instantiated with DA3, $π^3$, and VGGT. Across all three backbones, camera refinement improves both camera accuracy and rendering quality. Experiments on unposed-view benchmarks show that HiFiNVS achieves state-of-the-art NVS performance.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T04:26:15Z</published>
+    <arxiv:comment>Project page: https://zhangxin-cg.github.io/hifinvs/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Xin Zhang</name>
+    </author>
+    <author>
+      <name>Anpei Chen</name>
+    </author>
+    <author>
+      <name>Jincheng Xiong</name>
+    </author>
+    <author>
+      <name>Pinxuan Dai</name>
+    </author>
+    <author>
+      <name>Zhanhua Zhang</name>
+    </author>
+    <author>
+      <name>Shuaiying Hou</name>
+    </author>
+    <author>
+      <name>Weiwei Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44220v1</id>
+    <title>Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention</title>
+    <updated>2026-12-28T04:19:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.44220v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44220v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T04:19:10Z</published>
+    <arxiv:comment>Published in Transactions on Machine Learning Research (TMLR), 12/2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <arxiv:journal_ref>Transactions on Machine Learning Research (TMLR), 12/2026</arxiv:journal_ref>
+    <author>
+      <name>Jun-Chuan Chiew</name>
+    </author>
+    <author>
+      <name>Ching-Chun Huang</name>
+    </author>
+    <author>
+      <name>Chien-Yi Wang</name>
+    </author>
+    <author>
+      <name>Yi-Hsuan Tsai</name>
+    </author>
+    <author>
+      <name>Wei-Chen Chiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44197v1</id>
+    <title>Contextual Person Search with Extended Identity</title>
+    <updated>2026-12-28T03:52:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.44197v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44197v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new module, fine-tunes two more DINOv3 blocks on the tokens of each person box and compares the detail within it part by part. Identity context trains the embedding against a memory of the training identities, exposing it to how each identity varies. From our earlier work, GLCNet, we retain scene context (where the person is), the idea of group context, and our large-scale movie benchmark, MovieNet-PS. GLCNet+ achieves 75.9 mAP on PRW, 98.5 on CUHK-SYSU, and 61.4 on MovieNet-PS, against 62.0, 97.8, and 47.3 for the strongest previous methods in our comparison. Code is available at https://github.com/ZhengPeng7/GLCNet-Plus.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T03:52:01Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Peng Zheng</name>
+    </author>
+    <author>
+      <name>Jie Qin</name>
+    </author>
+    <author>
+      <name>Yichao Yan</name>
+    </author>
+    <author>
+      <name>Xiaogang Cheng</name>
+    </author>
+    <author>
+      <name>Nicu Sebe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44183v1</id>
+    <title>InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory</title>
+    <updated>2026-12-28T03:29:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.44183v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44183v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents increasingly work with screenshots, photos and documents, so long-term memory must carry visual evidence: images seen once, weeks earlier, that a later question depends on. Delivering the right evidence is the bottleneck. A fixed evidence budget can fill with near-duplicate frames of the right session before the image a question names is reached, and a delivered image may be too small for the asked detail to be read. We present InfiniSense, a long-term multimodal memory that treats stored images as addressable evidence. Its delivery is calibrated: retrieval keys index images without being delivered, each image is charged 1,024 tokens, and two of the twelve image slots are reserved for reranked session images. During evidence assembly, two subagents act as pointers: a Locator resolves each item a question names to at most one stored image and appends the ones not yet delivered, and a Zoomer boxes the region that holds the needed detail, to which the system appends an enlarged crop of the original pixels. Both return only identifiers from a candidate set they were shown or boxes on delivered images, so every addition is checkable against the stored pixels. With one answering model and judge for every system, InfiniSense reaches 89.0 exact match and 79.8 judged accuracy on MemEye, 7.5 and 7.2 points above the best of eight baselines, holds first place under a second model backbone (91.3 and 78.6), and reaches 89.7 on Mem-Gallery.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T03:29:42Z</published>
+    <arxiv:comment>18 pages. Code: https://github.com/infinigence/Infini-Memory/tree/main/mem-sense</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Suozhao Ji</name>
+    </author>
+    <author>
+      <name>Baodong Wu</name>
+    </author>
+    <author>
+      <name>Yuxuan Wu</name>
+    </author>
+    <author>
+      <name>Zehao Wang</name>
+    </author>
+    <author>
+      <name>Lei Xia</name>
+    </author>
+    <author>
+      <name>Zhenhua Zhu</name>
+    </author>
+    <author>
+      <name>Boxun Li</name>
+    </author>
+    <author>
+      <name>Guohao Dai</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44173v1</id>
+    <title>SealSense: Spatially Supervised Seal Text Recognition with Constrained Entity Correction</title>
+    <updated>2026-12-28T03:21:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.44173v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44173v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enterprise document workflows often require exact recognition of the organization names inscribed on seals. However, irregular character layouts, degraded impressions, and overlapping document content make reliable seal-title recognition challenging. We present SealSense, a geometry-aware system for accurate and efficient seal-title recognition across heterogeneous seal appearances. SealSense introduces a geometry-aware synthesis pipeline that generates diverse training images with character-level geometric annotations. These annotations provide explicit spatial supervision for a lightweight Patch Attention mechanism that emphasizes title-bearing regions without requiring text localization or geometric rectification at inference. To further resolve orientation and character ambiguities, SealSense combines predictions across multiple image orientations and exploits organization-name knowledge through entity correction constrained by recognition confidence, edit distance, and glyph similarity. Extensive experiments on real-world and synthetic benchmarks demonstrate that SealSense outperforms the strongest baselines by at least 5 percentage points in exact-match accuracy while reducing character error rates by over 50%, with an average recognition latency below 220 ms per seal image on both benchmarks. SealSense has been deployed on Alibaba's intelligent business platform, where the human-reported recognition error rate decreased from 15.25% to 4.45%, representing a relative reduction of 70.8%.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T03:21:49Z</published>
+    <arxiv:comment>13 pages, 8 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Fanwei Zhu</name>
+    </author>
+    <author>
+      <name>Chaosheng Zhu</name>
+    </author>
+    <author>
+      <name>Junhao Ji</name>
+    </author>
+    <author>
+      <name>Zulong Chen</name>
+    </author>
+    <author>
+      <name>Zhangfeng Huang</name>
+    </author>
+    <author>
+      <name>Zhibo Yang</name>
+    </author>
+    <author>
+      <name>Zhao Li</name>
+    </author>
+    <author>
+      <name>Hong Wen</name>
+    </author>
+    <author>
+      <name>Jianfeng Dong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44164v1</id>
+    <title>STaR-VL: Capability-Aligned Reinforcement Learning for Visual-Temporal Memory</title>
+    <updated>2026-12-28T03:09:23Z</updated>
+    <link href="https://arxiv.org/abs/2612.44164v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44164v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language models can recognize objects in individual images yet struggle to tell which objects have appeared or disappeared since an earlier observation. We introduce STaR-VL, a three-stage approach to visual-temporal memory that keeps the vision-language backbone frozen. Using low-rank adaptation (LoRA), we train separate adapters for single-frame perception, recurrent memory updates from symbolic observations, and reasoning over image sequences. Each stage combines supervised fine-tuning with reinforcement learning using a reward tailored to that stage. On SpaMEM, a benchmark of changing indoor scenes, STaR-VL outperforms joint rank-48 LoRA on all 13 backbones tested (2B-32B) when both methods train on the same houses. On Qwen2.5-VL-3B, the visual-history score (V-score) rises from 40.80 to 47.60. Detecting object additions and removals accounts for most of this gain, and the advantage on both tasks persists on two additional sets of held-out houses. At 32B, STaR-VL gains 7.4 points over joint LoRA with visual histories and 4.7 with symbolic histories. Beyond SpaMEM, the 3B and 7B models improve over their unadapted backbones on three of four benchmarks, with gains of 12.9 and 13.1 points on VSI-Bench, respectively.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T03:09:23Z</published>
+    <arxiv:comment>Accepted at the International Conference on Learning Representations (ICLR 2027). 42 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Chih-Ting Liao</name>
+    </author>
+    <author>
+      <name>Zhikai Pan</name>
+    </author>
+    <author>
+      <name>Qinglong Zheng</name>
+    </author>
+    <author>
+      <name>Xin Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44141v1</id>
+    <title>LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis</title>
+    <updated>2026-12-28T02:44:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.44141v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44141v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work presents an improved Light Field Primitive (LFP) framework, dubbed LFP V2, for novel view synthesis. LFP represents scenes with differentiable primitives in 4D ray space using a few shared two-plane atlases, but lacks per-primitive adaptivity in both ray-space parameterization and view-dependent contribution: atlas orientations are fixed by the training-view distribution and shared across many primitives, making them suboptimal for individual primitives; and a primitive's compositing contribution is not explicitly modulated by the query direction, which can cause artifacts commonly encountered in image-based rendering. LFP V2 introduces per-primitive adaptivity in both aspects: it replaces shared atlases with learnable primitivespecific local charts, adapting each primitive's ray-space parameterization; and it uses learnable angular windows with a heavy-tailed falloff, allowing each primitive to favor query rays near a learned preferred direction while retaining contributions at larger offsets. LFP V2 extends support to panoramic cameras alongside pinhole and fisheye. Experiments demonstrate consistent improvements over the original LFP and competitive results against current arts.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T02:44:52Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Liang Chen</name>
+    </author>
+    <author>
+      <name>Jiahui Ning</name>
+    </author>
+    <author>
+      <name>Xun Jiang</name>
+    </author>
+    <author>
+      <name>Yi Bin</name>
+    </author>
+    <author>
+      <name>Pengpeng Zeng</name>
+    </author>
+    <author>
+      <name>Xing Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.44131v1</id>
+    <title>SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding</title>
+    <updated>2026-12-28T02:31:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.44131v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.44131v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Surgical videos can span hours. Processing short clips or sparse frames can duplicate work, strain GPU memory, and separate live monitoring from post-operative review. We present SurgMotion-V2, a video-native paradigm for hour-scale multimodal surgical video understanding. Unified sequence and language modeling interleaves video frames and text in one causal stream with task-adaptive prediction slots for frame-by-frame recognition, live dialogue, and full-video review. Natural-language phase names and OSATS rubrics unify procedures and grading scales. SurgMotion-V2 trains on long recordings in continuous chunks and encodes each live frame once, reducing peak training activation memory by 93%-98% and eliminating over 98% of redundant clip re-encodings. Decoupled memory inspects local 2D anatomy without caching dense image patches in sequence memory, reducing 1-hour key-value memory by 89%-96% to support a 1-hour active context and unbounded multi-hour streaming. Evaluated against 27 baselines across 19 public benchmarks and 10 multi-center clinical cohorts spanning online phase, action-triplet, and bleeding recognition, streaming narration, streaming visual question answering (VQA), offline skill assessment, and offline VQA, SurgMotion-V2 ranks first on the primary metric in 28 of 29 evaluations. On public benchmarks, it raises workflow macro-F1 from 70.5% to 82.1%, triplet mAP from 30.0% to 37.3%, and skill macro-F1 from 55.7% to 69.6%, wins 63%-85% of streaming narration comparisons, and lifts the streaming VQA score from 20.0 to 75.4 and offline HeiCo-FOCUS VQA accuracy from 17.7% to 51.1%. The 10 clinical cohorts span 6 tertiary hospitals and an external laparoscopic registry. Without hospital labels, SurgMotion-V2 leads zero-shot external bleeding detection and multi-center workflow recognition. After fine-tuning, it ranks first on all 8 hospital workflow cohorts.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-28T02:31:40Z</published>
+    <arxiv:comment>34 pages, 11 figures, 16 tables, including appendices</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jinlin Wu</name>
+    </author>
+    <author>
+      <name>Julien Quarez</name>
+    </author>
+    <author>
+      <name>Haotian Zheng</name>
+    </author>
+    <author>
+      <name>Rui Tang</name>
+    </author>
+    <author>
+      <name>Wei Pan</name>
+    </author>
+    <author>
+      <name>Jing Dai</name>
+    </author>
+    <author>
+      <name>Miao Xu</name>
+    </author>
+    <author>
+      <name>Alejandro Granados</name>
+    </author>
+    <author>
+      <name>Lehan He</name>
+    </author>
+    <author>
+      <name>Yaxin Hu</name>
+    </author>
+    <author>
+      <name>Jinpeng Li</name>
+    </author>
+    <author>
+      <name>Huarui Wu</name>
+    </author>
+    <author>
+      <name>Qiuyu Yu</name>
+    </author>
+    <author>
+      <name>Hongkuan Shi</name>
+    </author>
+    <author>
+      <name>Tao Shi</name>
+    </author>
+    <author>
+      <name>Tao Lin</name>
+    </author>
+    <author>
+      <name>Xiaofan Ye</name>
+    </author>
+    <author>
+      <name>Lei Shi</name>
+    </author>
+    <author>
+      <name>Huai Liao</name>
+    </author>
+    <author>
+      <name>Ming Feng</name>
+    </author>
+    <author>
+      <name>Linbo Cai</name>
+    </author>
+    <author>
+      <name>Danny T. M. Chan</name>
+    </author>
+    <author>
+      <name>Wai S. Poon</name>
+    </author>
+    <author>
+      <name>Sebastien Ourselin</name>
+    </author>
+    <author>
+      <name>Gaofeng Meng</name>
+    </author>
+    <author>
+      <name>Dong Yi</name>
+    </author>
+    <author>
+      <name>Zhen Lei</name>
+    </author>
+    <author>
+      <name>Hongbin Liu</name>
+    </author>
+  </entry>
+</feed>

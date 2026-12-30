@@ -1,0 +1,2 @@
+# Worker/专家设计审计（运行前；由本会话子代理返回，2026-12-30）
+可行（仅描述）。①陷阱：两 raw 无文本，须用锁定旧 DB 重建 heading+body；r13 无冻结 FUSE 须重建（r16 验 RRF 8/8）；token≤225 无截断；正控逐条：body 重打分 100 分 ≤1e-4 且序==冻结，乱序稳；H 计 tie 按 (-score,id)；r13 HQ09-B 含 heading 金标多 903，固定 acceptable；r16 多 acceptable 按 unit 一次；重叠 r13/r16 同 chunk 632、候选交 445，披露不双计；池锁 BASE top100。②Stop：hash/query/候选/正控/RRF/截断/NaN/tie/金标不符即停；禁事后改臂并池。③禁语：验证/独立/泛化/held-out/复现；准确率；p/CI/bootstrap；因果/机制/提升/改善/优于/有效/修复/排序；仅描述性差值。

@@ -1,0 +1,1 @@
+你是 RAG 实验审稿人。P1/P2 已按你多轮审查冻结：P1 primary null/uncertain；P2 confirmatory 最终 No-Go（FinAgent fresh semantic Partial38.5%>5%；本地外部全量480 docs family 57–172、cap4 max114–344 pairs < power所需 n≥360；power sim n240 .559/n360 .884/n480 .983）。我们准备写最终 RAG 研究综合报告并停止本地 confirmatory 尝试；不再用本地文档调参/凑数。请短答最终报告必须包含/不得遗漏的定义充要条件、负结果边界、以及下一步如果外部公开 corpus 资源到位应具备的最小 restart 前提；不要客套。

@@ -1,0 +1,799 @@
+{
+  "n_claims": 96,
+  "n_mismatch": 0,
+  "mismatches": [],
+  "claims": [
+    {
+      "claim_id": "P2R17C_NO_CONTEXT_score2",
+      "source": "p2r17c_results.json",
+      "field": "arm_summaries.NO_CONTEXT.score_counts.2",
+      "value": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R17C_BASE5_score2",
+      "source": "p2r17c_results.json",
+      "field": "arm_summaries.BASE5.score_counts.2",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R17C_RERANK5_score2",
+      "source": "p2r17c_results.json",
+      "field": "arm_summaries.RERANK5.score_counts.2",
+      "value": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R17C_FUSE5_score2",
+      "source": "p2r17c_results.json",
+      "field": "arm_summaries.FUSE5.score_counts.2",
+      "value": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R17C_ORACLE2_score2",
+      "source": "p2r17c_results.json",
+      "field": "arm_summaries.ORACLE2.score_counts.2",
+      "value": 19,
+      "expected": 19,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R18B_ORACLE2_new_score2",
+      "source": "p2r18b_results.json",
+      "field": "arm_summaries.ORACLE2.score_counts.2",
+      "value": 16,
+      "expected": 16,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R18B_DOCS_score2",
+      "source": "p2r18b_results.json",
+      "field": "arm_summaries.ORACLE_DOCS.score_counts.2",
+      "value": 19,
+      "expected": 19,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R18B_paired_diff",
+      "source": "p2r18b_results.json",
+      "field": "primary_paired.score2_diff",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R19_exact",
+      "source": "p2r19_results.json",
+      "field": "inter_judge_agreement.exact_n",
+      "value": 34,
+      "expected": 34,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R19_qwk",
+      "source": "p2r19_results.json",
+      "field": "inter_judge_agreement.qwk_quadratic",
+      "value": 0.4079,
+      "expected": 0.4079,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_H3_C3_exact",
+      "source": "p2r20_results.json",
+      "field": "agreements.H3_vs_C3.exact_n",
+      "value": 43,
+      "expected": 43,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_H3_C3_qwk",
+      "source": "p2r20_results.json",
+      "field": "agreements.H3_vs_C3.qwk_quadratic",
+      "value": 0.2727,
+      "expected": 0.2727,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_C2_C3_identical",
+      "source": "p2r20_results.json",
+      "field": "C2_vs_C3_exact_n",
+      "value": 48,
+      "expected": 48,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_D0_C2_improved",
+      "source": "p2r20_results.json",
+      "field": "transitions.D0_to_C2.improved_n",
+      "value": 18,
+      "expected": 18,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_D0_C2_worse",
+      "source": "p2r20_results.json",
+      "field": "transitions.D0_to_C2.worse_n",
+      "value": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_D0_C1_improved",
+      "source": "p2r20_results.json",
+      "field": "transitions.D0_to_C1.improved_n",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R20_D0_C1_worse",
+      "source": "p2r20_results.json",
+      "field": "transitions.D0_to_C1.worse_n",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R21_H1_D1_exact",
+      "source": "p2r21_results.json",
+      "field": "agreements.H1_vs_D1.exact_n",
+      "value": 109,
+      "expected": 109,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R21_H1_D1_qwk",
+      "source": "p2r21_results.json",
+      "field": "agreements.H1_vs_D1.qwk_quadratic",
+      "value": 0.875,
+      "expected": 0.875,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R21_D0_D2_improved",
+      "source": "p2r21_results.json",
+      "field": "transitions.D0_to_D2.improved_n",
+      "value": 26,
+      "expected": 26,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R21_D0_D2_worse",
+      "source": "p2r21_results.json",
+      "field": "transitions.D0_to_D2.worse_n",
+      "value": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R22_within_D1_exact",
+      "source": "p2r22_results.json",
+      "field": "within_condition.D1.pairs[].exact_n",
+      "value": [
+        115,
+        114,
+        119
+      ],
+      "expected": [
+        115,
+        114,
+        119
+      ],
+      "pass": true
+    },
+    {
+      "claim_id": "P2R22_within_D2_exact",
+      "source": "p2r22_results.json",
+      "field": "within_condition.D2.pairs[].exact_n",
+      "value": [
+        115,
+        114,
+        117
+      ],
+      "expected": [
+        115,
+        114,
+        117
+      ],
+      "pass": true
+    },
+    {
+      "claim_id": "P2R22_within_H1_exact",
+      "source": "p2r22_results.json",
+      "field": "within_condition.H1.pairs[].exact_n",
+      "value": [
+        106,
+        108,
+        107
+      ],
+      "expected": [
+        106,
+        108,
+        107
+      ],
+      "pass": true
+    },
+    {
+      "claim_id": "P2R23C_D1a_NO_CONTEXT_score2",
+      "source": "p2r23c_results.json",
+      "field": "arm_summaries.D1a.NO_CONTEXT.score_counts.2",
+      "value": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R23C_D1a_BASE5_score2",
+      "source": "p2r23c_results.json",
+      "field": "arm_summaries.D1a.BASE5.score_counts.2",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R23C_D1a_RERANK5_score2",
+      "source": "p2r23c_results.json",
+      "field": "arm_summaries.D1a.RERANK5.score_counts.2",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R23C_D1a_FUSE5_score2",
+      "source": "p2r23c_results.json",
+      "field": "arm_summaries.D1a.FUSE5.score_counts.2",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R23C_D1a_ORACLE2_score2",
+      "source": "p2r23c_results.json",
+      "field": "arm_summaries.D1a.ORACLE2.score_counts.2",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R23C_D1a_H1a_exact",
+      "source": "p2r23c_results.json",
+      "field": "agreements.H1a_vs_D1a.exact_n",
+      "value": 36,
+      "expected": 36,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_D1a_NO_CONTEXT_score2",
+      "source": "p2r25_results.json",
+      "field": "arm_summaries.D1a.NO_CONTEXT.score_counts.2",
+      "value": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_D1a_BASE5_score2",
+      "source": "p2r25_results.json",
+      "field": "arm_summaries.D1a.BASE5.score_counts.2",
+      "value": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_D1a_RERANK5_score2",
+      "source": "p2r25_results.json",
+      "field": "arm_summaries.D1a.RERANK5.score_counts.2",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_D1a_FUSE5_score2",
+      "source": "p2r25_results.json",
+      "field": "arm_summaries.D1a.FUSE5.score_counts.2",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_D1a_ORACLE2_score2",
+      "source": "p2r25_results.json",
+      "field": "arm_summaries.D1a.ORACLE2.score_counts.2",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_D1a_D1b_exact",
+      "source": "p2r25_results.json",
+      "field": "agreements.D1a_vs_D1b.exact_n",
+      "value": 49,
+      "expected": 49,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R25_H1a_H1b_exact",
+      "source": "p2r25_results.json",
+      "field": "agreements.H1a_vs_H1b.exact_n",
+      "value": 41,
+      "expected": 41,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R26_DS1_changed_median",
+      "source": "p2r26_results.json",
+      "field": "datasets.DS1.rules.median.changed_vs_run1",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R26_DS2_changed_median",
+      "source": "p2r26_results.json",
+      "field": "datasets.DS2.rules.median.changed_vs_run1",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R26_DS2_all_distinct_n",
+      "source": "p2r26_results.json",
+      "field": "datasets.DS2.all_distinct_n",
+      "value": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R24_BASE_all5",
+      "source": "p2r24_results.json",
+      "field": "arm_summaries.BASE.all5",
+      "value": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R24_RERANK_all5",
+      "source": "p2r24_results.json",
+      "field": "arm_summaries.RERANK.all5",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R24_FUSE_all5",
+      "source": "p2r24_results.json",
+      "field": "arm_summaries.FUSE.all5",
+      "value": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R27_BASE_all5",
+      "source": "p2r27_results.json",
+      "field": "arm_summaries.BASE.all5",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R27_RERANK_all5",
+      "source": "p2r27_results.json",
+      "field": "arm_summaries.RERANK.all5",
+      "value": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R27_FUSE_all5",
+      "source": "p2r27_results.json",
+      "field": "arm_summaries.FUSE.all5",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R27_BASE_all10",
+      "source": "p2r27_results.json",
+      "field": "arm_summaries.BASE.all10",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R27_RERANK_all10",
+      "source": "p2r27_results.json",
+      "field": "arm_summaries.RERANK.all10",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R27_FUSE_all10",
+      "source": "p2r27_results.json",
+      "field": "arm_summaries.FUSE.all10",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R28_BASE_all5",
+      "source": "p2r28_results.json",
+      "field": "arm_summaries.BASE.all5",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R28_RERANK_all5",
+      "source": "p2r28_results.json",
+      "field": "arm_summaries.RERANK.all5",
+      "value": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R28_FUSE_all5",
+      "source": "p2r28_results.json",
+      "field": "arm_summaries.FUSE.all5",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R28_BASE_all10",
+      "source": "p2r28_results.json",
+      "field": "arm_summaries.BASE.all10",
+      "value": 11,
+      "expected": 11,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R28_RERANK_all10",
+      "source": "p2r28_results.json",
+      "field": "arm_summaries.RERANK.all10",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R28_FUSE_all10",
+      "source": "p2r28_results.json",
+      "field": "arm_summaries.FUSE.all10",
+      "value": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R29_P2R24_RERANK_H_all5",
+      "source": "p2r29_results.json",
+      "field": "banks.P2R24.arm_summaries.RERANK_H.all5",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R29_P2R27_RERANK_H_all5",
+      "source": "p2r29_results.json",
+      "field": "banks.P2R27.arm_summaries.RERANK_H.all5",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R29_P2R28_RERANK_H_all5",
+      "source": "p2r29_results.json",
+      "field": "banks.P2R28.arm_summaries.RERANK_H.all5",
+      "value": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R30_P2R13_RERANK_H_all5",
+      "source": "p2r30_results.json",
+      "field": "banks.P2R13.arm_summaries.RERANK_H.all5",
+      "value": 11,
+      "expected": 11,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R30_P2R13_RERANK_H_all10",
+      "source": "p2r30_results.json",
+      "field": "banks.P2R13.arm_summaries.RERANK_H.all10",
+      "value": 21,
+      "expected": 21,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R30_P2R16_RERANK_H_all5",
+      "source": "p2r30_results.json",
+      "field": "banks.P2R16.arm_summaries.RERANK_H.all5",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_BASE_all5",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.BASE.all5",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_RERANK_all5",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.RERANK.all5",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_RERANK_H_all5",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.RERANK_H.all5",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_FUSE_all5",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.FUSE.all5",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_FUSE_H_all5",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.FUSE_H.all5",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_BASE_all10",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.BASE.all10",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_RERANK_all10",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.RERANK.all10",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_RERANK_H_all10",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.RERANK_H.all10",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_FUSE_all10",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.FUSE.all10",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R31_FUSE_H_all10",
+      "source": "p2r31_results.json",
+      "field": "arm_summaries.FUSE_H.all10",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R32_impl_all5_docrep",
+      "source": "p2r32_results.json",
+      "field": "retrieval[sum].implications.all5_implies_docrep[0]",
+      "value": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R32_impl_all5_cand",
+      "source": "p2r32_results.json",
+      "field": "retrieval[sum].implications.all5_implies_cand_all[0]",
+      "value": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R32_impl_any0_all0",
+      "source": "p2r32_results.json",
+      "field": "retrieval[sum].implications.any0_implies_all0[0]",
+      "value": 27,
+      "expected": 27,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R32_dir_FUSE_BASE_all5_improved",
+      "source": "p2r32_results.json",
+      "field": "six_bank_directions.all5|FUSE_minus_BASE.improved_banks",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R32_dir_FUSE_BASE_all5_tie",
+      "source": "p2r32_results.json",
+      "field": "six_bank_directions.all5|FUSE_minus_BASE.tie_banks",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R33_P2R21_Q_D_exact",
+      "source": "p2r33_results.json",
+      "field": "datasets.P2R21.agreements.Qwen_vs_D1.exact_n",
+      "value": 61,
+      "expected": 61,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R33_P2R23C_Q_H_exact",
+      "source": "p2r33_results.json",
+      "field": "datasets.P2R23C.agreements.Qwen_vs_H1.exact_n",
+      "value": 24,
+      "expected": 24,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R33_P2R25_Q_D_exact",
+      "source": "p2r33_results.json",
+      "field": "datasets.P2R25.agreements.Qwen_vs_D1.exact_n",
+      "value": 25,
+      "expected": 25,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R34_BASE_nf_all5_improved_banks",
+      "source": "p2r34_results.json",
+      "field": "bank_level_directions.BASE->BASE_nf|all5.improved_banks",
+      "value": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R34_RERANK_nf_all5_improved_banks",
+      "source": "p2r34_results.json",
+      "field": "bank_level_directions.RERANK->RERANK_nf|all5.improved_banks",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R34_FUSE_nf_all5_worse_banks",
+      "source": "p2r34_results.json",
+      "field": "bank_level_directions.FUSE->FUSE_nf|all5.worse_banks",
+      "value": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R35_gate_pass",
+      "source": "p2r35_deterministic_gate.json",
+      "field": "summary.pass",
+      "value": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R36_gate_pass",
+      "source": "p2r36_deterministic_gate.json",
+      "field": "summary.pass",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_BASE_all5",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.BASE.all5",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_BASE_nf_all5",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.BASE_nf.all5",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_RERANK_all5",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.RERANK.all5",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_RERANK_nf_all5",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.RERANK_nf.all5",
+      "value": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_FUSE_all5",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.FUSE.all5",
+      "value": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_FUSE_nf_all5",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.FUSE_nf.all5",
+      "value": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_BASE_all10",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.BASE.all10",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_BASE_nf_all10",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.BASE_nf.all10",
+      "value": 7,
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_RERANK_all10",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.RERANK.all10",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_RERANK_nf_all10",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.RERANK_nf.all10",
+      "value": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_FUSE_all10",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.FUSE.all10",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "claim_id": "P2R37_FUSE_nf_all10",
+      "source": "p2r37_results.json",
+      "field": "arm_summaries.FUSE_nf.all10",
+      "value": 8,
+      "expected": 8,
+      "pass": true
+    }
+  ]
+}

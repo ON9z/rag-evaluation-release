@@ -1,0 +1,404 @@
+{
+  "n": 48,
+  "counts": {
+    "Partial": 32,
+    "Not": 10,
+    "Full": 6
+  },
+  "items": {
+    "0": {
+      "idx": 0,
+      "label": "Partial",
+      "evidence": "F-CoT给出词元减2–3倍及结构化输入题名，token complexity给最小词元阈值；缺压缩指令策略与理论极限差距。",
+      "doc_ids": [
+        "arxiv:2511.22176",
+        "arxiv:2503.01141"
+      ]
+    },
+    "1": {
+      "idx": 1,
+      "label": "Not",
+      "evidence": "仅有KG基础模型可表达性/迁移标题，未提语义条件消息传递或概率等变。",
+      "doc_ids": []
+    },
+    "2": {
+      "idx": 2,
+      "label": "Partial",
+      "evidence": "有反馈质量、维度、粒度及幻觉/漏关键信息/冗余，但无自动指标ROUGE等评测侧。",
+      "doc_ids": [
+        "arxiv:2410.13116"
+      ]
+    },
+    "3": {
+      "idx": 3,
+      "label": "Full",
+      "evidence": "FinBERT新闻情绪用于走势预测；VTA将历史价格推理轨迹接入时序骨干，输入差异明确。",
+      "doc_ids": [
+        "arxiv:2511.08616",
+        "arxiv:2306.02136"
+      ]
+    },
+    "4": {
+      "idx": 4,
+      "label": "Not",
+      "evidence": "top10未涉及提示工程+对比微调嵌入或跨语言最小对及275语言覆盖。",
+      "doc_ids": []
+    },
+    "5": {
+      "idx": 5,
+      "label": "Partial",
+      "evidence": "有对比提示引入辅助提示以避开停用词等，但无显/隐式双向量句子嵌入方案。",
+      "doc_ids": [
+        "arxiv:2505.12831"
+      ]
+    },
+    "6": {
+      "idx": 6,
+      "label": "Not",
+      "evidence": "未见代码生成对抗结构化提示或思维链扰动传播上界分析。",
+      "doc_ids": []
+    },
+    "7": {
+      "idx": 7,
+      "label": "Full",
+      "evidence": "ParamMute抑制不忠实相关FFN并校准向检索知识；FaithfulRAG转为事实级冲突显式建模。",
+      "doc_ids": [
+        "arxiv:2502.15543",
+        "arxiv:2506.08938"
+      ]
+    },
+    "8": {
+      "idx": 8,
+      "label": "Not",
+      "evidence": "未见重排序模型在指令遵循与位置变化稳健性上的比较证据。",
+      "doc_ids": []
+    },
+    "9": {
+      "idx": 9,
+      "label": "Partial",
+      "evidence": "有IMB的论坛对话与医考题数量及ClinIQLink概览，但缺ClinIQLink数据细节、评分与医生审计。",
+      "doc_ids": [
+        "arxiv:2506.21597",
+        "arxiv:2510.18468"
+      ]
+    },
+    "10": {
+      "idx": 10,
+      "label": "Partial",
+      "evidence": "EPPO仅见evidential learning与过拟合；ORAC见安全成本权重与探索不确定，缺具体置信界处理。",
+      "doc_ids": [
+        "arxiv:2503.01468",
+        "arxiv:2507.08793"
+      ]
+    },
+    "11": {
+      "idx": 11,
+      "label": "Partial",
+      "evidence": "仅见视觉信息未被语言模型有效利用这一归因；缺语言先验冲突与训练匹配环节。",
+      "doc_ids": [
+        "arxiv:2507.16572"
+      ]
+    },
+    "12": {
+      "idx": 12,
+      "label": "Partial",
+      "evidence": "仅见EDC2利用文档间潜在关系；缺ClueAnchor抽取线索、多路径生成与奖励选择机制，亦未离去冗余",
+      "doc_ids": [
+        "arxiv:2504.03165"
+      ]
+    },
+    "13": {
+      "idx": 13,
+      "label": "Partial",
+      "evidence": "有Think-Bench过思考/CoT质量及自适应压缩、token复杂度；缺R1-Compress片段内外搜索机制",
+      "doc_ids": [
+        "arxiv:2505.22113",
+        "arxiv:2503.01141"
+      ]
+    },
+    "14": {
+      "idx": 14,
+      "label": "Not",
+      "evidence": "仅泛称LLM评判存在可靠性与内部一致性问题，未涉测试时扩展重排/束搜索及开放任务校准弱相关",
+      "doc_ids": []
+    },
+    "15": {
+      "idx": 15,
+      "label": "Partial",
+      "evidence": "仅见悲观原则下两类保守估计并避免负迁移；缺离线偏好RL的策模型博弈及无需显式置信集机制",
+      "doc_ids": [
+        "arxiv:2505.18447"
+      ]
+    },
+    "16": {
+      "idx": 16,
+      "label": "Partial",
+      "evidence": "支持余弦相似度估计模态均值一致性及模态间隔分布匹配；缺句子表示浅层性、不能预测任务表现等结论",
+      "doc_ids": [
+        "arxiv:2411.14517"
+      ]
+    },
+    "17": {
+      "idx": 17,
+      "label": "Partial",
+      "evidence": "仅有OT引导安全标题及RRPO片段；缺动作不确定性纳入目标、无强对偶直接原问题优化等机制",
+      "doc_ids": [
+        "arxiv:2502.16328",
+        "arxiv:2508.17448"
+      ]
+    },
+    "18": {
+      "idx": 18,
+      "label": "Partial",
+      "evidence": "CoRank显示依关键词等离线提取并三阶段重排；缺另一类聚合相关块+文档摘要供LLM评分",
+      "doc_ids": [
+        "arxiv:2505.13757"
+      ]
+    },
+    "19": {
+      "idx": 19,
+      "label": "Partial",
+      "evidence": "明确分片示例按句法覆盖检索及枢轴分片；缺圣经/词典/单语资源与DALI最有效结论",
+      "doc_ids": [
+        "arxiv:2505.22293"
+      ]
+    },
+    "20": {
+      "idx": 20,
+      "label": "Not",
+      "evidence": "仅泛论低资源MT、LLM多语或语料；未提NMT+LLM术语/翻译记忆后编辑及NLLB-200车臣语适配",
+      "doc_ids": []
+    },
+    "21": {
+      "idx": 21,
+      "label": "Not",
+      "evidence": "无随机种子波动或嵌入压缩/语料规模/文档长度影响结论；仅见鲁棒、查询格式等其它稳健性",
+      "doc_ids": []
+    },
+    "22": {
+      "idx": 22,
+      "label": "Full",
+      "evidence": "RPO基于检索质量感知对齐、自适应利用多源知识；CompSelect用提取/重排/截断保留最小充分线索",
+      "doc_ids": [
+        "arxiv:2501.13726",
+        "arxiv:2502.11811"
+      ]
+    },
+    "23": {
+      "idx": 23,
+      "label": "Partial",
+      "evidence": "RealFactBench覆盖知识验证、谣言检测、事件核查并评估不确定性；缺基准时效性/过期样本诊断研究",
+      "doc_ids": [
+        "arxiv:2506.12538"
+      ]
+    },
+    "24": {
+      "idx": 24,
+      "label": "Partial",
+      "evidence": "仅见链接预测更利用KG语义及GCAT架构；缺节点对分类与GCAT性能比较",
+      "doc_ids": [
+        "arxiv:2504.08445",
+        "arxiv:2507.03947"
+      ]
+    },
+    "25": {
+      "idx": 25,
+      "label": "Partial",
+      "evidence": "仅见TTYN正确与简洁表述及过思考背景；缺长链奖励塑形、可验证信号细节",
+      "doc_ids": [
+        "arxiv:2504.03234",
+        "arxiv:2510.00144"
+      ]
+    },
+    "26": {
+      "idx": 26,
+      "label": "Partial",
+      "evidence": "见XIF语义锚点与MC代码核验/并行参考；缺文化可及与明确翻译验证",
+      "doc_ids": [
+        "arxiv:2503.07539",
+        "arxiv:2510.07892"
+      ]
+    },
+    "27": {
+      "idx": 27,
+      "label": "Partial",
+      "evidence": "见LMT方向退化及PMP；缺Strategic Downsampling与HY多阶段训练",
+      "doc_ids": [
+        "arxiv:2511.07003",
+        "arxiv:2512.24092"
+      ]
+    },
+    "28": {
+      "idx": 28,
+      "label": "Not",
+      "evidence": "仅见两项资源名称和范围，未见非英语风险、翻译式评估等具体发现",
+      "doc_ids": [
+        "arxiv:2509.22123",
+        "arxiv:2501.10057"
+      ]
+    },
+    "29": {
+      "idx": 29,
+      "label": "Partial",
+      "evidence": "见Zero-RAG剪枝冗余与内部知识利用；缺短答案评分自适应检索细节",
+      "doc_ids": [
+        "arxiv:2511.00505"
+      ]
+    },
+    "30": {
+      "idx": 30,
+      "label": "Not",
+      "evidence": "MULTITAT来源被截断，m3TQA未见50张真实表格；原始数据来源差异不明",
+      "doc_ids": [
+        "arxiv:2502.17253",
+        "arxiv:2508.16265"
+      ]
+    },
+    "31": {
+      "idx": 31,
+      "label": "Full",
+      "evidence": "GRIT统一生成与嵌入，BERT侧测试表示提取与后处理，核心差异已覆盖",
+      "doc_ids": [
+        "arxiv:2402.09906",
+        "arxiv:2408.08073"
+      ]
+    },
+    "32": {
+      "idx": 32,
+      "label": "Partial",
+      "evidence": "见TTYN正确简洁及CoT变量作用；缺仅留中间结果token和潜式保存发现",
+      "doc_ids": [
+        "arxiv:2504.03234",
+        "arxiv:2505.04955"
+      ]
+    },
+    "33": {
+      "idx": 33,
+      "label": "Partial",
+      "evidence": "见Imit-MNMT伪平行语料与数据分布；缺灾难性遗忘条件研究的规模/指令结论",
+      "doc_ids": [
+        "arxiv:2311.08538"
+      ]
+    },
+    "34": {
+      "idx": 34,
+      "label": "Partial",
+      "evidence": "见PRE连续进度嵌入及三角不耐烦信号；未见零样本长度可控摘要推理期方法",
+      "doc_ids": [
+        "arxiv:2512.06938"
+      ]
+    },
+    "35": {
+      "idx": 35,
+      "label": "Partial",
+      "evidence": "见TREC重标注及NeuCLIR多场景大判断；缺重标注结果与神经融合基线",
+      "doc_ids": [
+        "arxiv:2502.20937",
+        "arxiv:2511.14758"
+      ]
+    },
+    "36": {
+      "idx": 36,
+      "label": "Full",
+      "evidence": "两文分别给出多智能体统一F1奖励与模拟检索缺陷的RAG微调数据",
+      "doc_ids": [
+        "arxiv:2501.15228",
+        "arxiv:2505.10792"
+      ]
+    },
+    "37": {
+      "idx": 37,
+      "label": "Partial",
+      "evidence": "有ZIP词重要性与名词占多数信息，缺心理学五项提示策略结果",
+      "doc_ids": [
+        "arxiv:2502.03418"
+      ]
+    },
+    "38": {
+      "idx": 38,
+      "label": "Not",
+      "evidence": "仅泛化RAG或选择性检索，无查询扰动及LLM能力条件互补分析",
+      "doc_ids": []
+    },
+    "39": {
+      "idx": 39,
+      "label": "Partial",
+      "evidence": "仅见幻觉集中于长回应后段，缺临床长上下文与RAG比较结果",
+      "doc_ids": [
+        "arxiv:2505.15291"
+      ]
+    },
+    "40": {
+      "idx": 40,
+      "label": "Partial",
+      "evidence": "见LoRA量化、语义检索与候选直觉集，缺生成查询及注意力转换细节",
+      "doc_ids": [
+        "arxiv:2506.01910",
+        "arxiv:2606.27684"
+      ]
+    },
+    "41": {
+      "idx": 41,
+      "label": "Partial",
+      "evidence": "CVGR²多SID视图与LBF清晰，DualSpec压缩前关系及蒸馏机制缺失",
+      "doc_ids": [
+        "arxiv:2612.35385",
+        "arxiv:2612.34193"
+      ]
+    },
+    "42": {
+      "idx": 42,
+      "label": "Partial",
+      "evidence": "CUS-QA与人工相关性可见，比较型基准仅有标题框架，缺15标准及结果",
+      "doc_ids": [
+        "arxiv:2507.22752",
+        "arxiv:2502.14476"
+      ]
+    },
+    "43": {
+      "idx": 43,
+      "label": "Partial",
+      "evidence": "TrciTree仅见层级摘要树，Memory-T1见RL剪枝与时间奖励，缺逐层筛选",
+      "doc_ids": [
+        "arxiv:2503.07018",
+        "arxiv:2512.20092"
+      ]
+    },
+    "44": {
+      "idx": 44,
+      "label": "Partial",
+      "evidence": "DocBlocks文档数据与多范式可见；后者仅见上下文稀疏，缺构成与两策略",
+      "doc_ids": [
+        "arxiv:2504.12140",
+        "arxiv:2509.14031"
+      ]
+    },
+    "45": {
+      "idx": 45,
+      "label": "Full",
+      "evidence": "前者整合基因表达KG并作输入，后者以KG嵌入加临床数据自适应学习",
+      "doc_ids": [
+        "arxiv:2510.05049",
+        "arxiv:2503.20400"
+      ]
+    },
+    "46": {
+      "idx": 46,
+      "label": "Partial",
+      "evidence": "UniMixer单模块共缩放与用户侧共享可见；UniRec结构及共享梯度缺失",
+      "doc_ids": [
+        "arxiv:2609.11052",
+        "arxiv:2612.34300"
+      ]
+    },
+    "47": {
+      "idx": 47,
+      "label": "Partial",
+      "evidence": "仅见Demystifying的RL泛述及CoT-Evo推理池开头，缺奖励塑造与进化步骤",
+      "doc_ids": [
+        "arxiv:2502.03373",
+        "arxiv:2510.13166"
+      ]
+    }
+  }
+}

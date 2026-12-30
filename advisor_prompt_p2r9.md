@@ -1,0 +1,9 @@
+你是 RAG 实验审稿人。P2R-8 已按你的停止线在检索前 Stop（v2 关系保留 prompt fidelity bad 11/24）。按你 p2r8 建议：停止 decomposition 推广，回到扩 corpus / 构建更大 fresh query bank。现拟 **P2R-9 corpus 扩容**（仍非 confirmatory；本轮只取新 docs+审计，不 author/不检索）：
+- 现有语料：330 docs / 1524 chunks / 18 topic searches（`ds_arxiv_batch_1..18.json`；arXiv title+abstract metadata CC0）；relation 预筛/held-out 已显示 330-doc 候选池不足（1028 pairs，relation yes 137，P2R-6B 后剩 154 unjudged 且触及 final24 docs）。
+- 拟新增 18–20 个**新主题** DeepSeek Search `site:arxiv.org/abs`（cs.CL/cs.LG/cs.CV/cs.IR 2025-2026；避免复用旧 18 主题；如 long context、agents/tool use、hallucination/factuality、instruction following/LLM judge、low-resource multilingual、efficient fine-tuning、diffusion/generative vision、GNN/molecular、federated/privacy、causal/uncertainty、video/multimodal reasoning、speech/audio LLM、safety/jailbreak、math/formal reasoning、recommender、conversational search 等）；每主题 count≈20，`_ds_search --content --json`；收集 title+abstract；arXiv ID canonical 去重 vs 330 existing + within new；只保留 metadata、不下载全文。
+- 构建 `rag_p2_arxiv_ext_bge.db`（新 docs only；同 chunk 500/100/min10；BGE-small-zh-v1.5 embedding；记录 docs/chunks stats、hash、license/ToU）；审计：旧 quotes 在新 chunks 泄漏（0？）、旧 queries/answers 13gram、旧答案可答性（至少 screening）、duplicate/family、每 doc chunks；不把旧 330 docs 混入新 ext DB（或另建 combined 供后续新 bank？）。
+- 后续（下一轮新 prereg）：在新 docs/ext corpus 上构关系候选 pairs → relation judge → author v4.1/v4.2 → Hy4.1 audit → fresh held-out bank；不触碰旧 P2R-7 结论。
+问短答：
+1) 此扩容方案/目标 docs 数是否合理？为达 24 clean held-out + 未来 480，需新增多少 docs/主题（估计 & 是否分阶段）？
+2) ext DB 应该只含新 docs 还是新旧合并？旧答案/旧 query 泄漏审计做到什么程度才可称 fresh（不称 confirmatory）？
+3) 主题选择/去重/抽样细节、停止线、不能说的话。请给可执行 prereg 条款。

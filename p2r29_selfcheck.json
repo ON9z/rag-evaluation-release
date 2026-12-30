@@ -1,0 +1,75 @@
+{
+  "banks": 3,
+  "P2R24_all5": [
+    1,
+    3,
+    3,
+    4,
+    3
+  ],
+  "P2R24_all10": [
+    5,
+    5,
+    7,
+    6,
+    6
+  ],
+  "P2R27_all5": [
+    3,
+    4,
+    8,
+    3,
+    3
+  ],
+  "P2R27_all10": [
+    7,
+    8,
+    10,
+    7,
+    9
+  ],
+  "P2R28_all5": [
+    3,
+    2,
+    4,
+    3,
+    2
+  ],
+  "P2R28_all10": [
+    11,
+    6,
+    9,
+    10,
+    10
+  ],
+  "arms_order": [
+    "BASE",
+    "RERANK",
+    "RERANK_H",
+    "FUSE",
+    "FUSE_H"
+  ],
+  "token_max": {
+    "P2R24": {
+      "body_max": 181,
+      "h_max": 206,
+      "body_gt512": 0,
+      "h_gt512": 0
+    },
+    "P2R27": {
+      "body_max": 194,
+      "h_max": 216,
+      "body_gt512": 0,
+      "h_gt512": 0
+    },
+    "P2R28": {
+      "body_max": 241,
+      "h_max": 253,
+      "body_gt512": 0,
+      "h_gt512": 0
+    }
+  },
+  "stability_ok": true,
+  "sources_unchanged": true,
+  "report_scan_pass": true
+}

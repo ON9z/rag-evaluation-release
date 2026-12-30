@@ -1,0 +1,13 @@
+=== 2026-12-24T00:38:21+08:00 judge availability check ===
+--- kimi web check (scripts/_ask_advisor_web.py:98-104)
+[kimi] url=https://www.kimi.com/ logged_out=True n_lines=142
+  看着★ 没登录（需 handoff）
+--- qwen web check (scripts/_ask_advisor_web.py:98-104)
+[qwen] url=https://chat.qwen.ai/ logged_out=False n_lines=20
+  看着★ 像已登录
+--- qwen api smoke (scripts/_ask_advisor.py:35, routes QWEN_API_KEY)
+[smoke] domain=trading provider=qwen model=qwen-max key_env=QWEN_API_KEY key_len=22
+⛔ qwen 调用失败：HTTPError: HTTP Error 401: Unauthorized
+--- kimi api smoke (scripts/_ask_advisor.py:37, routes MOONSHOT_API_KEY)
+[smoke] domain=valuation provider=kimi model=moonshot-v1-128k key_env=MOONSHOT_API_KEY key_len=0
+⛔ MOONSHOT_API_KEY 未配置 ⇒ kimi 不可用

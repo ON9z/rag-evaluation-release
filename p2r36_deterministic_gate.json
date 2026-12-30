@@ -1,0 +1,329 @@
+{
+  "summary": {
+    "pass": 8,
+    "excluded_unusable": 0,
+    "excluded_deterministic": 1
+  },
+  "pass_pids": [
+    "P2R36C001",
+    "P2R36C002",
+    "P2R36C003",
+    "P2R36C004",
+    "P2R36C005",
+    "P2R36C006",
+    "P2R36C007",
+    "P2R36C009"
+  ],
+  "items": {
+    "P2R36C001": {
+      "pid": "P2R36C001",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 84,
+          "nonwhite": 71,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 69,
+          "nonwhite": 61,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 32,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C002": {
+      "pid": "P2R36C002",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 64,
+          "nonwhite": 58,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 75,
+          "nonwhite": 67,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 37,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C003": {
+      "pid": "P2R36C003",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 85,
+          "nonwhite": 74,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 61,
+          "nonwhite": 52,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 51,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 6,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C004": {
+      "pid": "P2R36C004",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 81,
+          "nonwhite": 71,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 67,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 48,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 5
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C005": {
+      "pid": "P2R36C005",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 77,
+          "nonwhite": 66,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 70,
+          "nonwhite": 56,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 43,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 7,
+        "lcs_q_q2": 8
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C006": {
+      "pid": "P2R36C006",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 86,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 80,
+          "nonwhite": 67,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 69,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C007": {
+      "pid": "P2R36C007",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 88,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 82,
+          "nonwhite": 74,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 56,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 1,
+        "lcs_q_q2": 9
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R36C008": {
+      "pid": "P2R36C008",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 54,
+          "nonwhite": 45,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 70,
+          "nonwhite": 64,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 48,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [
+          "摘要"
+        ],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 4
+      },
+      "reasons": [
+        "answer_label"
+      ],
+      "status": "excluded_deterministic"
+    },
+    "P2R36C009": {
+      "pid": "P2R36C009",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 63,
+          "nonwhite": 54,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 71,
+          "nonwhite": 63,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 37,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# P2R-36 停止报告：检索前不变量失败（MiniLM token 262/260 > 256；预注册 Stop；2026-12-30）
+
+- 预注册 `p2r36_prereg.md`：全新快照 pages 200/240（5 类 400 raw；每页40、同类页间无重；去重 337→盐截 150 docs；DB `rag_p2r36_corpus_bge.db` 765 chunks）；40 候选对（cos .815–.880）→DeepSeek 关系预筛 6 批（含 CTRL_POS/CTRL_NEG，结果 True/False 符合）→**related=yes 9/40**（P2R36P006,007,009,014,016,020,026,036,040）；全部 9 对作者（DeepSeek 3 批 4/4/1，5 键/7 键格式通过）；确定性 gate：pass 8（C008 excluded_deterministic: answer_label）、unusable 0；clean audit 2 批 **8/8 PASS**；quote 匹配：0 命中 0、multi 3 units（C003-B、C007-A、C009-A）→ eligible **8**（恰达 ≥8 阈值）；翻译 DeepSeek 8/8 QA 通过。
+- **检索前不变量失败**：`run_p2r36_retrieval.py` 加载新 DB 后检查 MiniLM token（texts=`heading+'\n'+text`，不截断）：765 chunks 中 **2 个 chunks 超 256**（1-based id 757: 262 tokens；758: 260 tokens；max 262）；预注册规定 `token MiniLM≤256`（以及 reranker≤512）不满足 → **Stop**。
+- 处理：按预注册 Stop；**不运行检索、不产生 full vs body-only 对照结果、不改阈值/不截断/不改 DB/不补样**；保留 `p2r36_corpus_docs.json`、`rag_p2r36_corpus_bge.db`、`p2r36_author_answers.json`、`p2r36_deterministic_gate.json`、`p2r36_audit_answers.json`、`p2r36_gold_units.json`、`p2r36_queries_en.json` 等为停止记录。
+- 说明：MiniLM max_seq_length=256 会在 encode 时截断；若静默接受会改变两索引共同文本约定并破坏预注册不变量，故不继续。P2R-36 的目的（新快照 body-only 索引检验）**未获结果**；P2R-34 的 post-hoc 方向仍未在新快照检验。后续若继续需新预注册（例如明确 MiniLM 截断规则/长度上限，或按 ≤256 token 重切块并从重建语料开始），不得复用本轮停止数据补跑。

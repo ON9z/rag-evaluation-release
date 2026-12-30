@@ -1,0 +1,5 @@
+# Worker/专家设计审计（运行前；由本会话子代理返回，2026-12-29）
+1) 定位：仅new-bank answer-layer描述性检查点（10×5臂score/配对转移、D1×3/H1×2 run间一致）；不能答生成质量、检索因果、臂优劣、泛化/验证/accuracy/总体结论（n=10、同corpus、后验、非随机）。
+2) 混淆+修正：三方交叉（gold=Hy4.1，gen=D1=DeepSeek，H1=Hy4.1），无独立judge/human；D1-H1一致=家族效应→两judge只并列。ORACLE2=2块729–1199字 vs 5块1189–2884字、16/50块非gold doc→仅构造cov=1参照/manipulation，披露块数长度，禁同尺度/上界。n=10，all@5=1/3/4；C013三臂top5同集、C003/C009 R=F，随机序后同集恒同→逐pid标同集，转移仅异集pid作敏感性。空/2/5块暴露臂→非真盲，固定模板+禁词+context hash。每pid×臂1答案→生成方差未测。随机chunk序抹rank→同pid同序（seed）；raw meta design_origin误标p2r15→披露（不修raw）。
+3) prereg写死：Stop=hash/context逐项核（ORACLE2唯一acceptable）、prompt/温度seed/top_p/max_tokens、批次平衡（每批5 unique pid×5臂、每pid遍历5臂、每臂10、M001–M050）、暴露词regex仅扫answer且0/10/臂、解析/重试失败、任何事后改动；不补样。敏感性=剔NO_CONTEXT/ORACLE2、仅异集pid、逐pid留一、两序并列、按长度、各run分开。措辞=exploratory_only、n=10非独立、同corpus/后验、非blind、LLM gold、无human、无p/CI。
+4) 禁语：独立/外部/验证/确认/复现/泛化/代表/accuracy/准确率/事实正确/显著/p/CI/因果/机制/趋势/提升/优于/有效/胜出/修复/排序/稳定/可靠/校准/非劣/等效/真盲/human gold/n独立/生成方差已测/ORACLE2上界/可部署/同预算/等量/all@5必要充分/confirmatory_supported=0。

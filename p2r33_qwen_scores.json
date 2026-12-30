@@ -1,0 +1,1929 @@
+{
+  "meta": {
+    "model": "Qwen2.5-3B-Instruct",
+    "snapshot": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "dtype": "float16",
+    "device": "cuda",
+    "batch": 1,
+    "do_sample": false,
+    "max_new_tokens": 4,
+    "template_hash": "fixed",
+    "token_min": 297,
+    "token_median": 770,
+    "token_max": 1016,
+    "total_time_s": 67.3
+  },
+  "datasets": {
+    "P2R21": {
+      "n": 120,
+      "n_valid": 120,
+      "n_na": 0,
+      "items": [
+        {
+          "dataset": "P2R21",
+          "jid": "J080",
+          "pid": "HQ09",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 680
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J041",
+          "pid": "HQ06",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 567
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J046",
+          "pid": "HQ03",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 757
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J064",
+          "pid": "HQ04",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 860
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J022",
+          "pid": "HQ02",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 697
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J077",
+          "pid": "HQ01",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 319
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J042",
+          "pid": "HQ10",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 808
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J031",
+          "pid": "HQ07",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 387
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J008",
+          "pid": "HQ12",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 561
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J029",
+          "pid": "HQ11",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 888
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J057",
+          "pid": "HQ13",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 314
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J085",
+          "pid": "HQ14",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 709
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J009",
+          "pid": "HQ01",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 876
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J094",
+          "pid": "HQ06",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 335
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J093",
+          "pid": "HQ09",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 871
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J006",
+          "pid": "HQ04",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 567
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J065",
+          "pid": "HQ07",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 724
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J023",
+          "pid": "HQ03",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 838
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J081",
+          "pid": "HQ13",
+          "arm": "BASE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 695
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J050",
+          "pid": "HQ02",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 780
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J015",
+          "pid": "HQ10",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 806
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J053",
+          "pid": "HQ14",
+          "arm": "RERANK5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 918
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J034",
+          "pid": "HQ12",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 321
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J030",
+          "pid": "HQ11",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 536
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J047",
+          "pid": "HQ04",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 331
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J070",
+          "pid": "HQ13",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 842
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J096",
+          "pid": "HQ07",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 858
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J044",
+          "pid": "HQ01",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 915
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J062",
+          "pid": "HQ02",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 792
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J007",
+          "pid": "HQ11",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 315
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J035",
+          "pid": "HQ10",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 555
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J051",
+          "pid": "HQ06",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 725
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J100",
+          "pid": "HQ14",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 824
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J114",
+          "pid": "HQ03",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 553
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J088",
+          "pid": "HQ12",
+          "arm": "BASE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 735
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J043",
+          "pid": "HQ09",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 832
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J120",
+          "pid": "HQ02",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 605
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J054",
+          "pid": "HQ01",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 867
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J079",
+          "pid": "HQ11",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 846
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J036",
+          "pid": "HQ12",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 850
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J115",
+          "pid": "HQ03",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 350
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J119",
+          "pid": "HQ14",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 591
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J104",
+          "pid": "HQ04",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 927
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J026",
+          "pid": "HQ13",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 786
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J069",
+          "pid": "HQ07",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 853
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J067",
+          "pid": "HQ09",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 511
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J095",
+          "pid": "HQ10",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 301
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J112",
+          "pid": "HQ06",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 819
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J113",
+          "pid": "HQ13",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 522
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J068",
+          "pid": "HQ03",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 821
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J018",
+          "pid": "HQ01",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 554
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J017",
+          "pid": "HQ06",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 845
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J027",
+          "pid": "HQ12",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 798
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J004",
+          "pid": "HQ02",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 346
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J086",
+          "pid": "HQ07",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 604
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J108",
+          "pid": "HQ11",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 886
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J082",
+          "pid": "HQ10",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 740
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J078",
+          "pid": "HQ09",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 306
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J066",
+          "pid": "HQ14",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 357
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J097",
+          "pid": "HQ04",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 854
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J087",
+          "pid": "HQ22",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 781
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J052",
+          "pid": "HQ27",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 832
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J058",
+          "pid": "HQ19",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 571
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J090",
+          "pid": "HQ24",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 993
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J089",
+          "pid": "HQ25",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 608
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J110",
+          "pid": "HQ20",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 355
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J063",
+          "pid": "HQ21",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 854
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J003",
+          "pid": "HQ16",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 793
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J074",
+          "pid": "HQ15",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 297
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J084",
+          "pid": "HQ17",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 743
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J103",
+          "pid": "HQ26",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 320
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J111",
+          "pid": "HQ18",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 770
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J106",
+          "pid": "HQ26",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 788
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J102",
+          "pid": "HQ21",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 829
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J072",
+          "pid": "HQ17",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 750
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J010",
+          "pid": "HQ20",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 816
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J045",
+          "pid": "HQ25",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 332
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J099",
+          "pid": "HQ27",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 874
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J049",
+          "pid": "HQ16",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 861
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J107",
+          "pid": "HQ19",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 360
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J039",
+          "pid": "HQ18",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 597
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J024",
+          "pid": "HQ24",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 622
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J092",
+          "pid": "HQ22",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 777
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J013",
+          "pid": "HQ15",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 868
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J038",
+          "pid": "HQ16",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 840
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J028",
+          "pid": "HQ17",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 555
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J012",
+          "pid": "HQ20",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 734
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J040",
+          "pid": "HQ18",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 354
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J005",
+          "pid": "HQ24",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 381
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J061",
+          "pid": "HQ15",
+          "arm": "RERANK5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 779
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J037",
+          "pid": "HQ27",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 915
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J011",
+          "pid": "HQ22",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 573
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J056",
+          "pid": "HQ25",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 853
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J032",
+          "pid": "HQ19",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 920
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J019",
+          "pid": "HQ26",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 746
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J105",
+          "pid": "HQ21",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 811
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J118",
+          "pid": "HQ22",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 353
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J091",
+          "pid": "HQ20",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 870
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J016",
+          "pid": "HQ24",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 918
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J059",
+          "pid": "HQ17",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 362
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J020",
+          "pid": "HQ26",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 847
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J073",
+          "pid": "HQ18",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 831
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J075",
+          "pid": "HQ25",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 855
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J083",
+          "pid": "HQ27",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 571
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J101",
+          "pid": "HQ15",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 743
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J109",
+          "pid": "HQ19",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 876
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J117",
+          "pid": "HQ16",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 544
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J033",
+          "pid": "HQ21",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 568
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J071",
+          "pid": "HQ17",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 795
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J060",
+          "pid": "HQ22",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 709
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J025",
+          "pid": "HQ25",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 899
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J055",
+          "pid": "HQ21",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 348
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J001",
+          "pid": "HQ20",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 588
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J098",
+          "pid": "HQ26",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 560
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J048",
+          "pid": "HQ24",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 929
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J002",
+          "pid": "HQ19",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 871
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J076",
+          "pid": "HQ27",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 322
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J021",
+          "pid": "HQ15",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 484
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J014",
+          "pid": "HQ18",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 959
+        },
+        {
+          "dataset": "P2R21",
+          "jid": "J116",
+          "pid": "HQ16",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 322
+        }
+      ]
+    },
+    "P2R23C": {
+      "n": 40,
+      "n_valid": 40,
+      "n_na": 0,
+      "items": [
+        {
+          "dataset": "P2R23C",
+          "jid": "L026",
+          "pid": "HQ35",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 823
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L004",
+          "pid": "HQ32",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 350
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L030",
+          "pid": "HQ33",
+          "arm": "BASE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 781
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L010",
+          "pid": "HQ34",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 900
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L036",
+          "pid": "HQ35",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 553
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L016",
+          "pid": "HQ33",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 910
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L008",
+          "pid": "HQ34",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 884
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L034",
+          "pid": "HQ32",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 809
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L040",
+          "pid": "HQ33",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 881
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L017",
+          "pid": "HQ32",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 856
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L033",
+          "pid": "HQ34",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 580
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L038",
+          "pid": "HQ35",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 348
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L039",
+          "pid": "HQ34",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 335
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L009",
+          "pid": "HQ33",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 604
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L035",
+          "pid": "HQ35",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 798
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L011",
+          "pid": "HQ32",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 827
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L021",
+          "pid": "HQ33",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 364
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L023",
+          "pid": "HQ32",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 551
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L028",
+          "pid": "HQ34",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 897
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L020",
+          "pid": "HQ35",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 840
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L003",
+          "pid": "HQ36",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 336
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L007",
+          "pid": "HQ40",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 798
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L025",
+          "pid": "HQ39",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 865
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L022",
+          "pid": "HQ38",
+          "arm": "BASE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 763
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L027",
+          "pid": "HQ36",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 828
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L024",
+          "pid": "HQ38",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 781
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L002",
+          "pid": "HQ39",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 773
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L018",
+          "pid": "HQ40",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 547
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L019",
+          "pid": "HQ40",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 325
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L032",
+          "pid": "HQ39",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 534
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L005",
+          "pid": "HQ38",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 770
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L037",
+          "pid": "HQ36",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 779
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L006",
+          "pid": "HQ36",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 800
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L012",
+          "pid": "HQ39",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 327
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L029",
+          "pid": "HQ40",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 889
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L014",
+          "pid": "HQ38",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 507
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L001",
+          "pid": "HQ39",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 701
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L013",
+          "pid": "HQ40",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 730
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L031",
+          "pid": "HQ38",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 315
+        },
+        {
+          "dataset": "P2R23C",
+          "jid": "L015",
+          "pid": "HQ36",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 539
+        }
+      ]
+    },
+    "P2R25": {
+      "n": 50,
+      "n_valid": 50,
+      "n_na": 0,
+      "items": [
+        {
+          "dataset": "P2R25",
+          "jid": "M048",
+          "pid": "P2R24C011",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 630
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M014",
+          "pid": "P2R24C009",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 904
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M004",
+          "pid": "P2R24C004",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 986
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M015",
+          "pid": "P2R24C003",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 375
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M046",
+          "pid": "P2R24C010",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 934
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M034",
+          "pid": "P2R24C009",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 906
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M008",
+          "pid": "P2R24C010",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 578
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M049",
+          "pid": "P2R24C003",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 936
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M038",
+          "pid": "P2R24C004",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 940
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M016",
+          "pid": "P2R24C011",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 458
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M027",
+          "pid": "P2R24C009",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 657
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M018",
+          "pid": "P2R24C011",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 993
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M037",
+          "pid": "P2R24C004",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 913
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M001",
+          "pid": "P2R24C010",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 425
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M010",
+          "pid": "P2R24C003",
+          "arm": "RERANK5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 787
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M045",
+          "pid": "P2R24C011",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 1016
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M019",
+          "pid": "P2R24C004",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 631
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M042",
+          "pid": "P2R24C009",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 432
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M035",
+          "pid": "P2R24C003",
+          "arm": "FUSE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 785
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M036",
+          "pid": "P2R24C010",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 894
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M011",
+          "pid": "P2R24C003",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 620
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M043",
+          "pid": "P2R24C009",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 924
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M025",
+          "pid": "P2R24C010",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 868
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M021",
+          "pid": "P2R24C011",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 957
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M041",
+          "pid": "P2R24C004",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 418
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M050",
+          "pid": "P2R24C014",
+          "arm": "RERANK5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 963
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M005",
+          "pid": "P2R24C012",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 391
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M007",
+          "pid": "P2R24C013",
+          "arm": "BASE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 917
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M030",
+          "pid": "P2R24C015",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 780
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M017",
+          "pid": "P2R24C016",
+          "arm": "ORACLE2",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 599
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M028",
+          "pid": "P2R24C014",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 940
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M013",
+          "pid": "P2R24C013",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 926
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M031",
+          "pid": "P2R24C012",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 812
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M024",
+          "pid": "P2R24C015",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 574
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M020",
+          "pid": "P2R24C016",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 376
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M044",
+          "pid": "P2R24C012",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 911
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M039",
+          "pid": "P2R24C014",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 618
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M003",
+          "pid": "P2R24C013",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 899
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M026",
+          "pid": "P2R24C015",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 389
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M002",
+          "pid": "P2R24C016",
+          "arm": "BASE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 931
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M023",
+          "pid": "P2R24C016",
+          "arm": "RERANK5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 959
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M040",
+          "pid": "P2R24C013",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 610
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M009",
+          "pid": "P2R24C015",
+          "arm": "BASE5",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 724
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M032",
+          "pid": "P2R24C014",
+          "arm": "NO_CONTEXT",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 406
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M047",
+          "pid": "P2R24C012",
+          "arm": "FUSE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 822
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M006",
+          "pid": "P2R24C014",
+          "arm": "BASE5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 825
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M033",
+          "pid": "P2R24C015",
+          "arm": "RERANK5",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 761
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M029",
+          "pid": "P2R24C013",
+          "arm": "NO_CONTEXT",
+          "raw": "0",
+          "score": 0,
+          "n_tokens": 407
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M012",
+          "pid": "P2R24C016",
+          "arm": "FUSE5",
+          "raw": "2",
+          "score": 2,
+          "n_tokens": 955
+        },
+        {
+          "dataset": "P2R25",
+          "jid": "M022",
+          "pid": "P2R24C012",
+          "arm": "ORACLE2",
+          "raw": "1",
+          "score": 1,
+          "n_tokens": 589
+        }
+      ]
+    }
+  }
+}

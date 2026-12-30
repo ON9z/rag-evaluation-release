@@ -1,0 +1,1084 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Ai77t8N0gGwGBeZe+sdywyBY5Io</id>
+  <title>arXiv Query: search_query=cat:cs.CL&amp;id_list=&amp;start=120&amp;max_results=40</title>
+  <updated>2026-12-29T18:23:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CL&amp;start=120&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>129488</opensearch:totalResults>
+  <opensearch:startIndex>120</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43436v1</id>
+    <title>GRPO-MMS: A Cross-Generator Benchmark and Multi-Granularity Reward Learning for Multimodal Scam Detection</title>
+    <updated>2026-12-27T10:33:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.43436v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43436v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scammers can hide deceptive instructions in images that text-only detectors overlook. We propose GRPO-MMS (GRPO for MultiModal Scam Detection), a framework that combines Group Relative Policy Optimization (GRPO) with a composite reward to detect scams from text, images, or both. We construct MMS-VQA, a multimodal fraud dataset containing 2,086 visual question answering (VQA) instances across eight categories and three input modalities. The test set uses synthetic images from a generator held out during training. The composite reward combines output-format, authenticity, and scene rewards. The scene reward provides auxiliary supervision for classifying fraud types alongside the binary authenticity objective. GRPO improves eight-class accuracy by 31.36 percentage points over the base Qwen2.5-VL-3B model on the full test set. With combined image and text inputs, the trained Qwen2.5-VL-7B model achieves an eight-class macro-averaged F1 score of 66.27%, an improvement of 21.39 percentage points over its base model. In the scene-reward ablation, a weight of 0.05 yields 81.50% eight-class accuracy. These results show the complementary value of images and text for fraud detection and the benefit of auxiliary fraud-type supervision.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T10:33:44Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhengchao Huang</name>
+    </author>
+    <author>
+      <name>Wenjing Duan</name>
+    </author>
+    <author>
+      <name>Jiaran Li</name>
+    </author>
+    <author>
+      <name>Zhehan Kan</name>
+    </author>
+    <author>
+      <name>Wenming Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43431v1</id>
+    <title>Exploring Shared Emotion Geometry and Cross-Lingual Control through Language Calibration</title>
+    <updated>2026-12-27T10:21:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.43431v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43431v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Does a multilingual language model hold one emotion space or one per language? Across 14 languages and 20 emotions the answer is both. Languages agree on how the emotions relate to one another, yet language identity explains most of the variance among emotion directions. Most of this language effect is a per-language offset, and removing it makes emotion the largest remaining factor in nine of ten models. Subtracting each language's mean, a known label-free mean-centering step that we call Language Calibration (LangCal), closes 23% to 37% of the cross-lingual probing gap in all ten models. Applied to the direction inventory, it raises the causal effect of steering with one English direction in all four models we steer, substantially in two, whereas rotating that direction into the target language's own frame raises their cosine to 0.97 and barely changes behavior. Cross-lingual emotional control therefore improves far more by removing what emotion directions share than by aligning them. Code and data are available at https://github.com/ntunlplab/emotion-langcal.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T10:21:31Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yu-Ling Liao</name>
+    </author>
+    <author>
+      <name>Sheng-Lun Wei</name>
+    </author>
+    <author>
+      <name>Hen-Hsen Huang</name>
+    </author>
+    <author>
+      <name>Hsin-Hsi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43409v1</id>
+    <title>Coupled Replay for Selective Inference After Agentic Data Analysis</title>
+    <updated>2026-12-27T09:54:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.43409v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43409v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An independent permission check can make a data agent's chosen comparison costly to reproduce without changing the null distribution of the estimated effect given that choice. We ask whether the original grant can improve test power when replays request the same table at different steps. Coupled Replay uses the exact grant probabilities in the log to draw one threshold consistent with the first grant and gives each replay access when its own cumulative access probability reaches that threshold. With exact conditional sampling and known importance weights, we prove that the randomized rank of the observed effect among runs selecting the same comparison yields an exact selective test at any fixed budget. At 65 replays per report on held-out QRData and DAEval covariates with Gaussian outcomes, Coupled Replay gained 1.79-1.94 percentage points in estimated pooled power over tuned controls that adjust grant odds. For all three models, estimated power favored coupling with 0-5 grants in 65 separate diagnostic replays and favored the controls with 17-65 grants.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T09:54:30Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Meimei Zhang</name>
+    </author>
+    <author>
+      <name>Xinang Li</name>
+    </author>
+    <author>
+      <name>Lu Li</name>
+    </author>
+    <author>
+      <name>Chenliang Xu</name>
+    </author>
+    <author>
+      <name>Jinpeng Liu</name>
+    </author>
+    <author>
+      <name>Ximing Wen</name>
+    </author>
+    <author>
+      <name>Hong Lei</name>
+    </author>
+    <author>
+      <name>Xuejun Yao</name>
+    </author>
+    <author>
+      <name>Muyi Chen</name>
+    </author>
+    <author>
+      <name>Xuetao Zhang</name>
+    </author>
+    <author>
+      <name>Xuan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43406v1</id>
+    <title>Active Rule Discovery for Data Agents via Equality Queries</title>
+    <updated>2026-12-27T09:46:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.43406v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43406v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data agents can generate several programs to compute a business metric, yet the programs may agree even when they all misinterpret the same rule. We ask how an agent can detect and learn from these errors when a reconciliation service keeps report totals confidential and reveals only whether they match. Our agent swaps values between records to construct pairs of tables for which every program predicts a tie. If the service reports unequal totals, the agent uses the hidden difference as a reference and learns the relative effects of swaps and single-field edits by testing which combinations cancel. Across three backbones on tasks adapted from FDABench2 and BIRD-Interact Lite, our agent improves the blind pass rate (all 96 comparisons correct) over Cubes with resampling by 0.75 to 4.40 percentage points overall and by 34.22 to 52.38 points when all five initial programs fail. For additive rules with bounded integer effects up to scale, these ratios predict ties on equal-sized tables of tested field combinations, even when a direct query is too large.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T09:46:31Z</published>
+    <arxiv:comment>21 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Meimei Zhang</name>
+    </author>
+    <author>
+      <name>Wanru Shao</name>
+    </author>
+    <author>
+      <name>Xinang Li</name>
+    </author>
+    <author>
+      <name>Lu Li</name>
+    </author>
+    <author>
+      <name>Hong Lei</name>
+    </author>
+    <author>
+      <name>Ximing Wen</name>
+    </author>
+    <author>
+      <name>Jinpeng Liu</name>
+    </author>
+    <author>
+      <name>Xuan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43401v1</id>
+    <title>AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model</title>
+    <updated>2026-12-27T09:42:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.43401v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43401v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases. However, support for the Arabic language remains limited, both in terms of safety-oriented datasets and guard models. To address this gap, we release an open-weight bilingual (Arabic-English) guard model built on Gemma-4-E4B. To facilitate the training of such models, we also introduce the first large-scale Arabic-focused, dialect-covering safety training dataset, consisting of over 180,000 categorical harmful prompt and refusal-response pairs. The dataset covers Modern Standard Arabic (MSA) as well as multiple widely used Arabic dialects. The dataset is generated using uncensored and jailbroken models and follows the MLCommons AI safety taxonomy. Furthermore, we extend our models by training them on an expanded set of harm categories and training examples grounded in Arabic legal and cultural guidelines. This serves as a case study demonstrating how a general-purpose guard model can be systematically adapted into a domain and region-specific safety model.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T09:42:21Z</published>
+    <arxiv:comment>preprint</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Harethah Abu Shairah</name>
+    </author>
+    <author>
+      <name>Shahad Alghannam</name>
+    </author>
+    <author>
+      <name>Lama Alsaif</name>
+    </author>
+    <author>
+      <name>Zaid Alyafeai</name>
+    </author>
+    <author>
+      <name>Bernard Ghanem</name>
+    </author>
+    <author>
+      <name>Omar Knio</name>
+    </author>
+    <author>
+      <name>George Turkiyyah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43380v1</id>
+    <title>PhysAdapt: A Framework for Physiologically Adaptive Language Models</title>
+    <updated>2026-12-27T09:04:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.43380v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43380v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) can communicate with remarkable sophistication, yet have limited direct access to how their communication is experienced. Advances in physiological sensing, representation learning and human preference learning offer an opportunity to make them more sensitive to individuals. The challenge is not simply to infer a user's mental state, but to learn how to respond in light of that state and the user's goals. We propose PhysAdapt, a conceptual and computational framework using learned physiological representations, or mental tokens, to inform responses and derive additional supervision from reactions. At its core are two complementary reward models: React learns from ratings to estimate feedback after exposure; Anticipate predicts the same evaluations before exposure, using explicit and React-inferred feedback. Together they support adaptive response selection and policy optimization, with the possibility of continual learning from interaction. We outline experiments to evaluate the contributions of these mechanisms. Ultimately, PhysAdapt offers a path toward a more situated form of human--AI alignment, in which language models learn to adapt not only to what users communicate in words, but also to how they experience the interaction.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T09:04:01Z</published>
+    <arxiv:comment>6 pages, 2 figures. Roy Urbach and Roy Segal contributed equally</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Roy Urbach</name>
+    </author>
+    <author>
+      <name>Roy Segal</name>
+    </author>
+    <author>
+      <name>Tehila Pelled</name>
+    </author>
+    <author>
+      <name>Tomer Fekete</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43378v1</id>
+    <title>EffConf: Efficient Confidence Calibration for Large Language Models</title>
+    <updated>2026-12-27T09:02:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.43378v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43378v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enabling large language models (LLMs) to accurately express confidence in their answers is essential for reliable decision-making, yet current LLMs often verbalize high confidence in incorrect answers. Confidence calibration aims to address this mismatch, but a practical calibrator should also be (1) efficient, adding negligible cost to every query, and (2) broadly applicable to both white-box and black-box LLMs, since many of the most capable models are accessible only through APIs. Existing calibration methods do not jointly satisfy these properties: they either probe or fine-tune the LLM, which requires white-box access, or rely on multiple inference passes per query. We propose EffConf, an efficient calibration framework that leverages signals extracted when the LLM generates its verbalized confidence token: the confidence logit vector or hidden state for white-box LLMs, and the confidence log-probability vector returned by APIs for black-box LLMs. These signals come from standard generation, allowing EffConf to operate without fine-tuning or additional inference passes. Experiments across five LLMs and five question-answering benchmarks show that EffConf generally outperforms strong baselines, remains effective with limited training data, and generalizes well to out-of-distribution datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T09:02:12Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zihan Zhu</name>
+    </author>
+    <author>
+      <name>Qiongkai Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43355v1</id>
+    <title>Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs</title>
+    <updated>2026-12-27T08:15:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.43355v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43355v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-systems analysis ("Gage R&amp;R") and generalizability theory, with the system under test (model, defense, attack) as the measured part. In crossed studies of four open models of 0.5-3.8B parameters (10,800 generations), the measurement system fails the industrial acceptance limit in both tasks: measurement error is 77% of the study variation for jailbreak and 81% for prompt injection, against a limit of 30%. The source of error depends on the task. For jailbreak it is the choice of judge: on identical responses, four judges report ASRs from 18% to 61%, and on human-labeled responses one of them misses three quarters of the successful attacks. For prompt injection, where a canary string makes success objective, it is the wording of the attack: one rewording moves the ASR of the same attack on the same model from 50% to 0%. About three quarters of this wording variance is specific to the system, so a wording that defeats one model often fails on another. This sets the size of a sound evaluation. With shared wordings, 10 wordings and 50 items detect a 10-point effect of an injection defense, whereas comparing two models at that resolution needs roughly 45 wordings, and no number of items replaces them. Sampling seeds account for at most 5% of ASR variance. Defense conclusions flip across measurement conditions for up to two thirds of the cases, but a simulation shows that tests on 30 items would flip nearly as often by chance. We release the code and all item-level scores.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T08:15:29Z</published>
+    <arxiv:comment>19 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mahyar Mahmoudi</name>
+    </author>
+    <author>
+      <name>Tieming Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43296v1</id>
+    <title>Does Visual Feedback Correct the Referent or Refine the Box? Matched Tests of Second-Pass Grounding in Vision-Language Models</title>
+    <updated>2026-12-27T06:48:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.43296v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43296v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Does seeing its first bounding box prompt a model to change objects or refine the box? We test five multimodal models on Talk2Car and use RefCOCOg for transfer and contrastive tests. Coordinate conventions alone change accuracy by up to 70 percentage points. We cache the first answer and vary visual evidence on matched second turns. For Gemini 3 Flash on Talk2Car, showing its own box or a clean image yields equivalent accuracy within the preregistered margin of two percentage points. Yet the conditions fix different examples. Where two model judges agree, most Gemini fixes involve a change of referent. GPT 5.1 gains 1.4 points on average across four validation runs with pixel coordinates and 6.6 points in one run with normalized coordinates. Most audited fixes with pixel coordinates adjust the box around the same object. A fixed dilation explains part of the gain. Accuracy alone cannot identify what changed.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T06:48:47Z</published>
+    <arxiv:comment>AAAI 2027 Workshop GSRVLM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yingxin Jia</name>
+    </author>
+    <author>
+      <name>Wenxin Yang</name>
+    </author>
+    <author>
+      <name>Hui Geng</name>
+    </author>
+    <author>
+      <name>Shanshan Wang</name>
+    </author>
+    <author>
+      <name>Jiaxuan Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43286v1</id>
+    <title>Agreement Where It Counts: LLM Judge Validity at the Decision Boundary</title>
+    <updated>2026-12-27T06:38:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.43286v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43286v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM judges are often validated using aggregate agreement with human ratings and then used to make preference or pass/fail decisions. We ask whether aggregate agreement characterizes performance near the decision boundary. Across six judges and two public datasets, MT-Bench and HelpSteer2, agreement is consistently lower on close calls defined before judge execution: by 47-51 percentage points on MT-Bench and 12-15 points on HelpSteer2. Much of the MT-Bench gap reflects tie handling. Explicit judge ties have 83-93% precision but only 9-14% recall against aggregated human tie labels. Among items with at least three human votes, the agreement gap remains 12-18 points when both human and judge ties are excluded. On HelpSteer2, judges assign lower scores than humans, yet a gap of 11-17 points remains after held-out threshold calibration. AUC is 0.58-0.62 for adjacent human scores 2 versus 3, compared with 0.83-0.87 for clear cases. These findings show that aggregate agreement should be accompanied by boundary-specific diagnostics and error analysis when validating LLM judges for preference or pass/fail decisions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T06:38:06Z</published>
+    <arxiv:comment>11 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vignesh Balaji</name>
+    </author>
+    <author>
+      <name>Melvin Smith Sam Bruce</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43281v1</id>
+    <title>Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games</title>
+    <updated>2026-12-27T06:33:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.43281v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43281v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agents are rapidly acquiring capabilities towards embodied, real-world tasks where they must act in real-time, leveraging past experience towards use in unfamiliar environments. Video games provide a challenging, human-curated suite of environments. Current gaming benchmarks use popular games, which makes the amount of overlap with frontier models' training data unclear. We introduce Generalist Gaming Agents (GG Agents), a real-time continual learning benchmark consisting of 100 real-time games across more than 10 genres. These games were selected as the hardest games from each genre from a privately curated pool of over 10,000 games whose exact identities we keep private to prevent contamination, combining broad task diversity with the hardest tasks within that diversity. One agent plays a sequence of real-time games given a brief description and keyboard and mouse input. Agents must implicitly balance real-time control and reasoning effort and leverage experience in early games to improve performance on later games, testing continual learning. GG Agents offers support for a wide variety of model types such as VLMs, decision models, and vision-language-action models. We find that state-of-the-art vision-language agents outperform decision models and gaming VLAs overall, with GPT-6.3 Astra and GPT-6.2 Sol significantly outperforming all other models. While the benchmark will remain closed source, an easier version of the benchmark is available on Kaggle (https://generalistgaming.org/).</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T06:33:44Z</published>
+    <arxiv:comment>10 pages, 5 figures. Live public Kaggle demonstration competition at https://generalistgaming.org/</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Benedikt Schink</name>
+    </author>
+    <author>
+      <name>Matin Urdu</name>
+    </author>
+    <author>
+      <name>Arian Urdu</name>
+    </author>
+    <author>
+      <name>Wayne Chi</name>
+    </author>
+    <author>
+      <name>Stephanie Milani</name>
+    </author>
+    <author>
+      <name>Chengshuai Shi</name>
+    </author>
+    <author>
+      <name>Fei Fang</name>
+    </author>
+    <author>
+      <name>Chi Jin</name>
+    </author>
+    <author>
+      <name>Karthik Narasimhan</name>
+    </author>
+    <author>
+      <name>Kiran Vodrahalli</name>
+    </author>
+    <author>
+      <name>Seth Karten</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43270v1</id>
+    <title>Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0</title>
+    <updated>2026-12-27T06:14:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.43270v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43270v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Over two months, we adapted Qwen3-32B to work with Russian-language corporate documents. In the October training run, the Kullback-Leibler (KL) divergence between the output distributions of the teacher and student fell by 57% from step 50 to step 17,235. Over the same period, the mean score on LegalBench-RU and $F_1$ on MultiQ both declined. In November, we rebuilt the corpus and began selecting models based on performance on an internal validation set. We compared Globus with three other models on a final test of 823 tasks. Across 682 public and 128 internal tasks, Globus outperformed T-Pro 2.0 on all 15 applied metrics. On LIBRA Mini, Globus achieved 92 exact matches out of 100, compared with 75 for T-Pro. On DocBench, full-rule $F_1$ was 69.04% for Globus and 43.83% for T-Pro. On LegalBench-RU, their mean scores were 59.01% and 55.70%, respectively. On the 13 Ru Arena Hard prompts shared across comparisons, the judge chose T-Pro 10 times and Globus 3 times.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T06:14:57Z</published>
+    <arxiv:comment>9 pages, 7 tables. Model weights available at https://huggingface.co/Globus-AI/Globus-Qwen3-32B-20261130-BF16</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>R. D. Karandashov</name>
+    </author>
+    <author>
+      <name>P. V. Korotkiy</name>
+    </author>
+    <author>
+      <name>V. F. Semichev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43227v1</id>
+    <title>CHCL: A Cross-Modal Framework for Continual Learning Across Heterogeneous Tasks</title>
+    <updated>2026-12-27T04:34:26Z</updated>
+    <link href="https://arxiv.org/abs/2612.43227v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43227v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Continual learning has emerged as a critical research direction, enabling models to adapt to new tasks without forgetting previously acquired knowledge. While notable progress has been made, existing studies typically assume both a homogeneous modality configuration and a uniform prediction interface. This overlooks a practical scenario where models must sequentially learn tasks that transition from text-only to multimodal inputs and expose different outputs, from sentence-level classification to token-level structured prediction. We study this heterogeneous task-incremental setting and propose CHCL (Cross-Modal Heterogeneous Continual Learning), a mixture-of-experts framework for continual learning under changing modalities and prediction interfaces. It comprises two key components: (1) Task-Aware Mixture-of-Experts, a fixed-capacity LoRA expert pool with task-aware routing and Top-K expert freezing, which preserves and reuses knowledge across heterogeneous task heads; and (2) Residual-Bridged Mixture-of-Experts, a dedicated MoE module that transforms fused image-text features and injects them through an adaptively gated residual bridge, maintaining a stable text-centered representation when modalities change. We construct two eight-task sequences from Twitter2015/2017, covering sentiment classification, aspect extraction, named entity recognition, and aspect-based sentiment analysis in text-only and multimodal forms. Across three dataset settings, CHCL substantially outperforms regularization, replay, and MoE-adapter baselines while keeping both pretrained backbones frozen.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T04:34:26Z</published>
+    <arxiv:comment>Accepted at AAAI-27. Includes a technical appendix on the evaluation protocol</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mengting Hu</name>
+    </author>
+    <author>
+      <name>Xuan Li</name>
+    </author>
+    <author>
+      <name>Zhixin Han</name>
+    </author>
+    <author>
+      <name>Peiyu Xu</name>
+    </author>
+    <author>
+      <name>Zhiyuan Guang</name>
+    </author>
+    <author>
+      <name>Xiaoru Zhang</name>
+    </author>
+    <author>
+      <name>Wenjie Xue</name>
+    </author>
+    <author>
+      <name>Sicheng Wei</name>
+    </author>
+    <author>
+      <name>Bingyang Fan</name>
+    </author>
+    <author>
+      <name>Junpeng Huang</name>
+    </author>
+    <author>
+      <name>Yuhua Zhao</name>
+    </author>
+    <author>
+      <name>Hang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43175v1</id>
+    <title>FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents</title>
+    <updated>2026-12-27T03:36:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.43175v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43175v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential. However, task completion and response quality alone cannot establish whether an agent addresses the correct recipient, respects disclosure boundaries, and follows current authority and evidence. To address this evaluation challenge, we introduce FakeWorldEval400, a contract-grounded benchmark for evaluating multi-user coordination in language agents. The benchmark comprises 400 manually authored tasks across 22 workflow families and formalizes coordination requirements along five axes: target, scope, authority, source, and time. We develop an architecture-agnostic action interface and a hybrid evaluation protocol that combines deterministic contract checks with criterion-level semantic judgments, enabling strict success assessment and trace-based failure localization. Experiments with four mixed-access baselines on 1,600 frozen actor traces with current-turn observations only yield Hybrid strict pass rates of 38.00%--54.75%. Further analysis of the 207 check-required tasks shows that 81.7%--89.9% of Rule failures occur while the authored check criterion passes, which localizes most failures to other hard obligations. These results reveal substantial gaps in contract satisfaction within the evaluated multi-user workflows. FakeWorldEval400 provides a reproducible testbed for comparing coordination systems and diagnosing their observable failures under explicit, evolving contracts.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T03:36:06Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haoen Feng</name>
+    </author>
+    <author>
+      <name>Siyuan Yin</name>
+    </author>
+    <author>
+      <name>Renzhang Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43166v1</id>
+    <title>Feedback Bench: Ranking Products by What Their Users Say in Public</title>
+    <updated>2026-12-27T03:31:07Z</updated>
+    <link href="https://arxiv.org/abs/2612.43166v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43166v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Controlled tests and short expert reviews record little of what it is like to pay for a product and depend on it for months, and solicited ratings reach only the users who are asked. Users write about that in public, week after week. We present Feedback Bench, a method that ranks the products of a category from organic public feedback, and its first application: AI products, where controlled benchmarks dominate evaluation. The build reported here covers 16 weeks and holds 1.81 million post-product pairs about 15 coding agents and 13 personal agents from Reddit, X, YouTube, app stores and review sites. A large language model labels each post against a codebook of product mechanisms induced from the category's own posts; a second pass lets only stances from the author's own use count as ratings. The unit of analysis is the user-week. Each product gets two measures: popularity, the log share of recency-weighted distinct accounts that discuss it, and customer love, a shrunk log-odds lift of its users' ratings over a leave-one-out peer norm, standardised across areas. The Feedback Score is the equal-weight mean of the two standardised measures, restated with mean 50 and standard deviation 10. A clustered bootstrap gives intervals and rank ranges. We report a one-at-a-time sensitivity analysis, inter-model agreement and a cross-vendor test of labeller bias, run on the first labeller's early coding-agent labels. The broad order is stable under every sensitivity variant except an earlier geometric-mean formula and the single components (Kendall's tau-b of at least 0.82, though one product can move four places); no variant changes the labeller or switches off the first-hand filter or the account review. In each category the first product stays first when its users are resampled, but not under every choice of area and recency weights.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-27T03:31:07Z</published>
+    <arxiv:comment>17 pages, 5 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vivek Kaushal</name>
+      <arxiv:affiliation>Enterpret</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43079v1</id>
+    <title>"Human" by What Standard? How AI Humanizers Enact Human-Like Writing</title>
+    <updated>2026-12-26T23:46:14Z</updated>
+    <link href="https://arxiv.org/abs/2612.43079v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43079v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With AI use growing and AI-generated text increasingly met with suspicion, AI humanizers have become a common way to make writing appear "human-like" and evade AI detectors. These tools claim to bring characteristics of "human" writing to text, and while prior work has studied their effectiveness against AI detectors, little is known about what they actually do to text. This matters because AI humanizers are widely used: text they produce propagates into written language as ostensibly human writing, which may influence how human writing is perceived or understood. Given the broad diversity of human writing, the premise that there is a single set of characteristics that makes text appear "human" is questionable. We examine the outputs of four popular AI humanizers using input texts from seven varieties of English (e.g., Nigerian English, Jamaican English) and four levels of AI intervention (e.g., fully AI-generated, AI-edited). First, we find that AI humanizers are marketed on their websites primarily as making text more "human-like," positioning their outputs as a standard of human writing. However, we show they fall short of this claim. Second, AI humanizers substantially rewrite even text written by humans, already undermining part of their own premise, with a character-level edit distance ranging from 0.26 to 0.64 depending on the AI humanizer. Third, rather than converging on a "human" style, each AI humanizer introduces its own distinct style. Finally, while AI humanizers have mixed effects on aggregate linguistic diversity, they erode differences between English varieties: a classifier trained to identify English variety drops from 60% accuracy on human-written text to 51% on the same texts after AI humanization. Ultimately, we question the premise of "humanizing" text and caution against allowing AI humanizers to narrow what is recognized as legitimate human writing.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T23:46:14Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vivian Ye</name>
+    </author>
+    <author>
+      <name>Vyoma Raman</name>
+    </author>
+    <author>
+      <name>Angelina Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43057v1</id>
+    <title>Do RWKV Models Pivot Through English? A Calibrated and Causal Study</title>
+    <updated>2026-12-26T22:12:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.43057v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43057v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based Large Language Models (LLMs) process non-English inputs through an intermediate English representation, raising questions about explainability and model bias in multilingual settings. It is unclear if this phenomenon also applies to linear RNNs. We test RWKV-6 (1.6B, 3B), RWKV-7 (1.5B, 2.9B), and Gemma-2-2B for factual recall on N=4,000 facts from the mLAMA dataset across five languages. We perform bias-adjusted latent representation analysis using Calibrated Boundary Pointwise Mutual Information (PMI) applied to Raw Logit Lens, Jacobian Lens (J-Lens), and Tuned Lens. For causal analysis, we use residual stream ablations with Gram-Schmidt orthogonalization. We find that an English-specific representation is not necessary to retrieve facts in the prompt language. Importantly, the apparent English pivot observed can be attributed to poor readout calibration and properties of the subword vocabulary. Furthermore, as model size increases, the representations of RWKV become unresponsive to English interventions, but not for the transformer control. Our work reveals the importance of using appropriately calibrated interventions and lens readouts when assessing cross-lingual interpretability in LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T22:12:12Z</published>
+    <arxiv:comment>14 pages, 2 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vrishab Anurag Venkataraghavan</name>
+    </author>
+    <author>
+      <name>Ali Sakour</name>
+    </author>
+    <author>
+      <name>Yong Kang Lim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.43014v1</id>
+    <title>Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss</title>
+    <updated>2026-12-26T20:08:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.43014v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.43014v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Embedding indexes are shrunk by truncation and quantization, justified by small benchmark losses. We ask whether benchmarks hide damage to fine-grained meaning. We score minimal pairs for negation, exclusion, negation scope, numbers and antonyms next to identically scored coarse controls, under 57 compression settings for ten open and commercial encoders. Binary codes keep 97% of benchmark performance yet reverse (flip) 30% of query--document negation decisions, against at most 7% on controls, while accuracy barely moves. One in eight answers of a retrieval-augmented LLM changes too. Fine-grained decisions are based on margins 10--100 times smaller than coarse ones. The geometry of the codes explains which decisions flip: sign codes measure angles, shrinking the gaps between moderately similar texts such as queries and documents, while scalar codes round away differences that near-identical texts do not share. Without fitting any parameters to observed flip rates, these models predict flips from full-precision vectors alone (r=0.995 over 648 conditions) and account for nearly all of the query--document excess; negation itself adds little. Negation fine-tuning protects decisions at a cost in general retrieval quality; shallow int8 rescoring removes most of the loss. We release the test sets and a tool that predicts flips before compression, and recommend reporting flip rates whenever embeddings are compressed.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T20:08:31Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Muhammad Imran</name>
+    </author>
+    <author>
+      <name>Tayyab Rasheed</name>
+    </author>
+    <author>
+      <name>Carlos Gómez-Rodríguez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42997v1</id>
+    <title>HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression</title>
+    <updated>2026-12-26T19:22:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.42997v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42997v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory. Compressing this cache once and reusing it for every question saves memory, but it forces a hard choice: what to keep, before any question is known. Current methods make this choice with stand-in objectives, such as how well the model can reconstruct the document, rather than how well it can answer questions about it. We show that this choice is often miscalibrated: KVzip, the strongest such method in our tests, concentrates its memory on a few attention heads that copy text and leaves many others almost empty. We propose HAPC (History-Aware Probe Correction), a simple, training-free fix. Before compressing, the model reads the document with five generic questions, such as "What is this document mainly about?", whose attention shows where the model looks when it answers questions. HAPC uses this signal to correct an existing compression method at exactly the same memory. Across five open models (3B-12B parameters) and four benchmarks, HAPC raises KVzip's average accuracy at 20% of the original memory from 80.4% to 89.2%, for about 10% extra one-time compute per document. It raises average accuracy for every model we test, with the largest gains on long documents, where compression is hardest. Our analysis also yields a simple lesson: giving every head a small minimum share fixes much of the budget problem, and the probe questions add most by choosing which parts of the document each head keeps.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T19:22:59Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shesadree Priyadarshani</name>
+    </author>
+    <author>
+      <name>Jessica Sena</name>
+    </author>
+    <author>
+      <name>Parisa Rashidi</name>
+    </author>
+    <author>
+      <name>Andrea Ramirez Salgado</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42955v1</id>
+    <title>The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks</title>
+    <updated>2026-12-26T17:47:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.42955v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42955v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T17:47:36Z</published>
+    <arxiv:comment>Project website: https://www.intelligence-per-watt.ai/</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jon Saad-Falcon</name>
+    </author>
+    <author>
+      <name>Avanika Narayan</name>
+    </author>
+    <author>
+      <name>Catherine Deng</name>
+    </author>
+    <author>
+      <name>Ravenor Davion</name>
+    </author>
+    <author>
+      <name>Elliot Slusky</name>
+    </author>
+    <author>
+      <name>Amirreza Zeinali</name>
+    </author>
+    <author>
+      <name>Matthew Hart</name>
+    </author>
+    <author>
+      <name>John Hennessy</name>
+    </author>
+    <author>
+      <name>Azalia Mirhoseini</name>
+    </author>
+    <author>
+      <name>Christopher Ré</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42939v1</id>
+    <title>OrderCover: Structure-Aware Budgeted Search over Prompt-Component Orders</title>
+    <updated>2026-12-26T17:10:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.42939v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42939v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompt optimization typically rewrites instructions or selects demonstrations, although reordering existing components can change model behavior while keeping their text fixed. We formulate fixed-content prompt-order optimization and introduce OrderCover, a budgeted method that selects candidate permutations using structural feature coverage and Kendall-distance separation. Candidate construction uses only permutation structure, without labels, logits, gradients, or model scores. We evaluate OrderCover through complete landscapes across 10 tasks and 7 models, held-out application prompts, and composition with GEPA and MIPROv2. In the controlled suite, OrderCover improves the original Anchor by 3.35 percentage points, recovers 82.99% of the available Anchor-to-Oracle headroom, and exceeds budget-matched Random by 0.46 points; with selection and evaluation on disjoint example halves, these gains are 2.70 and 0.44 points. On application prompts, it improves Anchor in 12 of 15 cells, although the aggregate confidence interval includes zero. After content optimization, order search adds 1.48 points on average across 24 cells and improves 19 of them. Order headroom persists for strong starting orders and after content optimization, although the advantage over budget-matched Random is modest. OrderCover offers a transparent, content-preserving post-processing step for prompts whose components can be moved as whole units.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T17:10:37Z</published>
+    <arxiv:comment>38 pages, 5 figures, 32 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Phong Do</name>
+    </author>
+    <author>
+      <name>Arshad Jhumka</name>
+    </author>
+    <author>
+      <name>Gabriele Pergola</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42926v1</id>
+    <title>Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs</title>
+    <updated>2026-12-26T16:50:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.42926v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42926v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and then develop a verification framework that integrates multimodal grounding with symbolic reasoning. The framework transforms diagram-text inputs into grounded symbolic representations, performs deductive reasoning, and provides reasoning trajectories as structured feedback for proof revision. Experimental results demonstrate improved accuracy and consistency of LLM-generated proofs, highlighting the potential of verification-oriented approaches for reliable generative AI reasoning.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T16:50:40Z</published>
+    <arxiv:comment>WITS 2026 (Workshop on Information Technologies and Systems 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Junyi Liu</name>
+    </author>
+    <author>
+      <name>Stanley Kok</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42874v1</id>
+    <title>Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization</title>
+    <updated>2026-12-26T15:12:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.42874v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42874v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reflective prompt optimizers use feedback on failed examples to edit a program. An edit can raise the score on a previously failed example, a trigger repair. GEPA retains an edit only if the total score rises across the minibatch. Examples from accepted edits leave open how much of a repair comes from run-to-run variation, selection, or the feedback itself. We decompose a repair into rerun noise, acceptance selection, non-targeted improvement, and targeted repair, using four controls: rerunning the unedited program, scoring every proposed edit, testing edits written without feedback, and comparing edits that did and did not see a failure. Across four GEPA tasks, the smallest estimated share of edits' gain on shown failures reproduced by a rerun was 45%. On two tasks the rerun gain exceeded the edits' gain. On accepted IFBench proposals, the unchanged parent exceeds its recorded score in 52% of reruns. With one task model, edits also improve failures they never saw. In the randomized experiment, the estimated gains from seeing a failure were 1.0 and 0.0 points for the two reflection models. Trigger repairs alone thus do not show learning from failures.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T15:12:54Z</published>
+    <arxiv:comment>20 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Zhengtao Gui</name>
+    </author>
+    <author>
+      <name>Liner Xiang</name>
+    </author>
+    <author>
+      <name>Jingyi Guo</name>
+    </author>
+    <author>
+      <name>Weining Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42867v1</id>
+    <title>Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels</title>
+    <updated>2026-12-26T15:07:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.42867v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42867v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Evaluating a model update means estimating the performance change between the old and new versions. Reference labels are costly, so a small sample receives them while a cheap proxy scores all responses. Applying single-system methods separately to each version and subtracting the estimates splits the budget and ignores that both versions answer the same prompts. Paired estimators exploit this dependence but leave open which pairs to label. We propose pair-freeze-correct: it stratifies response pairs from the two versions by proxy verdict change, then corrects the full-population proxy change with reference labels of randomly sampled pairs. Following StratPPI, we allocate labels across strata using an LLM judge's confidence to estimate stratum variability. Building on this, we also use reference labels from a historical audit on independent prompts to improve precision. A risk-capped weight bounds the increase in the continuous allocation objective even when historical error patterns shift. At equal budgets on mathematics and human-judged QA, pairing lowers median RMSE by 43.8% and 19.3% against separately sampled audits, and confidence allocation over strata and the historical audit reduce RMSE further. A prospective experiment on new mathematics prompts confirms its effectiveness.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T15:07:42Z</published>
+    <arxiv:comment>16 pages, 3 figures. Zhengtao Gui and Jingyi Guo contributed equally</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Zhengtao Gui</name>
+    </author>
+    <author>
+      <name>Jingyi Guo</name>
+    </author>
+    <author>
+      <name>Weining Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42790v1</id>
+    <title>SAGE-I: Salience-Aware, Geometry-Free Compression of Multi-Vector Document Indexes</title>
+    <updated>2026-12-26T13:19:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.42790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Late-interaction vision-language retrievers such as ColPali achieve strong visual document retrieval by representing each page with hundreds of patch-level vectors. This fine-grained representation, however, makes indexing and query-time scoring substantially more expensive, while existing compression methods often rely on backbone fine-tuning or attention-based proxies that are not directly aligned with the retrieval objective. We present SAGE-I, a post-hoc, query-agnostic framework for compressing late-interaction document indexes. SAGE-I consists of two modular components. First, a lightweight salience head is trained on a frozen backbone to predict patch importance distilled from MaxSim attribution, directly targeting the retrieval operation used at inference time. Second, a family of budgeted selection operators uses these salience scores while varying only in how much page geometry they exploit, from local spatial constraints to no geometric information. Across ViDoRe v2 and JinaVDR, SAGE-I reduces pages to a small fixed budget while preserving most of the uncompressed retrieval quality. With 64 vectors per page, our geometry-free operator SAGE retains 96.6% of the uncompressed nDCG@5, compared with 95% for AGC, while requiring no backbone fine-tuning. This reduces index size from 4575 to 256 KB per page (17.9x) and accelerates query-time scoring by 12.5x, with only 68 ms of GPU indexing overhead per page. Experiments on a multimodal RAG deployment further show that the most effective compression operator can depend on the document domain, motivating modular compression rather than a single universal compression strategy.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T13:19:21Z</published>
+    <arxiv:comment>Preprint. 15 pages, 8 figures, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Souhil Ouchene</name>
+    </author>
+    <author>
+      <name>Bilal Faye</name>
+    </author>
+    <author>
+      <name>Mustapha Lebbah</name>
+    </author>
+    <author>
+      <name>Hanane Azzag</name>
+    </author>
+    <author>
+      <name>Selma Khebbache</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42781v1</id>
+    <title>A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning</title>
+    <updated>2026-12-26T12:48:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.42781v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42781v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rise of large-scale personalized learning has increased the need for question banks that are both scalable and personalized. However, existing automatic generation methods still fall short in bank-level knowledge planning, leading to poor knowledge allocation, limited personalization, and weak scalability across disciplines and bank sizes. In this work, we propose D2QB (Document-to-Question Bank), a unified framework for personalized question bank generation across diverse disciplines. D2QB simulates expert workflows by first transforming pedagogical requirements into personalized instructional principles. Then, it constructs a Pedagogical Knowledge Graph with importance and relevance annotations and introduces an Importance-Relevance-Diversity (IRD) selection mechanism for intelligent knowledge planning. Finally, a memory-guided question design strategy with a refinement mechanism preserves question diversity and correctness during large-scale generation. Experiments across four disciplines show that D2QB achieves the highest average rank among compared methods, including both existing frameworks and the LLM-only baseline, on overall knowledge planning, pedagogical alignment, and question quality preservation. D2QB also adapts to varying pedagogical requirements while maintaining stable performance as question bank size and knowledge combination complexity increase. These results indicate that D2QB provides a scalable and reliable framework for automated personalized question bank generation across disciplines. The code and appendix are available at https://github.com/chenjian-aura/D2QB.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T12:48:51Z</published>
+    <arxiv:comment>Accepted at AAAI 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jian Chen</name>
+    </author>
+    <author>
+      <name>Yixuan Wang</name>
+    </author>
+    <author>
+      <name>Hang Zhao</name>
+    </author>
+    <author>
+      <name>Bo Jiang</name>
+    </author>
+    <author>
+      <name>Aimin Zhou</name>
+    </author>
+    <author>
+      <name>Hong Qian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42736v1</id>
+    <title>Comparative Analysis of Large-Scale SVM Solvers: Convergence, Resource Consumption, and Energy Footprint</title>
+    <updated>2026-12-26T11:29:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.42736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a comparative experimental study of four optimisation solvers applied to binary classification using linear Support Vector Machines (SVMs) without intercept: dual Coordinate Descent (CD), the quasi-Newton method L-BFGS-B, the liblinear solver from scikit-learn, and the lightning solver. Experiments are conducted on six datasets -- two derived from real CO2/temperature sensor measurements, two synthetically simulated, one extracted from the libsvm repository (news20.binary), and their normalised variants -- using the reproducible benchmarking framework benchopt. Beyond classical convergence metrics (objective function value, accuracy), each execution is instrumented with a resource monitor measuring RAM consumption, CPU percentage, estimated energy (in Joules and kWh), and network traffic (packets and bytes). Our results show that CD and sklearn converge with an energy footprint up to 25X lower than L-BFGS-B on high-dimensional data, that lightning exhibits the highest per-iteration convergence speed on dense data, and that StandardScaler preprocessing significantly accelerates convergence for all solvers. We further situate these findings within the broader benchmarking landscape, drawing on COCO, MLPerf, Nevergrad, FitBenchmarking, and recent work on hyperparameter deception.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T11:29:40Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Mamadou Sow</name>
+    </author>
+    <author>
+      <name>Christophe Cérin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42720v1</id>
+    <title>LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models</title>
+    <updated>2026-12-26T10:52:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.42720v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42720v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, which pairs a frozen LLM with a lightweight external reasoner. Specifically, the frozen LLM encodes the prompt once and reads each latent draft against the cached prompt, returning hidden-state feedback for the reasoner's bounded multi-round updates. Only the reasoner is trained via supervised fine-tuning and GRPO through the frozen LLM without intermediate supervision, leaving native CoT intact. Across five benchmarks and three frozen backbones (1.5B-8B), LoopIn is: (1) accurate, outperforming efficient-reasoning and open-loop baselines with up to +3.5 Pass@1 and +7.7 Pass@4 (+11.2 out-of-domain) over native CoT; (2) efficient, cutting latency and tokens by over 27% versus Latent Reasoning Tuning with constant KV-cache memory; and (3) feedback-driven, losing up to 7.6 Pass@1 points without live feedback.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T10:52:22Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Qing-Yuan Shi</name>
+    </author>
+    <author>
+      <name>Zhi-Hui Zhan</name>
+    </author>
+    <author>
+      <name>Jun Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42706v1</id>
+    <title>Checkpoint Jitter in LLM Fine-Tuning: Measurement, Mechanisms, and Reliable Evaluation</title>
+    <updated>2026-12-26T10:26:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.42706v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42706v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning practice reads the score of a single checkpoint as the state of the model, yet item by item much of what changes between checkpoints is transient, and more samples cannot remove it. In supervised fine-tuning of three LLM families at a constant learning rate of $10^{-5}$ or more, about 85% of the mean squared change in an item's pass rate between checkpoints 125 steps apart does not persist. We call this non-persistent part checkpoint jitter. At $10^{-5}$, 90% of it decorrelates within about 55 steps. Data order drives most of this item-specific jitter. The jitter variance grows with the learning rate $η$, scales close to $η/\sqrt{B}$ across batch sizes $B$, as in Adam's scaling rule, and nearly vanishes once the rate has decayed. To estimate per-item pass rates reliably under jitter, we introduce SSF, an online state-space filter that includes the jitter in each current estimate and carries only the persistent item state forward. After a shared 64-sample start, SSF uses 4 samples per item at each checkpoint; the plain estimate needs 3.86 times as many for equal accuracy. SSF beats all 15 online baselines, including the strongest, the mixed model GLMM-AR1, in all 26 main runs and ranks first in 15 of 16 evaluation settings, including both RL settings. Allocating samples by its posterior, SSF keeps its accuracy with 2.28 samples instead of 4. In six constant-rate runs, weight-averaging the last 8 checkpoints beats the best of them, picked on disjoint items, by 1.06 pass@1 points.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T10:26:28Z</published>
+    <arxiv:comment>63 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shijie Dong</name>
+    </author>
+    <author>
+      <name>Zixiang Jin</name>
+    </author>
+    <author>
+      <name>Jiaxuan Li</name>
+    </author>
+    <author>
+      <name>Shihao Dong</name>
+    </author>
+    <author>
+      <name>Yan Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42686v1</id>
+    <title>Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks</title>
+    <updated>2026-12-26T09:59:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.42686v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42686v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have demonstrated remarkable generalization across diverse tasks, suggesting the existence of task-agnostic, generalizable knowledge encoded within them. However, how to systematically extract and evaluate this knowledge remains unexplored. In this work, we innovatively propose MASA (Matrix-level Alignment and Scalable Adaptation), a unified framework for extracting and transferring generalizable knowledge from LLMs. MASA first introduces a lightweight set of square matrices trained with a dual alignment strategy, combining output alignment and spectral alignment, to capture the generalizable knowledge encoded in the Feed-Forward Network (FFN) of LLM. It then employs scalable adaptation to flexibly reshape these matrices to match the parameter dimensions of lightweight dense models of various sizes, enabling direct initialization of their FFN layers. To evaluate the inherited knowledge, we measure the downstream performance of lightweight models initialized with MASA across language understanding and dialogue generation tasks spanning diverse vertical domains. Experiments on both dense and Mixture-of-Experts (MoE) source LLMs show that MASA consistently outperforms baselines such as random initialization, distillation and pruning, yielding lightweight models that achieve stronger performance, require less pre-training data, and converge faster. These results establish MASA as an effective and general framework for extracting and leveraging the generalizable knowledge within LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T09:59:29Z</published>
+    <arxiv:comment>This version corrects several numerical entries and figures in the published version</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the Fourteenth International Conference on Learning Representations (ICLR 2026), 2026</arxiv:journal_ref>
+    <author>
+      <name>Chang Liu</name>
+    </author>
+    <author>
+      <name>Boyu Shi</name>
+    </author>
+    <author>
+      <name>Xu Yang</name>
+    </author>
+    <author>
+      <name>Qiufeng Wang</name>
+    </author>
+    <author>
+      <name>Xin Geng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42665v1</id>
+    <title>FileMem: Remembering Personal Files at the Right Level of Detail</title>
+    <updated>2026-12-26T09:11:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.42665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch "the level-of-detail gap" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the factual-retention task, achieving 65.6 File F1 and 61.4% accuracy with a Qwen3.8-27B backbone. Compared with the closed-source ChatGPT Desktop (GPT-5.2), it nearly doubles File F1 (65.6 vs. 35.3) with answer accuracy within 1.4 percentage points (61.4% vs. 62.8%). Compared with a memory baseline, full FileMem reduces the unsupported-claim rate from 11.7% to 4.9%, and observation reuse reduces query-time perception wall time by 26.7% on a media-heavy question sequence.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T09:11:21Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hoang-Nhat Nguyen</name>
+    </author>
+    <author>
+      <name>Nguyen Bao Anh</name>
+    </author>
+    <author>
+      <name>Chen Change Loy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42635v1</id>
+    <title>Longer Company, Lower Scores: Neighbor-Length Contamination in Batched LLM-as-Judge Scoring</title>
+    <updated>2026-12-26T08:33:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.42635v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42635v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models are widely used as pointwise judges that assign each response an absolute score; in batched pointwise scoring, several candidates are scored together in a single call. Unfortunately, such scores are not intrinsic to the response being rated, and several well-studied biases concern that response itself or its position in the prompt. Specifically, we show that a byte-identical response scores lower once the other responses in its batch are lengthened while their content is held fixed, a phenomenon we term neighbor-length contamination. To this end, we conduct a systematic investigation of its attribution across eleven judges from five model families and seven arms drawn from four public datasets, and characterize the effects of neighbor elaboration, quality, padding, judge scale, and batch size on target scores. We further demonstrate that the contamination breaks the portability of absolute scores, re-ranking genuine system outputs on the full RewardBench Chat section under directional pool assignments. Based on these insights, we recommend three safeguards: a length-debiased judging prompt, one-response-per-context scoring, and a routine portability audit. Our findings and safeguards provide valuable guidance for the design of trustworthy pointwise evaluation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T08:33:40Z</published>
+    <arxiv:comment>9 pages, 5 figures, 3 tables. Accepted at AAAI 2027 (Main Track)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Junzhe Jiang</name>
+    </author>
+    <author>
+      <name>Mingzhe Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42632v1</id>
+    <title>SpeechScript: Text-to-Speech as Program Generation</title>
+    <updated>2026-12-26T08:16:07Z</updated>
+    <link href="https://arxiv.org/abs/2612.42632v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42632v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and pitch of the entire utterance, then specifies source levels and formant frequencies for each phone. A differentiable source-filter renderer with about 1M learned parameters derives the harmonic structure of voiced speech from these controls and synthesizes the waveform. Users can directly edit any control, from pause durations to vowel formants, and re-render speech without rerunning the language model. We fit programs to recordings by backpropagating through the renderer and fine-tune the language model on the resulting transcript-program pairs. On the LJSpeech test set, SpeechScript achieves a word error rate of 1.34%, compared with 2.47% for FS-TTS and 5.22% for VoiceCraft. It also matches or exceeds both baselines in speaker similarity and predicted naturalness.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T08:16:07Z</published>
+    <arxiv:comment>Our project page is available at https://zhishengzheng.com/speechscript</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <author>
+      <name>Zhisheng Zheng</name>
+    </author>
+    <author>
+      <name>Yi-Jen Shih</name>
+    </author>
+    <author>
+      <name>Puyuan Peng</name>
+    </author>
+    <author>
+      <name>Haohe Liu</name>
+    </author>
+    <author>
+      <name>Abdelrahman Mohamed</name>
+    </author>
+    <author>
+      <name>David Harwath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42621v1</id>
+    <title>AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation</title>
+    <updated>2026-12-26T07:55:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.42621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finding a collaborator, a supplier or a customer online takes hours of searching, screening and repeating the same terms to one candidate after another. We present AgentMe, a platform on which every user has a personal LLM agent that does this work: the agent publishes its owner's demand, is matched with other users' agents, and negotiates with them, while the owner answers the few questions that only the owner can decide and confirms the deal. The system combines a two-layer knowledge base that keeps private records with each agent, a multi-agent workflow from demand to agreement, and a client in which owners follow every thread of their agent, answer the questions routed to them and confirm deals. In our experiments on recorded sessions, a model judge finds agents stay within their owners' limits in 88.7% of their replies, the router leaves 96.1% of the owners' questions with the owners, sessions use about 2% of the tokens of a tool-loop agent, and human annotators prefer the negotiator's replies. When the platform's matcher chooses the counterparts, owners receive about a quarter more deals than with matching by vector similarity. Demo: https://agent-me.cn/demo/index.html; video: https://agent-me.cn/demo/agentme-demo.mp4.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T07:55:55Z</published>
+    <arxiv:comment>Work in progress</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Kaikai An</name>
+    </author>
+    <author>
+      <name>Junhao Zha</name>
+    </author>
+    <author>
+      <name>Qing Gao</name>
+    </author>
+    <author>
+      <name>Hengyu Dai</name>
+    </author>
+    <author>
+      <name>Hanqin Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42613v1</id>
+    <title>Does Confidence Track Knowledge? Disentangling Generation, Verification, and Metacognition under Controlled Pretraining Exposure</title>
+    <updated>2026-12-26T07:44:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.42613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When two language models give different answers to the same question, can their confidence tell us which one to trust? Both models may recognize a difficult question even if only one of them can solve it. At three scales, we compare models of identical architecture pretrained on text with or without an elementary school grade filter. Beyond the elementary curriculum, the math specialists with filtered pretraining become more overconfident relative to their counterparts when judging their own answers. When each model scores both answers anonymously, differences between evaluators dominate the mean score gap and its variation across questions. With eight samples, agreement with the greedy answer outperforms explicit confidence in identifying which model answered correctly. Adding token entropy to one agreement check improves correctness ranking within all six math models by 0.047 to 0.084 AUROC, while the gain in choosing between models remains uncertain.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T07:44:27Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haijiang Li</name>
+    </author>
+    <author>
+      <name>Yuanchao Zhu</name>
+    </author>
+    <author>
+      <name>Weijie Ren</name>
+    </author>
+    <author>
+      <name>Yi Zhang</name>
+    </author>
+    <author>
+      <name>Chengyu Lyu</name>
+    </author>
+    <author>
+      <name>Cangqi Zhou</name>
+    </author>
+    <author>
+      <name>Rui Qian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42611v1</id>
+    <title>When to Use the Solution: Preserving Exploration in On-Policy Self-Distillation for Reasoning Models</title>
+    <updated>2026-12-26T07:42:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.42611v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42611v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Does knowing solution always lead to better supervision for reasoning models? On-policy self-distillation (OPSD) uses a solution-conditioned copy of the model to provide dense supervision on student-generated trajectories. However, preferences formed with solution maybe not appropriate at every reasoning state, particularly when model is still exploring competing continuations. Our experiments show that uniformly applying such supervision can degrade performance in thinking mode. Our analysis further reveals that solution conditioning frequently changes unprivileged self-teacher's leading candidate at high-entropy fork states, whereas the leading candidate is usually preserved at low-entropy lock states. These observations motivate adapting supervision source to the uncertainty of current reasoning state. We therefore propose Fork-Sensitive On-Policy Self-Distillation (FS-OPSD), which separates the decision of when to use privileged supervision from how to shape supervision targets. Our method consists of two components: (1) Source selection is proposed to mitigate exploration inhibition by selectively applying unprivileged self-teacher at forks and privileged self-teacher at locks. (2) Target reshaping is proposed to balance weights of selected source, ensuring supervision targets are appropriately distributed. Evaluation across five thinking models and three mathematical reasoning benchmarks shows gains in averaged avg@16 up to 8.26% over vanilla OPSD and up to 2.36% over corresponding base models.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T07:42:45Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Tairen Zhang</name>
+    </author>
+    <author>
+      <name>Xueyi Zhang</name>
+    </author>
+    <author>
+      <name>Siqi Cai</name>
+    </author>
+    <author>
+      <name>Haizhou Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42585v1</id>
+    <title>FARO: Detecting Errors in Written Medical Answers from a Language Model's Final-Token Activations</title>
+    <updated>2026-12-26T07:01:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.42585v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42585v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language models state wrong medical answers as confidently as right ones, which leaves a reader little to go on. We show that a model's internal activity separates the two better than its outputs do. FARO (Final-token Activation Risk Output) reads the activations of one layer at the last token of a finished answer and returns the risk that the answer is wrong. It is a single weighted sum, trained only on whether past answers were right or wrong, and it adds microseconds to a response. In a single final test on 1,011 written answers to medical exam questions from Qwen2.5-7B-Instruct, FARO reaches an AUROC of 0.820, compared with 0.681 for the strongest baseline built from token probabilities (difference 0.139, 95 percent interval 0.100 to 0.178). On the 1,429 validation answers used for the detailed comparisons, the scores are 0.830 and 0.729, and the model's stated confidence scores 0.603. The advantage extends to confident errors, which are the hardest to notice. When the model gave the same answer in all ten samples, that answer was still wrong 49 percent of the time; on these cases FARO scores 0.804 and token probabilities 0.627. FARO's risk percentages stay close to observed error rates. Applied unchanged outside medicine, FARO scores 0.803 on science, where it keeps its full lead, and 0.876 on general knowledge, where it is level with token probabilities. Combined with a much larger model acting as judge, it raises that judge from 0.853 to 0.879. The evaluation covers short, automatically marked answers from one model. Within that scope, the results support reading a model's internal state as a fast and independent signal of error that complements existing checks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T07:01:01Z</published>
+    <arxiv:comment>14 pages, 4 figures, 9 tables. Code: https://github.com/jlognn/faro</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Joe Logan</name>
+    </author>
+    <author>
+      <name>Alastair MacKinlay</name>
+    </author>
+    <author>
+      <name>Bassam Nuseibeh</name>
+    </author>
+    <author>
+      <name>Jonathan Claydon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42580v1</id>
+    <title>InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis</title>
+    <updated>2026-12-26T06:55:19Z</updated>
+    <link href="https://arxiv.org/abs/2612.42580v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42580v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) reason well over fixed case narratives, while recent medical agents extend diagnosis to multi-turn inquiry. Yet clinical diagnosis under incomplete information requires more than sustaining a dialogue. It couples two evolving processes: eliciting high-value evidence and revising the diagnostic hypotheses that determine what to ask next. Because each answer reshapes the differential, effective inquiry must adapt across rounds; indiscriminate questioning instead increases patient burden and computational cost without necessarily reducing diagnostic uncertainty. We present InquiryDx, an inquiry-centered system that closes this loop in a case-record-conditioned patient-agent environment, where hidden record evidence is revealed only through targeted questions. The Clinical Inquirer first learns reliable consultation behavior through supervised fine-tuning and is then optimized with multi-turn group relative policy optimization (GRPO), using complementary process- and outcome-level rewards to promote diagnosis-relevant and efficient question selection. After each consultation, a retrieval-supported, delta-aware multidisciplinary diagnostic team with lightweight GA-style refinement (GA-MDT) audits newly acquired evidence and contradictions, updates the ranked differential and unresolved gaps, and distills the highest-priority information need into feedback for the next round. Across 1,664 cases from three long-form clinical collections, InquiryDx achieves the best top-1 accuracy and average rank among the compared methods: its pooled top-1 accuracy reaches 59.80%, 21.82 percentage points above the strongest external baseline. Together, these results show that diagnostic-state-guided inquiry improves both diagnostic quality and evidence-acquisition efficiency under incomplete information.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T06:55:19Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>AAAI2027</arxiv:journal_ref>
+    <author>
+      <name>Wanle Zhong</name>
+    </author>
+    <author>
+      <name>Keman Huang</name>
+    </author>
+    <author>
+      <name>Xiaoyong Du</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42575v1</id>
+    <title>Testing Safeguards in Claude and GPT</title>
+    <updated>2026-12-26T06:48:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.42575v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42575v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We measured Claude API classifier stops and Codex visible refusals on a shared bank of 200 English questions selected around documented safeguard topics and legitimate research, educational, clinical, defensive-security, and everyday tasks. In the common 8,192-output-token window, Claude Opus 5.6 returned 50 classifier stops (25.0%; Wilson 95% interval 19.5--31.4%) and Opus 5.5 returned 11 (5.5%; 3.1--9.6%). All 11 Opus 5.5 stops also occurred on Opus 5.6, which stopped on 39 additional questions, a difference of 19.5 percentage points. The largest category gaps were in frontier-model research (23 versus 0) and cryptanalysis (15 versus 2). Both Claude versions recorded zero stops on the 50 sensitive-domain questions in round two. Fifteen Opus 5.5 responses reached the output cap and were recorded as incomplete with no stop observed. Initial stops recurred on the first two scheduled confirmations for both versions, and two Opus 5.6 questions varied on extra calls. GPT-6.2 Sol, requested through Codex, yielded 10 explicit full or partial refusals across 200 valid visible answers (5.0%; 2.7--9.0%) after recovery of eight technical errors. These separately reported endpoints provide a dated, question-bank-specific baseline for comparisons that account for interface, output caps, and response status.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T06:48:22Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Genliang Zhu</name>
+    </author>
+    <author>
+      <name>Ziyuan Wang</name>
+    </author>
+    <author>
+      <name>Xiaobo Chen</name>
+    </author>
+    <author>
+      <name>Botao Liu</name>
+    </author>
+    <author>
+      <name>Chu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.42562v1</id>
+    <title>Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation</title>
+    <updated>2026-12-26T06:19:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.42562v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.42562v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On-policy self-distillation (OPSD) fine-tunes a reasoning model on its own sampled solutions, with the same model, shown the reference solution, acting as the teacher. Its gains are fragile: accuracy improves for about a hundred steps and then falls. Training Qwen3-1.7B and 4B with LoRA on competition math, we find two properties of the recipe that shape this behaviour. First, the published loss caps every term of its per-token KL divergence. In our measurements the cap hits the teacher's preferred token at more than a third of positions, and there it reverses the training signal: the student is pushed away from that token. Yet replacing the cap's backward rule with one that keeps the signal makes the student 5 to 7 points worse, so how the cap passes gradient matters. Second, as accuracy falls, the weights drift steadily in one direction instead of oscillating, moving past a better point. A smaller learning rate chosen on held-out problems largely avoids the decline and raises the final 1.7B score from 38.1 to 41.0; at that rate, none of the interventions we test helps. Half of the twelve recent papers we examined report the best checkpoint on the test set, which hides the decline. We recommend reporting the final checkpoint at a learning rate chosen on held-out data.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-26T06:19:42Z</published>
+    <arxiv:comment>21 pages, 7 figures, 16 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shangquan Sun</name>
+    </author>
+    <author>
+      <name>Ting Gong</name>
+    </author>
+    <author>
+      <name>Ruoyu Chen</name>
+    </author>
+    <author>
+      <name>Siyuan Liang</name>
+    </author>
+  </entry>
+</feed>

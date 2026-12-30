@@ -1,0 +1,185 @@
+{
+  "n": 20,
+  "answers": {
+    "P2R27C011": {
+      "pid": "P2R27C011",
+      "usable": true,
+      "query": "在NeRF与3DGS表示下，前馈式三维重建和稀疏视角三维重建各自聚焦的问题有何不同？",
+      "answer": "前馈式三维重建综述按点云、3DGS、NeRF等表示架构分类，并聚焦无位姿重建、动态三维重建及三维感知的图像与视频合成等任务；稀疏视角三维重建综述则围绕NeRF及其正则化版本、点云/3DGS和扩散或视觉基础模型混合框架，重点分析如何用几何正则化、显式形状建模与生成式推理缓解漂浮物和位姿歧义，并比较精度、效率与泛化性的权衡。",
+      "quote1": "representation architectures including point cloud, 3D Gaussian Splatting (3DGS)",
+      "quote2": "analyze how geometric regularization, explicit shape modeling, and generative inference are used",
+      "note": ""
+    },
+    "P2R27C005": {
+      "pid": "P2R27C005",
+      "usable": true,
+      "query": "在持续学习中，CONEC-LoRA与RETROFIT分别通过什么方式协调知识迁移与遗忘控制？",
+      "answer": "CONEC-LoRA在任务共享LoRA与任务专用LoRA之间进行知识整合，并借助随机分类器、预测任务专用LoRA的辅助网络和带局部分类器的不同深度结构来提升推断与分类；RETROFIT把已训练模型与新微调模型作为旧、新知识教师，通过参数级合并、局限于独立子空间的低秩稀疏更新以及按模型置信度进行的知识仲裁，在无需历史数据的情况下限制遗忘并保持适应能力。",
+      "quote1": "consolidations between task-shared LORA to extract common knowledge",
+      "quote2": "parameter-level merging that eliminates the need for historical data",
+      "note": ""
+    },
+    "P2R27C016": {
+      "pid": "P2R27C016",
+      "usable": true,
+      "query": "TreeFlash与AdaTree在提升树状推测解码效率时分别采用了什么机制？",
+      "answer": "TreeFlash用基于草稿器隐藏状态和前一个token的MLP层近似自回归分布，并以两阶段近似机制保留单次草稿器的O(1)时间复杂度；AdaTree预测不同树配置下的模型执行时间与接受长度，并依据请求速率和单请求特征动态选择树配置，从而适应变化的服务条件。",
+      "quote1": "an MLP layer conditioned on the drafter's hidden state and the previous token",
+      "quote2": "predicts model execution time and acceptance length across different tree configurations",
+      "note": ""
+    },
+    "P2R27C002": {
+      "pid": "P2R27C002",
+      "usable": true,
+      "query": "AdaVideoRAG的检索设计与EC-Bench所考察的长视频定量推理需求在覆盖范围上有何差异？",
+      "answer": "AdaVideoRAG按查询复杂度动态选择检索方案，并把多模态信息组织为文本、视觉和知识图索引，以支持从朴素检索到图式检索的分层知识访问；EC-Bench则把长视频计数诊断落实到证据检索、时间定位、去重和跨视频聚合，发现枚举与计数能力仍明显不足。覆盖范围上，AdaVideoRAG侧重于复杂度自适应的多源证据获取与检索，而EC-Bench所刻画的任务还包含显式时间定位、去重和计数聚合，摘要未表明AdaVideoRAG专门覆盖这些全过程。",
+      "quote1": "A lightweight intent classifier dynamically selects suitable retrieval schemes",
+      "quote2": "evidence retrieval, temporal grounding, deduplication, and aggregation",
+      "note": ""
+    },
+    "P2R27C013": {
+      "pid": "P2R27C013",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别涉及NLI定理证明和量化后的模型遗忘，仅有LLM宽泛关联，缺少共同比较维度。"
+    },
+    "P2R27C008": {
+      "pid": "P2R27C008",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇均涉及LLM智能体，但一为强化学习训练框架，一为企业文本到SQL部署研究，无直接可验证关系。"
+    },
+    "P2R27C017": {
+      "pid": "P2R27C017",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究扩散模型计数幻觉和LLM文本幻觉，仅主题宽泛重合，缺少共同评价维度或互补事实。"
+    },
+    "P2R27C004": {
+      "pid": "P2R27C004",
+      "usable": true,
+      "query": "FUSED与Ssiuu在参数更新方式上有何不同？",
+      "answer": "FUSED先为对知识敏感的层构建稀疏遗忘适配器，并在不改动原始参数的情况下训练适配器，用剩余知识覆盖需遗忘的知识；Ssiuu则采用归因引导正则化，抑制虚假的负向影响，从而忠实移除目标知识。",
+      "quote1": "the adapters are trained without altering the original parameters",
+      "quote2": "employs attribution-guided regularization to prevent spurious negative influence",
+      "note": ""
+    },
+    "P2R27C020": {
+      "pid": "P2R27C020",
+      "usable": true,
+      "query": "MINGLE和NUFILT在持续模型合并中利用零空间机制平衡旧任务与新任务时有何不同？",
+      "answer": "MINGLE利用当前任务的少量无标签样本进行测试时适应，在低秩专家混合结构中以零空间约束门控把门控更新限制在与旧任务表示正交的子空间，并按干扰信号动态调整约束强度；NUFILT不访问任务数据，用零空间投影器过滤新任务向量中的重叠分量以保留旧响应，再通过轻量LoRA适配器和投影替代损失注入任务特有信号。",
+      "quote1": "which restricts gating updates to subspaces orthogonal to prior task representations",
+      "quote2": "preserves prior responses by filtering overlapping components of new task vectors",
+      "note": ""
+    },
+    "P2R27C006": {
+      "pid": "P2R27C006",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "边缘LLM并行推测解码与蛋白质语言模型结构解释无共同评价维度或互补关系"
+    },
+    "P2R27C009": {
+      "pid": "P2R27C009",
+      "usable": true,
+      "query": "用于IoT僵尸网络检测的轻量联邦学习方案与FIRMA在联邦聚合的隐私保护机制上有何不同？",
+      "answer": "IoT僵尸网络检测方案让分布式设备在不交换原始数据的情况下协同训练，以联邦学习方式聚合模型；FIRMA采用无服务器环聚合，并通过Fibonacci加权邻居混合和永久私有的分类头，在去中心化条件下保护分类头信息。",
+      "quote1": "distributed devices to collaboratively train models without exchanging raw data",
+      "quote2": "Fibonacci-weighted neighbour blending and permanently private classification heads",
+      "note": ""
+    },
+    "P2R27C012": {
+      "pid": "P2R27C012",
+      "usable": true,
+      "query": "MoE-Spec与基于验证成本模型选择推测树形状的方法在控制MoE推测解码的验证开销时有何不同？",
+      "answer": "MoE-Spec在验证阶段于每层强制固定专家容量上限，只加载对验证贡献最大的专家并丢弃长尾专家，以将推测深度与内存开销解耦；专家激活足迹方法则依据推测树激活的不同专家数而非草稿token数刻画验证成本，并用包含足迹项的成本模型选择树形。",
+      "quote1": "enforcing a fixed expert capacity limit at each layer",
+      "quote2": "because the grouped expert GEMM pays for every activated expert, not per token",
+      "note": ""
+    },
+    "P2R27C003": {
+      "pid": "P2R27C003",
+      "usable": true,
+      "query": "ACI与APPDRE实现高维因果推断的核心策略有何不同？",
+      "answer": "ACI以动力系统和状态变量子集的单次实现为基础，用贝叶斯数据同化求解逆问题并反向追踪原因，同时借助高效同化扩展到高维；APPDRE采用结果增强的加性投影追踪密度比学习，联合密度比与结果信息选择投影方向和基函数，通过正交贪心与全局重拟合实现经验平衡，并以有效坐标维度控制收敛、二阶减小干扰偏差。",
+      "quote1": "ACI solves an inverse problem via Bayesian data assimilation",
+      "quote2": "uses density-ratio and outcome information to select projection directions",
+      "note": ""
+    },
+    "P2R27C001": {
+      "pid": "P2R27C001",
+      "usable": true,
+      "query": "基于谱聚类的客户端选择方法与FedDAPL在应对联邦学习客户端数据异质性和站点域偏移上的核心机制有何不同？",
+      "answer": "基于同质性邻近矩阵谱聚类的客户端选择方法动态组成不重叠客户端联盟并选出代表，以降低模型更新方差来应对客户端数据异质性；FedDAPL把领域对抗神经网络嵌入联邦学习，并用近端正则稳定客户端间的对抗训练，以应对扫描仪导致的域偏移并提升未见站点泛化。",
+      "quote1": "forms nonoverlapping coalitions of clients based on asymptotic agreement",
+      "quote2": "proximal regularization method that stabilizes adversarial training among clients",
+      "note": ""
+    },
+    "P2R27C018": {
+      "pid": "P2R27C018",
+      "usable": true,
+      "query": "MACF与CollabSim围绕LLM多智能体协作的核心设计有何不同？",
+      "answer": "MACF把相似用户和相关物品实例化为具有独特画像的LLM智能体，并由中心协调智能体动态招募和给出个性化协作指令来组织推荐协作；CollabSim是可控多智能体仿真框架，结合协作能力的理论化定义、交互条件控制以及对智能体内部状态的动作级探测来分析协作能力。",
+      "quote1": "orchestrator agent to adaptively manage the collaboration between user and item agents",
+      "quote2": "combines a theory-grounded definition of collaborative capabilities",
+      "note": ""
+    },
+    "P2R27C007": {
+      "pid": "P2R27C007",
+      "usable": true,
+      "query": "WISE与PTE在遗忘任务中所要达成的目标状态有何不同？",
+      "answer": "LLM知识编辑方法把遗忘定义为把信息改为拒绝或空集响应，其中WISE等在预训练知识上表现有效并擅长生成符合人类偏好的拒绝回答；PTE则先探测待遗忘类别的决策边界邻域，再由push分支拆解目标类别决策区域、由pull分支以掩码知识蒸馏把保留类别锚定到原状态。",
+      "quote1": "information is modified to a refusal or \"empty set\"",
+      "quote2": "push branch actively dismantles the decision region of the target class",
+      "note": ""
+    },
+    "P2R27C010": {
+      "pid": "P2R27C010",
+      "usable": true,
+      "query": "representation misdirection 与 MUNKEY 在遗忘过程中所针对的模型内部对象有何不同？",
+      "answer": "representation misdirection 通过操纵遗忘样本的潜在遗忘表征来实施遗忘，而 MUNKEY 针对实例识别键并将其移除。",
+      "quote1": "manipulating the forget-representations, that is, latent representations of forget samples",
+      "quote2": "unlearning corresponds to removing the instance-identifying key",
+      "note": ""
+    },
+    "P2R27C014": {
+      "pid": "P2R27C014",
+      "usable": true,
+      "query": "Disentangled360 与 360-GeoGS 对 360 度场景质量的关注重点有何不同？",
+      "answer": "Disentangled360 在 Gaussian Splatting 主干中区分各向同性与各向异性贡献，侧重具有方向性的照片级 360 度视图合成；360-GeoGS 通过深度—法线几何正则化耦合渲染深度梯度与法线信息，重点提高几何一致性和表面精度，同时保持渲染质量。",
+      "quote1": "distinctly differentiates between isotropic and anisotropic contributions",
+      "quote2": "regularization is introduced to couple rendered depth gradients with normal information",
+      "note": ""
+    },
+    "P2R27C015": {
+      "pid": "P2R27C015",
+      "usable": true,
+      "query": "Audio-Interaction 与 Bandera 在实时交互架构上有何不同？",
+      "answer": "Audio-Interaction 是统一流式模型，在保留离线任务执行的同时加入在线通用音频指令跟随；Bandera 将推理与实时发言时机判断解耦，由视觉语言模型解释请求并指定需监测的视觉事件，再由独立模型持续处理音视频以决定说话、等待或打断。",
+      "quote1": "Audio-Interaction, a unified streaming model that retains offline task execution",
+      "quote2": "multimodal full-duplex system that decouples reasoning from real-time turn-taking",
+      "note": ""
+    },
+    "P2R27C019": {
+      "pid": "P2R27C019",
+      "usable": true,
+      "query": "MIRAGE 与 VersaMammo 在评测任务覆盖范围上有何不同？",
+      "answer": "MIRAGE 的评测基准覆盖 OCT/SLO 分类与分割任务；VersaMammo 的评测包含 92 项具体任务，其中有 68 项内部任务和 24 项外部验证任务，横跨病灶检测、分割、分类、图像检索和视觉问答五类临床任务。",
+      "quote1": "a new evaluation benchmark with OCT/SLO classification and segmentation tasks",
+      "quote2": "a benchmark comprising 92 specific tasks, including 68 internal tasks",
+      "note": ""
+    }
+  }
+}

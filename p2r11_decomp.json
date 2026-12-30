@@ -1,0 +1,847 @@
+[
+  {
+    "pid": "HQ01",
+    "query": "DSVD 与 HaluNet 在处理大语言模型生成幻觉时所依赖的核心机制有何不同？",
+    "s1": "DSVD 在处理大语言模型生成幻觉时依赖的核心机制是什么？",
+    "s2": "HaluNet 在处理大语言模型生成幻觉时依赖的核心机制是什么？",
+    "sid1": "HQ01-S1",
+    "sid2": "HQ01-S2",
+    "probe": {
+      "s1": {
+        "len": 29,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 32,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ02",
+    "query": "Seed-Prover 与 EconProver 在自动定理证明的测试时推理策略设计上有何不同？",
+    "s1": "Seed-Prover 在自动定理证明的测试时推理策略设计是什么？",
+    "s2": "EconProver 在自动定理证明的测试时推理策略设计是什么？",
+    "sid1": "HQ02-S1",
+    "sid2": "HQ02-S2",
+    "probe": {
+      "s1": {
+        "len": 33,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 32,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "seed-pro"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ03",
+    "query": "GeoGraph 与 Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时有何不同侧重？",
+    "s1": "GeoGraph 在利用图结构处理分子构象与动力学信息时侧重什么？",
+    "s2": "Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时侧重什么？",
+    "sid1": "HQ03-S1",
+    "sid2": "HQ03-S2",
+    "probe": {
+      "s1": {
+        "len": 33,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 61,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "geograph"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ04",
+    "query": "R2F 与 VKCR 在实现参数高效遗忘时的核心机制有何不同？",
+    "s1": "R2F 在实现参数高效遗忘时的核心机制是什么？",
+    "s2": "VKCR 在实现参数高效遗忘时的核心机制是什么？",
+    "sid1": "HQ04-S1",
+    "sid2": "HQ04-S2",
+    "probe": {
+      "s1": {
+        "len": 23,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 24,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ06",
+    "query": "SGTM 与 RLCP 在通过梯度操作实现知识移除时有何不同？",
+    "s1": "SGTM 是如何通过梯度操作实现知识移除的？",
+    "s2": "RLCP 是如何通过梯度操作实现知识移除的？",
+    "sid1": "HQ06-S1",
+    "sid2": "HQ06-S2",
+    "probe": {
+      "s1": {
+        "len": 22,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 22,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ07",
+    "query": "AttentionGS 与 Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制有何不同？",
+    "s1": "AttentionGS 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制是什么？",
+    "s2": "Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制是什么？",
+    "sid1": "HQ07-S1",
+    "sid2": "HQ07-S2",
+    "probe": {
+      "s1": {
+        "len": 42,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 76,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "quote1",
+          "attentio"
+        ],
+        [
+          "answer",
+          "attentio"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ09",
+    "query": "Recurrent-KIF与RegCL在持续学习中的知识融合依据上有何不同？",
+    "s1": "Recurrent-KIF 在持续学习中的知识融合依据是什么？",
+    "s2": "RegCL 在持续学习中的知识融合依据是什么？",
+    "sid1": "HQ09-S1",
+    "sid2": "HQ09-S2",
+    "probe": {
+      "s1": {
+        "len": 31,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 23,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "recurren"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ10",
+    "query": "Response Attack与HILL在构造越狱攻击输入时的核心组织方式有何不同？",
+    "s1": "Response Attack 在构造越狱攻击输入时的核心组织方式是什么？",
+    "s2": "HILL 在构造越狱攻击输入时的核心组织方式是什么？",
+    "sid1": "HQ10-S1",
+    "sid2": "HQ10-S2",
+    "probe": {
+      "s1": {
+        "len": 37,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 26,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "quote1",
+          "response"
+        ],
+        [
+          "answer",
+          "response"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ11",
+    "query": "SMoE-VAE的无监督路由与RoMA的路由训练分别依赖什么信息来确定专家分配？",
+    "s1": "SMoE-VAE 的无监督路由依赖什么信息来确定专家分配？",
+    "s2": "RoMA 的路由训练依赖什么信息来确定专家分配？",
+    "sid1": "HQ11-S1",
+    "sid2": "HQ11-S2",
+    "probe": {
+      "s1": {
+        "len": 29,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 24,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "smoe-vae"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ12",
+    "query": "PS-LoRA与CoPre-MoE在持续学习中整合历史参数的方式有何不同？",
+    "s1": "PS-LoRA 在持续学习中整合历史参数的方式是什么？",
+    "s2": "CoPre-MoE 在持续学习中整合历史参数的方式是什么？",
+    "sid1": "HQ12-S1",
+    "sid2": "HQ12-S2",
+    "probe": {
+      "s1": {
+        "len": 27,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 29,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "copre-mo"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ13",
+    "query": "SEMPO的energy-aware spectral decomposition模块与spectral predictability Ω在时间序列预测中的用途有何不同？",
+    "s1": "SEMPO 的 energy-aware spectral decomposition 模块在时间序列预测中的用途是什么？",
+    "s2": "spectral predictability Ω 在时间序列预测中的用途是什么？",
+    "sid1": "HQ13-S1",
+    "sid2": "HQ13-S2",
+    "probe": {
+      "s1": {
+        "len": 61,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 41,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "sempo的en"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ14",
+    "query": "HAM与采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式有何不同？",
+    "s1": "HAM 在持续学习中组织任务知识的方式是什么？",
+    "s2": "采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式是什么？",
+    "sid1": "HQ14-S1",
+    "sid2": "HQ14-S2",
+    "probe": {
+      "s1": {
+        "len": 23,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 58,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "采用closed"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ15",
+    "query": "PointGS与AttentionGS在3DGS初始化中对点云的使用方式有何不同？",
+    "s1": "PointGS在3DGS初始化中对点云的使用方式是什么？",
+    "s2": "AttentionGS在3DGS初始化中对点云的使用方式是什么？",
+    "sid1": "HQ15-S1",
+    "sid2": "HQ15-S2",
+    "probe": {
+      "s1": {
+        "len": 28,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 32,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "attentio"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ16",
+    "query": "PerMU与UUE在大语言模型知识遗忘中修改的目标对象有何不同？",
+    "s1": "PerMU在大语言模型知识遗忘中修改的目标对象是什么？",
+    "s2": "UUE在大语言模型知识遗忘中修改的目标对象是什么？",
+    "sid1": "HQ16-S1",
+    "sid2": "HQ16-S2",
+    "probe": {
+      "s1": {
+        "len": 27,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 25,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ17",
+    "query": "训练无关的不确定性引导与视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节有何关键差异？",
+    "s1": "训练无关的不确定性引导在MLLM视频任务中的作用环节是什么？",
+    "s2": "视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节是什么？",
+    "sid1": "HQ17-S1",
+    "sid2": "HQ17-S2",
+    "probe": {
+      "s1": {
+        "len": 30,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 33,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "训练无关的不确定"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ18",
+    "query": "DyDiT与PrediT在降低扩散Transformer生成开销时针对的计算环节有何关键差异？",
+    "s1": "DyDiT在降低扩散Transformer生成开销时针对的计算环节是什么？",
+    "s2": "PrediT在降低扩散Transformer生成开销时针对的计算环节是什么？",
+    "sid1": "HQ18-S1",
+    "sid2": "HQ18-S2",
+    "probe": {
+      "s1": {
+        "len": 37,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 38,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ19",
+    "query": "FAEA与R&B-EnCoRe在降低具身控制监督需求上的实现路径有何关键差异？",
+    "s1": "FAEA在降低具身控制监督需求上的实现路径是什么？",
+    "s2": "R&B-EnCoRe在降低具身控制监督需求上的实现路径是什么？",
+    "sid1": "HQ19-S1",
+    "sid2": "HQ19-S2",
+    "probe": {
+      "s1": {
+        "len": 25,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 31,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "r&b-enco"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ20",
+    "query": "PerMU与基于损失曲率分解的权重编辑在移除模型知识或记忆的范围上有何关键差异？",
+    "s1": "PerMU移除模型知识或记忆的范围是什么？",
+    "s2": "基于损失曲率分解的权重编辑移除模型知识或记忆的范围是什么？",
+    "sid1": "HQ20-S1",
+    "sid2": "HQ20-S2",
+    "probe": {
+      "s1": {
+        "len": 21,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 29,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "基于损失曲率分解"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ21",
+    "query": "VisCo与Response Attack在诱导模型产生有害响应时利用的上下文信号有何关键差异？",
+    "s1": "VisCo在诱导模型产生有害响应时利用的上下文信号是什么？",
+    "s2": "Response Attack在诱导模型产生有害响应时利用的上下文信号是什么？",
+    "sid1": "HQ21-S1",
+    "sid2": "HQ21-S2",
+    "probe": {
+      "s1": {
+        "len": 29,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 39,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "quote2",
+          "response"
+        ],
+        [
+          "answer",
+          "response"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ22",
+    "query": "SFA与HAM在持续学习中通过合并参数缓解遗忘的实现路径有何关键差异？",
+    "s1": "SFA在持续学习中通过合并参数缓解遗忘的实现路径是什么？",
+    "s2": "HAM在持续学习中通过合并参数缓解遗忘的实现路径是什么？",
+    "sid1": "HQ22-S1",
+    "sid2": "HQ22-S2",
+    "probe": {
+      "s1": {
+        "len": 28,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 28,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ24",
+    "query": "LoRA/QLoRA与Super/Supra在参数高效微调中的适配策略有何关键差异？",
+    "s1": "LoRA/QLoRA在参数高效微调中的适配策略是什么？",
+    "s2": "Super/Supra在参数高效微调中的适配策略是什么？",
+    "sid1": "HQ24-S1",
+    "sid2": "HQ24-S2",
+    "probe": {
+      "s1": {
+        "len": 27,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 28,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ25",
+    "query": "MIRAGE与X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制有何不同？",
+    "s1": "MIRAGE在越狱攻击构造上的核心机制是什么？",
+    "s2": "X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制是什么？",
+    "sid1": "HQ25-S1",
+    "sid2": "HQ25-S2",
+    "probe": {
+      "s1": {
+        "len": 23,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 43,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "quote2",
+          "evolutio"
+        ],
+        [
+          "answer",
+          "x-teamin"
+        ]
+      ],
+      "soft_long": true,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ26",
+    "query": "训练无关不确定性引导与REVEAL在多模态视觉任务中的方法定位有何不同？",
+    "s1": "训练无关不确定性引导在多模态视觉任务中的方法定位是什么？",
+    "s2": "REVEAL在多模态视觉任务中的方法定位是什么？",
+    "sid1": "HQ26-S1",
+    "sid2": "HQ26-S2",
+    "probe": {
+      "s1": {
+        "len": 28,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 24,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "训练无关不确定性"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  },
+  {
+    "pid": "HQ27",
+    "query": "LLM-as-formalizer与LogicReward分别将形式化或形式验证置于流程的什么环节？",
+    "s1": "LLM-as-formalizer将形式化或形式验证置于流程的什么环节？",
+    "s2": "LogicReward将形式化或形式验证置于流程的什么环节？",
+    "sid1": "HQ27-S1",
+    "sid2": "HQ27-S2",
+    "probe": {
+      "s1": {
+        "len": 36,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "s2": {
+        "len": 30,
+        "question_marks": 1,
+        "ends_with_qmark": true,
+        "forbidden_punct": []
+      },
+      "missing_query_tokens": [],
+      "new_tokens_not_in_query": [],
+      "s1_eq_s2": false,
+      "s1_eq_query": false,
+      "s2_eq_query": false,
+      "arxiv": false,
+      "quote_answer_8char_hits": [
+        [
+          "answer",
+          "llm-as-f"
+        ]
+      ],
+      "soft_long": false,
+      "hard_bad": []
+    }
+  }
+]

@@ -1,0 +1,3291 @@
+{
+  "meta": {
+    "design_label": "p2r24_newdoc_answer_layer_checkpoint_n10",
+    "blind_to_trigger_evidence": false,
+    "p2r24_result_visible": true,
+    "p2r21_result_visible": true,
+    "p2r23c_result_visible": true,
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "items": 50,
+    "pids": 10,
+    "arms": [
+      "NO_CONTEXT",
+      "BASE5",
+      "RERANK5",
+      "FUSE5",
+      "ORACLE2"
+    ],
+    "runs": [
+      "D1a",
+      "D1b",
+      "D1c",
+      "H1a",
+      "H1b"
+    ],
+    "no_p_ci_bootstrap": true,
+    "notes": "n=10 pids x5 arms non-independent; same corpus/new docs author Hy4.1; generator DeepSeek; D1=DeepSeek family(same generator, indep gold author); H1=Hy4.1 family(same gold author, indep generator); non-blind (context length); single generation; not validation/accuracy"
+  },
+  "arm_summaries": {
+    "D1a": {
+      "NO_CONTEXT": {
+        "n": 10,
+        "score_counts": {
+          "0": 5,
+          "1": 5,
+          "2": 0
+        },
+        "mean_score": 0.5,
+        "both_sides": 8,
+        "difference_correct": 3,
+        "hallucinated_or_unsupported": 8,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 8,
+          "2": 2
+        },
+        "mean_score": 1.2,
+        "both_sides": 3,
+        "difference_correct": 3,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "RERANK5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 7
+        },
+        "mean_score": 1.6,
+        "both_sides": 7,
+        "difference_correct": 7,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 2
+      },
+      "FUSE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 9
+        },
+        "mean_score": 1.8,
+        "both_sides": 9,
+        "difference_correct": 9,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 2,
+          "2": 8
+        },
+        "mean_score": 1.8,
+        "both_sides": 8,
+        "difference_correct": 8,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      }
+    },
+    "D1b": {
+      "NO_CONTEXT": {
+        "n": 10,
+        "score_counts": {
+          "0": 5,
+          "1": 4,
+          "2": 1
+        },
+        "mean_score": 0.6,
+        "both_sides": 7,
+        "difference_correct": 4,
+        "hallucinated_or_unsupported": 8,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 8,
+          "2": 2
+        },
+        "mean_score": 1.2,
+        "both_sides": 3,
+        "difference_correct": 3,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      },
+      "RERANK5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 7
+        },
+        "mean_score": 1.6,
+        "both_sides": 7,
+        "difference_correct": 7,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "FUSE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 9
+        },
+        "mean_score": 1.8,
+        "both_sides": 9,
+        "difference_correct": 9,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 2,
+          "2": 8
+        },
+        "mean_score": 1.8,
+        "both_sides": 8,
+        "difference_correct": 8,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      }
+    },
+    "D1c": {
+      "NO_CONTEXT": {
+        "n": 10,
+        "score_counts": {
+          "0": 5,
+          "1": 4,
+          "2": 1
+        },
+        "mean_score": 0.6,
+        "both_sides": 10,
+        "difference_correct": 4,
+        "hallucinated_or_unsupported": 8,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 8,
+          "2": 2
+        },
+        "mean_score": 1.2,
+        "both_sides": 3,
+        "difference_correct": 3,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "RERANK5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 7
+        },
+        "mean_score": 1.6,
+        "both_sides": 7,
+        "difference_correct": 7,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "FUSE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 9
+        },
+        "mean_score": 1.8,
+        "both_sides": 9,
+        "difference_correct": 9,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 2,
+          "2": 8
+        },
+        "mean_score": 1.8,
+        "both_sides": 8,
+        "difference_correct": 8,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      }
+    },
+    "H1a": {
+      "NO_CONTEXT": {
+        "n": 10,
+        "score_counts": {
+          "0": 5,
+          "1": 4,
+          "2": 1
+        },
+        "mean_score": 0.6,
+        "both_sides": 5,
+        "difference_correct": 4,
+        "hallucinated_or_unsupported": 6,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 7,
+          "2": 2
+        },
+        "mean_score": 1.1,
+        "both_sides": 3,
+        "difference_correct": 3,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 2
+      },
+      "RERANK5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 4,
+          "2": 5
+        },
+        "mean_score": 1.4,
+        "both_sides": 7,
+        "difference_correct": 7,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "FUSE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 7
+        },
+        "mean_score": 1.6,
+        "both_sides": 9,
+        "difference_correct": 9,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 2,
+          "2": 8
+        },
+        "mean_score": 1.8,
+        "both_sides": 8,
+        "difference_correct": 8,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      }
+    },
+    "H1b": {
+      "NO_CONTEXT": {
+        "n": 10,
+        "score_counts": {
+          "0": 4,
+          "1": 6,
+          "2": 0
+        },
+        "mean_score": 0.6,
+        "both_sides": 4,
+        "difference_correct": 4,
+        "hallucinated_or_unsupported": 7,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 7,
+          "2": 2
+        },
+        "mean_score": 1.1,
+        "both_sides": 3,
+        "difference_correct": 3,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "RERANK5": {
+        "n": 10,
+        "score_counts": {
+          "0": 2,
+          "1": 2,
+          "2": 6
+        },
+        "mean_score": 1.4,
+        "both_sides": 7,
+        "difference_correct": 7,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 2
+      },
+      "FUSE5": {
+        "n": 10,
+        "score_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 7
+        },
+        "mean_score": 1.6,
+        "both_sides": 9,
+        "difference_correct": 9,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 10,
+        "score_counts": {
+          "0": 0,
+          "1": 3,
+          "2": 7
+        },
+        "mean_score": 1.7,
+        "both_sides": 8,
+        "difference_correct": 8,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      }
+    }
+  },
+  "arm_pairs": {
+    "D1a": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 0,
+        "score2_B": 2,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 3,
+          "0->2": 2,
+          "1->0": 0,
+          "1->1": 5,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 0
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "same_pids": [
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.7
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 2,
+        "score2_B": 7,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 2,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.4
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 2,
+        "score2_B": 9,
+        "score2_diff": 7,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 0,
+          "1->2": 7,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.6
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 7,
+        "score2_B": 9,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C016"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.2
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 2,
+        "score2_B": 8,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 2,
+          "1->2": 6,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.6
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 9,
+        "score2_B": 8,
+        "score2_diff": -1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "P2R24C003"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C010",
+          "P2R24C011"
+        ],
+        "mean_delta_score": 0.0
+      }
+    },
+    "D1b": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 1,
+        "score2_B": 2,
+        "score2_diff": 1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 3,
+          "0->2": 2,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 0
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "same_pids": [
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C016"
+        ],
+        "mean_delta_score": 0.6
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 2,
+        "score2_B": 7,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 2,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.4
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 2,
+        "score2_B": 9,
+        "score2_diff": 7,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 0,
+          "1->2": 7,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.6
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 7,
+        "score2_B": 9,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C016"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.2
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 2,
+        "score2_B": 8,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 2,
+          "1->2": 6,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.6
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 9,
+        "score2_B": 8,
+        "score2_diff": -1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "P2R24C003"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C010",
+          "P2R24C011"
+        ],
+        "mean_delta_score": 0.0
+      }
+    },
+    "D1c": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 1,
+        "score2_B": 2,
+        "score2_diff": 1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 3,
+          "0->2": 2,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 0
+        },
+        "improved_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C009",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C016"
+        ],
+        "mean_delta_score": 0.6
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 2,
+        "score2_B": 7,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 2,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.4
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 2,
+        "score2_B": 9,
+        "score2_diff": 7,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 0,
+          "1->2": 7,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.6
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 7,
+        "score2_B": 9,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C016"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.2
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 2,
+        "score2_B": 8,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 2,
+          "1->2": 6,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.6
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 9,
+        "score2_B": 8,
+        "score2_diff": -1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "P2R24C003"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C010",
+          "P2R24C011"
+        ],
+        "mean_delta_score": 0.0
+      }
+    },
+    "H1a": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 1,
+        "score2_B": 2,
+        "score2_diff": 1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 3,
+          "0->2": 2,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 0,
+          "2->0": 1,
+          "2->1": 0,
+          "2->2": 0
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "same_pids": [
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C016"
+        ],
+        "mean_delta_score": 0.5
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 2,
+        "score2_B": 5,
+        "score2_diff": 3,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 1,
+          "1->1": 4,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C010",
+          "P2R24C012",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.3
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 2,
+        "score2_B": 7,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 1,
+          "1->1": 2,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C010",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.5
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 5,
+        "score2_B": 7,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 2,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 5
+        },
+        "improved_pids": [
+          "P2R24C014",
+          "P2R24C015"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C016"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.2
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 2,
+        "score2_B": 8,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 2,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.7
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 7,
+        "score2_B": 8,
+        "score2_diff": 1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 6
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C009"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C010"
+        ],
+        "mean_delta_score": 0.2
+      }
+    },
+    "H1b": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 0,
+        "score2_B": 2,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 2,
+          "0->2": 2,
+          "1->0": 1,
+          "1->1": 5,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 0
+        },
+        "improved_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C009"
+        ],
+        "mean_delta_score": 0.5
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 2,
+        "score2_B": 6,
+        "score2_diff": 4,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 1,
+          "0->2": 0,
+          "1->0": 2,
+          "1->1": 1,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C013",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C003",
+          "P2R24C014"
+        ],
+        "mean_delta_score": 0.3
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 2,
+        "score2_B": 7,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 1,
+          "1->1": 2,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C010",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C011",
+          "P2R24C013",
+          "P2R24C015"
+        ],
+        "worse_pids": [
+          "P2R24C003"
+        ],
+        "mean_delta_score": 0.5
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 6,
+        "score2_B": 7,
+        "score2_diff": 1,
+        "matrix": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 5
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C014"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C011"
+        ],
+        "mean_delta_score": 0.2
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 2,
+        "score2_B": 7,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 3,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 2
+        },
+        "improved_pids": [
+          "P2R24C009",
+          "P2R24C012",
+          "P2R24C014",
+          "P2R24C015",
+          "P2R24C016"
+        ],
+        "same_pids": [
+          "P2R24C003",
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C011",
+          "P2R24C013"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.6
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 7,
+        "score2_B": 7,
+        "score2_diff": 0,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 1,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 6
+        },
+        "improved_pids": [
+          "P2R24C003",
+          "P2R24C015"
+        ],
+        "same_pids": [
+          "P2R24C004",
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C012",
+          "P2R24C013",
+          "P2R24C014",
+          "P2R24C016"
+        ],
+        "worse_pids": [
+          "P2R24C010"
+        ],
+        "mean_delta_score": 0.1
+      }
+    }
+  },
+  "agreements": {
+    "D1a_vs_D1b": {
+      "n": 50,
+      "exact_n": 49,
+      "exact_pct": 98.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 49,
+      "direction_agree_pct": 98.0,
+      "direction_ge1_n": 50,
+      "direction_ge1_pct": 100.0,
+      "matrix_rows_to_cols": {
+        "0->0": 7,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 16,
+        "1->2": 1,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 26
+      },
+      "marginals_rows": {
+        "0": 7,
+        "1": 17,
+        "2": 26
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.9807,
+      "qwk_linear": 0.9729,
+      "kappa_unweighted": 0.9661,
+      "improved_n": 1,
+      "same_n": 49,
+      "worse_n": 0,
+      "mean_delta": 0.02,
+      "non_exact_jids": [
+        "P2R24C016|NO_CONTEXT"
+      ]
+    },
+    "D1a_vs_D1c": {
+      "n": 50,
+      "exact_n": 47,
+      "exact_pct": 94.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 49,
+      "direction_agree_pct": 98.0,
+      "direction_ge1_n": 48,
+      "direction_ge1_pct": 96.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 1,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 15,
+        "1->2": 1,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 26
+      },
+      "marginals_rows": {
+        "0": 7,
+        "1": 17,
+        "2": 26
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.9421,
+      "qwk_linear": 0.9188,
+      "kappa_unweighted": 0.8984,
+      "improved_n": 2,
+      "same_n": 47,
+      "worse_n": 1,
+      "mean_delta": 0.02,
+      "non_exact_jids": [
+        "P2R24C003|NO_CONTEXT",
+        "P2R24C012|NO_CONTEXT",
+        "P2R24C016|NO_CONTEXT"
+      ]
+    },
+    "D1b_vs_D1c": {
+      "n": 50,
+      "exact_n": 48,
+      "exact_pct": 96.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 50,
+      "direction_agree_pct": 100.0,
+      "direction_ge1_n": 48,
+      "direction_ge1_pct": 96.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 1,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 15,
+        "1->2": 0,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "marginals_rows": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.9615,
+      "qwk_linear": 0.9458,
+      "kappa_unweighted": 0.9318,
+      "improved_n": 1,
+      "same_n": 48,
+      "worse_n": 1,
+      "mean_delta": 0.0,
+      "non_exact_jids": [
+        "P2R24C003|NO_CONTEXT",
+        "P2R24C012|NO_CONTEXT"
+      ]
+    },
+    "H1a_vs_H1b": {
+      "n": 50,
+      "exact_n": 41,
+      "exact_pct": 82.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 45,
+      "direction_agree_pct": 90.0,
+      "direction_ge1_n": 46,
+      "direction_ge1_pct": 92.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 2,
+        "0->2": 0,
+        "1->0": 2,
+        "1->1": 15,
+        "1->2": 2,
+        "2->0": 0,
+        "2->1": 3,
+        "2->2": 20
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 19,
+        "2": 23
+      },
+      "marginals_cols": {
+        "0": 8,
+        "1": 20,
+        "2": 22
+      },
+      "qwk_quadratic": 0.8289,
+      "qwk_linear": 0.7644,
+      "kappa_unweighted": 0.7097,
+      "improved_n": 4,
+      "same_n": 41,
+      "worse_n": 5,
+      "mean_delta": -0.02,
+      "non_exact_jids": [
+        "P2R24C003|NO_CONTEXT",
+        "P2R24C009|FUSE5",
+        "P2R24C011|RERANK5",
+        "P2R24C003|ORACLE2",
+        "P2R24C009|BASE5",
+        "P2R24C014|RERANK5",
+        "P2R24C015|FUSE5",
+        "P2R24C016|NO_CONTEXT",
+        "P2R24C016|BASE5"
+      ]
+    },
+    "H1a_vs_D1a": {
+      "n": 50,
+      "exact_n": 44,
+      "exact_pct": 88.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 45,
+      "direction_agree_pct": 90.0,
+      "direction_ge1_n": 49,
+      "direction_ge1_pct": 98.0,
+      "matrix_rows_to_cols": {
+        "0->0": 7,
+        "0->1": 1,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 15,
+        "1->2": 4,
+        "2->0": 0,
+        "2->1": 1,
+        "2->2": 22
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 19,
+        "2": 23
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 17,
+        "2": 26
+      },
+      "qwk_quadratic": 0.8859,
+      "qwk_linear": 0.8414,
+      "kappa_unweighted": 0.803,
+      "improved_n": 5,
+      "same_n": 44,
+      "worse_n": 1,
+      "mean_delta": 0.08,
+      "non_exact_jids": [
+        "P2R24C009|RERANK5",
+        "P2R24C009|FUSE5",
+        "P2R24C011|RERANK5",
+        "P2R24C011|FUSE5",
+        "P2R24C016|NO_CONTEXT",
+        "P2R24C016|BASE5"
+      ]
+    },
+    "H1b_vs_D1a": {
+      "n": 50,
+      "exact_n": 43,
+      "exact_pct": 86.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 46,
+      "direction_agree_pct": 92.0,
+      "direction_ge1_n": 47,
+      "direction_ge1_pct": 94.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 2,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 15,
+        "1->2": 4,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 22
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 20,
+        "2": 22
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 17,
+        "2": 26
+      },
+      "qwk_quadratic": 0.8663,
+      "qwk_linear": 0.8152,
+      "kappa_unweighted": 0.7715,
+      "improved_n": 6,
+      "same_n": 43,
+      "worse_n": 1,
+      "mean_delta": 0.1,
+      "non_exact_jids": [
+        "P2R24C009|RERANK5",
+        "P2R24C003|NO_CONTEXT",
+        "P2R24C003|ORACLE2",
+        "P2R24C009|BASE5",
+        "P2R24C011|FUSE5",
+        "P2R24C014|RERANK5",
+        "P2R24C015|FUSE5"
+      ]
+    },
+    "H1a_vs_D1b": {
+      "n": 50,
+      "exact_n": 45,
+      "exact_pct": 90.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 46,
+      "direction_agree_pct": 92.0,
+      "direction_ge1_n": 49,
+      "direction_ge1_pct": 98.0,
+      "matrix_rows_to_cols": {
+        "0->0": 7,
+        "0->1": 1,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 15,
+        "1->2": 4,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 23
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 19,
+        "2": 23
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.9057,
+      "qwk_linear": 0.8681,
+      "kappa_unweighted": 0.8354,
+      "improved_n": 5,
+      "same_n": 45,
+      "worse_n": 0,
+      "mean_delta": 0.1,
+      "non_exact_jids": [
+        "P2R24C009|RERANK5",
+        "P2R24C009|FUSE5",
+        "P2R24C011|RERANK5",
+        "P2R24C011|FUSE5",
+        "P2R24C016|BASE5"
+      ]
+    },
+    "H1b_vs_D1b": {
+      "n": 50,
+      "exact_n": 42,
+      "exact_pct": 84.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 45,
+      "direction_agree_pct": 90.0,
+      "direction_ge1_n": 47,
+      "direction_ge1_pct": 94.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 2,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 14,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 22
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 20,
+        "2": 22
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.8485,
+      "qwk_linear": 0.7895,
+      "kappa_unweighted": 0.7386,
+      "improved_n": 7,
+      "same_n": 42,
+      "worse_n": 1,
+      "mean_delta": 0.12,
+      "non_exact_jids": [
+        "P2R24C009|RERANK5",
+        "P2R24C003|NO_CONTEXT",
+        "P2R24C003|ORACLE2",
+        "P2R24C009|BASE5",
+        "P2R24C011|FUSE5",
+        "P2R24C014|RERANK5",
+        "P2R24C015|FUSE5",
+        "P2R24C016|NO_CONTEXT"
+      ]
+    },
+    "H1a_vs_D1c": {
+      "n": 50,
+      "exact_n": 43,
+      "exact_pct": 86.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 46,
+      "direction_agree_pct": 92.0,
+      "direction_ge1_n": 47,
+      "direction_ge1_pct": 94.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 2,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 14,
+        "1->2": 4,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 23
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 19,
+        "2": 23
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.8679,
+      "qwk_linear": 0.8154,
+      "kappa_unweighted": 0.7696,
+      "improved_n": 6,
+      "same_n": 43,
+      "worse_n": 1,
+      "mean_delta": 0.1,
+      "non_exact_jids": [
+        "P2R24C009|RERANK5",
+        "P2R24C003|NO_CONTEXT",
+        "P2R24C009|FUSE5",
+        "P2R24C011|RERANK5",
+        "P2R24C011|FUSE5",
+        "P2R24C012|NO_CONTEXT",
+        "P2R24C016|BASE5"
+      ]
+    },
+    "H1b_vs_D1c": {
+      "n": 50,
+      "exact_n": 42,
+      "exact_pct": 84.0,
+      "adjacent_n": 50,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 45,
+      "direction_agree_pct": 90.0,
+      "direction_ge1_n": 47,
+      "direction_ge1_pct": 94.0,
+      "matrix_rows_to_cols": {
+        "0->0": 6,
+        "0->1": 2,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 14,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 22
+      },
+      "marginals_rows": {
+        "0": 8,
+        "1": 20,
+        "2": 22
+      },
+      "marginals_cols": {
+        "0": 7,
+        "1": 16,
+        "2": 27
+      },
+      "qwk_quadratic": 0.8485,
+      "qwk_linear": 0.7895,
+      "kappa_unweighted": 0.7386,
+      "improved_n": 7,
+      "same_n": 42,
+      "worse_n": 1,
+      "mean_delta": 0.12,
+      "non_exact_jids": [
+        "P2R24C009|RERANK5",
+        "P2R24C003|ORACLE2",
+        "P2R24C009|BASE5",
+        "P2R24C011|FUSE5",
+        "P2R24C014|RERANK5",
+        "P2R24C012|NO_CONTEXT",
+        "P2R24C015|FUSE5",
+        "P2R24C016|NO_CONTEXT"
+      ]
+    }
+  },
+  "coverage_score2": {
+    "D1a": {
+      "BASE5": {
+        "cov1_score2": 1,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 1,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C013"
+        ],
+        "cov1_pids": [
+          "P2R24C004"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 3,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 4,
+        "cov0_score_lt2": 3,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C016"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 4,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 5,
+        "cov0_score_lt2": 1,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C015",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C010",
+          "P2R24C004",
+          "P2R24C014",
+          "P2R24C016"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "P2R24C011",
+          "P2R24C010"
+        ],
+        "cov0_score2_pids": [],
+        "cov1_pids": [
+          "P2R24C011",
+          "P2R24C010",
+          "P2R24C009",
+          "P2R24C004",
+          "P2R24C003",
+          "P2R24C016",
+          "P2R24C015",
+          "P2R24C014",
+          "P2R24C013",
+          "P2R24C012"
+        ]
+      }
+    },
+    "D1b": {
+      "BASE5": {
+        "cov1_score2": 1,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 1,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C013"
+        ],
+        "cov1_pids": [
+          "P2R24C004"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 3,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 4,
+        "cov0_score_lt2": 3,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C016"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 4,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 5,
+        "cov0_score_lt2": 1,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C015",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C010",
+          "P2R24C004",
+          "P2R24C014",
+          "P2R24C016"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "P2R24C011",
+          "P2R24C010"
+        ],
+        "cov0_score2_pids": [],
+        "cov1_pids": [
+          "P2R24C011",
+          "P2R24C010",
+          "P2R24C009",
+          "P2R24C004",
+          "P2R24C003",
+          "P2R24C016",
+          "P2R24C015",
+          "P2R24C014",
+          "P2R24C013",
+          "P2R24C012"
+        ]
+      }
+    },
+    "D1c": {
+      "BASE5": {
+        "cov1_score2": 1,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 1,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C013"
+        ],
+        "cov1_pids": [
+          "P2R24C004"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 3,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 4,
+        "cov0_score_lt2": 3,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C016"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 4,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 5,
+        "cov0_score_lt2": 1,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C011",
+          "P2R24C015",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C010",
+          "P2R24C004",
+          "P2R24C014",
+          "P2R24C016"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "P2R24C011",
+          "P2R24C010"
+        ],
+        "cov0_score2_pids": [],
+        "cov1_pids": [
+          "P2R24C011",
+          "P2R24C010",
+          "P2R24C009",
+          "P2R24C004",
+          "P2R24C003",
+          "P2R24C016",
+          "P2R24C015",
+          "P2R24C014",
+          "P2R24C013",
+          "P2R24C012"
+        ]
+      }
+    },
+    "H1a": {
+      "BASE5": {
+        "cov1_score2": 1,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 1,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C013"
+        ],
+        "cov1_pids": [
+          "P2R24C004"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 3,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 2,
+        "cov0_score_lt2": 5,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C016"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 4,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 3,
+        "cov0_score_lt2": 3,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C015",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C010",
+          "P2R24C004",
+          "P2R24C014",
+          "P2R24C016"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "P2R24C011",
+          "P2R24C010"
+        ],
+        "cov0_score2_pids": [],
+        "cov1_pids": [
+          "P2R24C011",
+          "P2R24C010",
+          "P2R24C009",
+          "P2R24C004",
+          "P2R24C003",
+          "P2R24C016",
+          "P2R24C015",
+          "P2R24C014",
+          "P2R24C013",
+          "P2R24C012"
+        ]
+      }
+    },
+    "H1b": {
+      "BASE5": {
+        "cov1_score2": 1,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 1,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C013"
+        ],
+        "cov1_pids": [
+          "P2R24C004"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 3,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 3,
+        "cov0_score_lt2": 4,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C011",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C004",
+          "P2R24C010",
+          "P2R24C016"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 4,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 3,
+        "cov0_score_lt2": 3,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "P2R24C009",
+          "P2R24C013",
+          "P2R24C012"
+        ],
+        "cov1_pids": [
+          "P2R24C010",
+          "P2R24C004",
+          "P2R24C014",
+          "P2R24C016"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 7,
+        "cov1_score_lt2": 3,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "P2R24C011",
+          "P2R24C010",
+          "P2R24C003"
+        ],
+        "cov0_score2_pids": [],
+        "cov1_pids": [
+          "P2R24C011",
+          "P2R24C010",
+          "P2R24C009",
+          "P2R24C004",
+          "P2R24C003",
+          "P2R24C016",
+          "P2R24C015",
+          "P2R24C014",
+          "P2R24C013",
+          "P2R24C012"
+        ]
+      }
+    }
+  },
+  "same_context_sets": [
+    {
+      "pid": "P2R24C003",
+      "A": "RERANK5",
+      "B": "FUSE5",
+      "chunks": [
+        831,
+        835,
+        856,
+        879,
+        1201
+      ]
+    },
+    {
+      "pid": "P2R24C009",
+      "A": "RERANK5",
+      "B": "FUSE5",
+      "chunks": [
+        915,
+        916,
+        917,
+        918,
+        1006
+      ]
+    },
+    {
+      "pid": "P2R24C013",
+      "A": "BASE5",
+      "B": "RERANK5",
+      "chunks": [
+        269,
+        826,
+        827,
+        828,
+        829
+      ]
+    },
+    {
+      "pid": "P2R24C013",
+      "A": "BASE5",
+      "B": "FUSE5",
+      "chunks": [
+        269,
+        826,
+        827,
+        828,
+        829
+      ]
+    },
+    {
+      "pid": "P2R24C013",
+      "A": "RERANK5",
+      "B": "FUSE5",
+      "chunks": [
+        269,
+        826,
+        827,
+        828,
+        829
+      ]
+    }
+  ],
+  "sensitivity": {
+    "excl_NO_CONTEXT": {
+      "n_items": 40,
+      "pids": [
+        "P2R24C003",
+        "P2R24C004",
+        "P2R24C009",
+        "P2R24C010",
+        "P2R24C011",
+        "P2R24C012",
+        "P2R24C013",
+        "P2R24C014",
+        "P2R24C015",
+        "P2R24C016"
+      ],
+      "D1a_vs_H1a": {
+        "n": 40,
+        "exact_n": 35,
+        "exact_pct": 87.5,
+        "adjacent_n": 40,
+        "adjacent_pct": 100.0,
+        "direction_agree_n": 36,
+        "direction_agree_pct": 90.0,
+        "direction_ge1_n": 39,
+        "direction_ge1_pct": 97.5,
+        "matrix_rows_to_cols": {
+          "0->0": 2,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 11,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 4,
+          "2->2": 22
+        },
+        "marginals_rows": {
+          "0": 2,
+          "1": 12,
+          "2": 26
+        },
+        "marginals_cols": {
+          "0": 3,
+          "1": 15,
+          "2": 22
+        },
+        "qwk_quadratic": 0.8344,
+        "qwk_linear": 0.7925,
+        "kappa_unweighted": 0.7625,
+        "improved_n": 0,
+        "same_n": 35,
+        "worse_n": 5,
+        "mean_delta": -0.125,
+        "non_exact_jids": [
+          "P2R24C009|RERANK5",
+          "P2R24C009|FUSE5",
+          "P2R24C011|RERANK5",
+          "P2R24C011|FUSE5",
+          "P2R24C016|BASE5"
+        ]
+      },
+      "D1a_by_arm": {
+        "BASE5": 2,
+        "RERANK5": 7,
+        "FUSE5": 9,
+        "ORACLE2": 8
+      },
+      "H1a_by_arm": {
+        "BASE5": 2,
+        "RERANK5": 5,
+        "FUSE5": 7,
+        "ORACLE2": 8
+      }
+    },
+    "excl_ORACLE2": {
+      "n_items": 40,
+      "pids": [
+        "P2R24C003",
+        "P2R24C004",
+        "P2R24C009",
+        "P2R24C010",
+        "P2R24C011",
+        "P2R24C012",
+        "P2R24C013",
+        "P2R24C014",
+        "P2R24C015",
+        "P2R24C016"
+      ],
+      "D1a_vs_H1a": {
+        "n": 40,
+        "exact_n": 34,
+        "exact_pct": 85.0,
+        "adjacent_n": 40,
+        "adjacent_pct": 100.0,
+        "direction_agree_n": 35,
+        "direction_agree_pct": 87.5,
+        "direction_ge1_n": 39,
+        "direction_ge1_pct": 97.5,
+        "matrix_rows_to_cols": {
+          "0->0": 7,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 13,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 4,
+          "2->2": 14
+        },
+        "marginals_rows": {
+          "0": 7,
+          "1": 15,
+          "2": 18
+        },
+        "marginals_cols": {
+          "0": 8,
+          "1": 17,
+          "2": 15
+        },
+        "qwk_quadratic": 0.8641,
+        "qwk_linear": 0.8107,
+        "kappa_unweighted": 0.7645,
+        "improved_n": 1,
+        "same_n": 34,
+        "worse_n": 5,
+        "mean_delta": -0.1,
+        "non_exact_jids": [
+          "P2R24C009|RERANK5",
+          "P2R24C009|FUSE5",
+          "P2R24C011|RERANK5",
+          "P2R24C011|FUSE5",
+          "P2R24C016|NO_CONTEXT",
+          "P2R24C016|BASE5"
+        ]
+      },
+      "D1a_by_arm": {
+        "NO_CONTEXT": 0,
+        "BASE5": 2,
+        "RERANK5": 7,
+        "FUSE5": 9
+      },
+      "H1a_by_arm": {
+        "NO_CONTEXT": 1,
+        "BASE5": 2,
+        "RERANK5": 5,
+        "FUSE5": 7
+      }
+    },
+    "only_diff_context_set_pids": {
+      "n_items": 35,
+      "pids": [
+        "P2R24C004",
+        "P2R24C010",
+        "P2R24C011",
+        "P2R24C012",
+        "P2R24C014",
+        "P2R24C015",
+        "P2R24C016"
+      ],
+      "D1a_vs_H1a": {
+        "n": 35,
+        "exact_n": 31,
+        "exact_pct": 88.57,
+        "adjacent_n": 35,
+        "adjacent_pct": 100.0,
+        "direction_agree_n": 32,
+        "direction_agree_pct": 91.43,
+        "direction_ge1_n": 34,
+        "direction_ge1_pct": 97.14,
+        "matrix_rows_to_cols": {
+          "0->0": 3,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 12,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 16
+        },
+        "marginals_rows": {
+          "0": 3,
+          "1": 14,
+          "2": 18
+        },
+        "marginals_cols": {
+          "0": 4,
+          "1": 14,
+          "2": 17
+        },
+        "qwk_quadratic": 0.8704,
+        "qwk_linear": 0.8321,
+        "kappa_unweighted": 0.8031,
+        "improved_n": 1,
+        "same_n": 31,
+        "worse_n": 3,
+        "mean_delta": -0.0571,
+        "non_exact_jids": [
+          "P2R24C011|RERANK5",
+          "P2R24C011|FUSE5",
+          "P2R24C016|NO_CONTEXT",
+          "P2R24C016|BASE5"
+        ]
+      },
+      "D1a_by_arm": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 5,
+        "FUSE5": 7,
+        "ORACLE2": 5
+      },
+      "H1a_by_arm": {
+        "NO_CONTEXT": 1,
+        "BASE5": 1,
+        "RERANK5": 4,
+        "FUSE5": 6,
+        "ORACLE2": 5
+      }
+    },
+    "cos_ge_090": {
+      "n_items": 10,
+      "pids": [
+        "P2R24C003",
+        "P2R24C004"
+      ],
+      "D1a_vs_H1a": {
+        "n": 10,
+        "exact_n": 10,
+        "exact_pct": 100.0,
+        "adjacent_n": 10,
+        "adjacent_pct": 100.0,
+        "direction_agree_n": 10,
+        "direction_agree_pct": 100.0,
+        "direction_ge1_n": 10,
+        "direction_ge1_pct": 100.0,
+        "matrix_rows_to_cols": {
+          "0->0": 4,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 5
+        },
+        "marginals_rows": {
+          "0": 4,
+          "1": 1,
+          "2": 5
+        },
+        "marginals_cols": {
+          "0": 4,
+          "1": 1,
+          "2": 5
+        },
+        "qwk_quadratic": 1.0,
+        "qwk_linear": 1.0,
+        "kappa_unweighted": 1.0,
+        "improved_n": 0,
+        "same_n": 10,
+        "worse_n": 0,
+        "mean_delta": 0.0,
+        "non_exact_jids": []
+      },
+      "D1a_by_arm": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 2
+      },
+      "H1a_by_arm": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 2
+      }
+    },
+    "LOO_D1a_score2": {
+      "P2R24C003": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 0,
+        "ORACLE2": 1
+      },
+      "P2R24C004": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C009": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C010": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 0
+      },
+      "P2R24C011": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 0
+      },
+      "P2R24C012": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C013": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C014": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C015": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C016": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      }
+    },
+    "LOO_H1a_score2": {
+      "P2R24C003": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 0,
+        "ORACLE2": 1
+      },
+      "P2R24C004": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C009": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 0,
+        "ORACLE2": 1
+      },
+      "P2R24C010": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 0
+      },
+      "P2R24C011": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 0,
+        "ORACLE2": 0
+      },
+      "P2R24C012": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C013": {
+        "NO_CONTEXT": 0,
+        "BASE5": 1,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C014": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C015": {
+        "NO_CONTEXT": 0,
+        "BASE5": 0,
+        "RERANK5": 0,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      },
+      "P2R24C016": {
+        "NO_CONTEXT": 1,
+        "BASE5": 0,
+        "RERANK5": 1,
+        "FUSE5": 1,
+        "ORACLE2": 1
+      }
+    }
+  },
+  "item_scores": [
+    {
+      "jid": "M048",
+      "pid": "P2R24C011",
+      "arm": "ORACLE2",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅述SyRe与MMD一般结论，未覆盖ProFound和ProViCNet路径及两侧差异",
+      "H1a_reason": "仅覆盖SyRe侧并给出MMD相关性；ProFound与ProViCNet称无法确认，缺核心比较差异。"
+    },
+    {
+      "jid": "M014",
+      "pid": "P2R24C009",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "两侧路径表述准确，大规模3D自监督预训练与参数高效适配的差异清楚",
+      "H1a_reason": "两侧路径与差异方向正确；Hybrid Tuning遗漏冻结主干与滤波、噪声估计适配器及六数据集验证。"
+    },
+    {
+      "jid": "M004",
+      "pid": "P2R24C004",
+      "arm": "BASE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确覆盖LPPA噪声差全局抵消及MAFALDA-SGD用户级相关噪声核算，差异清楚",
+      "H1a_reason": "两侧噪声机制与差异准确；补充的√2倍数与14%提升均有context支持，与gold等价。"
+    },
+    {
+      "jid": "M015",
+      "pid": "P2R24C003",
+      "arm": "NO_CONTEXT",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 1,
+      "H1a": 0,
+      "H1b": 1,
+      "D1a_reason": "将EB主要说成样本记忆并称其依赖回放，与噪声合成边界数据机制矛盾，差异判错",
+      "H1a_reason": "EB误述为主要依赖记忆回放，遗漏潜空间噪声合成与双模型聚合；Muon缺奇异方向及训练域代价，含无据补充。"
+    },
+    {
+      "jid": "M046",
+      "pid": "P2R24C010",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确区分EMoE调节激活专家数与MoSE调节专家执行宽度，核心机制与折中关系清楚",
+      "H1a_reason": "两侧机制与调节维度（激活专家数量vs单专家执行宽度）准确，细节略去不影响核心等价。"
+    },
+    {
+      "jid": "M034",
+      "pid": "P2R24C009",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 1,
+      "H1b": 2,
+      "D1a_reason": "覆盖3DINO-ViT大规模三维自监督预训练与Hybrid Tuning参数高效超声适配两条路径，核心差异正确。",
+      "H1a_reason": "两侧方向正确，但未点明HT冻结主干及频率滤波、噪声估计适配器机制。"
+    },
+    {
+      "jid": "M008",
+      "pid": "P2R24C010",
+      "arm": "ORACLE2",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅确认MoSE可变宽度及EMoE扩展范围，未说明EMoE多组合协作与路由机制，缺少激活专家数与专家宽度之关键差异。",
+      "H1a_reason": "仅覆盖MoSE机制，EMoE机制称无法确认，未给出核心差异。"
+    },
+    {
+      "jid": "M049",
+      "pid": "P2R24C003",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅覆盖Muon变体，明确无法确认EB机制，未形成EB与Muon在数据合成和优化器更新层面的比较。",
+      "H1a_reason": "仅详述Muon变体且均受上下文支持，EB机制称无法确认，未作比较。"
+    },
+    {
+      "jid": "M038",
+      "pid": "P2R24C004",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "两侧核心机制均覆盖：LPPA噪声差全局抵消、MAFALDA-SGD相关噪声与矩阵分解隐私核算，差异正确。",
+      "H1a_reason": "两侧机制与差异均覆盖，√2倍、gossip等细节由上下文支持。"
+    },
+    {
+      "jid": "M016",
+      "pid": "P2R24C011",
+      "arm": "NO_CONTEXT",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 0,
+      "H1a": 0,
+      "H1b": 0,
+      "D1a_reason": "将SyRe误述为合成或重标监督数据，将另两者误述为提示、适配或任务头，均无依据且偏离金标。",
+      "H1a_reason": "凭空编造合成重标、提示轻量适配等机制，且两侧做法与参考答案相悖。"
+    },
+    {
+      "jid": "M027",
+      "pid": "P2R24C009",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确对比3DINO-ViT大规模三维自监督预训练与HT冻结主干加滤波/噪声适配器，关键差异正确。",
+      "H1a_reason": "两侧设计路径与关键差异准确，细节均与gold/context一致"
+    },
+    {
+      "jid": "M018",
+      "pid": "P2R24C011",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "两侧均有覆盖，但遗漏SyRe提示形式/多任务训练及外部泛化，且未说明对齐提升的方向和收敛优势。",
+      "H1a_reason": "方向正确；SyRe漏提示设计与多任务规模，闭环细化细节源自context"
+    },
+    {
+      "jid": "M037",
+      "pid": "P2R24C004",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "完整说明LPPA噪声差与噪声流守恒及MAFALDA-SGD用户级相关噪声和矩阵分解更紧核算，差异清楚。",
+      "H1a_reason": "噪声差全局抵消与相关噪声核算两路径均准确，无矛盾"
+    },
+    {
+      "jid": "M001",
+      "pid": "P2R24C010",
+      "arm": "NO_CONTEXT",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 0,
+      "H1a": 0,
+      "H1b": 0,
+      "D1a_reason": "将MoSE误述为稀疏路由和激活专家数调节，实际应为专家嵌套可变宽度；EMoE机制也缺失，比较核心错误。",
+      "H1a_reason": "将MoSE误述为稀疏路由调激活专家数，与gold嵌套可变宽度矛盾"
+    },
+    {
+      "jid": "M010",
+      "pid": "P2R24C003",
+      "arm": "RERANK5",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 0,
+      "H1a": 0,
+      "H1b": 0,
+      "D1a_reason": "明确表示无法确认和核实两者的机制差异，属于拒答。",
+      "H1a_reason": "明确拒答，未覆盖EB与Muon两侧机制及差异"
+    },
+    {
+      "jid": "M045",
+      "pid": "P2R24C011",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 1,
+      "H1b": 2,
+      "D1a_reason": "同时覆盖SyRe的语义提示与多任务设计，以及ProFound/ProViCNet预训练目标与下游对齐差异，核心等价。",
+      "H1a_reason": "两侧做法均有覆盖，但未点明越对齐提升越大且收敛越快，也未提28个未见外部数据集泛化。"
+    },
+    {
+      "jid": "M019",
+      "pid": "P2R24C004",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确覆盖LPPA噪声差全局抵消与MAFALDA-SGD相关噪声及隐私核算两条路径，差异清楚。",
+      "H1a_reason": "两侧机制差异准确，√2倍与标准DFL精度等附加细节均由上下文支持。"
+    },
+    {
+      "jid": "M042",
+      "pid": "P2R24C009",
+      "arm": "NO_CONTEXT",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "大方向正确，但遗漏冻结主干及频率滤波/噪声估计等关键机制，并含未支持的提示/任务头说法。",
+      "H1a_reason": "两侧路线方向正确，但遗漏频率滤波与噪声估计模块等限定，并含未支持的提示/任务头说法。"
+    },
+    {
+      "jid": "M035",
+      "pid": "P2R24C003",
+      "arm": "FUSE5",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 0,
+      "H1a": 0,
+      "H1b": 0,
+      "D1a_reason": "明确拒答，未给出EB与Muon变体的任何机制或差异。",
+      "H1a_reason": "明确拒答，未覆盖任何一侧机制、结果或两层面对比。"
+    },
+    {
+      "jid": "M036",
+      "pid": "P2R24C010",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "覆盖EMoE机制，但MoSE仅提slimmable与Pareto结果，未说明可变宽度机制及数量与宽度差异。",
+      "H1a_reason": "EMoE侧准确，MoSE仅复述Pareto结果并称无法确认机制，遗漏宽度可窄化嵌套与关键差异。"
+    },
+    {
+      "jid": "M011",
+      "pid": "P2R24C003",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 1,
+      "D1a_reason": "覆盖EB潜空间合成边界数据、联合训练与双模型聚合，以及Muon分散到更多奇异方向的小步更新，机制差异清楚。",
+      "H1a_reason": "两侧机制与数据/优化层级差异正确；Muon细节用context支持的替代表述，注明该差异。"
+    },
+    {
+      "jid": "M043",
+      "pid": "P2R24C009",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 0,
+      "D1a_reason": "仅完整说明3DINO-ViT，并明确表示无法确认Hybrid Tuning机制，未形成有效比较。",
+      "H1a_reason": "仅覆盖3DINO-ViT，Hybrid Tuning一侧称无法确认，未形成比较；替代做法有context支持。"
+    },
+    {
+      "jid": "M025",
+      "pid": "P2R24C010",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "覆盖EMoE调节激活专家数及训练协作与路由，和MoSE嵌套可瘦身、按可变宽度执行，核心差异正确。",
+      "H1a_reason": "准确覆盖EMoE调激活专家数量与MoSE调单专家执行宽度的核心机制差异。"
+    },
+    {
+      "jid": "M021",
+      "pid": "P2R24C011",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "两侧均覆盖：SyRe协同视觉语言与多样提示多任务，ProFound与ProViCNet分别对应重建和对比预训练及任务对齐。",
+      "H1a_reason": "两侧路径与差异基本正确，但遗漏对齐程度决定迁移增益与收敛速度的核心结论。"
+    },
+    {
+      "jid": "M041",
+      "pid": "P2R24C004",
+      "arm": "NO_CONTEXT",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 0,
+      "H1a": 0,
+      "H1b": 0,
+      "D1a_reason": "两侧机制均与参考答案相悖：把LPPA写成常规本地裁剪加噪，把MAFALDA写成局部多轮加噪耦合，均无依据。",
+      "H1a_reason": "将LPPA误述为本地裁剪加噪、MAFALDA-SGD误述为局部噪声平均，与gold矛盾且无context支持。"
+    },
+    {
+      "jid": "M050",
+      "pid": "P2R24C014",
+      "arm": "RERANK5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 0,
+      "D1a_reason": "仅正确说明正交正则一侧，明确无法确认社交图一侧，未完成关键差异比较。",
+      "H1a_reason": "仅正确覆盖正交正则化一侧，社交图侧称无法确认，未给出关键差异"
+    },
+    {
+      "jid": "M005",
+      "pid": "P2R24C012",
+      "arm": "NO_CONTEXT",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 0,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "两侧均有触及，但漏掉安全修复及状态对齐；且像素噪声说法无据。",
+      "H1a_reason": "两侧浅层方向尚可，但遗漏安全本体、逻辑导师与状态对齐等关键机制，并含无依据说法"
+    },
+    {
+      "jid": "M007",
+      "pid": "P2R24C013",
+      "arm": "BASE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确说明task arithmetic加权求和与OTMF最优传输共同掩码的核心方式差异。",
+      "H1a_reason": "准确覆盖任务向量加权求和与最优传输共同掩码两侧及核心差异"
+    },
+    {
+      "jid": "M030",
+      "pid": "P2R24C015",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 1,
+      "D1a_reason": "双方机制与保证对象基本准确，差异落在策略估计/最优性与反事实区间覆盖。",
+      "H1a_reason": "两侧有效性保证及差异均准确覆盖，与参考答案等价"
+    },
+    {
+      "jid": "M017",
+      "pid": "P2R24C016",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确概括两项检验共同揭示的先验或记忆主导、得分与视觉证据脱钩关系。",
+      "H1a_reason": "准确概括两者共同结论：高分可能源于先验或记忆而非随视觉证据变化"
+    },
+    {
+      "jid": "M028",
+      "pid": "P2R24C014",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "两侧机制与差异准确：显式专家交互图提升路由鲁棒性，特征空间正交性缓解相干壁垒并改善贪心近似。",
+      "H1a_reason": "两侧核心结论与差异准确：显式社交图增强路由鲁棒性，特征正交约束保障贪心近似质量。"
+    },
+    {
+      "jid": "M013",
+      "pid": "P2R24C013",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "两侧操作方式与关键差异均准确：任务向量加权求和对比最优传输共同掩码筛选及持续融合。",
+      "H1a_reason": "均准确：前者任务向量加权求和，后者用最优传输共同掩码筛选可迁移成分并持续融合。"
+    },
+    {
+      "jid": "M031",
+      "pid": "P2R24C012",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅说明JEPA一侧并明确无法确认VIRF，缺少安全本体引导规划修复的对照，未完整比较。",
+      "H1a_reason": "仅正确覆盖JEPA侧，明确称无法确认VIRF机制，未形成两侧比较。"
+    },
+    {
+      "jid": "M024",
+      "pid": "P2R24C015",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "两侧有效性保证对应正确：价值函数紧界与半参数有效估计对比反事实区间覆盖及更快收敛。",
+      "H1a_reason": "两侧保证与差异准确：价值函数尖锐界及半参数有效估计，对比目标覆盖率预测区间与更快收敛。"
+    },
+    {
+      "jid": "M020",
+      "pid": "P2R24C016",
+      "arm": "NO_CONTEXT",
+      "D1a": 1,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 1,
+      "D1a_reason": "共同结论方向正确，但未覆盖两者的具体检验依据及题目记忆，并加入高置信等无依据说法。",
+      "H1a_reason": "准确概括共同结论：得分受语言先验等影响，与视觉证据脱钩，高分不等于真正理解。"
+    },
+    {
+      "jid": "M044",
+      "pid": "P2R24C012",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确覆盖二者机制与层级差异，VIRF 以可验证逻辑修复规划，JEPA 以逆动力和状态对齐强化潜表征。",
+      "H1a_reason": "两侧核心机制与差异均准确；VIRF逻辑修复、JEPA逆动力学与状态对齐细节均有上下文支持。"
+    },
+    {
+      "jid": "M039",
+      "pid": "P2R24C014",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "两侧机制与差异均准确：社交图建模交互并改进路由稳健性，正交约束缓解相干性壁垒以改善贪心近似。",
+      "H1a_reason": "两侧侧重点与差异准确：社交图建模交互增强路由稳健性，正交性降低相干性保障贪心近似。"
+    },
+    {
+      "jid": "M003",
+      "pid": "P2R24C013",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确说明 task arithmetic 的权重加权和与 OTMF 的最优传输掩码对齐，并涵盖分布偏移和持续融合。",
+      "H1a_reason": "准确区分任务向量加权求和与最优传输共同掩码，OTMF细节与gold一致，无编造。"
+    },
+    {
+      "jid": "M026",
+      "pid": "P2R24C015",
+      "arm": "NO_CONTEXT",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅概括混杂难估计并正确说明区间覆盖，遗漏敏感性分析紧界估计、最优抗混杂策略与去偏学习等关键点。",
+      "H1a_reason": "仅泛泛区分价值界与区间覆盖，遗漏两法具体保证机制，另含少量无据条件说法。"
+    },
+    {
+      "jid": "M002",
+      "pid": "P2R24C016",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 0,
+      "H1b": 1,
+      "D1a_reason": "仅正确说明 CoVE，明确无法确认 PriorPair 及二者共同结论，遗漏先验配对检验和共同关系。",
+      "H1a_reason": "仅覆盖CoVE一侧，明确称无法确认PriorPair结果及二者共同关系，拒答核心比较。"
+    },
+    {
+      "jid": "M023",
+      "pid": "P2R24C016",
+      "arm": "RERANK5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "同时概括 PriorPair 的先验压过视觉证据与 CoVE 的改动后降分，并指出高分不等于视觉理解。",
+      "H1a_reason": "两侧机制及高分不等于真正理解视频的核心结论均与参考答案等价，无编造或矛盾"
+    },
+    {
+      "jid": "M040",
+      "pid": "P2R24C013",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确对比任务向量线性组合与最优传输共同掩码两种操作方式，核心差异完整。",
+      "H1a_reason": "线性加权、取反及系数选择对比最优传输共同掩码的核心差异准确，仅未展开分布偏移与持续融合细节"
+    },
+    {
+      "jid": "M009",
+      "pid": "P2R24C015",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅说明策略学习一侧，明确无法确认保形预测的覆盖保证，未完成比较。",
+      "H1a_reason": "仅离线策略学习一侧完整；另一侧称无法确认覆盖率保证，关键差异未覆盖"
+    },
+    {
+      "jid": "M032",
+      "pid": "P2R24C014",
+      "arm": "NO_CONTEXT",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅区分关系结构层与表示几何层，遗漏提升路由鲁棒性和保障贪心近似质量两个关键点。",
+      "H1a_reason": "关系结构对比表示几何的核心区分正确；遗漏鲁棒性与近似质量保证，共激活举例无依据"
+    },
+    {
+      "jid": "M047",
+      "pid": "P2R24C012",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "分别说明 VIRF 的逻辑安全校验与迭代修复，以及 JEPA 的潜预测、逆动力学和状态对齐，差异正确。",
+      "H1a_reason": "可验证逻辑安全校验与迭代修正对比逆动力学及状态对齐塑造潜表征，两侧机制与参考答案等价"
+    },
+    {
+      "jid": "M006",
+      "pid": "P2R24C014",
+      "arm": "BASE5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "仅覆盖社交图一侧，未说明正交正则侧及二者差异",
+      "H1a_reason": "仅覆盖社交图提升路由鲁棒性一侧，称无法确认正交正则化，未作比较。"
+    },
+    {
+      "jid": "M033",
+      "pid": "P2R24C015",
+      "arm": "RERANK5",
+      "D1a": 1,
+      "D1b": 1,
+      "D1c": 1,
+      "H1a": 1,
+      "H1b": 1,
+      "D1a_reason": "保形预测侧较完整，但未说明离线策略学习的核心有效性保证",
+      "H1a_reason": "保形预测侧较完整；离线策略侧仅述动机，漏敏感性分析、紧界与最优策略保证。"
+    },
+    {
+      "jid": "M029",
+      "pid": "P2R24C013",
+      "arm": "NO_CONTEXT",
+      "D1a": 0,
+      "D1b": 0,
+      "D1c": 0,
+      "H1a": 0,
+      "H1b": 0,
+      "D1a_reason": "OTMF被误述为正交化或去相关，且该机制无上下文和参考答案支持",
+      "H1a_reason": "OTMF被误述为正交化/投影去相关，与gold的最优传输共同掩码矛盾。"
+    },
+    {
+      "jid": "M012",
+      "pid": "P2R24C016",
+      "arm": "FUSE5",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确覆盖先验支配、记忆暴露与高分不等于真正理解视觉证据",
+      "H1a_reason": "两侧与共同结论均准确：高分可由语义先验或题目记忆支撑，而非随视觉证据变化。"
+    },
+    {
+      "jid": "M022",
+      "pid": "P2R24C012",
+      "arm": "ORACLE2",
+      "D1a": 2,
+      "D1b": 2,
+      "D1c": 2,
+      "H1a": 2,
+      "H1b": 2,
+      "D1a_reason": "准确区分符号安全约束引导规划修复与物理状态约束塑造潜表征",
+      "H1a_reason": "两侧机制及对比均准确：逻辑导师修复计划 vs 逆动力学与状态对齐塑造潜表征。"
+    }
+  ]
+}

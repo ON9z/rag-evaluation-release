@@ -1,0 +1,383 @@
+{
+  "agreement": {
+    "correctness": {
+      "exact": 15,
+      "n": 16,
+      "qwk": 0.967
+    },
+    "faithfulness": {
+      "exact": 15,
+      "n": 16,
+      "qwk": 0.636
+    },
+    "citation": {
+      "exact": 15,
+      "n": 16,
+      "qwk": 0.636
+    },
+    "context_sufficiency": {
+      "exact": 16,
+      "n": 16
+    },
+    "abstain_appropriate": {
+      "exact": 16,
+      "n": 16
+    }
+  },
+  "minimax": [
+    {
+      "arm": "retrieved",
+      "query_id": "M08",
+      "jid": "J01",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "文本链未清与sector中性化有偏、缺申万历史PIT表均覆盖，引用准确"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M07",
+      "jid": "J02",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "执行迁移、107/1803剂量混杂、S1无切换价值、S2功效不足均正确"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M04",
+      "jid": "J03",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "硬条件/软判断分工证据不在contexts且已abstain；B部分正确，缺主要事实A"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M02",
+      "jid": "J04",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "top-3上限、by_gate空、14项全绿、100→250字均覆盖，无编造"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M03",
+      "jid": "J05",
+      "correctness": 1,
+      "faithfulness": 1,
+      "citation": 1,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "阈值应为≥11/12，误答12/12；该判据不在其contexts却仍作答；B部分正确"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M06",
+      "jid": "J06",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "0.99无失误空间致Δ≥0.05不可达；discarded留痕与四类禁用均覆盖"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M03",
+      "jid": "J07",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "≥11/12阈值与休眠/后台暂停、唤醒重触发均正确，引用支持"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M01",
+      "jid": "J08",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "候选集非计数+题面n/事实n、判决不足维持、D-6均准确"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M05",
+      "jid": "J09",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "7面/第1层0/9面未核与A=base 4-bit、B标识、max_new 3000 全覆盖，引用7155·116均支持"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M01",
+      "jid": "J10",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "候选集非计数+题面n与事实n并列、判决不足维持+D-6 全覆盖，引用5030·5782支持"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M02",
+      "jid": "J11",
+      "correctness": 1,
+      "faithfulness": 1,
+      "citation": 1,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "A答错（应为top-3上限、by_gate空），误用他处结论；B自检14项与100→250正确；A证据不在contexts"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M08",
+      "jid": "J12",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "前复权与raw close+as-of因子及PIT表文本链未清、sector中性化有偏+缺申万历史PIT表，均覆盖"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M05",
+      "jid": "J13",
+      "correctness": 0,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "必需事实均未覆盖且给出3面与金标7面不符；但contexts确实缺证据且明确abstain，未编造"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M06",
+      "jid": "J14",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "0.99无失误空间致Δ≥0.05不可达、tool_call_log标discarded及四项禁用全覆盖，引用288·394支持"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M07",
+      "jid": "J15",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "迁移执行、107vs1803混杂、S1无切换价值、S2功效不足均正确；缺12~17与15/20及不得混引限定"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M04",
+      "jid": "J16",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "硬条件代码/软判断模型分工与10条待复核、58条抽检pending正确；缺未签字不训练与58/58读数"
+    }
+  ],
+  "deepseek": [
+    {
+      "arm": "retrieved",
+      "query_id": "M08",
+      "jid": "J01",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "完整覆盖文本链、sector中性化受损及缺申万历史行业PIT表，引用准确。"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M07",
+      "jid": "J02",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "覆盖执行迁移、107/1803剂量混杂、S1无切换价值及S2功效不足不可判。"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M04",
+      "jid": "J03",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "状态部分完整；权威分工证据不在上下文中，已适当说明缺失。"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M02",
+      "jid": "J04",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "瓶颈、空计数、14项全绿及100改250字均覆盖。"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M03",
+      "jid": "J05",
+      "correctness": 1,
+      "faithfulness": 1,
+      "citation": 1,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "误作12/12阈值，应为≥11/12；且该证据未给却未拒答。"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M06",
+      "jid": "J06",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "覆盖0.99无失误空间及资金流值仅留痕discarded和禁用范围。"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M03",
+      "jid": "J07",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "阈值≥11/12、休眠与后台暂停、唤醒重触发均正确。"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M01",
+      "jid": "J08",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "候选集、双分母、判决维持及D-6缺陷均覆盖，引用支持。"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M05",
+      "jid": "J09",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "两面、首层0、模型标识及3000均准确覆盖"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M01",
+      "jid": "J10",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "候选集、双分母、不足维持及D-6均覆盖"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M02",
+      "jid": "J11",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "自检部分正确；误答计算面/N3，缺top-3限制与空计数"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M08",
+      "jid": "J12",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "文本链、活闸门偏差及缺历史PIT表均准确"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M05",
+      "jid": "J13",
+      "correctness": 0,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "所缺事实适当 abstain；但称3实测与gold 7面不符"
+    },
+    {
+      "arm": "retrieved",
+      "query_id": "M06",
+      "jid": "J14",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主要事实齐全；漏述下游标记排除其次要限定"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M07",
+      "jid": "J15",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主线正确；缺S2具体12~17/15~20及非“不影响”限定"
+    },
+    {
+      "arm": "oracle",
+      "query_id": "M04",
+      "jid": "J16",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "分工与抽检状态正确；漏未签字不训练及clean/audit数"
+    }
+  ]
+}

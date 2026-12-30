@@ -1,0 +1,383 @@
+{
+  "n_candidates": 24,
+  "parsed_n": 24,
+  "parse_issues": [],
+  "valid_n": 18,
+  "invalid_n": 3,
+  "unusable_n": 3,
+  "invalid_rate_pct": 12.5,
+  "valid": [
+    {
+      "pid": "PP01",
+      "usable": true,
+      "query": "推理规模对链式思维压缩效果与扰动稳健性的制约方式有何不同？",
+      "answer": "两项研究都把链式思维的规模作为关键变量，但落点不同：一项发现压缩指令下推理长度与准确率存在普遍权衡，且每题存在决定成功所需的最小词元复杂度，提示压缩策略远未达到理论极限；另一项给出在输出波动可接受时输入扰动的上界，并证明该上界随链式思维推理步数增加而提高，但即使无限长也不能消除扰动影响。因此，推理规模一方面关联解题所需的最小词元阈值与压缩空间，另一方面关联对输入扰动的容许范围，却无法把扰动影响归零。",
+      "quote1": "we discover a universal tradeoff between reasoning length and accuracy that persists across even very distinct reasoning chains",
+      "quote2": "This upper bound is positively correlated with the number of reasoning steps in the CoT",
+      "note": "",
+      "A_doc": "arxiv:2503.01141",
+      "B_doc": "arxiv:2509.21284",
+      "acc1": [
+        616
+      ],
+      "acc2": [
+        667
+      ],
+      "max_lcs": 1,
+      "flags": []
+    },
+    {
+      "pid": "PP03",
+      "usable": true,
+      "query": "长短推理链的自适应切换为何可能比统一采用链式思维更可取？",
+      "answer": "链式思维的效果随任务和模型而变，对已有显式推理能力的模型，额外提示链式思维往往只带来很少甚至没有准确率收益，却显著增加时间和词元消耗；而按题目复杂度自适应选择长链或短链推理，可以在保持性能基本不损的情况下按需使用长推理。两者结合说明，与其一律请求逐步推理，不如把长链留给更需要的问题，从而减少低收益的额外开销。",
+      "quote1": "a long-short adaptive group-wise reward strategy to assess prompt complexity and provide corresponding rewards",
+      "quote2": "For models designed with explicit reasoning capabilities, CoT prompting often results in only marginal, if any, gains in answer accuracy.",
+      "note": "",
+      "A_doc": "arxiv:2505.20101",
+      "B_doc": "arxiv:2506.07142",
+      "acc1": [
+        636
+      ],
+      "acc2": [
+        609
+      ],
+      "max_lcs": 0,
+      "flags": []
+    },
+    {
+      "pid": "PP04",
+      "usable": true,
+      "query": "XIFBench与LexInstructEval在细粒度指令约束的建模和判定机制上有何差异？",
+      "answer": "XIFBench围绕多语言指令设置内容、风格、情境、格式和数值等附加约束，并用英语需求作为跨语言语义锚点，辅以文化可及性标注和约束级翻译校验来实现一致判定；LexInstructEval则以形式化规则语法把复杂词汇指令还原为“过程—关系—值”三元组，并通过透明的程序化引擎自动核验，从而系统生成和客观检查细粒度组合约束。二者分别侧重量化跨语言约束条件与形式化验证词汇组合。",
+      "quote1": "requirement-based evaluation using English requirements as semantic anchors across languages",
+      "quote2": "a formal, rule-based grammar that deconstructs complex instructions into a canonical <Procedure, Relation, Value> triplet",
+      "note": "",
+      "A_doc": "arxiv:2503.07539",
+      "B_doc": "arxiv:2511.17561",
+      "acc1": [
+        273
+      ],
+      "acc2": [
+        306
+      ],
+      "max_lcs": 15,
+      "flags": []
+    },
+    {
+      "pid": "PP05",
+      "usable": true,
+      "query": "在检索结果不可靠的RAG中，CompSelect与Finetune-RAG的作用侧重有何不同？",
+      "answer": "CompSelect先提取并重排可能线索，再截断至足以回答的最小线索集，从而降低推理延迟并提升问答表现，同时显示对不可靠检索较稳健；Finetune-RAG则用模拟真实检索缺陷的数据训练模型，使模型在混入无关内容时更能抵抗幻觉，提高事实准确率。前者侧重筛选和组织送入模型的证据以降低推理成本，后者侧重增强模型面对无关检索内容时的输出忠实性。",
+      "quote1": "a Compact clue Selection mechanism for LLM-centric RAG, consisting of a clue extractor, a reranker, and a truncator",
+      "quote2": "Experimental results show that Finetune-RAG improves factual accuracy by 21.2% over the base model.",
+      "note": "",
+      "A_doc": "arxiv:2502.11811",
+      "B_doc": "arxiv:2505.10792",
+      "acc1": [
+        72
+      ],
+      "acc2": [
+        34
+      ],
+      "max_lcs": 12,
+      "flags": []
+    },
+    {
+      "pid": "PP08",
+      "usable": true,
+      "query": "GODE与GOProteinGNN在融合结构与知识图谱信息的方式上有何不同？",
+      "answer": "GODE把分子同时视为自身图结构和更大分子知识图谱中的节点，预训练两个作用于不同图结构的GNN，并以对比学习融合分子图与对应知识图谱子结构，从而提升分子性质预测；GOProteinGNN则把蛋白质知识图谱信息融入蛋白质语言模型生成氨基酸级表示的过程，并进一步在训练中学习整个蛋白质知识图谱，以捕获超越三元组的关系依赖。前者强调分子局部图与知识图谱子结构的双层对比对齐，后者强调从氨基酸到整蛋白并利用完整知识图谱的跨层次整合。",
+      "quote1": "GODE effectively fuses molecular structures with their corresponding knowledge graph substructures",
+      "quote2": "GOProteinGNN uniquely learns the entire protein knowledge graph during training",
+      "note": "",
+      "A_doc": "arxiv:2306.01631",
+      "B_doc": "arxiv:2408.00057",
+      "acc1": [
+        930
+      ],
+      "acc2": [
+        936
+      ],
+      "max_lcs": 12,
+      "flags": []
+    },
+    {
+      "pid": "PP09",
+      "usable": true,
+      "query": "TyDi QA-WANA与CUS-QA对翻译的依赖程度有何不同？",
+      "answer": "TyDi QA-WANA直接以各语言变体收集数据而不使用翻译；CUS-QA则先由母语者创作题目与答案，并附有英语翻译。因此前者对翻译没有依赖，后者包含英语翻译版本。",
+      "quote1": "the data was collected directly in each language variety, without the use of translation",
+      "quote2": "created by native speakers from Czechia, Slovakia, and Ukraine, with accompanying English translations",
+      "note": "",
+      "A_doc": "arxiv:2507.17709",
+      "B_doc": "arxiv:2507.22752",
+      "acc1": [
+        211
+      ],
+      "acc2": [
+        191
+      ],
+      "max_lcs": 11,
+      "flags": []
+    },
+    {
+      "pid": "PP10",
+      "usable": true,
+      "query": "多语言视觉语言模型在文化差异上的实际对齐表现与现有跨语言评测的取向之间呈现怎样的关系？",
+      "answer": "多语言视觉语言模型在实际标注对齐上更贴近美国文化而非其他文化；现有跨语言评测则多以语义一致性为先的翻译式路径为主。两者共同表明模型的跨文化表现与评测取向之间存在文化意识缺口。",
+      "quote1": "finding that these models align more closely with annotations from the US than with those from other cultures",
+      "quote2": "Two-thirds of evaluation benchmarks use translation-based approaches prioritizing semantic consistency",
+      "note": "",
+      "A_doc": "arxiv:2411.03888",
+      "B_doc": "arxiv:2509.22123",
+      "acc1": [
+        1256
+      ],
+      "acc2": [
+        1202
+      ],
+      "max_lcs": 1,
+      "flags": []
+    },
+    {
+      "pid": "PP11",
+      "usable": true,
+      "query": "多语神经机器翻译解决新语言接入和其他语言零样本翻译问题所用的核心机制有何不同？",
+      "answer": "新语言接入把任务视为模仿学习，借助专家模型生成伪平行语料并模仿数据分布和翻译行为以减轻遗忘；其他语言零样本翻译则从表征转移切入，使用语言特定的低秩嵌入和对比学习提升转移。",
+      "quote1": "We propose a novel approach Imit-MNMT which treats this task as an imitation learning problem",
+      "quote2": "the encoder transfers the source language to the representational subspace of the target language",
+      "note": "",
+      "A_doc": "arxiv:2311.08538",
+      "B_doc": "arxiv:2406.08092",
+      "acc1": [
+        479
+      ],
+      "acc2": [
+        461
+      ],
+      "max_lcs": 0,
+      "flags": []
+    },
+    {
+      "pid": "PP12",
+      "usable": true,
+      "query": "链式推理中单个标记所承担的推理功能会如何影响长链推理压缩对信息保留单位的选择？",
+      "answer": "对链式推理标记作用的研究表明，仅保留存放中间结果的标记即可取得相近表现，说明关键中间信息可由少数标记承担；而长链压缩发现标记级做法会损失反思等局部推理信号或造成不连贯，因此采用块内压缩与块间搜索来兼顾局部信息与连贯性。",
+      "quote1": "we find that preserving only tokens that store intermediate results would achieve comparable performance",
+      "quote2": "either sacrifice essential local reasoning signals like reflection or yield incoherent outputs",
+      "note": "",
+      "A_doc": "arxiv:2505.04955",
+      "B_doc": "arxiv:2505.16838",
+      "acc1": [
+        625
+      ],
+      "acc2": [
+        648
+      ],
+      "max_lcs": 0,
+      "flags": []
+    },
+    {
+      "pid": "PP13",
+      "usable": true,
+      "query": "LLM裁判在模型对齐评估和测试时扩展中筛选或改进回答的有效性有何差异？",
+      "answer": "LLM裁判在模型对齐评估中受提示模板显著影响且与人类评价仅呈中等一致；在测试时扩展中则在重排阶段可与结果奖励模型竞争，但在束搜索中持续逊于过程奖励模型，其自然语言批评也难以有效引导改进。",
+      "quote1": "a significant impact of prompt templates on LLM judge performance",
+      "quote2": "they are consistently worse than process reward models in beam search procedures",
+      "note": "",
+      "A_doc": "arxiv:2408.13006",
+      "B_doc": "arxiv:2504.15253",
+      "acc1": [
+        328
+      ],
+      "acc2": [
+        332
+      ],
+      "max_lcs": 3,
+      "flags": []
+    },
+    {
+      "pid": "PP14",
+      "usable": true,
+      "query": "强化学习在个性化对话与临床问诊中改进多轮交互策略的机制有何不同？",
+      "answer": "个性化对话将基于用户模型的内在奖励用于促使代理主动推断用户特质并提升用户模型精度；临床问诊则由医生代理在多轮医患互动中依据咨询评估器奖励持续优化提问策略。两者一个侧重推断个体特质，一个侧重动态采集临床信息。",
+      "quote1": "actively infer user traits by optimizing conversations to improve its user model's accuracy",
+      "quote2": "continuously optimizes its questioning strategy within the RL framework through multi-turn interactions",
+      "note": "",
+      "A_doc": "arxiv:2504.03206",
+      "B_doc": "arxiv:2505.19630",
+      "acc1": [
+        990
+      ],
+      "acc2": [
+        1019
+      ],
+      "max_lcs": 0,
+      "flags": []
+    },
+    {
+      "pid": "PP15",
+      "usable": true,
+      "query": "长文档摘要的规划式生成与输出位置分析共同揭示了哪些忠实性失效环节？",
+      "answer": "规划引导式摘要中计划本身与摘要一样可能产生幻觉，因而不能保证摘要是忠实的；位置分析则发现长回答中的幻觉偏向后段集中。两者共同指出忠实性失效可出现在计划层和输出后段。",
+      "quote1": "plans are equally likely to contain hallucinations compared to summaries",
+      "quote2": "hallucinations tend to concentrate disproportionately in the latter parts of the generated long response",
+      "note": "",
+      "A_doc": "arxiv:2504.09071",
+      "B_doc": "arxiv:2505.15291",
+      "acc1": [
+        542,
+        543
+      ],
+      "acc2": [
+        551
+      ],
+      "max_lcs": 0,
+      "flags": []
+    },
+    {
+      "pid": "PP16",
+      "usable": true,
+      "query": "TANQ与M3TQA在表格问答数据的构建重点上有何不同？",
+      "answer": "TANQ围绕跨多个来源的信息构建表格，并要求给出结果表格各单元格的来源；M3TQA从中英文真实表格出发，经多步LLM翻译流程扩展到多种语言并设计多类表格推理任务。",
+      "quote1": "the answers require building tables from information across multiple sources",
+      "quote2": "curating 50 real-world tables in Chinese and English, then applying a robust six-step LLM-based translation pipeline",
+      "note": "",
+      "A_doc": "arxiv:2405.07765",
+      "B_doc": "arxiv:2508.16265",
+      "acc1": [
+        242
+      ],
+      "acc2": [
+        246
+      ],
+      "max_lcs": 5,
+      "flags": []
+    },
+    {
+      "pid": "PP18",
+      "usable": true,
+      "query": "AlignVLM与DPA在视觉—语言对齐中对语言先验的处理方式有何不同？",
+      "answer": "AlignVLM把视觉特征映射为LLM文本嵌入的加权平均以利用语言先验进行对齐，而DPA在预训练中用代理LLM把视觉—语言对齐与语言先验干扰解耦，并辅以按视觉相关性调整损失；区别在于前者主动利用语言先验，后者着力隔离其干扰。",
+      "quote1": "maps visual features to a weighted average of LLM text embeddings",
+      "quote2": "a proxy LLM during pretraining to decouple the vision-language alignment process from language prior interference",
+      "note": "",
+      "A_doc": "arxiv:2502.01341",
+      "B_doc": "arxiv:2509.14735",
+      "acc1": [
+        1231
+      ],
+      "acc2": [
+        1245
+      ],
+      "max_lcs": 8,
+      "flags": []
+    },
+    {
+      "pid": "PP19",
+      "usable": true,
+      "query": "RPO与BRIDGE依据什么来分别决定内部知识和检索知识的使用方式？",
+      "answer": "RPO依据检索相关性构造隐式表示并接入奖励模型，从而自适应整合多源知识；BRIDGE先用名为soft bias的自适应加权机制收集知识，再由Maximum Soft-bias Decision Tree判断并选择信任内部知识、外部知识或拒绝回答。",
+      "quote1": "adaptively leverage multi-source knowledge based on retrieval relevance",
+      "quote2": "a Maximum Soft-bias Decision Tree to evaluate knowledge and select optimal response strategies",
+      "note": "",
+      "A_doc": "arxiv:2501.13726",
+      "B_doc": "arxiv:2505.17118",
+      "acc1": [
+        48
+      ],
+      "acc2": [
+        82
+      ],
+      "max_lcs": 6,
+      "flags": []
+    },
+    {
+      "pid": "PP21",
+      "usable": true,
+      "query": "基于FinBERT的金融文本特征在预测市场走势与公告日收益方面共同体现了什么信息价值？",
+      "answer": "金融新闻情绪被证明是预测市场走势的有效因子，而新闻稿软信息也被发现与盈余惊喜等硬信息同样有信息量且FinBERT预测力最高，因此基于FinBERT的金融文本特征在这两类预测情境中都承载可预测信息。",
+      "quote1": "sentiment is an effective factor in predicting market movement",
+      "quote2": "press release content (soft information) is as informative as earnings surprise (hard information)",
+      "note": "",
+      "A_doc": "arxiv:2306.02136",
+      "B_doc": "arxiv:2509.24254",
+      "acc1": [
+        1346
+      ],
+      "acc2": [
+        1289
+      ],
+      "max_lcs": 7,
+      "flags": []
+    },
+    {
+      "pid": "PP22",
+      "usable": true,
+      "query": "EDC2-RAG与Zero-RAG在削减RAG冗余知识时所依据的判别信号有何不同？",
+      "answer": "EDC2-RAG利用文档间潜在关系来同时去除无关信息和冗余内容，而Zero-RAG先用Mastery-Score识别语言模型已掌握的外部冗余知识并剪枝，再以查询路由和噪声容忍调优减少干扰。",
+      "quote1": "utilizes latent inter-document relationships while simultaneously removing irrelevant information and redundant content",
+      "quote2": "propose the Mastery-Score metric to identify redundant knowledge in the RAG corpus to prune it",
+      "note": "",
+      "A_doc": "arxiv:2504.03165",
+      "B_doc": "arxiv:2511.00505",
+      "acc1": [
+        86
+      ],
+      "acc2": [
+        39
+      ],
+      "max_lcs": 8,
+      "flags": []
+    },
+    {
+      "pid": "PP24",
+      "usable": true,
+      "query": "在改进自然语言与程序式思维链方面CoT-RAG与Parrot采用的核心机制有何不同？",
+      "answer": "CoT-RAG通过知识图谱调制的思维链、案例感知检索增强和伪程序提示提升推理可信度与严谨性；Parrot则用整合N-CoT和P-CoT顺序生成的目标子任务、混合训练及辅助奖励实现两类范式相互增强。",
+      "quote1": "promotes greater logical rigor by guiding LLMs to execute reasoning tasks as pseudo-programs",
+      "quote2": "Three target-designed subtasks integrate sequential P-CoT and N-CoT generation",
+      "note": "",
+      "A_doc": "arxiv:2504.13534",
+      "B_doc": "arxiv:2510.25310",
+      "acc1": [
+        654
+      ],
+      "acc2": [
+        582
+      ],
+      "max_lcs": 7,
+      "flags": []
+    }
+  ],
+  "invalid": [
+    [
+      "PP07",
+      "quote_not_in_any_chunk"
+    ],
+    [
+      "PP20",
+      "lcs=16"
+    ],
+    [
+      "PP23",
+      "quote_not_in_any_chunk"
+    ]
+  ],
+  "unusable": [
+    [
+      "PP02",
+      "两篇仅同属RAG主题，一篇介绍声明式流水线工具，另一篇提出效用重排方法，缺少可直接比较或共同推断的承重关系。"
+    ],
+    [
+      "PP06",
+      "一篇讨论表示对齐与任务表现，另一篇提供低资源语料并研究平行语料作用，缺乏共同评价维度与可验证互补关系。"
+    ],
+    [
+      "PP17",
+      "两篇仅同属RAG宽泛主题，缺乏明确共同评价维度或直接承重互补关系"
+    ]
+  ],
+  "semantic_audit": "pending"
+}

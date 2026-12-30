@@ -1,0 +1,28 @@
+{"id": "q01", "query": "只读研究网关默认在哪个本地地址和端口启动？", "gold_doc": "finagent/docs/beta-guide.md", "gold_keyword": "127.0.0.1:8900"}
+{"id": "q02", "query": "程序化调用只读网关时，认证头里要带什么？", "gold_doc": "finagent/docs/beta-guide.md", "gold_keyword": "Bearer key"}
+{"id": "q03", "query": "研究平台的因素页面一共列了多少个基础因子？", "gold_doc": "finagent/docs/beta-guide.md", "gold_keyword": "61 个原子因子"}
+{"id": "q04", "query": "平台里负责盘中、盘后和日历执行的三套账户和角色叫什么？", "gold_doc": "finagent/docs/ARCHITECTURE.md", "gold_keyword": "猎豹 Hunter"}
+{"id": "q05", "query": "这套系统的架构有多少层，大致包含多少个模块？", "gold_doc": "finagent/docs/ARCHITECTURE.md", "gold_keyword": "230"}
+{"id": "q06", "query": "毕业设计把交易研究分成了哪几个 Agent 角色？", "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md", "gold_keyword": "信息提取 Agent"}
+{"id": "q07", "query": "毕业设计在开发集上完整流程的完成率是多少？", "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md", "gold_keyword": "1.0000"}
+{"id": "q08", "query": "MC4 的金融能力面总表覆盖哪些板块？", "gold_doc": "finagent/docs/mc4-face-register-20261210.md", "gold_keyword": "金融面总登记册"}
+{"id": "q09", "query": "MC4 能力矩阵里的三档状态分别是什么含义？", "gold_doc": "finagent/docs/mc4-capability-matrix.md", "gold_keyword": "必须超"}
+{"id": "q10", "query": "在 601 道计算题上，底模、T1 和老师分别对了多少？", "gold_doc": "finagent/docs/adaptation-path-decision-20261130.md", "gold_keyword": "43/601"}
+{"id": "q11", "query": "从 58 条 i问财 deep 回答里一共切出了多少步记录？", "gold_doc": "finagent/docs/mc4-data-pipeline-sources-20261217.md", "gold_keyword": "665"}
+{"id": "q12", "query": "修好 Windows 上的 SDPA/GQA 问题后，单个微批从多少秒变成多少秒？", "gold_doc": "finagent/docs/mc4-distill-e2e-20261215.md", "gold_keyword": "314 s/微批"}
+{"id": "q13", "query": "300 道计算题里，trace 和 answer 两种目标分别通过了多少题？", "gold_doc": "finagent/docs/anatomy-verdict-20261212.md", "gold_keyword": "201 vs 47"}
+{"id": "q14", "query": "小样本探针里，答案第一个 token 主要在第几层出现？", "gold_doc": "finagent/docs/mc4-anatomy-r-20261212.md", "gold_keyword": "L26"}
+{"id": "q15", "query": "150 题确认集上，DeepSeek 代理和微调学生各答对多少？", "gold_doc": "finagent/docs/mc4-surpass-round-20261213.md", "gold_keyword": "150/150"}
+{"id": "q16", "query": "期货 Alpha 多智能体框架里一共设了哪些角色？", "gold_doc": "futures_thesis/thesis_paper.md", "gold_keyword": "七个角色"}
+{"id": "q17", "query": "期货 Alpha 研究覆盖了多少个品种、什么时间段、多少个因子？", "gold_doc": "futures_thesis/thesis_paper.md", "gold_keyword": "20 个商品期货品种"}
+{"id": "q18", "query": "完整 7 角色期货策略的样本外年化收益和夏普比率是多少？", "gold_doc": "futures_thesis/FINAL_README.md", "gold_keyword": "0.10%"}
+{"id": "q19", "query": "E10 事件窗在 8 个流动品种和全池两种口径下的 p 值分别是多少？", "gold_doc": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md", "gold_keyword": "0.0072"}
+{"id": "q20", "query": "夜盘已实现波动率对次日日盘波动率的预测在品种上表现如何？", "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md", "gold_keyword": "7/7"}
+{"id": "q21", "query": "被动限价入场相对对手价能省多少基点？挂单和撤单的延迟是多少？", "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md", "gold_keyword": "1.38"}
+{"id": "q22", "query": "资产配置引擎从 2020 年底到 2026 年中的年化、波动、夏普和回撤是多少？", "gold_doc": "finagent/docs/allocation-engine-riskbudget.md", "gold_keyword": "10.71%"}
+{"id": "q23", "query": "PEAD 重测用了多少事件，+20 日扣费后的价差是多少？", "gold_doc": "finagent/docs/pead-result-20261002.md", "gold_keyword": "163,826"}
+{"id": "q24", "query": "因子证伪的 10 道检查跑完 42 组之后，还剩几组通过？", "gold_doc": "factor-falsification/README.md", "gold_keyword": "0 / 42"}
+{"id": "q25", "query": "因子证伪用的动态成本模型里，基础成本变量叫什么？", "gold_doc": "factor-falsification/validation-standard.md", "gold_keyword": "BASE_COST"}
+{"id": "q26", "query": "LLM 生命周期审计把整个过程拆成了多少个面？", "gold_doc": "finagent/docs/llm-lifecycle-marathon-20261028.md", "gold_keyword": "16 面"}
+{"id": "q27", "query": "生命周期论文草稿一共多少节、多少条证据记录？", "gold_doc": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md", "gold_keyword": "137"}
+{"id": "q28", "query": "FinAgent 对标矩阵里多 Agent 一共有多少个角色？", "gold_doc": "finagent/docs/benchmark-20261209.md", "gold_keyword": "15 角色"}

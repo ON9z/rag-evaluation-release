@@ -1,0 +1,118 @@
+{
+  "judge_calls": 8,
+  "items": 48,
+  "agreement": {
+    "n_items": 48,
+    "exact_n": 34,
+    "exact_pct": 70.83,
+    "adjacent_n": 39,
+    "adjacent_pct": 81.25,
+    "direction_agree_n": 38,
+    "direction_agree_pct": 79.17,
+    "matrix_hy41_rows_deepseek_cols": {
+      "0->0": 4,
+      "0->1": 1,
+      "0->2": 0,
+      "1->0": 3,
+      "1->1": 4,
+      "1->2": 1,
+      "2->0": 9,
+      "2->1": 0,
+      "2->2": 26
+    },
+    "hy41_marginals": {
+      "0": 5,
+      "1": 8,
+      "2": 35
+    },
+    "deepseek_marginals": {
+      "0": 16,
+      "1": 5,
+      "2": 27
+    },
+    "qwk_quadratic_descriptive": 0.4079,
+    "note": "QWK descriptive only; identical rows/cols expected under independence; no CI/p"
+  },
+  "deepseek_summaries": {
+    "ORACLE2": {
+      "n": 24,
+      "score_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 14
+      },
+      "mean_score": 1.3333,
+      "both_sides": 24,
+      "difference_correct": 23,
+      "hallucinated_or_unsupported": 6,
+      "refusal_or_empty": 0
+    },
+    "ORACLE_DOCS": {
+      "n": 24,
+      "score_counts": {
+        "0": 10,
+        "1": 1,
+        "2": 13
+      },
+      "mean_score": 1.125,
+      "both_sides": 24,
+      "difference_correct": 24,
+      "hallucinated_or_unsupported": 10,
+      "refusal_or_empty": 0
+    }
+  },
+  "paired": {
+    "score2_oracle2": 14,
+    "score2_oracle_docs": 13,
+    "score2_diff": -1,
+    "matrix": {
+      "0->0": 4,
+      "0->1": 0,
+      "0->2": 2,
+      "1->0": 3,
+      "1->1": 0,
+      "1->2": 1,
+      "2->0": 3,
+      "2->1": 1,
+      "2->2": 10
+    },
+    "improved_pids": [
+      "HQ13",
+      "HQ22",
+      "HQ25"
+    ],
+    "same_pids": [
+      "HQ01",
+      "HQ02",
+      "HQ03",
+      "HQ07",
+      "HQ09",
+      "HQ10",
+      "HQ11",
+      "HQ17",
+      "HQ18",
+      "HQ19",
+      "HQ20",
+      "HQ21",
+      "HQ26",
+      "HQ27"
+    ],
+    "worse_pids": [
+      "HQ04",
+      "HQ06",
+      "HQ12",
+      "HQ14",
+      "HQ15",
+      "HQ16",
+      "HQ24"
+    ],
+    "mean_delta_score": -0.2083
+  },
+  "direction": {
+    "hy41_score2_diff": 3,
+    "deepseek_score2_diff": -1,
+    "same_sign_descriptive": false
+  },
+  "protected_unchanged": true,
+  "report_scan_pass": true
+}

@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "dense": {
+      "n": 12,
+      "gold_doc_quote_chunk_hit@5": 75.0,
+      "doc_first_occ_hit@5": 83.33,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.33,
+      "top5_gold_acceptable_slots_mean": 1.0
+    },
+    "bm25": {
+      "n": 12,
+      "gold_doc_quote_chunk_hit@5": 100.0,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 100.0,
+      "top5_unique_docs_mean": 2.58,
+      "top5_gold_acceptable_slots_mean": 1.25
+    },
+    "hybrid_rrf": {
+      "n": 12,
+      "gold_doc_quote_chunk_hit@5": 91.67,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 91.67,
+      "top5_unique_docs_mean": 2.42,
+      "top5_gold_acceptable_slots_mean": 1.17
+    },
+    "hybrid_rerank": {
+      "n": 12,
+      "gold_doc_quote_chunk_hit@5": 100.0,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 100.0,
+      "top5_unique_docs_mean": 2.5,
+      "top5_gold_acceptable_slots_mean": 1.25
+    }
+  },
+  "pairs": [
+    {
+      "comparison": "hybrid_rerank vs hybrid_rrf",
+      "n": 12,
+      "a_rate": 100.0,
+      "b_rate": 91.67,
+      "diff_pp": 8.33,
+      "ci95": [
+        0.0,
+        25.0
+      ],
+      "a_only": 1,
+      "b_only": 0,
+      "p": 1.0,
+      "bh_q": 1.0
+    },
+    {
+      "comparison": "hybrid_rerank vs bm25",
+      "n": 12,
+      "a_rate": 100.0,
+      "b_rate": 100.0,
+      "diff_pp": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "a_only": 0,
+      "b_only": 0,
+      "p": 1.0,
+      "bh_q": 1.0
+    },
+    {
+      "comparison": "bm25 vs dense",
+      "n": 12,
+      "a_rate": 100.0,
+      "b_rate": 75.0,
+      "diff_pp": 25.0,
+      "ci95": [
+        0.0,
+        50.0
+      ],
+      "a_only": 3,
+      "b_only": 0,
+      "p": 0.25,
+      "bh_q": 1.0
+    },
+    {
+      "comparison": "hybrid_rrf vs dense",
+      "n": 12,
+      "a_rate": 91.67,
+      "b_rate": 75.0,
+      "diff_pp": 16.67,
+      "ci95": [
+        0.0,
+        41.67
+      ],
+      "a_only": 2,
+      "b_only": 0,
+      "p": 0.5,
+      "bh_q": 1.0
+    }
+  ]
+}

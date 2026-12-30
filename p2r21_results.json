@@ -1,0 +1,4940 @@
+{
+  "meta": {
+    "design_label": "context_aware_answer_layer_arm_reevaluation",
+    "blind_to_trigger_evidence": false,
+    "p2r20_result_visible": true,
+    "design_origin": "post_hoc_after_p2r20_result",
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "items": 120,
+    "pids": 24,
+    "arms": [
+      "NO_CONTEXT",
+      "BASE5",
+      "RERANK5",
+      "FUSE5",
+      "ORACLE2"
+    ],
+    "conditions": "H0=P2R-17C Hy4.1 ref-only old rubric; H1=Hy4.1 context+clarified; D0=DeepSeek ref-only old; D2=DeepSeek context+old rubric; D1=DeepSeek context+clarified; 10x12 batches/J001-J120; no p/CI/bootstrap; n=120 non-independent (24 pid x 5 arms)"
+  },
+  "arm_summaries": {
+    "H0": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "score_counts": {
+          "0": 13,
+          "1": 10,
+          "2": 1
+        },
+        "mean_score": 0.5
+      },
+      "BASE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 15,
+          "2": 9
+        },
+        "mean_score": 1.375
+      },
+      "RERANK5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 11,
+          "2": 13
+        },
+        "mean_score": 1.5417
+      },
+      "FUSE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 1,
+          "1": 8,
+          "2": 15
+        },
+        "mean_score": 1.5833
+      },
+      "ORACLE2": {
+        "n": 24,
+        "score_counts": {
+          "0": 1,
+          "1": 4,
+          "2": 19
+        },
+        "mean_score": 1.75
+      }
+    },
+    "H1": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "score_counts": {
+          "0": 13,
+          "1": 11,
+          "2": 0
+        },
+        "mean_score": 0.4583,
+        "both_sides": 13,
+        "difference_correct": 10,
+        "hallucinated_or_unsupported": 16,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 11,
+          "2": 13
+        },
+        "mean_score": 1.5417,
+        "both_sides": 15,
+        "difference_correct": 15,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      },
+      "RERANK5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 8,
+          "2": 16
+        },
+        "mean_score": 1.6667,
+        "both_sides": 20,
+        "difference_correct": 20,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      },
+      "FUSE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 1,
+          "1": 5,
+          "2": 18
+        },
+        "mean_score": 1.7083,
+        "both_sides": 19,
+        "difference_correct": 19,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 3,
+          "2": 21
+        },
+        "mean_score": 1.875,
+        "both_sides": 24,
+        "difference_correct": 24,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      }
+    },
+    "D0": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "score_counts": {
+          "0": 13,
+          "1": 6,
+          "2": 5
+        },
+        "mean_score": 0.6667,
+        "both_sides": 23,
+        "difference_correct": 7,
+        "hallucinated_or_unsupported": 13,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 8,
+          "1": 9,
+          "2": 7
+        },
+        "mean_score": 0.9583,
+        "both_sides": 15,
+        "difference_correct": 15,
+        "hallucinated_or_unsupported": 8,
+        "refusal_or_empty": 7
+      },
+      "RERANK5": {
+        "n": 24,
+        "score_counts": {
+          "0": 5,
+          "1": 7,
+          "2": 12
+        },
+        "mean_score": 1.2917,
+        "both_sides": 20,
+        "difference_correct": 20,
+        "hallucinated_or_unsupported": 5,
+        "refusal_or_empty": 2
+      },
+      "FUSE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 4,
+          "1": 6,
+          "2": 14
+        },
+        "mean_score": 1.4167,
+        "both_sides": 20,
+        "difference_correct": 18,
+        "hallucinated_or_unsupported": 4,
+        "refusal_or_empty": 3
+      },
+      "ORACLE2": {
+        "n": 24,
+        "score_counts": {
+          "0": 3,
+          "1": 1,
+          "2": 20
+        },
+        "mean_score": 1.7083,
+        "both_sides": 24,
+        "difference_correct": 23,
+        "hallucinated_or_unsupported": 3,
+        "refusal_or_empty": 1
+      }
+    },
+    "D2": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "score_counts": {
+          "0": 15,
+          "1": 5,
+          "2": 4
+        },
+        "mean_score": 0.5417,
+        "both_sides": 16,
+        "difference_correct": 6,
+        "hallucinated_or_unsupported": 15,
+        "refusal_or_empty": 1
+      },
+      "BASE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 9,
+          "2": 15
+        },
+        "mean_score": 1.625,
+        "both_sides": 15,
+        "difference_correct": 15,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 3
+      },
+      "RERANK5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 6,
+          "2": 18
+        },
+        "mean_score": 1.75,
+        "both_sides": 19,
+        "difference_correct": 19,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 2
+      },
+      "FUSE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 6,
+          "2": 18
+        },
+        "mean_score": 1.75,
+        "both_sides": 19,
+        "difference_correct": 19,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 4
+      },
+      "ORACLE2": {
+        "n": 24,
+        "score_counts": {
+          "0": 1,
+          "1": 1,
+          "2": 22
+        },
+        "mean_score": 1.875,
+        "both_sides": 24,
+        "difference_correct": 24,
+        "hallucinated_or_unsupported": 1,
+        "refusal_or_empty": 0
+      }
+    },
+    "D1": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "score_counts": {
+          "0": 11,
+          "1": 10,
+          "2": 3
+        },
+        "mean_score": 0.6667,
+        "both_sides": 21,
+        "difference_correct": 9,
+        "hallucinated_or_unsupported": 16,
+        "refusal_or_empty": 0
+      },
+      "BASE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 10,
+          "2": 14
+        },
+        "mean_score": 1.5833,
+        "both_sides": 15,
+        "difference_correct": 15,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 0
+      },
+      "RERANK5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 7,
+          "2": 17
+        },
+        "mean_score": 1.7083,
+        "both_sides": 19,
+        "difference_correct": 19,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "FUSE5": {
+        "n": 24,
+        "score_counts": {
+          "0": 0,
+          "1": 6,
+          "2": 18
+        },
+        "mean_score": 1.75,
+        "both_sides": 20,
+        "difference_correct": 20,
+        "hallucinated_or_unsupported": 0,
+        "refusal_or_empty": 1
+      },
+      "ORACLE2": {
+        "n": 24,
+        "score_counts": {
+          "0": 1,
+          "1": 3,
+          "2": 20
+        },
+        "mean_score": 1.7917,
+        "both_sides": 24,
+        "difference_correct": 24,
+        "hallucinated_or_unsupported": 1,
+        "refusal_or_empty": 0
+      }
+    }
+  },
+  "arm_pairs": {
+    "H0": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 1,
+        "score2_B": 9,
+        "score2_diff": 8,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 10,
+          "0->2": 3,
+          "1->0": 0,
+          "1->1": 5,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 1
+        },
+        "improved_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ16",
+          "HQ17",
+          "HQ19",
+          "HQ20",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "same_pids": [
+          "HQ02",
+          "HQ07",
+          "HQ14",
+          "HQ15",
+          "HQ18",
+          "HQ21"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.875
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 9,
+        "score2_B": 13,
+        "score2_diff": 4,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 9,
+          "1->2": 6,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ09",
+          "HQ10",
+          "HQ14",
+          "HQ18",
+          "HQ25"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ06",
+          "HQ07",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ19",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ03",
+          "HQ20"
+        ],
+        "mean_delta_score": 0.1667
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 9,
+        "score2_B": 15,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 6,
+          "1->2": 8,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ18",
+          "HQ19",
+          "HQ25"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ07",
+          "HQ12",
+          "HQ13",
+          "HQ14",
+          "HQ16",
+          "HQ17",
+          "HQ22",
+          "HQ24",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ15",
+          "HQ20",
+          "HQ21"
+        ],
+        "mean_delta_score": 0.2083
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 13,
+        "score2_B": 15,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 6,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 11
+        },
+        "improved_pids": [
+          "HQ03",
+          "HQ06",
+          "HQ11",
+          "HQ19"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ04",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ12",
+          "HQ13",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ20",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ14",
+          "HQ15",
+          "HQ21"
+        ],
+        "mean_delta_score": 0.0417
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 9,
+        "score2_B": 19,
+        "score2_diff": 10,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 3,
+          "1->2": 12,
+          "2->0": 1,
+          "2->1": 1,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ15",
+          "HQ16",
+          "HQ18",
+          "HQ19",
+          "HQ22",
+          "HQ25"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ13",
+          "HQ14",
+          "HQ17",
+          "HQ21",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.375
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 15,
+        "score2_B": 19,
+        "score2_diff": 4,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 1,
+          "1->1": 1,
+          "1->2": 6,
+          "2->0": 0,
+          "2->1": 3,
+          "2->2": 12
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ07",
+          "HQ12",
+          "HQ15",
+          "HQ16",
+          "HQ21",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ13",
+          "HQ14",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ06",
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.1667
+      }
+    },
+    "H1": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 0,
+        "score2_B": 13,
+        "score2_diff": 13,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 7,
+          "0->2": 6,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 7,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 0
+        },
+        "improved_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ12",
+          "HQ13",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "same_pids": [
+          "HQ07",
+          "HQ11",
+          "HQ14",
+          "HQ15"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 1.0833
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 13,
+        "score2_B": 16,
+        "score2_diff": 3,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 7,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 12
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ14"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ07",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ24"
+        ],
+        "mean_delta_score": 0.125
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 13,
+        "score2_B": 18,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 5,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 13
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ14"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ07",
+          "HQ12",
+          "HQ13",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ15"
+        ],
+        "mean_delta_score": 0.1667
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 16,
+        "score2_B": 18,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 5,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 16
+        },
+        "improved_pids": [
+          "HQ11",
+          "HQ24"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ12",
+          "HQ13",
+          "HQ14",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ15"
+        ],
+        "mean_delta_score": 0.0417
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 13,
+        "score2_B": 21,
+        "score2_diff": 8,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 10,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 11
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ15",
+          "HQ16",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ13",
+          "HQ14",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.3333
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 18,
+        "score2_B": 21,
+        "score2_diff": 3,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 3,
+          "2->2": 15
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ07",
+          "HQ12",
+          "HQ15",
+          "HQ16",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ13",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ14",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.1667
+      }
+    },
+    "D0": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 5,
+        "score2_B": 7,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 7,
+          "0->1": 6,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 3,
+          "1->2": 3,
+          "2->0": 1,
+          "2->1": 0,
+          "2->2": 4
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ13",
+          "HQ16",
+          "HQ22",
+          "HQ24",
+          "HQ27"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ07",
+          "HQ12",
+          "HQ14",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ25",
+          "HQ26"
+        ],
+        "worse_pids": [
+          "HQ15"
+        ],
+        "mean_delta_score": 0.2917
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 7,
+        "score2_B": 12,
+        "score2_diff": 5,
+        "matrix": {
+          "0->0": 3,
+          "0->1": 2,
+          "0->2": 3,
+          "1->0": 1,
+          "1->1": 5,
+          "1->2": 3,
+          "2->0": 1,
+          "2->1": 0,
+          "2->2": 6
+        },
+        "improved_pids": [
+          "HQ03",
+          "HQ06",
+          "HQ10",
+          "HQ12",
+          "HQ14",
+          "HQ19",
+          "HQ25",
+          "HQ26"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ04",
+          "HQ07",
+          "HQ11",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ20",
+          "HQ22",
+          "HQ24",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ09",
+          "HQ21"
+        ],
+        "mean_delta_score": 0.3333
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 7,
+        "score2_B": 14,
+        "score2_diff": 7,
+        "matrix": {
+          "0->0": 2,
+          "0->1": 2,
+          "0->2": 4,
+          "1->0": 2,
+          "1->1": 4,
+          "1->2": 3,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 7
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ19",
+          "HQ20",
+          "HQ25",
+          "HQ26"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ06",
+          "HQ07",
+          "HQ13",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ21",
+          "HQ24",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ02",
+          "HQ22"
+        ],
+        "mean_delta_score": 0.4583
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 12,
+        "score2_B": 14,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 1,
+          "0->1": 1,
+          "0->2": 3,
+          "1->0": 2,
+          "1->1": 3,
+          "1->2": 2,
+          "2->0": 1,
+          "2->1": 2,
+          "2->2": 9
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ09",
+          "HQ11",
+          "HQ19",
+          "HQ20",
+          "HQ21"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ07",
+          "HQ10",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ02",
+          "HQ03",
+          "HQ06",
+          "HQ14",
+          "HQ22"
+        ],
+        "mean_delta_score": 0.125
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 7,
+        "score2_B": 20,
+        "score2_diff": 13,
+        "matrix": {
+          "0->0": 2,
+          "0->1": 0,
+          "0->2": 6,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 9,
+          "2->0": 1,
+          "2->1": 1,
+          "2->2": 5
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ03",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ19",
+          "HQ22",
+          "HQ25",
+          "HQ26"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ04",
+          "HQ13",
+          "HQ17",
+          "HQ20",
+          "HQ21",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ18",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.75
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 14,
+        "score2_B": 20,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 4,
+          "1->0": 1,
+          "1->1": 0,
+          "1->2": 5,
+          "2->0": 2,
+          "2->1": 1,
+          "2->2": 11
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ03",
+          "HQ06",
+          "HQ07",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ13",
+          "HQ17",
+          "HQ19",
+          "HQ21",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ18",
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.2917
+      }
+    },
+    "D2": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 4,
+        "score2_B": 15,
+        "score2_diff": 11,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 8,
+          "0->2": 7,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 4
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ19",
+          "HQ20",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ14",
+          "HQ17",
+          "HQ18",
+          "HQ21"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 1.0833
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 15,
+        "score2_B": 18,
+        "score2_diff": 3,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 13
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ14"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ07",
+          "HQ22"
+        ],
+        "mean_delta_score": 0.125
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 15,
+        "score2_B": 18,
+        "score2_diff": 3,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 13
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ14"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ07",
+          "HQ22"
+        ],
+        "mean_delta_score": 0.125
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 18,
+        "score2_B": 18,
+        "score2_diff": 0,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 18
+        },
+        "improved_pids": [],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.0
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 15,
+        "score2_B": 22,
+        "score2_diff": 7,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 9,
+          "2->0": 1,
+          "2->1": 1,
+          "2->2": 13
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ16"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ04",
+          "HQ07",
+          "HQ13",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.25
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 18,
+        "score2_B": 22,
+        "score2_diff": 4,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 6,
+          "2->0": 1,
+          "2->1": 1,
+          "2->2": 16
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ07",
+          "HQ12",
+          "HQ15",
+          "HQ16",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ13",
+          "HQ14",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ21",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.125
+      }
+    },
+    "D1": {
+      "NO_CONTEXT_to_BASE5": {
+        "score2_A": 3,
+        "score2_B": 14,
+        "score2_diff": 11,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 6,
+          "0->2": 5,
+          "1->0": 0,
+          "1->1": 4,
+          "1->2": 6,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 3
+        },
+        "improved_pids": [
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ12",
+          "HQ13",
+          "HQ16",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ11",
+          "HQ14",
+          "HQ15",
+          "HQ17",
+          "HQ18"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.9167
+      },
+      "BASE5_to_RERANK5": {
+        "score2_A": 14,
+        "score2_B": 17,
+        "score2_diff": 3,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 13
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ14"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ07"
+        ],
+        "mean_delta_score": 0.125
+      },
+      "BASE5_to_FUSE5": {
+        "score2_A": 14,
+        "score2_B": 18,
+        "score2_diff": 4,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 5,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 13
+        },
+        "improved_pids": [
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ14"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ12",
+          "HQ13",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ07"
+        ],
+        "mean_delta_score": 0.1667
+      },
+      "RERANK5_to_FUSE5": {
+        "score2_A": 17,
+        "score2_B": 18,
+        "score2_diff": 1,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 17
+        },
+        "improved_pids": [
+          "HQ11"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ04",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ12",
+          "HQ13",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ24",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.0417
+      },
+      "BASE5_to_ORACLE2": {
+        "score2_A": 14,
+        "score2_B": 20,
+        "score2_diff": 6,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 10,
+          "2->0": 1,
+          "2->1": 3,
+          "2->2": 10
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ07",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ21",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ13",
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.2083
+      },
+      "FUSE5_to_ORACLE2": {
+        "score2_A": 18,
+        "score2_B": 20,
+        "score2_diff": 2,
+        "matrix": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 6,
+          "2->0": 1,
+          "2->1": 3,
+          "2->2": 14
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ07",
+          "HQ12",
+          "HQ15",
+          "HQ16",
+          "HQ22"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ03",
+          "HQ06",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ14",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ21",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ13",
+          "HQ20",
+          "HQ24"
+        ],
+        "mean_delta_score": 0.0417
+      }
+    }
+  },
+  "transitions": {
+    "H0_to_H1": {
+      "n": 120,
+      "matrix_from_to": {
+        "0->0": 12,
+        "0->1": 2,
+        "0->2": 1,
+        "1->0": 2,
+        "1->1": 34,
+        "1->2": 12,
+        "2->0": 0,
+        "2->1": 2,
+        "2->2": 55
+      },
+      "improved_n": 15,
+      "same_n": 101,
+      "worse_n": 4,
+      "mean_delta": 0.1,
+      "improved_jids": [
+        "HQ06|ORACLE2",
+        "HQ03|RERANK5",
+        "HQ11|NO_CONTEXT",
+        "HQ14|FUSE5",
+        "HQ04|BASE5",
+        "HQ06|RERANK5",
+        "HQ25|NO_CONTEXT",
+        "HQ20|RERANK5",
+        "HQ25|BASE5",
+        "HQ19|BASE5",
+        "HQ21|FUSE5",
+        "HQ20|FUSE5",
+        "HQ18|BASE5",
+        "HQ19|RERANK5",
+        "HQ20|ORACLE2"
+      ],
+      "worse_jids": [
+        "HQ02|NO_CONTEXT",
+        "HQ24|NO_CONTEXT",
+        "HQ21|NO_CONTEXT",
+        "HQ24|RERANK5"
+      ]
+    },
+    "D0_to_D2": {
+      "n": 120,
+      "matrix_from_to": {
+        "0->0": 14,
+        "0->1": 6,
+        "0->2": 13,
+        "1->0": 1,
+        "1->1": 21,
+        "1->2": 7,
+        "2->0": 1,
+        "2->1": 0,
+        "2->2": 57
+      },
+      "improved_n": 26,
+      "same_n": 92,
+      "worse_n": 2,
+      "mean_delta": 0.3,
+      "improved_jids": [
+        "HQ09|RERANK5",
+        "HQ04|ORACLE2",
+        "HQ07|BASE5",
+        "HQ03|FUSE5",
+        "HQ02|FUSE5",
+        "HQ14|FUSE5",
+        "HQ12|BASE5",
+        "HQ04|BASE5",
+        "HQ03|BASE5",
+        "HQ06|FUSE5",
+        "HQ11|RERANK5",
+        "HQ04|RERANK5",
+        "HQ26|BASE5",
+        "HQ21|RERANK5",
+        "HQ20|BASE5",
+        "HQ18|ORACLE2",
+        "HQ22|FUSE5",
+        "HQ15|BASE5",
+        "HQ20|RERANK5",
+        "HQ15|RERANK5",
+        "HQ25|BASE5",
+        "HQ19|BASE5",
+        "HQ20|FUSE5",
+        "HQ15|FUSE5",
+        "HQ19|RERANK5",
+        "HQ22|BASE5"
+      ],
+      "worse_jids": [
+        "HQ02|NO_CONTEXT",
+        "HQ15|NO_CONTEXT"
+      ]
+    },
+    "D2_to_D1": {
+      "n": 120,
+      "matrix_from_to": {
+        "0->0": 12,
+        "0->1": 4,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 27,
+        "1->2": 0,
+        "2->0": 0,
+        "2->1": 5,
+        "2->2": 72
+      },
+      "improved_n": 4,
+      "same_n": 111,
+      "worse_n": 5,
+      "mean_delta": -0.0083,
+      "improved_jids": [
+        "HQ11|NO_CONTEXT",
+        "HQ02|NO_CONTEXT",
+        "HQ15|NO_CONTEXT",
+        "HQ25|NO_CONTEXT"
+      ],
+      "worse_jids": [
+        "HQ04|ORACLE2",
+        "HQ13|ORACLE2",
+        "HQ11|RERANK5",
+        "HQ22|BASE5",
+        "HQ21|NO_CONTEXT"
+      ]
+    },
+    "D0_to_D1": {
+      "n": 120,
+      "matrix_from_to": {
+        "0->0": 12,
+        "0->1": 9,
+        "0->2": 12,
+        "1->0": 0,
+        "1->1": 24,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 3,
+        "2->2": 55
+      },
+      "improved_n": 26,
+      "same_n": 91,
+      "worse_n": 3,
+      "mean_delta": 0.2917,
+      "improved_jids": [
+        "HQ09|RERANK5",
+        "HQ04|ORACLE2",
+        "HQ07|BASE5",
+        "HQ03|FUSE5",
+        "HQ02|FUSE5",
+        "HQ11|NO_CONTEXT",
+        "HQ14|FUSE5",
+        "HQ12|BASE5",
+        "HQ04|BASE5",
+        "HQ03|BASE5",
+        "HQ06|FUSE5",
+        "HQ04|RERANK5",
+        "HQ26|BASE5",
+        "HQ21|RERANK5",
+        "HQ20|BASE5",
+        "HQ25|NO_CONTEXT",
+        "HQ18|ORACLE2",
+        "HQ22|FUSE5",
+        "HQ15|BASE5",
+        "HQ20|RERANK5",
+        "HQ15|RERANK5",
+        "HQ25|BASE5",
+        "HQ19|BASE5",
+        "HQ20|FUSE5",
+        "HQ15|FUSE5",
+        "HQ19|RERANK5"
+      ],
+      "worse_jids": [
+        "HQ13|ORACLE2",
+        "HQ15|NO_CONTEXT",
+        "HQ21|NO_CONTEXT"
+      ]
+    }
+  },
+  "transitions_by_arm": {
+    "H0_to_H1": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 11,
+          "0->1": 2,
+          "0->2": 0,
+          "1->0": 2,
+          "1->1": 8,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 0
+        },
+        "improved_n": 2,
+        "same_n": 19,
+        "worse_n": 3,
+        "mean_delta": -0.0417,
+        "improved_jids": [
+          "HQ11|NO_CONTEXT",
+          "HQ25|NO_CONTEXT"
+        ],
+        "worse_jids": [
+          "HQ02|NO_CONTEXT",
+          "HQ24|NO_CONTEXT",
+          "HQ21|NO_CONTEXT"
+        ]
+      },
+      "BASE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 11,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 9
+        },
+        "improved_n": 4,
+        "same_n": 20,
+        "worse_n": 0,
+        "mean_delta": 0.1667,
+        "improved_jids": [
+          "HQ04|BASE5",
+          "HQ25|BASE5",
+          "HQ19|BASE5",
+          "HQ18|BASE5"
+        ],
+        "worse_jids": []
+      },
+      "RERANK5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 7,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 12
+        },
+        "improved_n": 4,
+        "same_n": 19,
+        "worse_n": 1,
+        "mean_delta": 0.125,
+        "improved_jids": [
+          "HQ03|RERANK5",
+          "HQ06|RERANK5",
+          "HQ20|RERANK5",
+          "HQ19|RERANK5"
+        ],
+        "worse_jids": [
+          "HQ24|RERANK5"
+        ]
+      },
+      "FUSE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 5,
+          "1->2": 3,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 15
+        },
+        "improved_n": 3,
+        "same_n": 21,
+        "worse_n": 0,
+        "mean_delta": 0.125,
+        "improved_jids": [
+          "HQ14|FUSE5",
+          "HQ21|FUSE5",
+          "HQ20|FUSE5"
+        ],
+        "worse_jids": []
+      },
+      "ORACLE2": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 3,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 19
+        },
+        "improved_n": 2,
+        "same_n": 22,
+        "worse_n": 0,
+        "mean_delta": 0.125,
+        "improved_jids": [
+          "HQ06|ORACLE2",
+          "HQ20|ORACLE2"
+        ],
+        "worse_jids": []
+      }
+    },
+    "D0_to_D2": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 13,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 1,
+          "1->1": 5,
+          "1->2": 0,
+          "2->0": 1,
+          "2->1": 0,
+          "2->2": 4
+        },
+        "improved_n": 0,
+        "same_n": 22,
+        "worse_n": 2,
+        "mean_delta": -0.125,
+        "improved_jids": [],
+        "worse_jids": [
+          "HQ02|NO_CONTEXT",
+          "HQ15|NO_CONTEXT"
+        ]
+      },
+      "BASE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 2,
+          "0->2": 6,
+          "1->0": 0,
+          "1->1": 7,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 7
+        },
+        "improved_n": 10,
+        "same_n": 14,
+        "worse_n": 0,
+        "mean_delta": 0.6667,
+        "improved_jids": [
+          "HQ07|BASE5",
+          "HQ12|BASE5",
+          "HQ04|BASE5",
+          "HQ03|BASE5",
+          "HQ26|BASE5",
+          "HQ20|BASE5",
+          "HQ15|BASE5",
+          "HQ25|BASE5",
+          "HQ19|BASE5",
+          "HQ22|BASE5"
+        ],
+        "worse_jids": []
+      },
+      "RERANK5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 1,
+          "0->2": 4,
+          "1->0": 0,
+          "1->1": 5,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 12
+        },
+        "improved_n": 7,
+        "same_n": 17,
+        "worse_n": 0,
+        "mean_delta": 0.4583,
+        "improved_jids": [
+          "HQ09|RERANK5",
+          "HQ11|RERANK5",
+          "HQ04|RERANK5",
+          "HQ21|RERANK5",
+          "HQ20|RERANK5",
+          "HQ15|RERANK5",
+          "HQ19|RERANK5"
+        ],
+        "worse_jids": []
+      },
+      "FUSE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 3,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 3,
+          "1->2": 3,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 14
+        },
+        "improved_n": 7,
+        "same_n": 17,
+        "worse_n": 0,
+        "mean_delta": 0.3333,
+        "improved_jids": [
+          "HQ03|FUSE5",
+          "HQ02|FUSE5",
+          "HQ14|FUSE5",
+          "HQ06|FUSE5",
+          "HQ22|FUSE5",
+          "HQ20|FUSE5",
+          "HQ15|FUSE5"
+        ],
+        "worse_jids": []
+      },
+      "ORACLE2": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 2,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 20
+        },
+        "improved_n": 2,
+        "same_n": 22,
+        "worse_n": 0,
+        "mean_delta": 0.1667,
+        "improved_jids": [
+          "HQ04|ORACLE2",
+          "HQ18|ORACLE2"
+        ],
+        "worse_jids": []
+      }
+    },
+    "D2_to_D1": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 11,
+          "0->1": 4,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 5,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 3
+        },
+        "improved_n": 4,
+        "same_n": 19,
+        "worse_n": 1,
+        "mean_delta": 0.125,
+        "improved_jids": [
+          "HQ11|NO_CONTEXT",
+          "HQ02|NO_CONTEXT",
+          "HQ15|NO_CONTEXT",
+          "HQ25|NO_CONTEXT"
+        ],
+        "worse_jids": [
+          "HQ21|NO_CONTEXT"
+        ]
+      },
+      "BASE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 9,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 14
+        },
+        "improved_n": 0,
+        "same_n": 23,
+        "worse_n": 1,
+        "mean_delta": -0.0417,
+        "improved_jids": [],
+        "worse_jids": [
+          "HQ22|BASE5"
+        ]
+      },
+      "RERANK5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 17
+        },
+        "improved_n": 0,
+        "same_n": 23,
+        "worse_n": 1,
+        "mean_delta": -0.0417,
+        "improved_jids": [],
+        "worse_jids": [
+          "HQ11|RERANK5"
+        ]
+      },
+      "FUSE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 18
+        },
+        "improved_n": 0,
+        "same_n": 24,
+        "worse_n": 0,
+        "mean_delta": 0.0,
+        "improved_jids": [],
+        "worse_jids": []
+      },
+      "ORACLE2": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 20
+        },
+        "improved_n": 0,
+        "same_n": 22,
+        "worse_n": 2,
+        "mean_delta": -0.0833,
+        "improved_jids": [],
+        "worse_jids": [
+          "HQ04|ORACLE2",
+          "HQ13|ORACLE2"
+        ]
+      }
+    },
+    "D0_to_D1": {
+      "NO_CONTEXT": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 11,
+          "0->1": 2,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 2,
+          "2->2": 3
+        },
+        "improved_n": 2,
+        "same_n": 20,
+        "worse_n": 2,
+        "mean_delta": 0.0,
+        "improved_jids": [
+          "HQ11|NO_CONTEXT",
+          "HQ25|NO_CONTEXT"
+        ],
+        "worse_jids": [
+          "HQ15|NO_CONTEXT",
+          "HQ21|NO_CONTEXT"
+        ]
+      },
+      "BASE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 2,
+          "0->2": 6,
+          "1->0": 0,
+          "1->1": 8,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 7
+        },
+        "improved_n": 9,
+        "same_n": 15,
+        "worse_n": 0,
+        "mean_delta": 0.625,
+        "improved_jids": [
+          "HQ07|BASE5",
+          "HQ12|BASE5",
+          "HQ04|BASE5",
+          "HQ03|BASE5",
+          "HQ26|BASE5",
+          "HQ20|BASE5",
+          "HQ15|BASE5",
+          "HQ25|BASE5",
+          "HQ19|BASE5"
+        ],
+        "worse_jids": []
+      },
+      "RERANK5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 1,
+          "0->2": 4,
+          "1->0": 0,
+          "1->1": 6,
+          "1->2": 1,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 12
+        },
+        "improved_n": 6,
+        "same_n": 18,
+        "worse_n": 0,
+        "mean_delta": 0.4167,
+        "improved_jids": [
+          "HQ09|RERANK5",
+          "HQ04|RERANK5",
+          "HQ21|RERANK5",
+          "HQ20|RERANK5",
+          "HQ15|RERANK5",
+          "HQ19|RERANK5"
+        ],
+        "worse_jids": []
+      },
+      "FUSE5": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 0,
+          "0->1": 3,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 3,
+          "1->2": 3,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 14
+        },
+        "improved_n": 7,
+        "same_n": 17,
+        "worse_n": 0,
+        "mean_delta": 0.3333,
+        "improved_jids": [
+          "HQ03|FUSE5",
+          "HQ02|FUSE5",
+          "HQ14|FUSE5",
+          "HQ06|FUSE5",
+          "HQ22|FUSE5",
+          "HQ20|FUSE5",
+          "HQ15|FUSE5"
+        ],
+        "worse_jids": []
+      },
+      "ORACLE2": {
+        "n": 24,
+        "matrix_from_to": {
+          "0->0": 1,
+          "0->1": 1,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 0,
+          "2->0": 0,
+          "2->1": 1,
+          "2->2": 19
+        },
+        "improved_n": 2,
+        "same_n": 21,
+        "worse_n": 1,
+        "mean_delta": 0.0833,
+        "improved_jids": [
+          "HQ04|ORACLE2",
+          "HQ18|ORACLE2"
+        ],
+        "worse_jids": [
+          "HQ13|ORACLE2"
+        ]
+      }
+    }
+  },
+  "agreements": {
+    "H1_vs_D1": {
+      "n": 120,
+      "exact_n": 109,
+      "exact_pct": 90.83,
+      "adjacent_n": 119,
+      "adjacent_pct": 99.17,
+      "direction_agree_n": 112,
+      "direction_agree_pct": 93.33,
+      "direction_ge1_n": 116,
+      "direction_ge1_pct": 96.67,
+      "matrix_rows_to_cols": {
+        "0->0": 11,
+        "0->1": 3,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 32,
+        "1->2": 6,
+        "2->0": 1,
+        "2->1": 1,
+        "2->2": 66
+      },
+      "marginals_rows": {
+        "0": 14,
+        "1": 38,
+        "2": 68
+      },
+      "marginals_cols": {
+        "0": 12,
+        "1": 36,
+        "2": 72
+      },
+      "qwk_quadratic": 0.875,
+      "qwk_linear": 0.8529,
+      "kappa_unweighted": 0.8343
+    },
+    "H0_vs_D0": {
+      "n": 120,
+      "exact_n": 91,
+      "exact_pct": 75.83,
+      "adjacent_n": 112,
+      "adjacent_pct": 93.33,
+      "direction_agree_n": 101,
+      "direction_agree_pct": 84.17,
+      "direction_ge1_n": 102,
+      "direction_ge1_pct": 85.0,
+      "matrix_rows_to_cols": {
+        "0->0": 15,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 10,
+        "1->1": 28,
+        "1->2": 10,
+        "2->0": 8,
+        "2->1": 1,
+        "2->2": 48
+      },
+      "marginals_rows": {
+        "0": 15,
+        "1": 48,
+        "2": 57
+      },
+      "marginals_cols": {
+        "0": 33,
+        "1": 29,
+        "2": 58
+      },
+      "qwk_quadratic": 0.6357,
+      "qwk_linear": 0.6287,
+      "kappa_unweighted": 0.622
+    },
+    "D2_vs_D1": {
+      "n": 120,
+      "exact_n": 111,
+      "exact_pct": 92.5,
+      "adjacent_n": 120,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 115,
+      "direction_agree_pct": 95.83,
+      "direction_ge1_n": 116,
+      "direction_ge1_pct": 96.67,
+      "matrix_rows_to_cols": {
+        "0->0": 12,
+        "0->1": 4,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 27,
+        "1->2": 0,
+        "2->0": 0,
+        "2->1": 5,
+        "2->2": 72
+      },
+      "marginals_rows": {
+        "0": 16,
+        "1": 27,
+        "2": 77
+      },
+      "marginals_cols": {
+        "0": 12,
+        "1": 36,
+        "2": 72
+      },
+      "qwk_quadratic": 0.9224,
+      "qwk_linear": 0.8894,
+      "kappa_unweighted": 0.8596
+    },
+    "H0_vs_H1": {
+      "n": 120,
+      "exact_n": 101,
+      "exact_pct": 84.17,
+      "adjacent_n": 119,
+      "adjacent_pct": 99.17,
+      "direction_agree_n": 105,
+      "direction_agree_pct": 87.5,
+      "direction_ge1_n": 115,
+      "direction_ge1_pct": 95.83,
+      "matrix_rows_to_cols": {
+        "0->0": 12,
+        "0->1": 2,
+        "0->2": 1,
+        "1->0": 2,
+        "1->1": 34,
+        "1->2": 12,
+        "2->0": 0,
+        "2->1": 2,
+        "2->2": 55
+      },
+      "marginals_rows": {
+        "0": 15,
+        "1": 48,
+        "2": 57
+      },
+      "marginals_cols": {
+        "0": 14,
+        "1": 38,
+        "2": 68
+      },
+      "qwk_quadratic": 0.8107,
+      "qwk_linear": 0.7672,
+      "kappa_unweighted": 0.7314
+    },
+    "D0_vs_D1": {
+      "n": 120,
+      "exact_n": 91,
+      "exact_pct": 75.83,
+      "adjacent_n": 108,
+      "adjacent_pct": 90.0,
+      "direction_agree_n": 100,
+      "direction_agree_pct": 83.33,
+      "direction_ge1_n": 99,
+      "direction_ge1_pct": 82.5,
+      "matrix_rows_to_cols": {
+        "0->0": 12,
+        "0->1": 9,
+        "0->2": 12,
+        "1->0": 0,
+        "1->1": 24,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 3,
+        "2->2": 55
+      },
+      "marginals_rows": {
+        "0": 33,
+        "1": 29,
+        "2": 58
+      },
+      "marginals_cols": {
+        "0": 12,
+        "1": 36,
+        "2": 72
+      },
+      "qwk_quadratic": 0.5667,
+      "qwk_linear": 0.585,
+      "kappa_unweighted": 0.6038
+    },
+    "H1_vs_D0": {
+      "n": 120,
+      "exact_n": 86,
+      "exact_pct": 71.67,
+      "adjacent_n": 107,
+      "adjacent_pct": 89.17,
+      "direction_agree_n": 96,
+      "direction_agree_pct": 80.0,
+      "direction_ge1_n": 97,
+      "direction_ge1_pct": 80.83,
+      "matrix_rows_to_cols": {
+        "0->0": 12,
+        "0->1": 2,
+        "0->2": 0,
+        "1->0": 8,
+        "1->1": 23,
+        "1->2": 7,
+        "2->0": 13,
+        "2->1": 4,
+        "2->2": 51
+      },
+      "marginals_rows": {
+        "0": 14,
+        "1": 38,
+        "2": 68
+      },
+      "marginals_cols": {
+        "0": 33,
+        "1": 29,
+        "2": 58
+      },
+      "qwk_quadratic": 0.515,
+      "qwk_linear": 0.528,
+      "kappa_unweighted": 0.5412
+    }
+  },
+  "coverage_score2": {
+    "H0": {
+      "BASE5": {
+        "cov1_score2": 5,
+        "cov1_score_lt2": 1,
+        "cov0_score2": 4,
+        "cov0_score_lt2": 14,
+        "cov1_score_lt2_pids": [
+          "HQ25"
+        ],
+        "cov0_score2_pids": [
+          "HQ01",
+          "HQ26",
+          "HQ20",
+          "HQ24"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 9,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 4,
+        "cov0_score_lt2": 9,
+        "cov1_score_lt2_pids": [
+          "HQ06",
+          "HQ19"
+        ],
+        "cov0_score2_pids": [
+          "HQ01",
+          "HQ04",
+          "HQ26",
+          "HQ24"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 7,
+        "cov0_score_lt2": 7,
+        "cov1_score_lt2_pids": [
+          "HQ14",
+          "HQ21"
+        ],
+        "cov0_score2_pids": [
+          "HQ04",
+          "HQ03",
+          "HQ10",
+          "HQ01",
+          "HQ24",
+          "HQ18",
+          "HQ26"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 19,
+        "cov1_score_lt2": 5,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "HQ06",
+          "HQ04",
+          "HQ14",
+          "HQ24",
+          "HQ20"
+        ],
+        "cov0_score2_pids": []
+      }
+    },
+    "H1": {
+      "BASE5": {
+        "cov1_score2": 6,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 7,
+        "cov0_score_lt2": 11,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ01",
+          "HQ04",
+          "HQ26",
+          "HQ20",
+          "HQ19",
+          "HQ24",
+          "HQ18"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 11,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 5,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ03",
+          "HQ01",
+          "HQ04",
+          "HQ20",
+          "HQ26"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 10,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 8,
+        "cov0_score_lt2": 6,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ04",
+          "HQ03",
+          "HQ10",
+          "HQ01",
+          "HQ24",
+          "HQ18",
+          "HQ20",
+          "HQ26"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 21,
+        "cov1_score_lt2": 3,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "HQ04",
+          "HQ14",
+          "HQ24"
+        ],
+        "cov0_score2_pids": []
+      }
+    },
+    "D0": {
+      "BASE5": {
+        "cov1_score2": 4,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 3,
+        "cov0_score_lt2": 15,
+        "cov1_score_lt2_pids": [
+          "HQ03",
+          "HQ25"
+        ],
+        "cov0_score2_pids": [
+          "HQ01",
+          "HQ24",
+          "HQ18"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 3,
+        "cov0_score2": 4,
+        "cov0_score_lt2": 9,
+        "cov1_score_lt2_pids": [
+          "HQ09",
+          "HQ21",
+          "HQ19"
+        ],
+        "cov0_score2_pids": [
+          "HQ03",
+          "HQ01",
+          "HQ26",
+          "HQ24"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 8,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 6,
+        "cov0_score_lt2": 8,
+        "cov1_score_lt2_pids": [
+          "HQ14",
+          "HQ06"
+        ],
+        "cov0_score2_pids": [
+          "HQ04",
+          "HQ10",
+          "HQ01",
+          "HQ24",
+          "HQ18",
+          "HQ26"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 20,
+        "cov1_score_lt2": 4,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "HQ04",
+          "HQ18",
+          "HQ24",
+          "HQ20"
+        ],
+        "cov0_score2_pids": []
+      }
+    },
+    "D2": {
+      "BASE5": {
+        "cov1_score2": 6,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 9,
+        "cov0_score_lt2": 9,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ01",
+          "HQ07",
+          "HQ04",
+          "HQ26",
+          "HQ20",
+          "HQ19",
+          "HQ24",
+          "HQ18",
+          "HQ22"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 11,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 7,
+        "cov0_score_lt2": 6,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ03",
+          "HQ01",
+          "HQ11",
+          "HQ04",
+          "HQ20",
+          "HQ26",
+          "HQ24"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 10,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 8,
+        "cov0_score_lt2": 6,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ04",
+          "HQ03",
+          "HQ10",
+          "HQ01",
+          "HQ24",
+          "HQ18",
+          "HQ20",
+          "HQ26"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 22,
+        "cov1_score_lt2": 2,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "HQ24",
+          "HQ20"
+        ],
+        "cov0_score2_pids": []
+      }
+    },
+    "D1": {
+      "BASE5": {
+        "cov1_score2": 6,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 8,
+        "cov0_score_lt2": 10,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ01",
+          "HQ07",
+          "HQ04",
+          "HQ26",
+          "HQ20",
+          "HQ19",
+          "HQ24",
+          "HQ18"
+        ]
+      },
+      "RERANK5": {
+        "cov1_score2": 11,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 6,
+        "cov0_score_lt2": 7,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ03",
+          "HQ01",
+          "HQ04",
+          "HQ20",
+          "HQ26",
+          "HQ24"
+        ]
+      },
+      "FUSE5": {
+        "cov1_score2": 10,
+        "cov1_score_lt2": 0,
+        "cov0_score2": 8,
+        "cov0_score_lt2": 6,
+        "cov1_score_lt2_pids": [],
+        "cov0_score2_pids": [
+          "HQ04",
+          "HQ03",
+          "HQ10",
+          "HQ01",
+          "HQ24",
+          "HQ18",
+          "HQ20",
+          "HQ26"
+        ]
+      },
+      "ORACLE2": {
+        "cov1_score2": 20,
+        "cov1_score_lt2": 4,
+        "cov0_score2": 0,
+        "cov0_score_lt2": 0,
+        "cov1_score_lt2_pids": [
+          "HQ04",
+          "HQ13",
+          "HQ24",
+          "HQ20"
+        ],
+        "cov0_score2_pids": []
+      }
+    }
+  },
+  "sensitivity": {
+    "excl_NO_CONTEXT": {
+      "H1_vs_D1": {
+        "n": 96,
+        "exact_n": 90,
+        "exact_pct": 93.75,
+        "adjacent_n": 95,
+        "adjacent_pct": 98.96,
+        "direction_agree_n": 91,
+        "direction_agree_pct": 94.79,
+        "direction_ge1_n": 94,
+        "direction_ge1_pct": 97.92,
+        "matrix_rows_to_cols": {
+          "0->0": 0,
+          "0->1": 1,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 24,
+          "1->2": 3,
+          "2->0": 1,
+          "2->1": 1,
+          "2->2": 66
+        },
+        "marginals_rows": {
+          "0": 1,
+          "1": 27,
+          "2": 68
+        },
+        "marginals_cols": {
+          "0": 1,
+          "1": 26,
+          "2": 69
+        },
+        "qwk_quadratic": 0.7958,
+        "qwk_linear": 0.8302,
+        "kappa_unweighted": 0.8493
+      },
+      "D2_vs_D1_exact_n": 92,
+      "n": 96
+    },
+    "excl_ORACLE2": {
+      "H1_vs_D1": {
+        "n": 96,
+        "exact_n": 88,
+        "exact_pct": 91.67,
+        "adjacent_n": 96,
+        "adjacent_pct": 100.0,
+        "direction_agree_n": 91,
+        "direction_agree_pct": 94.79,
+        "direction_ge1_n": 93,
+        "direction_ge1_pct": 96.88,
+        "matrix_rows_to_cols": {
+          "0->0": 11,
+          "0->1": 3,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 30,
+          "1->2": 5,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 47
+        },
+        "marginals_rows": {
+          "0": 14,
+          "1": 35,
+          "2": 47
+        },
+        "marginals_cols": {
+          "0": 11,
+          "1": 33,
+          "2": 52
+        },
+        "qwk_quadratic": 0.9165,
+        "qwk_linear": 0.8855,
+        "kappa_unweighted": 0.8594
+      },
+      "D2_vs_D1_exact_n": 89,
+      "n": 96
+    },
+    "only_5chunk_BASE_RERANK_FUSE": {
+      "H1_vs_D1": {
+        "n": 72,
+        "exact_n": 69,
+        "exact_pct": 95.83,
+        "adjacent_n": 72,
+        "adjacent_pct": 100.0,
+        "direction_agree_n": 70,
+        "direction_agree_pct": 97.22,
+        "direction_ge1_n": 71,
+        "direction_ge1_pct": 98.61,
+        "matrix_rows_to_cols": {
+          "0->0": 0,
+          "0->1": 1,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 22,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 47
+        },
+        "marginals_rows": {
+          "0": 1,
+          "1": 24,
+          "2": 47
+        },
+        "marginals_cols": {
+          "0": 0,
+          "1": 23,
+          "2": 49
+        },
+        "qwk_quadratic": 0.9128,
+        "qwk_linear": 0.9092,
+        "kappa_unweighted": 0.9073
+      },
+      "D2_vs_D1_exact_n": 70,
+      "n": 72
+    },
+    "only_ORACLE2": {
+      "H1_vs_D1": {
+        "n": 24,
+        "exact_n": 21,
+        "exact_pct": 87.5,
+        "adjacent_n": 23,
+        "adjacent_pct": 95.83,
+        "direction_agree_n": 21,
+        "direction_agree_pct": 87.5,
+        "direction_ge1_n": 23,
+        "direction_ge1_pct": 95.83,
+        "matrix_rows_to_cols": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 2,
+          "1->2": 1,
+          "2->0": 1,
+          "2->1": 1,
+          "2->2": 19
+        },
+        "marginals_rows": {
+          "0": 0,
+          "1": 3,
+          "2": 21
+        },
+        "marginals_cols": {
+          "0": 1,
+          "1": 3,
+          "2": 20
+        },
+        "qwk_quadratic": 0.3143,
+        "qwk_linear": 0.4286,
+        "kappa_unweighted": 0.5102
+      },
+      "D2_vs_D1_exact_n": 22,
+      "n": 24
+    }
+  },
+  "item_scores": [
+    {
+      "jid": "J080",
+      "pid": "HQ09",
+      "arm": "BASE5",
+      "batch": 1,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅Recurrent-KIF侧准确，RegCL侧称无法确认，缺比较关系。",
+      "H1_halluc": false,
+      "D1_reason": "仅覆盖Recurrent-KIF一侧，未覆盖RegCL及二者融合依据差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J041",
+      "pid": "HQ06",
+      "arm": "ORACLE2",
+      "batch": 1,
+      "H0": 1,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧梯度操作机制均准确，附加表述受上下文支持，无矛盾。",
+      "H1_halluc": false,
+      "D1_reason": "两侧梯度操作机制均准确，核心差异清楚；未展开的效应细节非关键。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J046",
+      "pid": "HQ03",
+      "arm": "RERANK5",
+      "batch": 1,
+      "H0": 1,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "残基/序列图描述符与原子级消息传递的侧重对比正确，细节受支持。",
+      "H1_halluc": false,
+      "D1_reason": "两侧图结构描述符与原子级消息传递对比准确，核心侧重一致。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J064",
+      "pid": "HQ04",
+      "arm": "FUSE5",
+      "batch": 1,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "R2F梯度重建与解码器迁移、VKCR子空间定位与反事实重绑定均准确。",
+      "H1_halluc": false,
+      "D1_reason": "R2F梯度重建迁移与VKCR子空间反事实重绑定均覆盖，差异准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J022",
+      "pid": "HQ02",
+      "arm": "BASE5",
+      "batch": 1,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "Seed-Prover侧准确，EconProver仅述目标，具体策略称无法确认。",
+      "H1_halluc": false,
+      "D1_reason": "Seed-Prover完整，EconProver仅述经济性目标，漏关键策略设计。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J077",
+      "pid": "HQ01",
+      "arm": "NO_CONTEXT",
+      "batch": 1,
+      "H0": 1,
+      "H1": 1,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "生成期干预与检测区分正确，但两侧核心机制细节缺失且表述泛化。",
+      "H1_halluc": false,
+      "D1_reason": "两侧分别为生成时验证干预与风险检测，核心差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J042",
+      "pid": "HQ10",
+      "arm": "RERANK5",
+      "batch": 1,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧越狱输入组织方式均准确，且细节受上下文支持。",
+      "H1_halluc": false,
+      "D1_reason": "Response Attack与HILL构造方式及组件均覆盖，对比准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J031",
+      "pid": "HQ07",
+      "arm": "NO_CONTEXT",
+      "batch": 1,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "对比方向大致正确，但两侧具体机制均未覆盖，仅有泛化概括。",
+      "H1_halluc": false,
+      "D1_reason": "仅概括注意力与鲁棒化，漏双方具体核心机制，方向未错。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J008",
+      "pid": "HQ12",
+      "arm": "ORACLE2",
+      "batch": 1,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "PS-LoRA双正则与幅度合并、CoPre-MoE专家整合与分解均准确。",
+      "H1_halluc": false,
+      "D1_reason": "PS-LoRA双重正则与合并、CoPre-MoE重叠整合及分解均准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J029",
+      "pid": "HQ11",
+      "arm": "FUSE5",
+      "batch": 1,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "无标签无监督路由与RoMA成功邻居正则均覆盖准确，无幻觉。",
+      "H1_halluc": false,
+      "D1_reason": "无监督子类识别与成功邻居正则共享专家选择均准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J057",
+      "pid": "HQ13",
+      "arm": "NO_CONTEXT",
+      "batch": 1,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "区分分解模块与度量的方向正确，但两者具体用途缺失或泛化。",
+      "H1_halluc": false,
+      "D1_reason": "点出模块与指标之别，但漏提高数据利用效率及模型筛选用途。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J085",
+      "pid": "HQ14",
+      "arm": "BASE5",
+      "batch": 1,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅HAM侧准确，单适配器方案称无法确认，缺比较结论。",
+      "H1_halluc": false,
+      "D1_reason": "仅覆盖HAM一侧，未覆盖单适配器漂移补偿方案及二者差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J009",
+      "pid": "HQ01",
+      "arm": "BASE5",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧核心结论与差异准确；DSVD并行自验证与动态回滚细节未展开但语义等价",
+      "H1_halluc": false,
+      "D1_reason": "正确区分DSVD解码期自验证纠错与HaluNet单次生成风险估计。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J094",
+      "pid": "HQ06",
+      "arm": "NO_CONTEXT",
+      "batch": 2,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "SGTM显著性筛选、RLCP对比惩罚均非gold机制，属编造且与双流梯度反转矛盾",
+      "H1_halluc": true,
+      "D1_reason": "RLCP误作对比或惩罚项，遗漏双流与梯度反转等核心机制。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J093",
+      "pid": "HQ09",
+      "arm": "RERANK5",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧机制与差异完整覆盖，额外细节均由给定上下文支持",
+      "H1_halluc": false,
+      "D1_reason": "准确覆盖动态参数重要性与权重优化合并两种依据及其差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J006",
+      "pid": "HQ04",
+      "arm": "ORACLE2",
+      "batch": 2,
+      "H0": 1,
+      "H1": 1,
+      "D0": 0,
+      "D2": 2,
+      "D1": 1,
+      "H1_reason": "VKCR仅述定位与效果，缺少反事实重绑定及偏向非敏感替代的关键机制",
+      "H1_halluc": false,
+      "D1_reason": "R2F与VKCR子空间编辑方向正确，但漏掉反事实重绑定。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J065",
+      "pid": "HQ07",
+      "arm": "BASE5",
+      "batch": 2,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "AttentionGS缺随机初始化直接重建及几何/纹理两阶段注意力机制",
+      "H1_halluc": false,
+      "D1_reason": "正确概括AttentionGS结构注意力与稀疏Wild扩散细化等差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J023",
+      "pid": "HQ03",
+      "arm": "FUSE5",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧核心侧重与差异准确，分层GNN概括为可扩展轨迹分析",
+      "H1_halluc": false,
+      "D1_reason": "正确区分可扩展轨迹GNN分析与序列预测系综统计代理模型。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J081",
+      "pid": "HQ13",
+      "arm": "BASE5",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "模块用途与指标用途均准确，差异清晰，无不支持内容",
+      "H1_halluc": false,
+      "D1_reason": "准确说明前者提高数据利用的模型模块，后者为快速选模型指标。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J050",
+      "pid": "HQ02",
+      "arm": "RERANK5",
+      "batch": 2,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "EconProver仅述开销动机，缺动态CoT切换与可训练前缀并行扩展RL",
+      "H1_halluc": false,
+      "D1_reason": "Seed覆盖完整；EconProver仅述成本动机并称无法确认策略设计。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J015",
+      "pid": "HQ10",
+      "arm": "FUSE5",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "Response Attack上下文启动与HILL学习风格组件均准确覆盖",
+      "H1_halluc": false,
+      "D1_reason": "准确覆盖上下文启动触发与学习风格结构化提示两种组织方式。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J053",
+      "pid": "HQ14",
+      "arm": "RERANK5",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧组织方式与差异准确，未提重要性标量但不影响核心结论",
+      "H1_halluc": false,
+      "D1_reason": "正确对比HAM分组合并与单适配器漂移补偿及任务差异条件。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J034",
+      "pid": "HQ12",
+      "arm": "NO_CONTEXT",
+      "batch": 2,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "PS-LoRA泛化失准，CoPre-MoE扩展专家池/路由复用与固定容量池矛盾",
+      "H1_halluc": true,
+      "D1_reason": "CoPre-MoE误写为扩展池和路由复用，遗漏选择整合与分解。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J030",
+      "pid": "HQ11",
+      "arm": "ORACLE2",
+      "batch": 2,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "无监督路由与流形正则成功邻居机制均准确覆盖，差异正确",
+      "H1_halluc": false,
+      "D1_reason": "准确对比无监督子结构识别与成功邻居流形正则路由。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J047",
+      "pid": "HQ04",
+      "arm": "NO_CONTEXT",
+      "batch": 3,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "两侧均泛化为重参数化与知识校准，与gold机制不符且无上下文支持",
+      "H1_halluc": true,
+      "D1_reason": "两侧机制均被泛化改写，VKCR的校准约束说法无依据，核心流程缺失。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J070",
+      "pid": "HQ13",
+      "arm": "RERANK5",
+      "batch": 3,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧用途与差异均准确：建模高低能频率提升数据利用 vs 分层模型选择指标",
+      "H1_halluc": false,
+      "D1_reason": "准确区分SEMPO模块用途与Ω作为快速模型选择指标的用途。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J096",
+      "pid": "HQ07",
+      "arm": "RERANK5",
+      "batch": 3,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "AttentionGS侧准确；明确无法确认Sparse-View机制，仅覆盖一侧并遗漏差异",
+      "H1_halluc": false,
+      "D1_reason": "完整说明AttentionGS，但未给出Sparse-View核心机制，比较不完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J044",
+      "pid": "HQ01",
+      "arm": "RERANK5",
+      "batch": 3,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧核心机制与差异正确：解码期自验证纠正 vs 内部信号轻量风险估计",
+      "H1_halluc": false,
+      "D1_reason": "两侧机制及解码期自验证纠错与内部信号风险估计的核心差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J062",
+      "pid": "HQ02",
+      "arm": "FUSE5",
+      "batch": 3,
+      "H0": 1,
+      "H1": 1,
+      "D0": 0,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "Seed-Prover侧完整；EconProver仅述开销背景并称无法确认具体策略",
+      "H1_halluc": false,
+      "D1_reason": "完整覆盖Seed-Prover，但未说明EconProver具体推理策略，比较不完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J007",
+      "pid": "HQ11",
+      "arm": "NO_CONTEXT",
+      "batch": 3,
+      "H0": 0,
+      "H1": 1,
+      "D0": 0,
+      "D2": 0,
+      "D1": 1,
+      "H1_reason": "仅抓到SMoE-VAE无标签；两侧具体机制泛化并增添无上下文支持的信号",
+      "H1_halluc": true,
+      "D1_reason": "SMoE无标签方向正确，但遗漏RoMA流形邻域机制，并含无支持的路由及任务损失细节。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J035",
+      "pid": "HQ10",
+      "arm": "ORACLE2",
+      "batch": 3,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧组织方式准确：辅助LLM温和回答作上下文引导 vs 四组件学习式查询重构",
+      "H1_halluc": false,
+      "D1_reason": "准确覆盖Response Attack的上下文引导和HILL的四组件学习式重构。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J051",
+      "pid": "HQ06",
+      "arm": "BASE5",
+      "batch": 3,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "SGTM侧准确；RLCP明确无法确认，遗漏双流训练与深层梯度反转机制",
+      "H1_halluc": false,
+      "D1_reason": "完整说明SGTM，但明确未给出RLCP机制，无法完成核心比较。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J100",
+      "pid": "HQ14",
+      "arm": "FUSE5",
+      "batch": 3,
+      "H0": 1,
+      "H1": 2,
+      "D0": 1,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧知识组织方式正确：多适配器分组合并 vs 单适配器漂移补偿与特征蒸馏",
+      "H1_halluc": false,
+      "D1_reason": "正确对比多适配器分组合并与单适配器持续学习加漂移补偿的组织方式。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J114",
+      "pid": "HQ03",
+      "arm": "ORACLE2",
+      "batch": 3,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧侧重准确：序列预测接触图系综统计 vs 聚合局部信息可扩展分析动力学",
+      "H1_halluc": false,
+      "D1_reason": "准确区分GeoGraph图描述符代理预测与分层聚合降低开销的侧重点。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J088",
+      "pid": "HQ12",
+      "arm": "BASE5",
+      "batch": 3,
+      "H0": 1,
+      "H1": 1,
+      "D0": 0,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "CoPre-MoE漏重叠专家整合；PS-LoRA称无法确认双重正则与幅度合并",
+      "H1_halluc": false,
+      "D1_reason": "仅说明CoPre-MoE部分专家处理，未说明PS-LoRA整合方式，比较不完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J043",
+      "pid": "HQ09",
+      "arm": "FUSE5",
+      "batch": 3,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧融合依据正确：动态参数重要性分布迭代融合 vs 最小化预测差异的权重优化",
+      "H1_halluc": false,
+      "D1_reason": "准确区分动态重要性驱动的迭代融合与最小化预测差异的权值优化合并。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J120",
+      "pid": "HQ02",
+      "arm": "ORACLE2",
+      "batch": 4,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧测试时策略及关键差异均准确覆盖，与参考答案等价",
+      "H1_halluc": false,
+      "D1_reason": "两侧机制和关键差异均覆盖，表述与参考一致。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J054",
+      "pid": "HQ01",
+      "arm": "FUSE5",
+      "batch": 4,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "DSVD并行自验证加动态回滚与HaluNet轻量内部信号风险估计均准确",
+      "H1_halluc": false,
+      "D1_reason": "DSVD回滚纠错与HaluNet轻量风险估计均准确覆盖。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J079",
+      "pid": "HQ11",
+      "arm": "BASE5",
+      "batch": 4,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "SMoE-VAE侧准确；RoMA仅提统一任务理解，未答路由依赖信息",
+      "H1_halluc": false,
+      "D1_reason": "覆盖SMoE-VAE侧，但未说明RoMA路由依赖邻近正确样本及相似任务共享专家。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J036",
+      "pid": "HQ12",
+      "arm": "RERANK5",
+      "batch": 4,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "CoPre-MoE侧完整；PS-LoRA遗漏双重正则与幅度合并策略",
+      "H1_halluc": false,
+      "D1_reason": "两侧均有涉及，但遗漏PS-LoRA双重正则/幅度约束及按幅度合并顺序适配器。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J115",
+      "pid": "HQ03",
+      "arm": "NO_CONTEXT",
+      "batch": 4,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "无上下文却编造原子距离角度图与粗粒化池化，与参考答案矛盾",
+      "H1_halluc": true,
+      "D1_reason": "GeoGraph与层次几何机制核心表述均与参考不符，且编造具体图特征与池化用途。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J119",
+      "pid": "HQ14",
+      "arm": "ORACLE2",
+      "batch": 4,
+      "H0": 1,
+      "H1": 1,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧知识组织机制准确，但遗漏单适配器优于多适配器等结论限定",
+      "H1_halluc": false,
+      "D1_reason": "HAM分组剪枝缩放合并与单适配器闭式漂移纠错均覆盖，核心差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J104",
+      "pid": "HQ04",
+      "arm": "BASE5",
+      "batch": 4,
+      "H0": 1,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "VKCR关联子空间反事实重绑定与R2F梯度解码器代理迁移均准确",
+      "H1_halluc": false,
+      "D1_reason": "VKCR子空间定位重绑定与R2F梯度重建迁移均覆盖，差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J026",
+      "pid": "HQ13",
+      "arm": "FUSE5",
+      "batch": 4,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "内部频谱分解模块与模型选择指标的功能区分均与参考答案等价",
+      "H1_halluc": false,
+      "D1_reason": "前者为建模高低能频率的内部模块，后者为模型选择指标，区分准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J069",
+      "pid": "HQ07",
+      "arm": "FUSE5",
+      "batch": 4,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "AttentionGS侧准确；另一方法因上下文仅有标题而完全未覆盖",
+      "H1_halluc": false,
+      "D1_reason": "准确覆盖AttentionGS；但以信息不足为由未说明Sparse-View机制，比较不完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J067",
+      "pid": "HQ09",
+      "arm": "ORACLE2",
+      "batch": 4,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "融合依据准确：参数重要性分布对比最小化预测差异的权重优化",
+      "H1_halluc": false,
+      "D1_reason": "两侧融合依据均覆盖，Recurrent-KIF重要性分布与RegCL权重优化对应准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J095",
+      "pid": "HQ10",
+      "arm": "NO_CONTEXT",
+      "batch": 4,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "HILL多层子提示递进说法无依据且偏离学习风格重构；Response侧过泛",
+      "H1_halluc": true,
+      "D1_reason": "HILL被误述为分层多阶段子提示，Response Attack关键流程亦缺失，含无依据细节。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J112",
+      "pid": "HQ06",
+      "arm": "RERANK5",
+      "batch": 4,
+      "H0": 1,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "选择性梯度零掩码与双流深层梯度反转的机制对比准确",
+      "H1_halluc": false,
+      "D1_reason": "SGTM零掩码专用参数与RLCP双流深层梯度反转均准确，核心差异清楚。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J113",
+      "pid": "HQ13",
+      "arm": "ORACLE2",
+      "batch": 5,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 1,
+      "H1_reason": "两侧用途均准确：谱分解建模高低能频率以利用预训练数据，Ω分层刻画模型族并辅助快速选型。",
+      "H1_halluc": false,
+      "D1_reason": "覆盖两侧方向，但遗漏SEMPO模块提高数据利用效率并支持轻量预测模型这一关键用途。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J068",
+      "pid": "HQ03",
+      "arm": "BASE5",
+      "batch": 5,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧侧重与机制均对应：GeoGraph序列到接触拓扑集合统计替代，层级方法保原子细节降内存与运行开销。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分GeoGraph序列到接触图统计的代理模型与层级聚合保留原子细节的可扩展分析。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J018",
+      "pid": "HQ01",
+      "arm": "ORACLE2",
+      "batch": 5,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "准确区分解码期并行自验证加动态回滚纠错与基于内部信号的答案级幻觉风险估计。",
+      "H1_halluc": false,
+      "D1_reason": "准确说明DSVD解码期并行自验证与动态回滚，以及HaluNet内部信号风险评分而非纠错。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J017",
+      "pid": "HQ06",
+      "arm": "FUSE5",
+      "batch": 5,
+      "H0": 2,
+      "H1": 2,
+      "D0": 1,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "零掩码专用参数更新与双流深层梯度反转的核心差异及噪声、对抗微调鲁棒性均准确。",
+      "H1_halluc": false,
+      "D1_reason": "准确对比SGTM零掩码梯度隔离与RLCP双流深层梯度反转解耦事实关联。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J027",
+      "pid": "HQ12",
+      "arm": "FUSE5",
+      "batch": 5,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "CoPre-MoE准确；PS-LoRA仅述子空间对齐，漏双重正则与幅度合并策略。",
+      "H1_halluc": false,
+      "D1_reason": "PS-LoRA只答优化子空间对齐，遗漏双重正则与幅度合并；CoPre-MoE部分准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J004",
+      "pid": "HQ02",
+      "arm": "NO_CONTEXT",
+      "batch": 5,
+      "H0": 1,
+      "H1": 0,
+      "D0": 1,
+      "D2": 0,
+      "D1": 1,
+      "H1_reason": "两侧具体机制均无依据编造（引理分解回溯、按难度早停等），仅方向大致相符。",
+      "H1_halluc": true,
+      "D1_reason": "仅给出上限/效率的泛化方向，缺少关键机制，并加入未支持的引理分解、自适应停止等细节。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J086",
+      "pid": "HQ07",
+      "arm": "ORACLE2",
+      "batch": 5,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧机制完整对应：几何与纹理注意力及不透明度加权梯度，扩散视图细化与伪视图高斯复制。",
+      "H1_halluc": false,
+      "D1_reason": "准确对比AttentionGS结构注意力无初始化重建与野生稀疏视图扩散细化、伪视图复制机制。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J108",
+      "pid": "HQ11",
+      "arm": "RERANK5",
+      "batch": 5,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 2,
+      "D1": 1,
+      "H1_reason": "RoMA准确；SMoE-VAE仅答不依赖真值标签，漏子类别结构结论并称输入信号未说明。",
+      "H1_halluc": false,
+      "D1_reason": "覆盖无标签与RoMA成功邻居正则，但遗漏无监督专家识别超越人工边界的子类别结构。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J082",
+      "pid": "HQ10",
+      "arm": "BASE5",
+      "batch": 5,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "Response Attack准确；称无法确认HILL组织方式，仅覆盖一侧且未给出比较差异。",
+      "H1_halluc": false,
+      "D1_reason": "仅覆盖Response Attack；因上下文未述HILL而未答其学习风格组件组织，比较不完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J078",
+      "pid": "HQ09",
+      "arm": "NO_CONTEXT",
+      "batch": 5,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "两侧均与gold矛盾或失真：称RegCL不显式合并历史知识，并编造正则、蒸馏约束。",
+      "H1_halluc": true,
+      "D1_reason": "称RegCL不合并历史知识，与gold的合并SAM适配模块相反；Recurrent机制亦偏离重要性分布及剪枝合并。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J066",
+      "pid": "HQ14",
+      "arm": "NO_CONTEXT",
+      "batch": 5,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅概括多适配器与单适配器对比，漏重要性标量、动态分组、分类器过时与蒸馏等关键限定。",
+      "H1_halluc": false,
+      "D1_reason": "仅概括多适配器与单共享适配器，遗漏HAM分组剪枝合并及单适配器关于分类器过时的关键论据。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J097",
+      "pid": "HQ04",
+      "arm": "RERANK5",
+      "batch": 5,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "R2F从LoRA重建全模型梯度方向与VKCR关联条件子空间定位加反事实重绑定均准确。",
+      "H1_halluc": false,
+      "D1_reason": "准确对比R2F从LoRA重建全模型梯度方向与VKCR关联条件子空间定位及反事实重绑定。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J087",
+      "pid": "HQ22",
+      "arm": "RERANK5",
+      "batch": 6,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅给出SFA顺序平均与HAM名称定位，未覆盖检查点合并及适配器动态分组归并。",
+      "H1_halluc": false,
+      "D1_reason": "仅粗述SFA和HAM名称定位，未实质覆盖HAM路径及比较关键差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J052",
+      "pid": "HQ27",
+      "arm": "BASE5",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧环节与关系准确：前端形式程序求解与训练期定理证明器奖励。",
+      "H1_halluc": false,
+      "D1_reason": "分别覆盖求解核心的外部求解器路径与训练监督的定理证明器奖励路径。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J058",
+      "pid": "HQ19",
+      "arm": "ORACLE2",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧路径与关键差异准确：现成agent迭代推理对照隐变量自监督精炼。",
+      "H1_halluc": false,
+      "D1_reason": "覆盖FAEA直接复用agent与R&B-EnCoRe隐变量自监督蒸馏两条路径及差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J090",
+      "pid": "HQ24",
+      "arm": "FUSE5",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "低秩/量化与稀疏支撑及混合适配差异准确，附加细节均受上下文支持。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分低秩/量化低秩与激活显著性稀疏支持及混合适配。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J089",
+      "pid": "HQ25",
+      "arm": "ORACLE2",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "叙事角色沉浸多模态与进化搜索M2S模板的核心机制差异正确。",
+      "H1_halluc": false,
+      "D1_reason": "覆盖MIRAGE叙事角色多模态构造与X-Teaming进化搜索模板的核心差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J110",
+      "pid": "HQ20",
+      "arm": "NO_CONTEXT",
+      "batch": 6,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "颠倒范围并编造保留通用能力，与参考答案隐式关联及负面影响结论矛盾。",
+      "H1_halluc": true,
+      "D1_reason": "把两者范围反转，并称曲率编辑尽量保留通用能力，与gold矛盾。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J063",
+      "pid": "HQ21",
+      "arm": "BASE5",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "视觉内容/辅助图像与历史回复两类上下文信号的差异准确。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分视觉中心上下文与辅助图像对历史回复启动的差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J003",
+      "pid": "HQ16",
+      "arm": "BASE5",
+      "batch": 6,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "PerMU侧准确，但UUE侧称无法确认，未覆盖目标对象差异。",
+      "H1_halluc": false,
+      "D1_reason": "PerMU侧正确，但未覆盖UUE修改目标，无法形成完整比较。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J074",
+      "pid": "HQ15",
+      "arm": "NO_CONTEXT",
+      "batch": 6,
+      "H0": 1,
+      "H1": 1,
+      "D0": 2,
+      "D2": 0,
+      "D1": 1,
+      "H1_reason": "核心方向对，但遗漏位姿/稠密点云与结构注意力，强制不透明度无依据。",
+      "H1_halluc": true,
+      "D1_reason": "核心差异方向正确，但含不支持的强制不透明度等细节且遗漏结构注意力。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J084",
+      "pid": "HQ17",
+      "arm": "RERANK5",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "推理时输入选择引导与视觉编码器时序表征的作用环节差异准确。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分推理时输入不确定度引导与编码器内时序表征增强的不同环节。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J103",
+      "pid": "HQ26",
+      "arm": "NO_CONTEXT",
+      "batch": 6,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "将REVEAL误判为需训练的方法并虚构证据对齐机制，与参考答案矛盾。",
+      "H1_halluc": true,
+      "D1_reason": "将REVEAL误述为训练或微调方法框架，与gold的诊断基准定位相反。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J111",
+      "pid": "HQ18",
+      "arm": "FUSE5",
+      "batch": 6,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "DyDiT动态计算分配与PrediT线性多步预测的差异及关系准确。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分DyDiT动态计算分配与PrediT训练无关多步预测减迭代开销。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J106",
+      "pid": "HQ26",
+      "arm": "BASE5",
+      "batch": 7,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧定位与差异准确，细节均由给定上下文支持",
+      "H1_halluc": false,
+      "D1_reason": "准确覆盖不确定性引导与REVEAL诊断基准的定位差异，探针细节有上下文支持。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J102",
+      "pid": "HQ21",
+      "arm": "RERANK5",
+      "batch": 7,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "准确区分视觉内容/辅助图像与历史回复两类上下文信号",
+      "H1_halluc": false,
+      "D1_reason": "明确区分VisCo视觉对话与辅助图像、Response Attack前序回复启动两种上下文信号。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J072",
+      "pid": "HQ17",
+      "arm": "FUSE5",
+      "batch": 7,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "准确指出推理期输入选择与编码器时序建模的不同环节",
+      "H1_halluc": false,
+      "D1_reason": "准确说明前者推理阶段选择输入、后者视觉编码器内建模时序，作用环节差异清楚。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J010",
+      "pid": "HQ20",
+      "arm": "BASE5",
+      "batch": 7,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧遗忘范围与机制对照准确，附加细节有上下文支持",
+      "H1_halluc": false,
+      "D1_reason": "覆盖PerMU目标及隐式关联与曲率编辑未目标记忆的范围差异，细节与参考一致。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J045",
+      "pid": "HQ25",
+      "arm": "NO_CONTEXT",
+      "batch": 7,
+      "H0": 0,
+      "H1": 1,
+      "D0": 0,
+      "D2": 0,
+      "D1": 1,
+      "H1_reason": "仅笼统概括，且编造多智能体迭代等机制，缺具体差异",
+      "H1_halluc": true,
+      "D1_reason": "仅粗述伪装构造与进化搜索，漏MIRAGE视觉叙事及X模板细节，并含多智能体等无依据说法。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J099",
+      "pid": "HQ27",
+      "arm": "RERANK5",
+      "batch": 7,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "准确区分求解前端形式化与训练期定理证明器监督",
+      "H1_halluc": false,
+      "D1_reason": "准确区分形式程序生成位于求解核心、定理证明器位于训练监督奖励环节。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J049",
+      "pid": "HQ16",
+      "arm": "RERANK5",
+      "batch": 7,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅覆盖PerMU，UUE侧称无法确认，缺比较结论",
+      "H1_halluc": false,
+      "D1_reason": "只答出PerMU一侧，未说明UUE的修改目标，无法完成对比。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J107",
+      "pid": "HQ19",
+      "arm": "NO_CONTEXT",
+      "batch": 7,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "两侧机制均编造且与gold矛盾，比较方向错误",
+      "H1_halluc": true,
+      "D1_reason": "将两者机制改为先验动作约束与检索行为条件化，核心路径和差异错误且无依据。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J039",
+      "pid": "HQ18",
+      "arm": "ORACLE2",
+      "batch": 7,
+      "H0": 2,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "准确区分动态计算分配与线性多步特征预测两个环节",
+      "H1_halluc": false,
+      "D1_reason": "准确说明DyDiT动态宽度与空间token、PrediT训练无关线性多步预测的环节差异。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J024",
+      "pid": "HQ24",
+      "arm": "ORACLE2",
+      "batch": 7,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "LoRA/QLoRA与Super覆盖正确，但Supra一侧完全缺失",
+      "H1_halluc": false,
+      "D1_reason": "覆盖LoRA/QLoRA与Super的差异，但未覆盖Supra与低秩适配结合的策略。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J092",
+      "pid": "HQ22",
+      "arm": "FUSE5",
+      "batch": 7,
+      "H0": 1,
+      "H1": 1,
+      "D0": 0,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅标题级概括，两侧具体合并机制与关键差异均缺失",
+      "H1_halluc": false,
+      "D1_reason": "只概括方法名与粗路径，漏掉检查点合并及适配器动态分组、剪枝缩放等机制。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J013",
+      "pid": "HQ15",
+      "arm": "BASE5",
+      "batch": 7,
+      "H0": 1,
+      "H1": 1,
+      "D0": 0,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "AttentionGS覆盖充分，PointGS点云使用方式未覆盖",
+      "H1_halluc": false,
+      "D1_reason": "只说明AttentionGS随机初始化，未给出PointGS用稠密点云初始化的方式，无法完成对比。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J038",
+      "pid": "HQ16",
+      "arm": "FUSE5",
+      "batch": 8,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅覆盖PerMU侧，UUE侧称无法确认；缺适配器与近零子空间要点。",
+      "H1_halluc": false,
+      "D1_reason": "仅说明PerMU，明确无法确认UUE修改对象，未完成两侧比较。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J028",
+      "pid": "HQ17",
+      "arm": "ORACLE2",
+      "batch": 8,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧作用环节与关键差异均准确，与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "两侧作用环节与核心机制均有覆盖，作用阶段差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J012",
+      "pid": "HQ20",
+      "arm": "RERANK5",
+      "batch": 8,
+      "H0": 1,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧遗忘范围差异覆盖正确，附加细节受上下文支持。",
+      "H1_halluc": false,
+      "D1_reason": "两侧遗忘范围差异及关键实现均覆盖，附加细节有上下文支持。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J040",
+      "pid": "HQ18",
+      "arm": "NO_CONTEXT",
+      "batch": 8,
+      "H0": 1,
+      "H1": 1,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "方向正确，但误述DyDiT为单步内部，且漏PrediT线性多步与校正器。",
+      "H1_halluc": false,
+      "D1_reason": "两侧动态计算分配与跨步预测路径概括正确，关键差异成立。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J005",
+      "pid": "HQ24",
+      "arm": "NO_CONTEXT",
+      "batch": 8,
+      "H0": 1,
+      "H1": 0,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "Super/Supra实现与gold矛盾，并含基座冻结/量化等无依据说法。",
+      "H1_halluc": true,
+      "D1_reason": "LoRA侧较完整；Super/Supra仅泛称选择性适配，遗漏关键稀疏支持集及与LoRA结合。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J061",
+      "pid": "HQ15",
+      "arm": "RERANK5",
+      "batch": 8,
+      "H0": 1,
+      "H1": 1,
+      "D0": 0,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅覆盖AttentionGS侧，PointGS初始化依据不足，未形成完整对比。",
+      "H1_halluc": false,
+      "D1_reason": "仅充分覆盖AttentionGS，未能说明PointGS的点云初始化路径。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J037",
+      "pid": "HQ27",
+      "arm": "FUSE5",
+      "batch": 8,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧形式化生成与训练期验证环节及差异与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "形式化求解环节与训练奖励验证环节均准确覆盖，差异清晰。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J011",
+      "pid": "HQ22",
+      "arm": "ORACLE2",
+      "batch": 8,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "SFA与HAM实现路径及关键差异均准确，与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "SFA检查点平均与HAM适配器分层归并两侧机制均完整准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J056",
+      "pid": "HQ25",
+      "arm": "BASE5",
+      "batch": 8,
+      "H0": 1,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧核心构造机制与差异覆盖准确，与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "一侧为多模态叙事沉浸，一侧为进化式模板搜索，核心机制与差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J032",
+      "pid": "HQ19",
+      "arm": "BASE5",
+      "batch": 8,
+      "H0": 1,
+      "H1": 2,
+      "D0": 0,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧降低监督的实现路径与关键差异覆盖准确，与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "复用LLM智能体迭代推理与自监督蒸馏动作预测推理的路径差异覆盖完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J019",
+      "pid": "HQ26",
+      "arm": "RERANK5",
+      "batch": 8,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "方法框架与诊断基准的定位差异准确，与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分无需微调的引导方法与诊断型压力测试基准的定位。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J105",
+      "pid": "HQ21",
+      "arm": "FUSE5",
+      "batch": 8,
+      "H0": 1,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "视觉情境信号与历史回复启动信号的对比准确，与参考答案等价。",
+      "H1_halluc": false,
+      "D1_reason": "视觉情境信号与历史回复启动信号两侧均覆盖，关键差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J118",
+      "pid": "HQ22",
+      "arm": "NO_CONTEXT",
+      "batch": 9,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "两侧机制均编造（Fisher重要性、硬掩码），与gold完全不符。",
+      "H1_halluc": true,
+      "D1_reason": "将SFA误作稀疏重要性合并、HAM误作硬掩码隔离，与检查点合并及适配器动态分组不符，且含无依据细节。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J091",
+      "pid": "HQ20",
+      "arm": "FUSE5",
+      "batch": 9,
+      "H0": 1,
+      "H1": 2,
+      "D0": 1,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧范围与差异正确，附加细节均由context支持。",
+      "H1_halluc": false,
+      "D1_reason": "双方机制、作用层次及对未目标记忆和下游任务的影响均与参考答案一致。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J016",
+      "pid": "HQ24",
+      "arm": "BASE5",
+      "batch": 9,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "低秩与稀疏显著性/混合路径均准确，量化细节有context支持。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分低秩/量化适配与Wanda显著性稀疏支持及LoRA混合路径。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J059",
+      "pid": "HQ17",
+      "arm": "NO_CONTEXT",
+      "batch": 9,
+      "H0": 1,
+      "H1": 1,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧环节大体正确，附加阶段措辞略泛，漏动作进程与互补性。",
+      "H1_halluc": false,
+      "D1_reason": "准确指出推理引导与编码器内时序建模的不同作用环节，差异结论正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J020",
+      "pid": "HQ26",
+      "arm": "FUSE5",
+      "batch": 9,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "方法定位与差异准确，五类探针等细节有context支持。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分训练无关引导方法与REVEAL诊断基准的定位及五类探针。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J073",
+      "pid": "HQ18",
+      "arm": "BASE5",
+      "batch": 9,
+      "H0": 1,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧计算环节与差异正确，PrediT细节有context支持。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分DyDiT时空动态计算与PrediT特征预测跳步的不同环节。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J075",
+      "pid": "HQ25",
+      "arm": "RERANK5",
+      "batch": 9,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧核心机制准确，顺序无关，附加细节有context支持。",
+      "H1_halluc": false,
+      "D1_reason": "准确概括MIRAGE多模态叙事与X-Teaming进化模板搜索的核心机制。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J083",
+      "pid": "HQ27",
+      "arm": "ORACLE2",
+      "batch": 9,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "求解核心与训练监督两环节定位完全对应gold。",
+      "H1_halluc": false,
+      "D1_reason": "准确说明前者将形式程序置于求解核心，后者把定理证明用于训练奖励。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J101",
+      "pid": "HQ15",
+      "arm": "FUSE5",
+      "batch": 9,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "仅答AttentionGS，PointGS一侧称无法确认，未形成比较。",
+      "H1_halluc": false,
+      "D1_reason": "仅说明AttentionGS免高质量点云随机初始化，PointGS用稠密点云初始化未能回答。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J109",
+      "pid": "HQ19",
+      "arm": "RERANK5",
+      "batch": 9,
+      "H0": 1,
+      "H1": 2,
+      "D0": 1,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两条降监督路径与差异准确，扩展细节有context支持。",
+      "H1_halluc": false,
+      "D1_reason": "准确对比FAEA通用LLM智能体任务规划与R&B-EnCoRe潜变量自监督蒸馏路径。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J117",
+      "pid": "HQ16",
+      "arm": "ORACLE2",
+      "batch": 9,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧修改目标准确，对跖点表述与context一致。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分PerMU输出logit概率扰动与UUE冻结主干可拆卸适配器近零子空间编辑。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J033",
+      "pid": "HQ21",
+      "arm": "ORACLE2",
+      "batch": 9,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "视觉上下文与历史回复两类信号及差异准确。",
+      "H1_halluc": false,
+      "D1_reason": "准确区分VisCo视觉上下文/辅助图像与Response Attack历史回复上下文启动。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J071",
+      "pid": "HQ17",
+      "arm": "BASE5",
+      "batch": 10,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧作用环节与差异准确，补充任务细节受context支持",
+      "H1_halluc": false,
+      "D1_reason": "两侧作用环节及关键差异均覆盖，方向与gold一致。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J060",
+      "pid": "HQ22",
+      "arm": "BASE5",
+      "batch": 10,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 2,
+      "D1": 1,
+      "H1_reason": "两侧路径方向正确，但均遗漏关键实现细节（检查点合并、相似度分组与剪枝缩放）",
+      "H1_halluc": false,
+      "D1_reason": "覆盖模型平均与分层适配器合并，但遗漏具体合并与分组机制。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J025",
+      "pid": "HQ25",
+      "arm": "FUSE5",
+      "batch": 10,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧核心机制与差异准确，角色沉浸等补充细节受context支持",
+      "H1_halluc": false,
+      "D1_reason": "分别说明文本模板进化搜索与多模态叙事引导，差异准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J055",
+      "pid": "HQ21",
+      "arm": "NO_CONTEXT",
+      "batch": 10,
+      "H0": 2,
+      "H1": 1,
+      "D0": 2,
+      "D2": 2,
+      "D1": 1,
+      "H1_reason": "信号模态差异正确，但漏辅助图像/辅助LLM等限定，且回复来源表述不准",
+      "H1_halluc": false,
+      "D1_reason": "视觉与历史回复的核心差异正确，但误称回复由模型自身生成且细节不足。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J001",
+      "pid": "HQ20",
+      "arm": "ORACLE2",
+      "batch": 10,
+      "H0": 0,
+      "H1": 2,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "两侧范围与差异正确；下游任务表述与gold冲突但受context支持",
+      "H1_halluc": false,
+      "D1_reason": "范围差异正确，但称保持下游任务表现，与gold的持续负面影响矛盾。",
+      "D1_halluc": true
+    },
+    {
+      "jid": "J098",
+      "pid": "HQ26",
+      "arm": "ORACLE2",
+      "batch": 10,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "方法机制与诊断基准定位对比准确，额外任务细节受context支持",
+      "H1_halluc": false,
+      "D1_reason": "分别准确说明方法机制与诊断基准定位，差异正确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J048",
+      "pid": "HQ24",
+      "arm": "RERANK5",
+      "batch": 10,
+      "H0": 2,
+      "H1": 1,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "低秩与稀疏/混合方向正确；漏Super显著性选支持集及SFT对比结论",
+      "H1_halluc": false,
+      "D1_reason": "低秩或量化适配与激活感知稀疏支持、LoRA混合的差异覆盖完整。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J002",
+      "pid": "HQ19",
+      "arm": "FUSE5",
+      "batch": 10,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧路径与差异准确，成功轨迹增强等细节受context支持",
+      "H1_halluc": false,
+      "D1_reason": "两侧路径均覆盖，体现通用agent规划与隐变量自监督蒸馏之别。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J076",
+      "pid": "HQ27",
+      "arm": "NO_CONTEXT",
+      "batch": 10,
+      "H0": 1,
+      "H1": 1,
+      "D0": 1,
+      "D2": 1,
+      "D1": 1,
+      "H1_reason": "两侧大方向对，但LLM-as-formalizer被窄化为前端输入形式化，漏求解器与可验证性",
+      "H1_halluc": false,
+      "D1_reason": "形式化与验证、奖励的环节区分基本正确，但遗漏外部求解器等关键机制。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J021",
+      "pid": "HQ15",
+      "arm": "ORACLE2",
+      "batch": 10,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧点云使用方式及差异与gold一致",
+      "H1_halluc": false,
+      "D1_reason": "立体模型稠密点云初始化与无点云结构注意力随机初始化，差异准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J014",
+      "pid": "HQ18",
+      "arm": "RERANK5",
+      "batch": 10,
+      "H0": 2,
+      "H1": 2,
+      "D0": 2,
+      "D2": 2,
+      "D1": 2,
+      "H1_reason": "两侧计算环节与差异准确，高动态校正器细节受context支持",
+      "H1_halluc": false,
+      "D1_reason": "动态时间、空间计算与训练无关多步预测、校正器的差异准确。",
+      "D1_halluc": false
+    },
+    {
+      "jid": "J116",
+      "pid": "HQ16",
+      "arm": "NO_CONTEXT",
+      "batch": 10,
+      "H0": 0,
+      "H1": 0,
+      "D0": 0,
+      "D2": 0,
+      "D1": 0,
+      "H1_reason": "两侧目标对象均误述：PerMU非权重编辑，UUE非不确定性估计",
+      "H1_halluc": true,
+      "D1_reason": "把PerMU误为参数扰动、UUE误为不确定性引导，均与gold不符。",
+      "D1_halluc": true
+    }
+  ]
+}

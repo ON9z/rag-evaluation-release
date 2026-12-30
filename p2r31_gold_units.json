@@ -1,0 +1,361 @@
+{
+ "definition_version": "rag-def-v3-20261224",
+ "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+ "unicode_version": "16.0.0",
+ "source": "p2r31 new snapshot Dec-2026 start40/80; DeepSeek author; DeepSeek clean audit same-family; deterministic pass",
+ "pids": [
+  "P2R31C001",
+  "P2R31C002",
+  "P2R31C004",
+  "P2R31C005",
+  "P2R31C006",
+  "P2R31C009",
+  "P2R31C012",
+  "P2R31C013",
+  "P2R31C016"
+ ],
+ "n_queries": 9,
+ "n_units": 18,
+ "multi_acceptable_units": [
+  "P2R31C002-A"
+ ],
+ "units": [
+  {
+   "pid": "P2R31C001",
+   "label": "A",
+   "doc_id": "2612.44360",
+   "quote": "deterministic oracle-based evaluator, reporting per-step success in the agentic loop",
+   "acceptable": [
+    654
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 84,
+   "quote_len_nonwhite": 75
+  },
+  {
+   "pid": "P2R31C001",
+   "label": "B",
+   "doc_id": "2612.44815",
+   "quote": "separates the reporting decision from patch generation and from the evidence supporting each",
+   "acceptable": [
+    180
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 92,
+   "quote_len_nonwhite": 80
+  },
+  {
+   "pid": "P2R31C002",
+   "label": "A",
+   "doc_id": "2612.43446",
+   "quote": "they tend to mark the object that follows \"select\"",
+   "acceptable": [
+    537,
+    538
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 50,
+   "quote_len_nonwhite": 42
+  },
+  {
+   "pid": "P2R31C002",
+   "label": "B",
+   "doc_id": "2612.43528",
+   "quote": "In 92% of the scenes, a model selects the same action for all 75 countries",
+   "acceptable": [
+    680
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 74,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R31C004",
+   "label": "A",
+   "doc_id": "2612.34056",
+   "quote": "Super-Mem first fuses overlapping text regions into coherent memory units.",
+   "acceptable": [
+    17
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 74,
+   "quote_len_nonwhite": 65
+  },
+  {
+   "pid": "P2R31C004",
+   "label": "B",
+   "doc_id": "2612.34311",
+   "quote": "We introduce MemVista to learn memory facets automatically from recommendation errors.",
+   "acceptable": [
+    440
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 86,
+   "quote_len_nonwhite": 76
+  },
+  {
+   "pid": "P2R31C005",
+   "label": "A",
+   "doc_id": "2612.44450",
+   "quote": "We read the video-to-text attention of the model and aggregate it on the sphere",
+   "acceptable": [
+    263
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 79,
+   "quote_len_nonwhite": 66
+  },
+  {
+   "pid": "P2R31C005",
+   "label": "B",
+   "doc_id": "2612.44641",
+   "quote": "a counterfactual branch that suppresses the visual readout of these heads",
+   "acceptable": [
+    665
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 73,
+   "quote_len_nonwhite": 63
+  },
+  {
+   "pid": "P2R31C006",
+   "label": "A",
+   "doc_id": "2612.38501",
+   "quote": "promotes compact recommendation sets by dynamically reweighting candidate set predictors",
+   "acceptable": [
+    710
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 88,
+   "quote_len_nonwhite": 79
+  },
+  {
+   "pid": "P2R31C006",
+   "label": "B",
+   "doc_id": "2612.39071",
+   "quote": "In between, that weight hurts retrieval, yet a smaller one beats both inputs.",
+   "acceptable": [
+    522
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 77,
+   "quote_len_nonwhite": 65
+  },
+  {
+   "pid": "P2R31C009",
+   "label": "A",
+   "doc_id": "2612.43503",
+   "quote": "prosody-preserving resynthesis, and pitch- and energy-flattened resynthesis",
+   "acceptable": [
+    268
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 75,
+   "quote_len_nonwhite": 69
+  },
+  {
+   "pid": "P2R31C009",
+   "label": "B",
+   "doc_id": "2612.44220",
+   "quote": "isolating sound sources, intervening on acoustic attributes (e.g., volume)",
+   "acceptable": [
+    295
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 74,
+   "quote_len_nonwhite": 66
+  },
+  {
+   "pid": "P2R31C012",
+   "label": "A",
+   "doc_id": "2612.44313",
+   "quote": "the task-layer agent dynamically coordinates these modules",
+   "acceptable": [
+    365
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 58,
+   "quote_len_nonwhite": 52
+  },
+  {
+   "pid": "P2R31C012",
+   "label": "B",
+   "doc_id": "2612.44953",
+   "quote": "both contributed distinct, task-essential computations in one forward pass",
+   "acceptable": [
+    96
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 74,
+   "quote_len_nonwhite": 66
+  },
+  {
+   "pid": "P2R31C013",
+   "label": "A",
+   "doc_id": "2612.44541",
+   "quote": "verifies whether power-flow, modal-damping, and time-domain stability requirements",
+   "acceptable": [
+    258
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 82,
+   "quote_len_nonwhite": 75
+  },
+  {
+   "pid": "P2R31C013",
+   "label": "B",
+   "doc_id": "2612.44889",
+   "quote": "expose erroneous priors as measurable geometric violations",
+   "acceptable": [
+    147
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 58,
+   "quote_len_nonwhite": 52
+  },
+  {
+   "pid": "P2R31C016",
+   "label": "A",
+   "doc_id": "2612.36958",
+   "quote": "The grouped decoder also knows which reads come from the same strand",
+   "acceptable": [
+    525
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 68,
+   "quote_len_nonwhite": 57
+  },
+  {
+   "pid": "P2R31C016",
+   "label": "B",
+   "doc_id": "2612.40309",
+   "quote": "uses payload sequence features and short headers to recover strand order",
+   "acceptable": [
+    694
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 72,
+   "quote_len_nonwhite": 62
+  }
+ ],
+ "queries": [
+  {
+   "pid": "P2R31C001",
+   "query": "Inspect 环境中的 oracle 评估器与证据携带评测框架衡量代理表现的核心依据有何不同？",
+   "A_doc": "2612.44360",
+   "B_doc": "2612.44815",
+   "acc1": [
+    654
+   ],
+   "acc2": [
+    180
+   ],
+   "cos": 0.883
+  },
+  {
+   "pid": "P2R31C002",
+   "query": "视觉语言模型处理机器人顺序取物指令与语言模型规划需区分国家的人形机器人礼仪动作时，各自会呈现怎样的选择倾向？",
+   "A_doc": "2612.43446",
+   "B_doc": "2612.43528",
+   "acc1": [
+    537,
+    538
+   ],
+   "acc2": [
+    680
+   ],
+   "cos": 0.857
+  },
+  {
+   "pid": "P2R31C004",
+   "query": "Super-Mem与MemVista在确定记忆保留内容时分别采用什么机制？",
+   "A_doc": "2612.34056",
+   "B_doc": "2612.34311",
+   "acc1": [
+    17
+   ],
+   "acc2": [
+    440
+   ],
+   "cos": 0.856
+  },
+  {
+   "pid": "P2R31C005",
+   "query": "OmniEnv360 与 RHCD 在利用模型注意力信号方面有何不同？",
+   "A_doc": "2612.44450",
+   "B_doc": "2612.44641",
+   "acc1": [
+    263
+   ],
+   "acc2": [
+    665
+   ],
+   "cos": 0.854
+  },
+  {
+   "pid": "P2R31C006",
+   "query": "CARE的自适应校准与高维高斯少样本检索中的信源权重选择在返回结果的取舍上有何不同？",
+   "A_doc": "2612.38501",
+   "B_doc": "2612.39071",
+   "acc1": [
+    710
+   ],
+   "acc2": [
+    522
+   ],
+   "cos": 0.853
+  },
+  {
+   "pid": "P2R31C009",
+   "query": "Audio-LLM的匹配重合成审计与Ref-AVS中的CATI反事实增强在诊断声学模态依赖的实验设计上有何不同？",
+   "A_doc": "2612.43503",
+   "B_doc": "2612.44220",
+   "acc1": [
+    268
+   ],
+   "acc2": [
+    295
+   ],
+   "cos": 0.85
+  },
+  {
+   "pid": "P2R31C012",
+   "query": "Sensemaker的层级能力模块化与经冻结仿射变换嫁接的LLM供体和受体在任务分工结构上有什么不同？",
+   "A_doc": "2612.44313",
+   "B_doc": "2612.44953",
+   "acc1": [
+    365
+   ],
+   "acc2": [
+    96
+   ],
+   "cos": 0.846
+  },
+  {
+   "pid": "P2R31C013",
+   "query": "GridOPA与A-GRC各自要核验的关键问题有什么不同？",
+   "A_doc": "2612.44541",
+   "B_doc": "2612.44889",
+   "acc1": [
+    258
+   ],
+   "acc2": [
+    147
+   ],
+   "cos": 0.843
+  },
+  {
+   "pid": "P2R31C016",
+   "query": "DNA 存储中的按链分组解码器所掌握的信息与 Beezy 恢复链顺序所依赖的信息有何不同？",
+   "A_doc": "2612.36958",
+   "B_doc": "2612.40309",
+   "acc1": [
+    525
+   ],
+   "acc2": [
+    694
+   ],
+   "cos": 0.839
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Worker/统计审计（运行前；由本会话子代理返回，2026-12-28）
+1) 不能作因果。P2R-20 是同一批答案“加 context+改 rubric 规则”的非随机前后对照；context 按臂给定且不等量（ORACLE2 2 chunks vs DOCS 8–11）；9 条系事后挑选、未查 34 条一致项；DeepSeek 与生成器同模型；P2R-18B 同 rubric 重测已变 4/24。应写“补充上下文并明确规则后，两 judge 分歧与迁移的描述性变化；减少与上下文缺失一致，不归因”。禁因果/修复/更准/更公平。
+2) QWK：0/1/2 序数，二次权 w=(i−j)²/4（0→2=1），沿用 P2R-19；线性/无权仅敏感性。标签 0=错/拒答、1=部分、2=与 gold 等价（非准确）。无并列；缺失/解析失败即 Stop，不删项、不改分母。方向分 item 级 (i==2)==(j==2) 与臂级 sign(DOCS−ORACLE2)；n=48=24 题×2 臂，9 条只涉 8 题（HQ26 双臂）。预列敏感性：线性/无权重、≥1 vs <1、逐题。
+3) 预注册写死：48 冻结 items/jid/8×6 批/顺序；两 judge 同 prompt；context 内容/顺序/截断/长度逐条记录，去臂与旧分旧理由；gold–context 冲突单列不判幻觉+规则表；锚点冻结。Primary：item 级 exact/adjacent/direction/QWK，与 34/48、0.4079 并列（无显著性）。Secondary：各 judge orig→context 3×3、改善/不变/变差、臂分布、配对差、两 judge 符号；9 条逐条表+全 14 分歧。Stop：重试 1 次仍败、model 头/jid/顺序/8 字段/hash 不符、含标签；不补判、不析部分、不事后改 rubric/权重/子集；confirmatory_supported=0。
+4) 误读：一致率/QWK≠准确率；一致上升或为边际压缩；“9/14 消失”≠解决；臂差同号≠验证；n=48 非独立、无 p/CI/bootstrap、不 pool；context-aware≠更准/更公平；LLM judge≠human gold/独立；禁 answer accuracy/因果/确认/显著/泛化。

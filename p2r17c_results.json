@@ -1,0 +1,1460 @@
+{
+  "meta": {
+    "design_label": "answer_layer_exploratory_diagnostic_corrected_v2",
+    "blind_to_trigger_evidence": false,
+    "p2r13_result_visible": true,
+    "p2r15_result_visible": true,
+    "design_origin": "post_hoc_after_p2r15_and_p2r17_stops",
+    "researcher_df": "unaccounted_post_hoc_design_selection",
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "judge_model": "Hy4.1 flash single LLM; arm-label blind; NOT human gold/answer accuracy; gold_answer is DeepSeek author LLM answer; generator DeepSeek v4 flash (same model as bank author)",
+    "n": 24,
+    "arms": [
+      "NO_CONTEXT",
+      "BASE5",
+      "RERANK5",
+      "FUSE5",
+      "ORACLE2"
+    ],
+    "no_p": true,
+    "no_ci": true,
+    "no_bootstrap": true,
+    "exposure_flags": {
+      "NO_CONTEXT": 0,
+      "BASE5": 0,
+      "RERANK5": 0,
+      "FUSE5": 0,
+      "ORACLE2": 0
+    },
+    "oracle2_note": "ORACLE2 = 2 chunks vs top5 5 chunks; length mismatch; only oracle availability reference, not equal-budget upper bound/deployable"
+  },
+  "arm_summaries": {
+    "NO_CONTEXT": {
+      "arm": "NO_CONTEXT",
+      "n": 24,
+      "score_counts": {
+        "0": 13,
+        "1": 10,
+        "2": 1
+      },
+      "mean_score": 0.5,
+      "both_sides": 11,
+      "difference_correct": 10,
+      "hallucinated_or_unsupported": 13,
+      "refusal_or_empty": 0
+    },
+    "BASE5": {
+      "arm": "BASE5",
+      "n": 24,
+      "score_counts": {
+        "0": 0,
+        "1": 15,
+        "2": 9
+      },
+      "mean_score": 1.375,
+      "both_sides": 15,
+      "difference_correct": 15,
+      "hallucinated_or_unsupported": 1,
+      "refusal_or_empty": 2
+    },
+    "RERANK5": {
+      "arm": "RERANK5",
+      "n": 24,
+      "score_counts": {
+        "0": 0,
+        "1": 11,
+        "2": 13
+      },
+      "mean_score": 1.5417,
+      "both_sides": 19,
+      "difference_correct": 20,
+      "hallucinated_or_unsupported": 0,
+      "refusal_or_empty": 2
+    },
+    "FUSE5": {
+      "arm": "FUSE5",
+      "n": 24,
+      "score_counts": {
+        "0": 1,
+        "1": 8,
+        "2": 15
+      },
+      "mean_score": 1.5833,
+      "both_sides": 19,
+      "difference_correct": 19,
+      "hallucinated_or_unsupported": 1,
+      "refusal_or_empty": 2
+    },
+    "ORACLE2": {
+      "arm": "ORACLE2",
+      "n": 24,
+      "score_counts": {
+        "0": 1,
+        "1": 4,
+        "2": 19
+      },
+      "mean_score": 1.75,
+      "both_sides": 24,
+      "difference_correct": 24,
+      "hallucinated_or_unsupported": 1,
+      "refusal_or_empty": 0
+    }
+  },
+  "transitions": {
+    "NO_CONTEXT_to_BASE5": {
+      "matrix": {
+        "0->0": 0,
+        "0->1": 10,
+        "0->2": 3,
+        "1->0": 0,
+        "1->1": 5,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 1
+      },
+      "delta_mean": 0.875,
+      "improved": 18,
+      "same": 6,
+      "worse": 0
+    },
+    "BASE5_to_RERANK5": {
+      "matrix": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 9,
+        "1->2": 6,
+        "2->0": 0,
+        "2->1": 2,
+        "2->2": 7
+      },
+      "delta_mean": 0.1667,
+      "improved": 6,
+      "same": 16,
+      "worse": 2
+    },
+    "BASE5_to_FUSE5": {
+      "matrix": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 6,
+        "1->2": 8,
+        "2->0": 0,
+        "2->1": 2,
+        "2->2": 7
+      },
+      "delta_mean": 0.2083,
+      "improved": 8,
+      "same": 13,
+      "worse": 3
+    },
+    "RERANK5_to_FUSE5": {
+      "matrix": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 1,
+        "1->1": 6,
+        "1->2": 4,
+        "2->0": 0,
+        "2->1": 2,
+        "2->2": 11
+      },
+      "delta_mean": 0.0417,
+      "improved": 4,
+      "same": 17,
+      "worse": 3
+    },
+    "BASE5_to_ORACLE2": {
+      "matrix": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 3,
+        "1->2": 12,
+        "2->0": 1,
+        "2->1": 1,
+        "2->2": 7
+      },
+      "delta_mean": 0.375,
+      "improved": 12,
+      "same": 10,
+      "worse": 2
+    },
+    "FUSE5_to_ORACLE2": {
+      "matrix": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 1,
+        "1->0": 1,
+        "1->1": 1,
+        "1->2": 6,
+        "2->0": 0,
+        "2->1": 3,
+        "2->2": 12
+      },
+      "delta_mean": 0.1667,
+      "improved": 7,
+      "same": 13,
+      "worse": 4
+    }
+  },
+  "coverage_x_score2": {
+    "BASE5": {
+      "matrix": {
+        "cov0_score2_0": 14,
+        "cov0_score2_1": 4,
+        "cov1_score2_0": 1,
+        "cov1_score2_1": 5
+      },
+      "all5_1_score_lt2": [
+        "HQ25"
+      ],
+      "all5_0_score2": [
+        "HQ01",
+        "HQ20",
+        "HQ24",
+        "HQ26"
+      ]
+    },
+    "RERANK5": {
+      "matrix": {
+        "cov0_score2_0": 9,
+        "cov0_score2_1": 4,
+        "cov1_score2_0": 2,
+        "cov1_score2_1": 9
+      },
+      "all5_1_score_lt2": [
+        "HQ06",
+        "HQ19"
+      ],
+      "all5_0_score2": [
+        "HQ01",
+        "HQ04",
+        "HQ24",
+        "HQ26"
+      ]
+    },
+    "FUSE5": {
+      "matrix": {
+        "cov0_score2_0": 7,
+        "cov0_score2_1": 7,
+        "cov1_score2_0": 2,
+        "cov1_score2_1": 8
+      },
+      "all5_1_score_lt2": [
+        "HQ14",
+        "HQ21"
+      ],
+      "all5_0_score2": [
+        "HQ01",
+        "HQ03",
+        "HQ04",
+        "HQ10",
+        "HQ18",
+        "HQ24",
+        "HQ26"
+      ]
+    },
+    "ORACLE2": {
+      "matrix": {
+        "cov0_score2_0": 0,
+        "cov0_score2_1": 0,
+        "cov1_score2_0": 5,
+        "cov1_score2_1": 19
+      },
+      "all5_1_score_lt2": [
+        "HQ04",
+        "HQ06",
+        "HQ14",
+        "HQ20",
+        "HQ24"
+      ],
+      "all5_0_score2": []
+    }
+  },
+  "per_query": [
+    {
+      "pid": "HQ01",
+      "query": "DSVD 与 HaluNet 在处理大语言模型生成幻觉时所依赖的核心机制有何不同？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "生成时干预与检测判别的差异正确，但两侧具体机制细节缺失。"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧自验证在线纠错与单次信号风险估计的对比较准确"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧核心机制与实时自验证纠错对内部信号风险估计的差异准确。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "准确复现并行自验证动态回滚与单生成内部信号风险估计的差异。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "完全对应gold：DSVD并行自验证+回滚纠错，HaluNet内部信号风险评分。"
+      }
+    },
+    {
+      "pid": "HQ02",
+      "query": "Seed-Prover 与 EconProver 在自动定理证明的测试时推理策略设计上有何不同？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "仅概括能力上限与效率导向，两侧具体机制均遗漏且添加泛化描述。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅覆盖Seed-Prover，EconProver只述目标并称无法确认策略细节。"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": true,
+        "coverage_all5": 0,
+        "reason": "仅覆盖Seed-Prover与成本动机，EconProver策略称无法确认"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": true,
+        "coverage_all5": 0,
+        "reason": "Seed-Prover正确，EconProver策略称无法确认，缺关键一侧。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧策略要点与差异均准确，涵盖三策略、动态CoT与并行缩放RL。"
+      }
+    },
+    {
+      "pid": "HQ03",
+      "query": "GeoGraph 与 Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时有何不同侧重？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧机制被替换为原子几何编码与粗粒化池化，与gold矛盾且编造。"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧侧重均准确：GeoGraph序列到接触统计，层级GDL保原子细节降开销。"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧侧重与差异基本正确，但遗漏原子细节保留及规模等限定。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "轨迹分析GNN与序列预测系综统计两侧侧重均准确"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧图描述符替代模型与层级聚合分析轨迹的侧重均准确。"
+      }
+    },
+    {
+      "pid": "HQ04",
+      "query": "R2F 与 VKCR 在实现参数高效遗忘时的核心机制有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧核心机制均未覆盖，代之以无依据的重参数化与正则校准描述。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧核心机制正确；R2F改写提示与全梯度近似细节缺失。"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "R2F LoRA梯度重建与VKCR子空间定位+反事实重绑定对比正确。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "R2F的LoRA梯度解码器迁移与VKCR子空间定位重绑定均准确覆盖。"
+      },
+      "ORACLE2": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "R2F准确，VKCR遗漏反事实重绑定与非敏感替代机制"
+      }
+    },
+    {
+      "pid": "HQ06",
+      "query": "SGTM 与 RLCP 在通过梯度操作实现知识移除时有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "RLCP机制被误述为对比惩罚，与双流梯度反转矛盾"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": true,
+        "coverage_all5": 0,
+        "reason": "SGTM机制正确，RLCP明确称无法确认，无法完整比较。"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "梯度操作差异正确，但遗漏标签噪声、对抗稳健性与推理行为变化限定。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "梯度零掩码与双流梯度反转机制均正确，核心对比成立。"
+      },
+      "ORACLE2": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧梯度操作机制正确，但遗漏各自效果与重要限定。"
+      }
+    },
+    {
+      "pid": "HQ07",
+      "query": "AttentionGS 与 Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制有何不同？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "仅给出笼统概括，双方具体核心机制几乎全部遗漏。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "Sparse-View准确，AttentionGS漏掉几何/纹理两阶段注意力"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": true,
+        "coverage_all5": 0,
+        "reason": "AttentionGS机制正确，另一方法明确称无法确认，未覆盖差异。"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅准确覆盖AttentionGS；另一方案称仅有标题，关键机制全部缺失。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "注意力阶段与扩散/伪视图机制均准确，两侧对比与gold一致。"
+      }
+    },
+    {
+      "pid": "HQ09",
+      "query": "Recurrent-KIF与RegCL在持续学习中的知识融合依据上有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "与gold矛盾：称RegCL不显式合并历史知识，并虚构正则化/蒸馏依据。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅正确覆盖Recurrent-KIF，明确称无法确认RegCL及完整差异。"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧融合依据与预测差异优化引导均准确覆盖"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧动态重要性迭代融合与预测差异最小权重优化均覆盖准确。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧融合依据与差异均准确：动态重要性分布与预测差异最小化权重优化。"
+      }
+    },
+    {
+      "pid": "HQ10",
+      "query": "Response Attack与HILL在构造越狱攻击输入时的核心组织方式有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "HILL被编造为层级多阶段子提示，与学习风格重构矛盾；前者亦过泛。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "Response Attack准确；HILL侧未覆盖其构造组织方式，无法比较差异。"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧输入组织方式及HILL各组件均准确覆盖，比较关系正确。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "上下文启动与学习式重构两种输入组织方式均准确"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧输入组织方式与关键组件均覆盖，与参考答案等价。"
+      }
+    },
+    {
+      "pid": "HQ11",
+      "query": "SMoE-VAE的无监督路由与RoMA的路由训练分别依赖什么信息来确定专家分配？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧均以无依据的重构负载均衡与任务损失描述替代真实机制。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅覆盖SMoE-VAE，RoMA流形正则与邻域路由依据缺失并称未说明。"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "RoMA准确；SMoE-VAE仅提无标签，漏超越人工类别的子类别结构。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "无标签子类别识别与任务嵌入成功邻居正则均覆盖准确。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "无标签子结构识别与成功邻居流形正则对比准确"
+      }
+    },
+    {
+      "pid": "HQ12",
+      "query": "PS-LoRA与CoPre-MoE在持续学习中整合历史参数的方式有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "泛化描述且误称扩展专家池，与固定容量池矛盾"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": true,
+        "coverage_all5": 0,
+        "reason": "CoPre-MoE部分覆盖，PS-LoRA称无法确认，缺整合方式对比。"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "CoPre-MoE准确；PS-LoRA遗漏幅度偏差约束与基于幅度的合并。"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "CoPre-MoE准确；PS-LoRA误述为更新对齐，漏双重正则与幅度合并。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "双重正则与幅度合并、功能重叠专家整合均准确覆盖。"
+      }
+    },
+    {
+      "pid": "HQ13",
+      "query": "SEMPO的energy-aware spectral decomposition模块与spectral predictability Ω在时间序列预测中的用途有何不同？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "模块与度量之别正确，但遗漏两者在预测中的具体用途。"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "内部频谱分解模块与模型族初筛指标用途区分准确"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "准确区分模块建模高低能频率提效与Ω分层初筛模型选择。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "准确区分SEMPO频段建模模块与Ω的模型族分层初筛用途。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧用途与对比正确：谱分解用于预训练数据建模，Ω用于模型族区分与选型。"
+      }
+    },
+    {
+      "pid": "HQ14",
+      "query": "HAM与采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式有何不同？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "仅笼统区分多适配器与单适配器，两侧关键组织机制与限定均遗漏。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "HAM侧准确，但明确称无法确认单适配器方案及二者差异。"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "分组多适配器与单适配器漂移补偿组织差异准确"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "组织方式对比正确，但漏单适配器超越多适配器及隔离适用条件。"
+      },
+      "ORACLE2": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧组织方式正确，但遗漏单适配器优于多适配器及隔离适配器限定。"
+      }
+    },
+    {
+      "pid": "HQ15",
+      "query": "PointGS与AttentionGS在3DGS初始化中对点云的使用方式有何不同？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "遗漏立体位姿重建与结构注意力，差异仅粗略"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅覆盖AttentionGS随机初始化，PointGS点云用法未给出"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "AttentionGS一侧准确，PointGS点云使用方式未覆盖，称无法确认"
+      },
+      "FUSE5": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": true,
+        "coverage_all5": 0,
+        "reason": "仅覆盖AttentionGS，对PointGS称无法确认，且添几何/纹理注意力"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "稠密点云初始化与无点云结构注意力随机初始化差异对应gold。"
+      }
+    },
+    {
+      "pid": "HQ16",
+      "query": "PerMU与UUE在大语言模型知识遗忘中修改的目标对象有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧目标对象均误述：PerMU误作权重编辑，UUE虚构不确定性估计。"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅覆盖PerMU，UUE一侧称无法确认，缺比较"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅正确覆盖PerMU概率扰动，UUE修改对象称无法确认，差异缺失"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅准确覆盖PerMU一侧，UUE称无法确认，未覆盖关键差异"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "准确指出PerMU改logit答案token与UUE改适配器及近零子空间"
+      }
+    },
+    {
+      "pid": "HQ17",
+      "query": "训练无关的不确定性引导与视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "作用环节差异正确，但漏不确定性评分聚焦、动作进程与互补关系"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧作用环节与差异描述准确：推理输入选择对比编码器时序表征。"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "推理时输入引导与编码器时序表征环节准确"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "作用环节对照正确：推理期输入选择 vs 送入LLM前的编码器时序表征"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧作用环节及差异均准确，前者输入引导、后者编码器时序建模"
+      }
+    },
+    {
+      "pid": "HQ18",
+      "query": "DyDiT与PrediT在降低扩散Transformer生成开销时针对的计算环节有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "步内动态与跨步预测差异正确，但PrediT机制细节缺失"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "环节差异正确，但漏动态宽度机制与校正器、动态步调制"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "动态宽度与空间token对比跨去噪步线性多步预测，描述准确。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "动态计算分配与线性多步预测环节差异正确"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "计算环节差异正确：动态宽度与空间token vs 线性多步特征预测"
+      }
+    },
+    {
+      "pid": "HQ19",
+      "query": "FAEA与R&B-EnCoRe在降低具身控制监督需求上的实现路径有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧路径均与gold矛盾，臆造基础模型先验与检索条件化机制"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧路径与差异正确，但漏特权状态与隐变量变分推断等限定"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两条路径与差异正确，但漏特权环境状态与无需验证器等限定"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "通用agent迭代推理与隐变量变分自监督两条路径覆盖准确。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧路径与差异正确，仅略去部分无监督限定"
+      }
+    },
+    {
+      "pid": "HQ20",
+      "query": "PerMU与基于损失曲率分解的权重编辑在移除模型知识或记忆的范围上有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": true,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "范围关系完全颠倒，并编造保留通用能力"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "遗忘范围差异正确：目标及隐式关联知识 vs 未目标化已记忆内容"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "范围差异方向正确，但漏关联样本类型与负面效应，低困惑度无据"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧大体对，但漏PerMU广范围关联样本与BalancedSubnet对比"
+      },
+      "ORACLE2": {
+        "score": 0,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "下游任务影响与gold直接矛盾，并遗漏PerMU概率扰动机制。"
+      }
+    },
+    {
+      "pid": "HQ21",
+      "query": "VisCo与Response Attack在诱导模型产生有害响应时利用的上下文信号有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "准确抓住上下文信号来源差异：视觉内容对比历史回复，与gold一致。"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "视觉内容/辅助图像与历史回复的信号差异准确"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "上下文信号差异正确：视觉内容及辅助图像 vs 对话前一条历史回复"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "上下文信号来源差异正确，但有害程度误述且漏触发提示"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "视觉辅助图像语境与历史回复启动的差异准确，要点齐全"
+      }
+    },
+    {
+      "pid": "HQ22",
+      "query": "SFA与HAM在持续学习中通过合并参数缓解遗忘的实现路径有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧机制均系编造：SFA非Fisher加权，HAM非硬掩码隔离"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "主对比正确，但遗漏HAM动态分组与剪枝缩放等关键实现路径。"
+      },
+      "RERANK5": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅粗略区分顺序平均与分层适配器合并，HAM机制未覆盖"
+      },
+      "FUSE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "仅笼统提及平均与层级适配器合并，关键实现细节缺失"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "SFA合并历史检查点与HAM适配器动态分组合并均准确"
+      }
+    },
+    {
+      "pid": "HQ24",
+      "query": "LoRA/QLoRA与Super/Supra在参数高效微调中的适配策略有何关键差异？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "仅覆盖LoRA/QLoRA旁路，Super/Supra称不确定且漏稀疏选择与混合"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧适配策略与关键差异准确，Super/Supra稀疏支持与混合到位"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "低秩适配与显著性稀疏支持及混合适配的关键差异概括正确。"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "低秩/量化与稀疏支撑及LoRA混合差异覆盖准确"
+      },
+      "ORACLE2": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "低秩适配与Super稀疏支持集差异正确，但Supra策略未覆盖"
+      }
+    },
+    {
+      "pid": "HQ25",
+      "query": "MIRAGE与X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "两侧核心机制均系臆测，未覆盖三元组扩散叙事与进化模板优化"
+      },
+      "BASE5": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧机制与差异基本正确，但StrongREJECT启发一说无gold依据"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧核心机制与差异准确，X-Teaming细节略简但不影响结论"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "三元组多模态叙事与进化模板搜索两侧核心机制均覆盖且对比正确。"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "叙事三元组与进化M2S模板机制差异正确"
+      }
+    },
+    {
+      "pid": "HQ26",
+      "query": "训练无关不确定性引导与REVEAL在多模态视觉任务中的方法定位有何不同？",
+      "NO_CONTEXT": {
+        "score": 0,
+        "both_sides": false,
+        "difference_correct": false,
+        "hallucinated": true,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "将REVEAL误判为训练型方法，与基准定位矛盾"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "两侧定位准确：不确定性评分引导聚焦数据 vs 五类探针诊断基准"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "引导方法框架与诊断压力测试基准的定位差异准确"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 0,
+        "reason": "训练无关引导与REVEAL诊断基准定位区分准确，两侧要点齐全"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "方法机制与诊断基准的定位区分准确，符合gold核心结论。"
+      }
+    },
+    {
+      "pid": "HQ27",
+      "query": "LLM-as-formalizer与LogicReward分别将形式化或形式验证置于流程的什么环节？",
+      "NO_CONTEXT": {
+        "score": 1,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": null,
+        "reason": "对比方向大致正确，但将求解核心误设为输入形式化并漏关键环节。"
+      },
+      "BASE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "两侧环节及求解器、定理证明器奖励机制与gold一致"
+      },
+      "RERANK5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "环节定位正确：求解时生成形式程序交求解器 vs 训练期定理证明器奖励监督"
+      },
+      "FUSE5": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "求解核心形式化与训练监督验证两环节及差异均准确"
+      },
+      "ORACLE2": {
+        "score": 2,
+        "both_sides": true,
+        "difference_correct": true,
+        "hallucinated": false,
+        "refusal_or_empty": false,
+        "coverage_all5": 1,
+        "reason": "求解核心与训练监督环节区分准确，两侧要点齐全"
+      }
+    }
+  ]
+}

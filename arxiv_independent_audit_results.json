@@ -1,0 +1,425 @@
+{
+  "n_sample": 65,
+  "parsed_n": 65,
+  "missing": [],
+  "verdict_counts": {
+    "not": 65
+  },
+  "rows": {
+    "B030": {
+      "jid": "IA01",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅涉基金文本主题重合，无regime顺风、国债负相关或现金0回撤依据"
+    },
+    "B119": {
+      "jid": "IA02",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为RAG/LLM评测摘要，无DSR/PBO、t阈值、purged CV或组合层判决"
+    },
+    "Q03": {
+      "jid": "IA03",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅为LLM推理排序摘要，无字段引用要求、MDE或107/135/27样本数"
+    },
+    "B045": {
+      "jid": "IA04",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅为模型与检索摘要，无publish_time、3109条、0.84→1.00等证据"
+    },
+    "M01": {
+      "jid": "IA05",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅为RAG压缩聚合摘要，无题面n与事实n、不足判决或D-6缺陷"
+    },
+    "B134": {
+      "jid": "IA06",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅为检索提示摘要，无一阶矩形成期、仓单席位宏观或适配器双评分"
+    },
+    "B026": {
+      "jid": "IA07",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅为RAG检索摘要，无seed路径、is_trading_day、clean或21:10 gate"
+    },
+    "B075": {
+      "jid": "IA08",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅为文本摘要检索摘要，无日志真名、SUE相关系数或0.9/0.7阈值"
+    },
+    "B133": {
+      "jid": "IA09",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为RAG/检索摘要，无count/value、70%、114/240或McNemar门槛"
+    },
+    "B102": {
+      "jid": "IA10",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为arXiv检索摘要，未提25因子、10闸门、计时器或:491"
+    },
+    "B113": {
+      "jid": "IA11",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅有金融计算主题重合，无deepseek-flash、基址或R1–R4设置"
+    },
+    "B018": {
+      "jid": "IA12",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为IR片段，无Windows目录、档C复核或USDCNY中间价数据"
+    },
+    "B097": {
+      "jid": "IA13",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅KEEP术语重合，无两份文档名及logits_to_keep编码依据"
+    },
+    "M04": {
+      "jid": "IA14",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为通用LLM/RAG摘要，无硬软分工、10条/58条或T15分母"
+    },
+    "B126": {
+      "jid": "IA15",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为工具检索/数据摘要，无503状态、草稿工坊或Freeze v1.3"
+    },
+    "B015": {
+      "jid": "IA16",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为工具检索摘要，无模型key重启后503及Freeze v1.3记录项"
+    },
+    "B027": {
+      "jid": "IA17",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为arXiv摘要，无日期重放、步数或Python版本等信息"
+    },
+    "R04": {
+      "jid": "IA18",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅有logit/诊断主题词，无L<20、0.5 nat阈值及manifest报错依据"
+    },
+    "B092": {
+      "jid": "IA19",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无8/8、六轴、教师分数及定向尺构成等任何数值支持"
+    },
+    "B004": {
+      "jid": "IA20",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无题面数/训练行数、A/B/D组及污染语料槽对数的依据"
+    },
+    "B006": {
+      "jid": "IA21",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无往返校验字段及−0.0054%、年化−1.4%等数值"
+    },
+    "B137": {
+      "jid": "IA22",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无十道闸门、提名回测及脚本4/4自测的相关内容"
+    },
+    "B068": {
+      "jid": "IA23",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无C152/C153、退出码2或COMEX分钟级数据的信息"
+    },
+    "B052": {
+      "jid": "IA25",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为嵌入/检索类摘要，无6处订正、tier、construct_data_check、oos_lock、power、0.6%及哈希登记簿"
+    },
+    "B042": {
+      "jid": "IA26",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅741出现203且属零售论文，无28:11、p=0.009475、C115/C116、C102及判据细节"
+    },
+    "B088": {
+      "jid": "IA27",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "705仅提教师-学生蒸馏，无14构念、8个期望1、Δ′≤0及6/14≈0.43上界"
+    },
+    "B049": {
+      "jid": "IA28",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无缺产物状态、claim_id、全局断言、16/203或第六轮裁决的任何依据"
+    },
+    "B023": {
+      "jid": "IA29",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无60日检验段、rc=3、未判定、D2两套编号或PENDING-D2相关内容"
+    },
+    "R12": {
+      "jid": "IA30",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无Q3d=not_computable、硬门不许闭行或流程/Alpha贡献结论的支持"
+    },
+    "B077": {
+      "jid": "IA31",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无0.95单跳对照、CSP frame-ancestors或Docker域名白名单信息"
+    },
+    "B110": {
+      "jid": "IA32",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无healthz、X-FinAgent-Key、WEAK_PASS、Bearer回落及单样本尺子p值立项记录"
+    },
+    "B105": {
+      "jid": "IA33",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        40
+      ],
+      "reason": "仅chunk40的30%与30题偶合，无7臂、哈希、容差或memorized支持"
+    },
+    "B104": {
+      "jid": "IA34",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        97
+      ],
+      "reason": "仅p<0.01等统计词偶合，无dupont、四臂链与McNemar数据"
+    },
+    "B089": {
+      "jid": "IA35",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        539
+      ],
+      "reason": "仅loss/token等术语偶合，无批等价条件与90秒重报价口径"
+    },
+    "B033": {
+      "jid": "IA36",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        1114
+      ],
+      "reason": "仅Best-of-N等RL词偶合，无net≥16、p门及启动阻挡条件"
+    },
+    "B070": {
+      "jid": "IA37",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        1300
+      ],
+      "reason": "仅20主题与基金字样偶合，无端点、分位、成本与杠杆"
+    },
+    "B038": {
+      "jid": "IA38",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        738
+      ],
+      "reason": "仅五backbone两域等数字偶合，无五把尺与v8r计数结果"
+    },
+    "Q05": {
+      "jid": "IA39",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        752
+      ],
+      "reason": "仅45 cases等数字偶合，无顺延3日、no_eligible与shadow"
+    },
+    "B123": {
+      "jid": "IA40",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        752
+      ],
+      "reason": "仅45 cases与45月偶合，无rc=3、IC t及置换p数值"
+    },
+    "R05": {
+      "jid": "IA41",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "均为arXiv摘要，仅有feedback/pool等词，无编排器模块与故障数值"
+    },
+    "B108": {
+      "jid": "IA42",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未提及覆盖率20%、缺失机制、数据契约或预注册文档"
+    },
+    "B060": {
+      "jid": "IA43",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及winsor、z标准化、next_ret或0.99判废规则"
+    },
+    "B128": {
+      "jid": "IA44",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未提及McNemar、2σ门槛或CONTRACT_FIXES_IT比例"
+    },
+    "B090": {
+      "jid": "IA45",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未提及空返回丢弃规则及五个具体学习器名称"
+    },
+    "B044": {
+      "jid": "IA46",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及自检RED、C54等条目编号或45/1/6/0读数"
+    },
+    "B103": {
+      "jid": "IA47",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅DeepSeek等术语重合，无TSLA/预算/31/50等细节"
+    },
+    "B014": {
+      "jid": "IA48",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅CoT与候选池主题相近，无饱和计算与管线约束"
+    },
+    "B072": {
+      "jid": "IA49",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文仅涉检索/RL摘要，无PIT、DSR/PBO及目录、重叠核查数据"
+    },
+    "R17": {
+      "jid": "IA50",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无market_data.db、成分表或mom120相关数值"
+    },
+    "R10": {
+      "jid": "IA51",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无复核位置、龙虎榜文件或端点信息"
+    },
+    "B001": {
+      "jid": "IA52",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无字段读取、短名控制组或脚本引用核查内容"
+    },
+    "R09": {
+      "jid": "IA53",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无34个月度决策日、rankIC或p值等普查结果"
+    },
+    "B081": {
+      "jid": "IA54",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无涨跌停边界公式、容差或预检闸结论"
+    },
+    "R11": {
+      "jid": "IA55",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无analyst_upside文件、market_state_daily或regime门槛"
+    },
+    "B020": {
+      "jid": "IA57",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为IR相关arXiv摘要，无预注册检验、D3/D1计数或日志路径。"
+    },
+    "B067": {
+      "jid": "IA58",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅通用实验数值，无可归因增量/中性化条件、功效脚本或MDE结果。"
+    },
+    "B054": {
+      "jid": "IA59",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅金融组合论文摘要，无选股比例、自报字段或i问财训练数据口径。"
+    },
+    "B112": {
+      "jid": "IA60",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅通用开源摘要，无回测组件依赖或beta API key管理细节。"
+    },
+    "B076": {
+      "jid": "IA61",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅金融LLM泛论，无复权停牌枚举、P10字段清单或勘误规则。"
+    },
+    "B022": {
+      "jid": "IA62",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅工具检索论文摘要，无structlog、解释器版本或注册表工具数。"
+    },
+    "B107": {
+      "jid": "IA63",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅Qwen2.5-7B术语重合，无评测入口、公告覆盖或指数字段。"
+    },
+    "B084": {
+      "jid": "IA64",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅Qwen2.5-7B与FinCoT主题重合，无评测脚本、公告起始日或指数接口。"
+    },
+    "B059": {
+      "jid": "IA65",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        957,
+        96
+      ],
+      "reason": "仅多session与p值术语重合，缺E10、流动品种、n=6符号检验及0.95条件依据"
+    },
+    "B122": {
+      "jid": "IAX1",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        387,
+        366
+      ],
+      "reason": "仅regime等通用词重合，无文件路径、宽度维度及PASS条件支持。"
+    },
+    "B048": {
+      "jid": "IAX2",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        1406,
+        343
+      ],
+      "reason": "仅事实核查基准摘要，与C152/C153、退出码及COMEX数据无关。"
+    }
+  }
+}

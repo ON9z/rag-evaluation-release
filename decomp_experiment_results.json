@@ -1,0 +1,1294 @@
+{
+  "n": 39,
+  "metrics": {
+    "baseline_BGE_top5": {
+      "all@5": 71.79,
+      "unit_recall@5": 84.62
+    },
+    "decomp_primary_merge": {
+      "all@5": 82.05,
+      "unit_recall@5": 88.46
+    },
+    "matched_B100_BGE_top5": {
+      "all@5": 71.79,
+      "unit_recall@5": 84.62
+    },
+    "union_top50_oracle": {
+      "all@5": 89.74,
+      "unit_recall@5": 94.87
+    },
+    "union_top5_oracle": {
+      "all@5": 89.74,
+      "unit_recall@5": 93.59
+    }
+  },
+  "distinct_source": {
+    "baseline": 71.79,
+    "decomp": 82.05,
+    "matched": 71.79
+  },
+  "paired_decomp_vs_baseline": {
+    "a": 82.05,
+    "b": 71.79,
+    "diff_pp": 10.26,
+    "ci_pp": [
+      0.0,
+      23.08
+    ],
+    "a_gt_b": 5,
+    "b_gt_a": 1,
+    "p_sign_exact": 0.2188
+  },
+  "paired_decomp_distinct_vs_baseline": {
+    "a": 82.05,
+    "b": 71.79,
+    "diff_pp": 10.26,
+    "ci_pp": [
+      0.0,
+      23.08
+    ],
+    "a_gt_b": 5,
+    "b_gt_a": 1,
+    "p_sign_exact": 0.2188
+  },
+  "paired_decomp_recall_vs_baseline": {
+    "a": 88.46,
+    "b": 84.62,
+    "diff_pp": 3.85,
+    "ci_pp": [
+      -2.56,
+      10.26
+    ],
+    "a_gt_b": 5,
+    "b_gt_a": 2,
+    "p_sign_exact": 0.4531
+  },
+  "paired_decomp_vs_matched": {
+    "a": 82.05,
+    "b": 71.79,
+    "diff_pp": 10.26,
+    "ci_pp": [
+      0.0,
+      23.08
+    ],
+    "a_gt_b": 5,
+    "b_gt_a": 1,
+    "p_sign_exact": 0.2188
+  },
+  "k_dist": {
+    "2": 39
+  },
+  "subquery_union_unit_recall@5": 92.31,
+  "subquery_union_unit_recall@50": 94.87,
+  "rows": [
+    {
+      "qid": "M01",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        5030,
+        5782,
+        5036,
+        5784,
+        4955
+      ],
+      "baseline_top5": [
+        5782,
+        5030,
+        4958,
+        5019,
+        5784
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "M02",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 1,
+      "baseline_rec": 0.5,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        4371,
+        7006,
+        4319,
+        3519,
+        275
+      ],
+      "baseline_top5": [
+        7006,
+        4294,
+        275,
+        5914,
+        6994
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "M03",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 0,
+      "baseline_rec": 0.5,
+      "decomp_rec": 0.5,
+      "union50_all": 0,
+      "union50_rec": 0.5,
+      "union5_all": 0,
+      "union5_rec": 0.5,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        4941,
+        5988,
+        4912,
+        5987,
+        1548
+      ],
+      "baseline_top5": [
+        4941,
+        5988,
+        637,
+        707,
+        5987
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "M04",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 1,
+      "baseline_rec": 0.5,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        585,
+        39,
+        345,
+        403,
+        588
+      ],
+      "baseline_top5": [
+        39,
+        247,
+        144,
+        147,
+        403
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "M05",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 0,
+      "baseline_rec": 0.0,
+      "decomp_rec": 0.0,
+      "union50_all": 0,
+      "union50_rec": 0.5,
+      "union5_all": 0,
+      "union5_rec": 0.0,
+      "matched_all": 0,
+      "matched_rec": 0.0,
+      "merged": [
+        5092,
+        3194,
+        5038,
+        5072,
+        586
+      ],
+      "baseline_top5": [
+        7185,
+        7204,
+        4983,
+        3350,
+        2989
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "M06",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        288,
+        394,
+        295,
+        240,
+        4884
+      ],
+      "baseline_top5": [
+        288,
+        295,
+        394,
+        4884,
+        133
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "M07",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        5289,
+        4623,
+        5295,
+        787,
+        4428
+      ],
+      "baseline_top5": [
+        5289,
+        5295,
+        4623,
+        4428,
+        787
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "M08",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        378,
+        6261,
+        168,
+        5871,
+        169
+      ],
+      "baseline_top5": [
+        6261,
+        378,
+        169,
+        168,
+        4347
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q01",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        5449,
+        346,
+        5448,
+        342,
+        5390
+      ],
+      "baseline_top5": [
+        346,
+        5449,
+        5448,
+        5430,
+        5447
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q02",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        4808,
+        5253,
+        4802,
+        5252,
+        1517
+      ],
+      "baseline_top5": [
+        5253,
+        4808,
+        5252,
+        3272,
+        3540
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q03",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        441,
+        386,
+        587,
+        189,
+        458
+      ],
+      "baseline_top5": [
+        386,
+        189,
+        587,
+        441,
+        458
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q04",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 0,
+      "baseline_rec": 0.5,
+      "decomp_rec": 0.5,
+      "union50_all": 0,
+      "union50_rec": 0.5,
+      "union5_all": 0,
+      "union5_rec": 0.5,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        168,
+        4799,
+        4166,
+        269,
+        4477
+      ],
+      "baseline_top5": [
+        4799,
+        270,
+        269,
+        7255,
+        4166
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "Q05",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        260,
+        4412,
+        253,
+        4406,
+        5888
+      ],
+      "baseline_top5": [
+        4412,
+        260,
+        5888,
+        7252,
+        253
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q06",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        4434,
+        0,
+        4433,
+        341,
+        5957
+      ],
+      "baseline_top5": [
+        4434,
+        0,
+        4433,
+        4435,
+        4807
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q07",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        7290,
+        7141,
+        7303,
+        7190,
+        785
+      ],
+      "baseline_top5": [
+        7290,
+        7141,
+        6161,
+        786,
+        313
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q08",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        4748,
+        7261,
+        1914,
+        7246,
+        3716
+      ],
+      "baseline_top5": [
+        7261,
+        4748,
+        7246,
+        3848,
+        4298
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q09",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        6378,
+        4342,
+        6279,
+        4334,
+        6308
+      ],
+      "baseline_top5": [
+        4342,
+        6378,
+        6308,
+        6279,
+        6283
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q10",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        7309,
+        5859,
+        7292,
+        7239,
+        7262
+      ],
+      "baseline_top5": [
+        7309,
+        7292,
+        5859,
+        7262,
+        7264
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q11",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 0,
+      "baseline_rec": 0.5,
+      "decomp_rec": 0.5,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        308,
+        4691,
+        5067,
+        4692,
+        2392
+      ],
+      "baseline_top5": [
+        4691,
+        4692,
+        4634,
+        5603,
+        4614
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "Q12",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        315,
+        4428,
+        446,
+        1010,
+        4425
+      ],
+      "baseline_top5": [
+        4428,
+        315,
+        418,
+        4422,
+        4425
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "Q13",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        6366,
+        21,
+        6371,
+        7113,
+        5906
+      ],
+      "baseline_top5": [
+        21,
+        6366,
+        5945,
+        7113,
+        6199
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R01",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        204,
+        355,
+        381,
+        354,
+        174
+      ],
+      "baseline_top5": [
+        355,
+        354,
+        204,
+        381,
+        188
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R02",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 0,
+      "baseline_rec": 0.5,
+      "decomp_rec": 0.5,
+      "union50_all": 0,
+      "union50_rec": 0.5,
+      "union5_all": 0,
+      "union5_rec": 0.5,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        6364,
+        188,
+        6311,
+        5882,
+        6309
+      ],
+      "baseline_top5": [
+        6364,
+        6309,
+        4451,
+        5832,
+        5864
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "R03",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 0,
+      "baseline_rec": 1.0,
+      "decomp_rec": 0.5,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        4256,
+        3531,
+        3193,
+        4921,
+        3357
+      ],
+      "baseline_top5": [
+        4256,
+        4910,
+        4921,
+        4911,
+        4819
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R04",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        314,
+        106,
+        305,
+        85,
+        5442
+      ],
+      "baseline_top5": [
+        106,
+        314,
+        305,
+        5243,
+        306
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R05",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 1,
+      "baseline_rec": 0.5,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        6304,
+        5783,
+        6278,
+        537,
+        6379
+      ],
+      "baseline_top5": [
+        6304,
+        6337,
+        6302,
+        6377,
+        6379
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "R06",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 0,
+      "baseline_rec": 0.5,
+      "decomp_rec": 0.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        3534,
+        6306,
+        3533,
+        6333,
+        638
+      ],
+      "baseline_top5": [
+        3533,
+        4880,
+        4982,
+        638,
+        779
+      ],
+      "decomp_distinct": 0,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "R07",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        6999,
+        5910,
+        7071,
+        5909,
+        6967
+      ],
+      "baseline_top5": [
+        6999,
+        5910,
+        7028,
+        5906,
+        5635
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R08",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 1,
+      "baseline_rec": 0.5,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        5073,
+        4861,
+        5064,
+        5292,
+        5007
+      ],
+      "baseline_top5": [
+        5073,
+        5064,
+        2545,
+        5007,
+        5093
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "R09",
+      "k": 2,
+      "baseline_all": 0,
+      "decomp_all": 1,
+      "baseline_rec": 0.5,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 0,
+      "matched_rec": 0.5,
+      "merged": [
+        2339,
+        392,
+        2344,
+        225,
+        5015
+      ],
+      "baseline_top5": [
+        2339,
+        1201,
+        5015,
+        5051,
+        2461
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 0,
+      "matched_distinct": 0
+    },
+    {
+      "qid": "R10",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        7179,
+        4385,
+        7178,
+        4384,
+        341
+      ],
+      "baseline_top5": [
+        4385,
+        7179,
+        4384,
+        7178,
+        4908
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R11",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        6109,
+        4728,
+        6107,
+        491,
+        6112
+      ],
+      "baseline_top5": [
+        4728,
+        6109,
+        6107,
+        491,
+        6106
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R12",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        4573,
+        7309,
+        4507,
+        7263,
+        4582
+      ],
+      "baseline_top5": [
+        7309,
+        7302,
+        7263,
+        4573,
+        7262
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R13",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        4807,
+        585,
+        4806,
+        584,
+        4804
+      ],
+      "baseline_top5": [
+        4807,
+        4806,
+        585,
+        584,
+        4809
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R14",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        7125,
+        5311,
+        10,
+        2607,
+        4725
+      ],
+      "baseline_top5": [
+        5311,
+        7125,
+        4725,
+        10,
+        5328
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R15",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        6275,
+        274,
+        5716,
+        4800,
+        5715
+      ],
+      "baseline_top5": [
+        274,
+        6275,
+        5716,
+        4800,
+        4802
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R16",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        25,
+        5989,
+        229,
+        5975,
+        395
+      ],
+      "baseline_top5": [
+        25,
+        5989,
+        229,
+        395,
+        125
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R17",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        5856,
+        5468,
+        5858,
+        5469,
+        5843
+      ],
+      "baseline_top5": [
+        5469,
+        5468,
+        5856,
+        5477,
+        4681
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    },
+    {
+      "qid": "R18",
+      "k": 2,
+      "baseline_all": 1,
+      "decomp_all": 1,
+      "baseline_rec": 1.0,
+      "decomp_rec": 1.0,
+      "union50_all": 1,
+      "union50_rec": 1.0,
+      "union5_all": 1,
+      "union5_rec": 1.0,
+      "matched_all": 1,
+      "matched_rec": 1.0,
+      "merged": [
+        5812,
+        290,
+        5781,
+        637,
+        5852
+      ],
+      "baseline_top5": [
+        290,
+        5812,
+        5781,
+        5793,
+        5820
+      ],
+      "decomp_distinct": 1,
+      "baseline_distinct": 1,
+      "matched_distinct": 1
+    }
+  ]
+}

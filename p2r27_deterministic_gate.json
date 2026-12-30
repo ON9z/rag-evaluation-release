@@ -1,0 +1,573 @@
+{
+  "summary": {
+    "pass": 12,
+    "excluded_unusable": 4,
+    "excluded_deterministic": 4
+  },
+  "pass_pids": [
+    "P2R27C001",
+    "P2R27C003",
+    "P2R27C004",
+    "P2R27C005",
+    "P2R27C007",
+    "P2R27C009",
+    "P2R27C012",
+    "P2R27C014",
+    "P2R27C016",
+    "P2R27C018",
+    "P2R27C019",
+    "P2R27C020"
+  ],
+  "items": {
+    "P2R27C001": {
+      "pid": "P2R27C001",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 72,
+          "nonwhite": 64,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 81,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 53,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C002": {
+      "pid": "P2R27C002",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 78,
+          "nonwhite": 70,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 70,
+          "nonwhite": 64,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 49,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [
+          "摘要"
+        ],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 4
+      },
+      "reasons": [
+        "answer_label"
+      ],
+      "status": "excluded_deterministic"
+    },
+    "P2R27C003": {
+      "pid": "P2R27C003",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 60,
+          "nonwhite": 52,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 74,
+          "nonwhite": 66,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 28,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C004": {
+      "pid": "P2R27C004",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 65,
+          "nonwhite": 57,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 80,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 24,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C005": {
+      "pid": "P2R27C005",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 67,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 68,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 46,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C006": {
+      "pid": "P2R27C006",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "边缘LLM并行推测解码与蛋白质语言模型结构解释无共同评价维度或互补关系"
+    },
+    "P2R27C007": {
+      "pid": "P2R27C007",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 51,
+          "nonwhite": 43,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 71,
+          "nonwhite": 61,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 28,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C008": {
+      "pid": "P2R27C008",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇均涉及LLM智能体，但一为强化学习训练框架，一为企业文本到SQL部署研究，无直接可验证关系。"
+    },
+    "P2R27C009": {
+      "pid": "P2R27C009",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 79,
+          "nonwhite": 70,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 82,
+          "nonwhite": 75,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 44,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 1,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C010": {
+      "pid": "P2R27C010",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 90,
+          "nonwhite": 81,
+          "ok": false
+        },
+        "quote2_len": {
+          "raw": 63,
+          "nonwhite": 57,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 58,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 14,
+        "lcs_q_q2": 3
+      },
+      "reasons": [
+        "quote1_len"
+      ],
+      "status": "excluded_deterministic"
+    },
+    "P2R27C011": {
+      "pid": "P2R27C011",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 80,
+          "nonwhite": 72,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 96,
+          "nonwhite": 85,
+          "ok": false
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 42,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 3
+      },
+      "reasons": [
+        "quote2_len"
+      ],
+      "status": "excluded_deterministic"
+    },
+    "P2R27C012": {
+      "pid": "P2R27C012",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 53,
+          "nonwhite": 45,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 78,
+          "nonwhite": 66,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 48,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C013": {
+      "pid": "P2R27C013",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别涉及NLI定理证明和量化后的模型遗忘，仅有LLM宽泛关联，缺少共同比较维度。"
+    },
+    "P2R27C014": {
+      "pid": "P2R27C014",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 73,
+          "nonwhite": 67,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 87,
+          "nonwhite": 77,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 49,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C015": {
+      "pid": "P2R27C015",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 80,
+          "nonwhite": 71,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 81,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 41,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 17,
+        "lcs_q_q2": 2
+      },
+      "reasons": [
+        "query_quote_lcs"
+      ],
+      "status": "excluded_deterministic"
+    },
+    "P2R27C016": {
+      "pid": "P2R27C016",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 77,
+          "nonwhite": 65,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 88,
+          "nonwhite": 78,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 39,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C017": {
+      "pid": "P2R27C017",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究扩散模型计数幻觉和LLM文本幻觉，仅主题宽泛重合，缺少共同评价维度或互补事实。"
+    },
+    "P2R27C018": {
+      "pid": "P2R27C018",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 86,
+          "nonwhite": 75,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 67,
+          "nonwhite": 61,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 35,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 6,
+        "lcs_q_q2": 6
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C019": {
+      "pid": "P2R27C019",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 77,
+          "nonwhite": 68,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 69,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 35,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R27C020": {
+      "pid": "P2R27C020",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 84,
+          "nonwhite": 74,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 81,
+          "nonwhite": 71,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 43,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    }
+  }
+}

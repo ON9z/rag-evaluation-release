@@ -1,0 +1,74 @@
+# 检索结果评估（canonical: gold_doc_keyword_chunk_hit；0-based ids）
+
+主指标 `gold_doc_keyword_chunk_hit@k` = top-k chunk 是否命中 gold_doc 内含 gold_keyword 的 acceptable chunk；是 keyword-anchored 操作性命中，不是 semantic evidence recall / answer accuracy。
+
+| corpus | set | result file | method | n | excl | kwd_chunk_hit@1 | kwd_chunk_hit@5 | doc_first_occ_hit@5 | keyword@5 | top5_unique_docs | gold_chunk_slots@5 |
+|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| old55 | orig28 | results_500_bge.json | dense | 28 | - | 32.14% | 53.57% | 78.57% | 67.86% | 2.75 | 0.71 |
+| old55 | orig28 | results_500_bge.json | bm25 | 28 | - | 46.43% | 75.0% | 96.43% | 75.0% | 2.57 | 1.0 |
+| old55 | orig28 | results_500_bge.json | hybrid_rrf | 28 | - | 39.29% | 64.29% | 89.29% | 71.43% | 2.64 | 0.86 |
+| old55 | orig28 | results_500_bge.json | hybrid_rerank | 28 | - | 53.57% | 85.71% | 96.43% | 89.29% | 2.75 | 1.29 |
+| old55 | orig28 | results_500_bge_bgererank.json | dense | 28 | - | 32.14% | 53.57% | 78.57% | 67.86% | 2.75 | 0.71 |
+| old55 | orig28 | results_500_bge_bgererank.json | bm25 | 28 | - | 46.43% | 75.0% | 96.43% | 75.0% | 2.57 | 1.0 |
+| old55 | orig28 | results_500_bge_bgererank.json | hybrid_rrf | 28 | - | 39.29% | 64.29% | 89.29% | 71.43% | 2.64 | 0.86 |
+| old55 | orig28 | results_500_bge_bgererank.json | hybrid_rerank | 28 | - | 53.57% | 89.29% | 96.43% | 96.43% | 2.82 | 1.25 |
+| old55 | paraphrase28 | results_500_bge_paraphrase.json | dense | 28 | - | 14.29% | 42.86% | 71.43% | 53.57% | 2.61 | 0.57 |
+| old55 | paraphrase28 | results_500_bge_paraphrase.json | bm25 | 28 | - | 42.86% | 67.86% | 96.43% | 71.43% | 2.82 | 0.89 |
+| old55 | paraphrase28 | results_500_bge_paraphrase.json | hybrid_rrf | 28 | - | 28.57% | 71.43% | 89.29% | 75.0% | 2.68 | 0.96 |
+| old55 | paraphrase28 | results_500_bge_paraphrase.json | hybrid_rerank | 28 | - | 60.71% | 85.71% | 96.43% | 89.29% | 2.57 | 1.18 |
+| old55 | paraphrase28 | results_500_bge_bgererank_paraphrase.json | dense | 28 | - | 14.29% | 42.86% | 71.43% | 53.57% | 2.61 | 0.57 |
+| old55 | paraphrase28 | results_500_bge_bgererank_paraphrase.json | bm25 | 28 | - | 42.86% | 67.86% | 96.43% | 71.43% | 2.82 | 0.89 |
+| old55 | paraphrase28 | results_500_bge_bgererank_paraphrase.json | hybrid_rrf | 28 | - | 28.57% | 71.43% | 89.29% | 75.0% | 2.68 | 0.96 |
+| old55 | paraphrase28 | results_500_bge_bgererank_paraphrase.json | hybrid_rerank | 28 | - | 57.14% | 85.71% | 96.43% | 92.86% | 2.89 | 1.11 |
+| old55 | new22 | results_new22_mmarco.json | dense | 22 | - | 22.73% | 31.82% | 86.36% | 40.91% | 3.18 | 0.45 |
+| old55 | new22 | results_new22_mmarco.json | bm25 | 22 | - | 40.91% | 77.27% | 90.91% | 81.82% | 2.59 | 1.18 |
+| old55 | new22 | results_new22_mmarco.json | hybrid_rrf | 22 | - | 22.73% | 54.55% | 95.45% | 68.18% | 3.14 | 0.59 |
+| old55 | new22 | results_new22_mmarco.json | hybrid_rerank | 22 | - | 36.36% | 86.36% | 100.0% | 95.45% | 2.86 | 1.32 |
+| old55 | new22 | results_new22_bgererank.json | dense | 22 | - | 22.73% | 31.82% | 86.36% | 40.91% | 3.18 | 0.45 |
+| old55 | new22 | results_new22_bgererank.json | bm25 | 22 | - | 40.91% | 77.27% | 90.91% | 81.82% | 2.59 | 1.18 |
+| old55 | new22 | results_new22_bgererank.json | hybrid_rrf | 22 | - | 22.73% | 54.55% | 95.45% | 68.18% | 3.14 | 0.59 |
+| old55 | new22 | results_new22_bgererank.json | hybrid_rerank | 22 | - | 45.45% | 95.45% | 95.45% | 95.45% | 2.77 | 1.41 |
+| old77 | expanded22 | results_expanded22_mmarco.json | dense | 21 | x21 | 28.57% | 52.38% | 90.48% | 57.14% | 3.38 | 0.57 |
+| old77 | expanded22 | results_expanded22_mmarco.json | bm25 | 21 | x21 | 28.57% | 66.67% | 100.0% | 71.43% | 2.86 | 0.76 |
+| old77 | expanded22 | results_expanded22_mmarco.json | hybrid_rrf | 21 | x21 | 38.1% | 71.43% | 95.24% | 76.19% | 3.24 | 0.86 |
+| old77 | expanded22 | results_expanded22_mmarco.json | hybrid_rerank | 21 | x21 | 52.38% | 80.95% | 100.0% | 90.48% | 2.81 | 0.95 |
+| old77 | orig28 | results_expanded_original28_mmarco.json | dense | 28 | - | 32.14% | 53.57% | 67.86% | 67.86% | 2.86 | 0.71 |
+| old77 | orig28 | results_expanded_original28_mmarco.json | bm25 | 28 | - | 39.29% | 71.43% | 85.71% | 75.0% | 2.86 | 0.96 |
+| old77 | orig28 | results_expanded_original28_mmarco.json | hybrid_rrf | 28 | - | 35.71% | 60.71% | 89.29% | 71.43% | 2.86 | 0.75 |
+| old77 | orig28 | results_expanded_original28_mmarco.json | hybrid_rerank | 28 | - | 53.57% | 82.14% | 92.86% | 89.29% | 3.07 | 1.25 |
+| v2_55 | orig28 | results_v2_55_orig28_mmarco.json | dense | 28 | - | 32.14% | 53.57% | 78.57% | 67.86% | 2.75 | 0.68 |
+| v2_55 | orig28 | results_v2_55_orig28_mmarco.json | bm25 | 28 | - | 46.43% | 75.0% | 96.43% | 75.0% | 2.57 | 1.0 |
+| v2_55 | orig28 | results_v2_55_orig28_mmarco.json | hybrid_rrf | 28 | - | 35.71% | 64.29% | 89.29% | 71.43% | 2.64 | 0.86 |
+| v2_55 | orig28 | results_v2_55_orig28_mmarco.json | hybrid_rerank | 28 | - | 53.57% | 85.71% | 96.43% | 89.29% | 2.79 | 1.29 |
+| v2_55 | paraphrase28 | results_v2_55_para28_mmarco.json | dense | 28 | - | 14.29% | 42.86% | 71.43% | 53.57% | 2.61 | 0.54 |
+| v2_55 | paraphrase28 | results_v2_55_para28_mmarco.json | bm25 | 28 | - | 42.86% | 67.86% | 96.43% | 71.43% | 2.86 | 0.89 |
+| v2_55 | paraphrase28 | results_v2_55_para28_mmarco.json | hybrid_rrf | 28 | - | 25.0% | 71.43% | 89.29% | 75.0% | 2.64 | 0.93 |
+| v2_55 | paraphrase28 | results_v2_55_para28_mmarco.json | hybrid_rerank | 28 | - | 60.71% | 85.71% | 96.43% | 89.29% | 2.61 | 1.18 |
+| v2_55 | new22 | results_v2_55_new22_mmarco.json | dense | 22 | - | 22.73% | 36.36% | 86.36% | 45.45% | 3.18 | 0.5 |
+| v2_55 | new22 | results_v2_55_new22_mmarco.json | bm25 | 22 | - | 40.91% | 77.27% | 90.91% | 81.82% | 2.59 | 1.18 |
+| v2_55 | new22 | results_v2_55_new22_mmarco.json | hybrid_rrf | 22 | - | 22.73% | 54.55% | 95.45% | 72.73% | 3.18 | 0.59 |
+| v2_55 | new22 | results_v2_55_new22_mmarco.json | hybrid_rerank | 22 | - | 36.36% | 86.36% | 95.45% | 95.45% | 2.77 | 1.32 |
+| v2_77 | expanded22 | results_v2_77_expanded22_mmarco.json | dense | 22 | - | 31.82% | 54.55% | 95.45% | 59.09% | 3.36 | 0.59 |
+| v2_77 | expanded22 | results_v2_77_expanded22_mmarco.json | bm25 | 22 | - | 36.36% | 68.18% | 100.0% | 72.73% | 2.95 | 0.77 |
+| v2_77 | expanded22 | results_v2_77_expanded22_mmarco.json | hybrid_rrf | 22 | - | 40.91% | 72.73% | 100.0% | 77.27% | 3.36 | 0.86 |
+| v2_77 | expanded22 | results_v2_77_expanded22_mmarco.json | hybrid_rerank | 22 | - | 54.55% | 81.82% | 100.0% | 90.91% | 2.91 | 0.95 |
+| v2_77 | orig28 | results_v2_77_orig28_mmarco.json | dense | 28 | - | 32.14% | 53.57% | 67.86% | 67.86% | 2.82 | 0.68 |
+| v2_77 | orig28 | results_v2_77_orig28_mmarco.json | bm25 | 28 | - | 39.29% | 71.43% | 85.71% | 75.0% | 2.89 | 0.96 |
+| v2_77 | orig28 | results_v2_77_orig28_mmarco.json | hybrid_rrf | 28 | - | 32.14% | 60.71% | 89.29% | 71.43% | 2.86 | 0.75 |
+| v2_77 | orig28 | results_v2_77_orig28_mmarco.json | hybrid_rerank | 28 | - | 53.57% | 82.14% | 92.86% | 89.29% | 3.04 | 1.25 |
+| c300_55 | orig28 | results_300_orig28_mmarco.json | dense | 28 | - | 21.43% | 50.0% | 89.29% | 64.29% | 2.57 | 0.68 |
+| c300_55 | orig28 | results_300_orig28_mmarco.json | bm25 | 28 | - | 35.71% | 75.0% | 92.86% | 82.14% | 2.5 | 0.93 |
+| c300_55 | orig28 | results_300_orig28_mmarco.json | hybrid_rrf | 28 | - | 28.57% | 60.71% | 96.43% | 71.43% | 2.46 | 0.89 |
+| c300_55 | orig28 | results_300_orig28_mmarco.json | hybrid_rerank | 28 | - | 42.86% | 82.14% | 100.0% | 85.71% | 2.57 | 1.25 |
+| c800_55 | orig28 | results_800_orig28_mmarco.json | dense | 28 | - | 25.0% | 53.57% | 78.57% | 64.29% | 3.29 | 0.68 |
+| c800_55 | orig28 | results_800_orig28_mmarco.json | bm25 | 28 | - | 39.29% | 75.0% | 92.86% | 75.0% | 2.71 | 0.96 |
+| c800_55 | orig28 | results_800_orig28_mmarco.json | hybrid_rrf | 28 | - | 35.71% | 60.71% | 92.86% | 67.86% | 2.86 | 0.86 |
+| c800_55 | orig28 | results_800_orig28_mmarco.json | hybrid_rerank | 28 | - | 46.43% | 89.29% | 96.43% | 92.86% | 2.79 | 1.25 |
+| ov0_55 | orig28 | results_ov0_orig28_mmarco.json | dense | 28 | - | 28.57% | 53.57% | 78.57% | 64.29% | 2.89 | 0.71 |
+| ov0_55 | orig28 | results_ov0_orig28_mmarco.json | bm25 | 28 | - | 42.86% | 67.86% | 96.43% | 67.86% | 2.57 | 0.93 |
+| ov0_55 | orig28 | results_ov0_orig28_mmarco.json | hybrid_rrf | 28 | - | 32.14% | 53.57% | 89.29% | 60.71% | 2.86 | 0.71 |
+| ov0_55 | orig28 | results_ov0_orig28_mmarco.json | hybrid_rerank | 28 | - | 50.0% | 85.71% | 96.43% | 89.29% | 2.86 | 1.21 |
+| ov0_55 | paraphrase28 | results_ov0_para28_mmarco.json | dense | 28 | - | 17.86% | 39.29% | 67.86% | 53.57% | 2.79 | 0.46 |
+| ov0_55 | paraphrase28 | results_ov0_para28_mmarco.json | bm25 | 28 | - | 39.29% | 67.86% | 92.86% | 71.43% | 3.0 | 0.86 |
+| ov0_55 | paraphrase28 | results_ov0_para28_mmarco.json | hybrid_rrf | 28 | - | 21.43% | 64.29% | 85.71% | 67.86% | 2.71 | 0.86 |
+| ov0_55 | paraphrase28 | results_ov0_para28_mmarco.json | hybrid_rerank | 28 | - | 57.14% | 82.14% | 89.29% | 85.71% | 2.71 | 1.11 |

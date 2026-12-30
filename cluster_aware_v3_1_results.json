@@ -1,0 +1,305 @@
+{
+  "stats_version": "rag-stats-v3.1-20261224",
+  "dataset": "multi39",
+  "n_queries": 39,
+  "doc_reuse": {
+    "unique_docs": 52,
+    "docs_reused_ge2": 26,
+    "max_reuse": 2,
+    "docs_single_use": 26,
+    "endpoint_A_unique": 34,
+    "endpoint_B_unique": 33,
+    "endpoint_overlap_docs": 15,
+    "per_doc_query_counts": {
+      "finagent/docs/mc4-exam-v6-design-20261019.md": 2,
+      "finagent/docs/pead-robust-20261002.md": 2,
+      "finagent/docs/ARCHITECTURE.md": 2,
+      "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md": 2,
+      "finagent/docs/modelscope-docker.md": 2,
+      "finagent/docs/mc4-exam-v5-design-20261019.md": 2,
+      "finagent/docs/mc4-selection-definition-audit-20261212.md": 2,
+      "finagent/docs/mc4-data-pipeline-sources-20261217.md": 2,
+      "finagent/docs/mc4-distill-e2e-20261215.md": 2,
+      "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md": 2,
+      "finagent/docs/mc4-anti-cheat-dirty-data-v1-20261216.md": 2,
+      "finagent/docs/mc4-surpass-round-20261213.md": 2,
+      "finagent/docs/mc4-trace-arm-prereg-20261209.md": 2,
+      "finagent/docs/factor-lifecycle-audit.md": 2,
+      "finagent/docs/mc4-audit-20261214.md": 2,
+      "finagent/docs/futures-cup-LESSONS.md": 2,
+      "finagent/docs/mc4-factor-backtest-audit-20261212.md": 2,
+      "finagent/docs/mc4-eval-preregistration-20261216.md": 2,
+      "finagent/docs/mc4-true-test-20261212.md": 2,
+      "finagent/docs/beta-guide.md": 2,
+      "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md": 2,
+      "futures_thesis/thesis_paper.md": 2,
+      "finagent/docs/llm-lifecycle-marathon-20261028.md": 2,
+      "finagent/docs/pead-prereg-20261002.md": 2,
+      "finagent/docs/mc4-anatomy-causal-20261209.md": 2,
+      "finagent/docs/thesis/prereg.md": 2,
+      "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md": 1,
+      "finagent/docs/mc4-master-index-20261216.md": 1,
+      "finagent/docs/mc4-toolchain-prereg-20261101.md": 1,
+      "finagent/docs/mc4-framework-20261212.md": 1,
+      "finagent/docs/mc4-factor-sweep-20261212.md": 1,
+      "finagent/docs/mc4-pit-calibre-map-20261216.md": 1,
+      "finagent/docs/mc4-face-register-20261210.md": 1,
+      "finagent/docs/allocation-engine-riskbudget.md": 1,
+      "factor-falsification/validation-standard.md": 1,
+      "finagent/docs/mc4-audit-schema-map.md": 1,
+      "finagent/docs/thesis/README.md": 1,
+      "futures_thesis/FINAL_README.md": 1,
+      "finagent/docs/futures-cup-STRATEGY-20261014.md": 1,
+      "finagent/docs/mc4-anatomy-r-20261212.md": 1,
+      "finagent/docs/anatomy-verdict-20261212.md": 1,
+      "finagent/docs/mc4-capability-matrix.md": 1,
+      "finagent/docs/mc4-distill-training-framework-20261215.md": 1,
+      "finagent/docs/mc4-experiment-ledger-20261027.md": 1,
+      "finagent/docs/thesis/FinAgent_thesis.md": 1,
+      "finagent/docs/mc4-local-model-training-plan.md": 1,
+      "finagent/docs/mc4-exam-v4-design-20261019.md": 1,
+      "finagent/docs/allocation-engine-backtest-plan.md": 1,
+      "finagent/docs/mc4-surpass-teacher-caliber-20261019.md": 1,
+      "finagent/docs/agent-org-runbook.md": 1,
+      "finagent/docs/pead-result-20261002.md": 1,
+      "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md": 1
+    }
+  },
+  "author_dependence": {
+    "advisor_authored_all": true,
+    "author_batch_metadata": "not_recorded",
+    "author_batch_dependence_unidentifiable": true,
+    "author_batch_count": "unknown(1 advisor family)"
+  },
+  "contrasts": {
+    "C_vs_baseline": {
+      "point_diff_pp": 12.82,
+      "b": 5,
+      "c": 0,
+      "mcnemar_p_descriptive_unclustered": 0.0625,
+      "query_bootstrap_CI_unclustered": [
+        2.56,
+        23.08
+      ],
+      "pigeonhole_CI_doc_cluster_sensitivity_posthoc": {
+        "ci95_pp": [
+          0.0,
+          34.69
+        ],
+        "weighted_diff_pp": 12.88,
+        "frac_positive": 0.931,
+        "zero_weight_draws": 0
+      },
+      "node_single_weight_CI_doc_cluster_sensitivity_posthoc": {
+        "ci95_pp": [
+          0.0,
+          33.33
+        ],
+        "weighted_diff_pp": 12.68,
+        "frac_positive": 0.931,
+        "zero_weight_draws": 0
+      },
+      "LODO_range_pp": {
+        "min": [
+          10.53,
+          38,
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "max": [
+          13.51,
+          37,
+          "futures_thesis/thesis_paper.md"
+        ],
+        "n_docs": 52
+      },
+      "discordant": {
+        "b_queries": [
+          [
+            "M02",
+            "finagent/docs/ARCHITECTURE.md",
+            "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+          ],
+          [
+            "M04",
+            "finagent/docs/mc4-selection-definition-audit-20261212.md",
+            "finagent/docs/mc4-data-pipeline-sources-20261217.md"
+          ],
+          [
+            "R05",
+            "finagent/docs/thesis/FinAgent_thesis.md",
+            "finagent/docs/mc4-local-model-training-plan.md"
+          ],
+          [
+            "R08",
+            "finagent/docs/mc4-exam-v6-design-20261019.md",
+            "finagent/docs/mc4-trace-arm-prereg-20261209.md"
+          ],
+          [
+            "R09",
+            "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+            "finagent/docs/mc4-anti-cheat-dirty-data-v1-20261216.md"
+          ]
+        ],
+        "c_queries": [],
+        "n_discordant_queries": 5,
+        "discordant_unique_docs": 10,
+        "discordant_doc_components": 5,
+        "discordant_shared_docs": 7,
+        "discordant_queries_using_reused_doc": 4
+      },
+      "tags": [
+        "posthoc_exploratory",
+        "descriptive_unclustered"
+      ],
+      "note": "exact McNemar and query bootstrap are descriptive/unclustered only; doc-cluster bootstrap is sensitivity because shared docs exist and author/batch unidentifiable"
+    },
+    "primary_vs_baseline": {
+      "point_diff_pp": 10.26,
+      "b": 5,
+      "c": 1,
+      "mcnemar_p_descriptive_unclustered": 0.2188,
+      "query_bootstrap_CI_unclustered": [
+        0.0,
+        23.08
+      ],
+      "pigeonhole_CI_doc_cluster_sensitivity_posthoc": {
+        "ci95_pp": [
+          -8.57,
+          34.0
+        ],
+        "weighted_diff_pp": 10.25,
+        "frac_positive": 0.82,
+        "zero_weight_draws": 0
+      },
+      "node_single_weight_CI_doc_cluster_sensitivity_posthoc": {
+        "ci95_pp": [
+          -8.57,
+          32.26
+        ],
+        "weighted_diff_pp": 10.07,
+        "frac_positive": 0.82,
+        "zero_weight_draws": 0
+      },
+      "LODO_range_pp": {
+        "min": [
+          7.89,
+          38,
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "max": [
+          13.51,
+          37,
+          "finagent/docs/mc4-exam-v5-design-20261019.md"
+        ],
+        "n_docs": 52
+      },
+      "discordant": {
+        "b_queries": [
+          [
+            "M02",
+            "finagent/docs/ARCHITECTURE.md",
+            "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+          ],
+          [
+            "M04",
+            "finagent/docs/mc4-selection-definition-audit-20261212.md",
+            "finagent/docs/mc4-data-pipeline-sources-20261217.md"
+          ],
+          [
+            "R05",
+            "finagent/docs/thesis/FinAgent_thesis.md",
+            "finagent/docs/mc4-local-model-training-plan.md"
+          ],
+          [
+            "R08",
+            "finagent/docs/mc4-exam-v6-design-20261019.md",
+            "finagent/docs/mc4-trace-arm-prereg-20261209.md"
+          ],
+          [
+            "R09",
+            "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+            "finagent/docs/mc4-anti-cheat-dirty-data-v1-20261216.md"
+          ]
+        ],
+        "c_queries": [
+          [
+            "R03",
+            "finagent/docs/mc4-experiment-ledger-20261027.md",
+            "finagent/docs/mc4-exam-v5-design-20261019.md"
+          ]
+        ],
+        "n_discordant_queries": 6,
+        "discordant_unique_docs": 12,
+        "discordant_doc_components": 6,
+        "discordant_shared_docs": 8,
+        "discordant_queries_using_reused_doc": 5
+      },
+      "tags": [
+        "posthoc_exploratory",
+        "descriptive_unclustered"
+      ],
+      "note": "exact McNemar and query bootstrap are descriptive/unclustered only; doc-cluster bootstrap is sensitivity because shared docs exist and author/batch unidentifiable"
+    },
+    "C_vs_primary": {
+      "point_diff_pp": 2.56,
+      "b": 1,
+      "c": 0,
+      "mcnemar_p_descriptive_unclustered": 1.0,
+      "query_bootstrap_CI_unclustered": [
+        0.0,
+        7.69
+      ],
+      "pigeonhole_CI_doc_cluster_sensitivity_posthoc": {
+        "ci95_pp": [
+          0.0,
+          15.15
+        ],
+        "weighted_diff_pp": 2.63,
+        "frac_positive": 0.407,
+        "zero_weight_draws": 0
+      },
+      "node_single_weight_CI_doc_cluster_sensitivity_posthoc": {
+        "ci95_pp": [
+          0.0,
+          15.38
+        ],
+        "weighted_diff_pp": 2.6,
+        "frac_positive": 0.405,
+        "zero_weight_draws": 0
+      },
+      "LODO_range_pp": {
+        "min": [
+          0.0,
+          37,
+          "finagent/docs/mc4-exam-v5-design-20261019.md"
+        ],
+        "max": [
+          2.7,
+          37,
+          "futures_thesis/thesis_paper.md"
+        ],
+        "n_docs": 52
+      },
+      "discordant": {
+        "b_queries": [
+          [
+            "R03",
+            "finagent/docs/mc4-experiment-ledger-20261027.md",
+            "finagent/docs/mc4-exam-v5-design-20261019.md"
+          ]
+        ],
+        "c_queries": [],
+        "n_discordant_queries": 1,
+        "discordant_unique_docs": 2,
+        "discordant_doc_components": 1,
+        "discordant_shared_docs": 1,
+        "discordant_queries_using_reused_doc": 1
+      },
+      "tags": [
+        "posthoc_exploratory",
+        "descriptive_unclustered"
+      ],
+      "note": "exact McNemar and query bootstrap are descriptive/unclustered only; doc-cluster bootstrap is sensitivity because shared docs exist and author/batch unidentifiable"
+    }
+  }
+}

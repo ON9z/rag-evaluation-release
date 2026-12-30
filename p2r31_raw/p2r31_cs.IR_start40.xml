@@ -1,0 +1,1155 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/0U2Jfg0V1Nn7VC4PqDzMGTZD0fU</id>
+  <title>arXiv Query: search_query=cat:cs.IR&amp;id_list=&amp;start=40&amp;max_results=40</title>
+  <updated>2026-12-29T17:27:04Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.IR&amp;start=40&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>28915</opensearch:totalResults>
+  <opensearch:startIndex>40</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40566v1</id>
+    <title>Generalizable Generative Recommendation with Relationship-Aware Code Indices</title>
+    <updated>2026-12-24T08:22:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.40566v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40566v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T08:22:32Z</published>
+    <arxiv:comment>11 pages, 5 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jujia Zhao</name>
+    </author>
+    <author>
+      <name>Xinyu Lin</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <author>
+      <name>Zhaochun Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40372v1</id>
+    <title>Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale</title>
+    <updated>2026-12-24T05:46:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.40372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enterprise conversational data is hybrid: unstructured transcripts arrive attached to structured business metadata, and analysts ask questions that need both. We present a framework that answers such questions by extracting structure offline instead of retrieving text at query time. A batch pipeline applies schema constrained large language model (LLM) analyses to every conversation and stores the outputs as typed columns in a versioned, contract governed dataset. At query time an LLM classifier maps a free-form question to analyses and filters, a data engine computes every statistic exactly, and the LLM narrates the numbers it is given. The framework also routes questions to constrained SQL generation over an enterprise warehouse and to hierarchical email analysis, and includes an adaptive semantic retrieval layer. In a production deployment over 1.59 million business conversations, the classifier selected the correct analysis for 93.9% of 99 real user questions, and 99.2% of 3,595 numeric claims in generated answers were traceable to engine-computed statistics, against 40.7% when the same claims were checked against the prompts of other queries. Median server response time was 56 seconds. The accuracy of the offline extractions and the end-to-end usefulness of answers are not evaluated here; we state what those evaluations require.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T05:46:31Z</published>
+    <arxiv:comment>13 pages, 1 figure, 8 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Anantharaman Janakiraman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40309v1</id>
+    <title>Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery</title>
+    <updated>2026-12-24T04:46:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.40309v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40309v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>DNA offers high information density and stability, but synthesis length limits require dividing files into short strands. Therefore, recovering block positions from unordered reads commonly requires indices whose length increases with storage scale, reducing space for data. Here we present Beezy, a hybrid DNA storage architecture that uses payload sequence features and short headers to recover strand order, while storing the complete position mapping digitally so that headers need not grow with storage scale. In simulations without error correction or sequence errors, Beezy correctly positions all remaining strands after 80\% strand loss. With error correction, it completely recovers an image file at $11\times$ depth under 10\% total insertion, deletion and substitution errors in simulations and at $7\times$ sequencing depth in vitro. Calculations show that, for a 48~nt strand budget, storing 1~PB requires 45.45\% fewer nucleotides than explicit indexing, excluding primers and error correction redundancy.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T04:46:54Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Guanjin Qu</name>
+    </author>
+    <author>
+      <name>Tao Han</name>
+    </author>
+    <author>
+      <name>Huaming Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40121v1</id>
+    <title>GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine</title>
+    <updated>2026-12-24T00:50:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.40121v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40121v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Production RAG teams that already operate a text-search engine are reluctant to add a graph database just to get GraphRAG-style gains. We ask whether LLM-extracted (S,R,O) triplets can instead be stored as a second index in the same standard text-search engine and retrieved by the same hybrid pipeline (BM25 + dense + reranker) used for text, with no graph store or traversal algorithm. In an offline feasibility study on a fixed snapshot of a real 26K-document Korean customer-support corpus (not deployed to live traffic), the deciding variable is the delivery form: inlining the identical verbalized triplets into document bodies lowers retrieval below the text-only baseline, while indexing them separately raises recall@10 by +9.1pp on a 762-query gold set. Under the token-matched control the second index gains on four of five corpora and loses on ESCI (-0.69pp); we do not yet know what determines the size of the gain. On the industrial corpus, answer accuracy rises +4.6pp on average over four GPT-5.1 runs (+2.4 to +7.1pp, every run positive), at +0.3-0.9% retrieval latency; six open-weights runs average +3.9pp (sign test p=0.13), so the direction is consistent but the size is uncertain. On MultiHop-RAG, against HippoRAG2 with the same answer LLM and the same reranker, the dual index leads end-to-end by +1.82pp and +4.83pp with two answer LLMs; on HotpotQA there is no end-to-end gain, as retrieval is already near-saturated.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T00:50:41Z</published>
+    <arxiv:comment>17 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yeongji Noh</name>
+    </author>
+    <author>
+      <name>Mintae Kim</name>
+    </author>
+    <author>
+      <name>Youngsub Han</name>
+    </author>
+    <author>
+      <name>Byoung-Ki Jeon</name>
+    </author>
+    <author>
+      <name>Sangyeob Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.40118v1</id>
+    <title>Exploring the Patent Landscape of Data Center Power Technologies Using LLMs</title>
+    <updated>2026-12-24T00:40:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.40118v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40118v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, we look at why searching US patent databases is a daunting task for a university researcher, industry engineer, expert witness, investor or patent attorney, and how an AI tool can make it simple. Furthermore, in emerging areas such as data center power requirements/architectures, conference and journal publications seem to be a lagging indicator. The real frontier is in Patent filings by large scale data center developers. There seems to be real speed mismatch, the AI data center buildout is moving faster than any published review cycle. By the time a paper clears months of peer review, the architecture it describes is already two generations old and patents file in weeks. Furthermore, a single patent family can cover several topologies / control strategies, and packaging approaches in multiple independent claims. A paper usually gets one contribution, and this does not seem to work in academia in favor. It is therefore imperative that an easy-to-use patent search tool can be a real asset to many researchers and industry engineers alike. Our LLM-assisted Patent Search Pipeline (PSP) meets this need. It connects live to the USPTO, finds the right CPC code from plain words, downloads an entire technology area and answers any question about it in plain English, citing every patent it uses. It also separates independent from dependent claims and maps the companies and inventors behind them, so engineers without legal training can read the patent frontier as it forms.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T00:40:48Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Jaiwin Mehta</name>
+    </author>
+    <author>
+      <name>Prasad Enjeti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39997v1</id>
+    <title>Grounded Entity-Attribute-Value Extraction from Operational Documents</title>
+    <updated>2026-12-23T21:29:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.39997v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39997v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline with a fine-tuned span highlighter, four grouping methods, and an optional classifier for rejecting nonclaim passages, on human-annotated technical documentation for a commercial cloud computing service. Across five paired seeds, the precision-constrained configuration with the highest validation F1 reaches $71.02 \pm 3.93$% precision, $58.68 \pm 1.83$% recall, and $64.19 \pm 1.46$ exact-EAV F1 on a test set containing claims and nonclaims. A policy-guided zero-shot LLM baseline reaches 57.14 exact-EAV F1 on the same test set. Rejecting passages classified as nonclaims increases mean test precision at the cost of recall. Diagnostic experiments that supply gold entity, attribute, and value spans improve mean F1 for three grouping methods but lower it for the fourth when model weights and decision rules remain fixed.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T21:29:43Z</published>
+    <arxiv:comment>19 pages, 1 figure. Under review</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yasmin Salehi</name>
+      <arxiv:affiliation>McGill University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Neda Kordjazi</name>
+      <arxiv:affiliation>Amazon</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mariam Dundua</name>
+      <arxiv:affiliation>Amazon</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vishaal Kapoor</name>
+      <arxiv:affiliation>Amazon</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Evren Yortucboylu</name>
+      <arxiv:affiliation>Amazon</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sarthak Ahuja</name>
+      <arxiv:affiliation>Amazon</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rebecca Steinert</name>
+      <arxiv:affiliation>Amazon</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39876v1</id>
+    <title>TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search</title>
+    <updated>2026-12-23T19:26:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.39876v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39876v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enterprise search intent detection suffers from a "vernacular gap" where static admin-defined metadata fails to capture tenant-specific aliases, and privacy constraints prohibit manually tuned per-tenant models. We propose TENANT (Tenant-specific Evolution of Nomenclature for Accurate Network Triggering), a self-evolving metadata framework. TENANT utilizes diversity-preserving clustering for semantic bootstrapping and a dissatisfaction-driven (DSAT) feedback loop to learn organizational vernacular. The resulting metadata descriptors are ranked using a UCB1-based rule that shares click feedback across descriptors in each routed profile and enforces a 300-token budget per connector. Offline, TENANT improved macro-F1 by 21.54% relative to the production baseline. We ran two sequential four-week, user-randomized A/B tests across five tenants. In the second test, updating profiles rather than keeping the initial LLM extraction fixed increased click-through rate (CTR) by 23.8% and reduced DSAT by 34.4%. Compounding the two phases yields estimated changes of +58.7% in CTR and -50.5% in DSAT relative to production, rather than a direct comparison with the original baseline.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T19:26:36Z</published>
+    <arxiv:comment>Accepted at the EACL 2027 Industry Track. 12 pages, 2 figures, 8 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Subhadip Maji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39682v1</id>
+    <title>The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer</title>
+    <updated>2026-12-23T18:28:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.39682v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39682v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions dilutes this loss. We class each question as known or unknown from three closed-book samples, and we test a minimal form of this defence on ten open-weight models from 1B to 70B parameters. With every passage poisoned, the defence rescues known questions and raises their accuracy by up to 0.43 on nine models. With every passage correct, it harms unknown questions and lowers their accuracy by up to 0.16 on seven models. This loss remains significant on four of them after a Bonferroni correction. Averaged over all questions, it appears as only 0.02 to 0.11 on the seven models. On the two models where both were varied, the stated answer carries both effects more than the label naming its source does. The corruption rate at which the defence breaks even can be measured on the model itself. On two models, the rate measured on one question set predicts whether the defence pays on another in 161 of 177 cases, against 149 for a fixed threshold. Taken from the other model, the rate does no better than that threshold. Whether the defence pays therefore depends on the deployed model, its share of unknown questions and how heavily its corpus is poisoned. Evaluations should report accuracy on known and unknown questions separately.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T18:28:40Z</published>
+    <arxiv:comment>20 pages, 5 figures, 10 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Talal Ashraf Butt</name>
+    </author>
+    <author>
+      <name>Muhammad Iqbal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39555v1</id>
+    <title>Defending Digital Democracy: Mitigating Redundancy Attacks in Voting Advice Applications</title>
+    <updated>2026-12-23T17:22:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.39555v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39555v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Voting Advice Applications (VAAs) match voters with candidates based on policy preferences, but their default recommendation algorithms weight all survey questions equally. Malicious actors can exploit this vulnerability by injecting redundant or correlated questions to artificially amplify specific policy dimensions and skew recommendations. We propose an automated defense that assigns non-uniform weights to survey questions in the standard distance-based recommendation algorithm. These weights are derived from the clone-robust weighting (CRW) axiomatic framework, which operates on an embedding of questions in a metric space and reduces the influence of redundant or strategically injected questions. We instantiate the framework with off-the-shelf sentence embeddings and evaluate it on SmartVote data from the 2023 Swiss National Council elections, selecting the embedding model and radius on the canton of Zurich and testing on Bern, with a distinct electorate and candidate pool. With E5-Instruct, CRW improves robustness to synthetic clones in 98.9\% of question--attack pairs, mitigating 17--47\% of the induced distortion, and offsets 40--63\% (low-effort) and 20--30\% (high-effort) of artificial party-visibility gains under targeted attacks, while leaving recommendations on the unmanipulated questionnaire nearly unchanged. These results support CRW as an automated first-line defense, and open the door to instantiations based on response-pattern similarity---an arguably broader notion of redundancy.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T17:22:33Z</published>
+    <arxiv:comment>44 pages, 17 figures. An earlier short version of this work was presented at IC2S2 2026 under the title "Defending Digital Democracy: Mitigating Adversarial Redundancy in Voting Advice Applications using Clone-Robust Weighting."</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Damien Berriaud</name>
+    </author>
+    <author>
+      <name>Liv Weiss</name>
+    </author>
+    <author>
+      <name>Frederic Berdoz</name>
+    </author>
+    <author>
+      <name>Roger Wattenhofer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39298v1</id>
+    <title>Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits</title>
+    <updated>2026-12-23T15:11:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.39298v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39298v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantizing a generative language model's weights to 4 bits reduces memory to a third at little cost in accuracy. Retrieval pipelines now run LLM rerankers and embedders alongside the generator and may quantize them the same way. For sixteen such models, we ask how far they can be quantized while staying within +/-0.01 nDCG@10 of 16 bits, what repairs the loss beyond that point, and whether it can be predicted without relevance judgments. On deeply judged TREC DL pools, how far differs by model: from Q8_0 to Q3_K_M, for a median file 61% smaller. The common Q4_K_M already costs both Qwen3 rerankers 0.013, which shallow benchmarks miss. llama.cpp's importance matrix (imatrix), computed from MS MARCO text, is a free repair that removes up to nine tenths of the Q3_K_M loss; with a small low-rank adapter where needed, twelve models hold at Q3_K_M (median saving over all sixteen: 66%). Without judgments, the overlap of a quantized model's top 10 with its own 16-bit run predicts whether a level fails (AUC 0.93), also for unseen models, formats, engines and repairs (AUC 0.96, 89% right); on a new collection, its threshold must match the number of judged queries and the list depth.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T15:11:41Z</published>
+    <arxiv:comment>Accepted as a short paper at WSDM 2027. 5 pages, 2 figures, 2 tables. Code and results: https://github.com/wendli01/p2026-retrieval-quant</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Lorenz Wendlinger</name>
+    </author>
+    <author>
+      <name>Wissal Messikh</name>
+    </author>
+    <author>
+      <name>Michael Dinzinger</name>
+    </author>
+    <author>
+      <name>Florian Wahl</name>
+    </author>
+    <arxiv:doi>10.1145/3862322.3877509</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3862322.3877509" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39258v1</id>
+    <title>Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials</title>
+    <updated>2026-12-23T14:55:23Z</updated>
+    <link href="https://arxiv.org/abs/2612.39258v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39258v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T14:55:23Z</published>
+    <arxiv:comment>Accepted to the First Workshop on Evaluating LLMs for Specialized Domains (Eval4SD) @ KONVENS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Joshua Oehms</name>
+    </author>
+    <author>
+      <name>Alessandro Rodolico</name>
+    </author>
+    <author>
+      <name>Juraj Vladika</name>
+    </author>
+    <author>
+      <name>Alexandre Mercier</name>
+    </author>
+    <author>
+      <name>Irene Bighelli</name>
+    </author>
+    <author>
+      <name>Johannes Schneider-Thoma</name>
+    </author>
+    <author>
+      <name>Farhad Shokraneh</name>
+    </author>
+    <author>
+      <name>Stefan Leucht</name>
+    </author>
+    <author>
+      <name>Florian Matthes</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39255v2</id>
+    <title>From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval</title>
+    <updated>2026-12-24T12:58:31Z</updated>
+    <link href="https://arxiv.org/abs/2612.39255v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39255v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual document retrieval aims to efficiently identify fine-grained query-relevant evidence from long and visually rich documents. Multi-vector retrieval models are effective at localizing such evidence through fine-grained late interaction, but storing and matching hundreds of vectors per page incurs substantial memory and computation costs. Existing compression methods reduce this overhead through pruning or merging, yet the resulting page representations are typically fixed during offline indexing and reused for all future queries. This creates a fundamental mismatch between query-agnostic compression and query-dependent retrieval, since different queries may rely on different semantic aspects of the same page. We propose \textbf{Query-Conditioned Reconstruction (QCR)}, a training-free framework that preserves compact reconstructable variation during indexing and instantiates query-specific page representations at retrieval time. QCR augments static compressed representatives with low-rank residual memory, selectively activates groups with high query-relevant reconstruction potential, and reconstructs query-conditioned vectors without accessing the original full multi-vector representation. A budgeted MaxSim-coverage objective further selects a compact set of complementary vectors for late interaction. Experiments across multiple retrieval encoders and benchmarks show that QCR better preserves Full-Index retrieval quality under aggressive compression, while improving evidence retrieval and downstream long-document question answering. Our code can be obtained from https://github.com/CquptZA/QCR</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T14:53:04Z</published>
+    <arxiv:comment>Update the wrong conclusion for Table 2</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ao Zhou</name>
+    </author>
+    <author>
+      <name>Zechen Sun</name>
+    </author>
+    <author>
+      <name>Zhiwei Jiang</name>
+    </author>
+    <author>
+      <name>Zifeng Cheng</name>
+    </author>
+    <author>
+      <name>Haoru Chen</name>
+    </author>
+    <author>
+      <name>Qing Gu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39079v1</id>
+    <title>Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG</title>
+    <updated>2026-12-23T13:21:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.39079v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39079v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T13:21:44Z</published>
+    <arxiv:comment>6 Pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Tendai Mukande</name>
+    </author>
+    <author>
+      <name>Blessed Ziyambe</name>
+    </author>
+    <author>
+      <name>Ruvimbo Maud Munetsi</name>
+    </author>
+    <author>
+      <name>Noel O'Connor</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39071v1</id>
+    <title>When Combining Sources Improves Estimation but Hurts Retrieval</title>
+    <updated>2026-12-23T13:17:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.39071v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39071v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Combining a few relevant examples with an independent source can improve our estimate of what to look for yet leave us with fewer relevant results. We study few-shot retrieval in a high-dimensional Gaussian model. In the large-pool limit, we show when competition from irrelevant records creates two thresholds in the fraction returned. Below the first, the examples alone maximize precision, while the weight best for estimation helps only above the second. In between, that weight hurts retrieval, yet a smaller one beats both inputs. The precision-optimal source weight never decreases as the list grows. We observe estimation gains carrying over to image retrieval and trace precision losses to competition in text and EEG retrieval. In EEG-based image retrieval, adding a detector trained on two categories to 16 examples from one improves estimation. All 28 held-out participants show the predicted reversal relative to the examples alone. Mean precision falls 6.8 percentage points in the top five and rises 5.0 in the top fifty. Removing the competing category turns the loss into a gain. Removing as many background images does not.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T13:17:30Z</published>
+    <arxiv:comment>32 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Anuar Aimoldin</name>
+    </author>
+    <author>
+      <name>Ayana Mussabayeva</name>
+    </author>
+    <author>
+      <name>Yankai Chen</name>
+    </author>
+    <author>
+      <name>Nurdaulet Akhanov</name>
+    </author>
+    <author>
+      <name>Xue Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38955v1</id>
+    <title>DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation</title>
+    <updated>2026-12-23T12:11:58Z</updated>
+    <link href="https://arxiv.org/abs/2612.38955v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38955v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-linked question-answer instances. Six layout systems are evaluated against a human-refined reference representation, retrieval is assessed across lexical, dense, structure-aware, multimodal, and page-image approaches, and selected retrieval outputs are evaluated under controlled generation conditions alongside no-evidence and reference-support settings. Results: Page-macro BBox-F1@0.50 reaches 86.0% on Annual Reports and 89.3% on Professional Services Reports, whereas element-type classification and structural-depth recovery show greater variation across conditions. Supporting-evidence retrieval varies with retrieval-unit construction and contextual extent. LLM-as-a-judge accuracy increases from 22.19% without document evidence to 74.86-87.24% with retrieved evidence and 92.82% under the reference-support oracle. Conclusion: Persistent element-level provenance provides a common element-level evidential reference for diagnosing representation, retrieval, and generation failures in document RAG while allowing systems to use different internal representations and retrieval units.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T12:11:58Z</published>
+    <arxiv:comment>19 pages, 2 figures. Supplementary PDF included as an ancillary file. Dataset: https://doi.org/10.5281/zenodo.25562830</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Andrew Brown</name>
+    </author>
+    <author>
+      <name>Christopher Baker</name>
+    </author>
+    <author>
+      <name>Karen Rafferty</name>
+    </author>
+    <author>
+      <name>Barry Devereux</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38836v1</id>
+    <title>The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades</title>
+    <updated>2026-12-23T11:06:07Z</updated>
+    <link href="https://arxiv.org/abs/2612.38836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work frequently points out that models wrongly correlate authorship with topic preference but few look at a degrading style direction. Authorship embeddings have plenty applications in fields such as education, forensics and humanities; thus computational understanding of their numerical representation holds strong significance to the academic community. We propose a content-decoupled training objective discovering that this same authorship-aligned objective makes embeddings both content-robust and partly style-invariant. As an answer we propose STARGate, which paired with the content-robust objective, shows exactly the style erosion effect and aims to stop at peak style performance. We experiment on held-out authors from a massive 14-body training set, as well as the STEB benchmark. Our results demonstrate leading authorship-task AUC on held-out authors (.943 against .877 for STAR) and content-conflict AUC (.863 against .742), 52.45 Operational STEB while maintaining competitive Definitional at 48.76.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T11:06:07Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Javier Huertas-Tato</name>
+    </author>
+    <author>
+      <name>Adrián Girón</name>
+    </author>
+    <author>
+      <name>Pablo Miralles-González</name>
+    </author>
+    <author>
+      <name>Alejandro Martín</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38698v1</id>
+    <title>Revision-Adaptive Patent Classification: Assigning Newly Introduced IPC Symbols without Task-Specific Retraining</title>
+    <updated>2026-12-23T09:31:14Z</updated>
+    <link href="https://arxiv.org/abs/2612.38698v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38698v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Revision of the International Patent Classification (IPC) introduces symbols that fixed-label classifiers cannot directly emit and that memory-based large language models (LLMs) may not reliably identify. We evaluate revision-adaptive classification without task-specific retraining or target-labelled demonstrations. The approach combines two independent memory-based main-group proposals with navigation of the current IPC hierarchy, expands eligible descendants of selected main groups, and assesses cumulative technical scope through core selection and dual-LLM verification. In a paired evaluation of 320 patents (258 positives and 62 source-scope controls), exact query-symbol recovery for subdivision revisions increased from 1.78% (4/225) to 41.33% (93/225), a difference of 39.56 percentage points (95% cluster-bootstrap confidence interval, 31.75-47.58). Cross-group recovery increased from 0% to 60.61%. The expanded candidate space covered 239/258 positive query symbols (92.64%) while averaging 675 of 79,350 eligible entries (99.15% reduction). Hierarchical navigation uniquely covered 29 positive cases, 21 of which yielded final hits. Of 145 final misses, 121 (83.45%) were lost between candidate expansion and consolidated core selection. Control reference disagreement increased from 4.84% to 51.61%, and inference costs rose. All final scheme-adaptive outputs were eligible current-scheme entries and belonged to their original candidate sets; semantic correctness of additional assignments remains unverified. These results support revision-aware candidate generation for patent classification assistance while identifying selective core assignment and independent expert validation as priorities.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T09:31:14Z</published>
+    <arxiv:comment>18 pages, 1 figure, 8 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>I-Lin Ho</name>
+    </author>
+    <author>
+      <name>Tsai-Kuo Tu</name>
+    </author>
+    <author>
+      <name>Yu-Hua Chiang</name>
+    </author>
+    <author>
+      <name>Chih-Hsien Chou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38643v1</id>
+    <title>EviCompose: Budget-Constrained Evidence Composition for Weak-Signal Risk Discovery over Long-Span, Cross-Session Histories</title>
+    <updated>2026-12-23T09:09:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.38643v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38643v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have greatly advanced signal discovery from large-scale text, enabling the detection of high-stakes risks on citizen service platforms. These signals are weak as their evidence is faint, scattered and easily overlooked, yet missing them can have severe consequences. Realizing weak signal discovery remains challenging. First, these platforms accumulate long-span, cross-session histories (LCHs), where the data are massive but risk evidence is extremely sparse: in our real-world dataset, a requester may return only after months and only 0.27% of 745,488 source segments are confirmed risk evidence. Second, unlike major LLM providers, public-service organizations cannot scale model size and must operate under a limited token budget. Keeping more evidence leaves less room for the context needed to interpret it. Third, risk signals are often implicit. Each conversation may look benign alone, and risk emerges only when cues from distant sessions are read together with their local context, which further intensifies this competition. We formulate LCH context construction as a budget-constrained evidence composition problem with two coupled decisions: which segments to retain as evidence anchors and how much local context to preserve around each. We propose EviCompose, an informativeness-aware framework that uses learnable evidence queries to aggregate related segments across an LCH into latent evidence components. Experiments on a real-world dataset with 23,697 requesters show that EviCompose achieves the highest AUPRC with the least token usage compared to state-of-the-art selection and compression approaches.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T09:09:16Z</published>
+    <arxiv:comment>14 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Xin Chen</name>
+    </author>
+    <author>
+      <name>Zhongliang Zhou</name>
+    </author>
+    <author>
+      <name>Weipeng Zhang</name>
+    </author>
+    <author>
+      <name>Jiaxian Chen</name>
+    </author>
+    <author>
+      <name>Sheng Wang</name>
+    </author>
+    <author>
+      <name>Jun Xu</name>
+    </author>
+    <author>
+      <name>Donghui Wen</name>
+    </author>
+    <author>
+      <name>Zhifan Hong</name>
+    </author>
+    <author>
+      <name>Lu Chen</name>
+    </author>
+    <author>
+      <name>Kecheng Huang</name>
+    </author>
+    <author>
+      <name>Yuan Liu</name>
+    </author>
+    <author>
+      <name>Rui Mao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38552v1</id>
+    <title>When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search</title>
+    <updated>2026-12-23T08:20:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.38552v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38552v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical. In enterprise settings, a natural application is supporting decision-making over meeting archives. Such archives face two distinct retrieval needs: gathering broad evidence across meetings, and finding historical precedents from a current situation and task alone. Unstructured summaries blend context, actions, and outcomes into one vector, whereas open entity-relation graphs add extraction and LLM cost without fixed type boundaries. We study a Schema-Fixed, Content-Open neuro-symbolic episodic memory that structures episodes into utterance-grounded Situation ($S$), Task ($T$), Action ($A$), and Result ($R$) types, forming the STAR schema, and extracts STAR-typed concept tags separately from $S$ and $T$ at write time. Across two within-series dense-retrieval benchmarks on 55 International Computer Science Institute (ICSI) meetings totaling 1,145 episodes, structuring reveals a task- and budget-dependent trade-off. For broad evidence gathering, unstructured summaries achieved the highest criterion recall under dense retrieval at the largest retrieval budget we tested, whereas BM25 and hybrid search showed no such advantage. In an exploratory precedent-retrieval study, combining episode text with concept tags from STAR's $S$ and $T$ fields achieved the highest Recall@1 in our main comparison. STAR $S,T$ tags also substantially beat untyped summary tags, and swapping $S,T$ alignments reduced Recall@1. These results suggest typed schemas best serve queries targeting specific episode parts, while unstructured text remains a strong default for broad dense evidence gathering. Finally, we share an enterprise use case and preliminary expert evaluation on real organizational decision-support data.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T08:20:42Z</published>
+    <arxiv:comment>12 pages, 4 figures, 10 tables. Accepted at the AAAI 2027 Workshop on Neuro-Symbolic AI in Large Foundation Models (NeSy-FM)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Takumi Yamaguchi</name>
+    </author>
+    <author>
+      <name>Kazuki Takasan</name>
+    </author>
+    <author>
+      <name>Daisuke Hashimoto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38531v1</id>
+    <title>Right Paper, Wrong Answer: Evidence Use and Computational Intelligence in Scientific Question Answering</title>
+    <updated>2026-12-23T08:03:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.38531v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38531v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented systems often find the right scientific paper and still answer wrongly. The IEEE CIS Technical Challenge requires every team to use the same model, Olmo-3.1-32B-Instruct. In our entry, the needed fact was already in the prompt for most wrong answers, so we treated the task as a problem of evidence use, not evidence search. Our submitted system fuses keyword and semantic search, trusts a named paper only when the search results confirm it, keeps passages in page order and uses the challenge's short starter prompt. It scored 64.76 on the public test and reached the top 20 in the final ranking. We also tested computational intelligence (CI) methods on the same problem: fuzzy aggregation, selection by self-certainty and a Choquet integral, a genetic algorithm, and low-rank adaptation (LoRA). None gave a confirmed gain, and each failed on an assumption that we could measure. The council's decider changed its choice when the answers were reordered, confidence rewarded fluent copying of wrong evidence, retrieval had little room to improve, and the adapters copied the form of their training answers. For each method, we report its assumption and how we checked it.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T08:03:03Z</published>
+    <arxiv:comment>4 pages, 1 figure, 1 table. Finalist paper, IEEE CIS 2026 Technical Challenge on Domain-Specific Question Answering with LLMs</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vanessander De Matos Muinge</name>
+    </author>
+    <author>
+      <name>Ufuk Tanrıverdi</name>
+    </author>
+    <author>
+      <name>Maula Ahmad Syakur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38501v1</id>
+    <title>Adaptive Calibration for Reliable Recommendations</title>
+    <updated>2026-12-23T07:41:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.38501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern recommender systems are typically trained offline and deployed with parameters held fixed between periodic refreshes, yet user behavior can evolve substantially during deployment. This can cause ranking utility to degrade over time and makes it difficult to provide formal guarantees about recommendation quality. We propose CARE, an adaptive calibration framework that wraps an arbitrary backbone recommender and outputs variable-size recommendation sets with finite-sample performance guarantees over interaction streams. CARE combines (i) a loss-based monitoring module that localizes behavioral changes and triggers threshold recalibration, and (ii) an online aggregation rule that promotes compact recommendation sets by dynamically reweighting candidate set predictors. We provide theoretical results establishing finite-sample guarantees for utility-based risk control and bounds on the expected set size relative to the best constituent predictor. Experiments across multiple datasets and backbone models demonstrate that CARE improves robustness and maintains compact recommendation sets while preserving the desired statistical guarantees.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T07:41:50Z</published>
+    <arxiv:comment>33 pages, 5 figures, 15 tables. Published at ICML 2026 as "CARE: Adaptive Calibration for Reliable Recommendations" (https://proceedings.mlr.press/v306/bisht26b.html)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 8340-8372 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Nitin Bisht</name>
+    </author>
+    <author>
+      <name>Huan Huo</name>
+    </author>
+    <author>
+      <name>Xiuwen Gong</name>
+    </author>
+    <author>
+      <name>Guandong Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38366v1</id>
+    <title>PUCS MinHash: Product-Union Consistent Sampling for Product Jaccard Similarity Estimation</title>
+    <updated>2026-12-23T05:25:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.38366v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38366v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Jaccard similarity underpins large-scale similarity search, and MinHash is its canonical locality-sensitive hashing (LSH) family. For real-valued vectors, existing MinHash methods target the weighted Jaccard similarity ($J_{wt}$), which uses element-wise minimum and maximum. We study a different measure, the Product Jaccard index ($J_{prod}$), which replaces the minimum with a product and the maximum with a probabilistic sum. $J_{prod}$ arises wherever fractional values behave as independent occurrence probabilities: it is the ratio of the expected intersection to the expected union of independently sampled realizations, the expected overlap of rasterized shapes placed at random within grid cells, and the coefficient underlying the soft Jaccard objective used in image segmentation. Yet no MinHash scheme estimates $J_{prod}$: standard weighted MinHash converges to $J_{wt}$, not $J_{prod}$. We introduce Product-Union Consistent Sampling (PUCS), the first MinHash-style sketch for $J_{prod}$. PUCS models each vector element as an independent Poisson race whose arrivals are thinned by the element's magnitude, so that two objects collide exactly when their earliest retained arrival coincides. We prove that PUCS satisfies the exact collision identity $\Pr[h(A)=h(B)] = J_{prod}(A,B)$ for all distinct $A, B \in [0,1]^d$, while identical inputs always collide. PUCS recovers classical MinHash on binary inputs, and we show that $1 - J_{prod}$ satisfies the triangle inequality. Across geospatial polygon vectors and cheminformatics fingerprints, PUCS yields low-error estimates of $J_{prod}$. For geospatial vectors, it attains a target accuracy at shorter signature lengths than existing weighted MinHash baselines. Integrated into a filter-and-refine LSH system, PUCS enables accurate, scalable approximate nearest-neighbor search, with higher recall than FAISS-LSH on shape-similarity queries.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T05:25:38Z</published>
+    <arxiv:comment>Accepted to KDD 2027 (33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Research Track). 13 pages, 7 figures, 13 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Raja Sunkara</name>
+    </author>
+    <author>
+      <name>Alima Subedi</name>
+    </author>
+    <author>
+      <name>Sankalpa Pokharel</name>
+    </author>
+    <author>
+      <name>Sai Yashwanth Rohith Sathinapalli</name>
+    </author>
+    <author>
+      <name>Oluwadamilola Durowoju</name>
+    </author>
+    <author>
+      <name>Satish Puri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38365v1</id>
+    <title>Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark</title>
+    <updated>2026-12-23T05:25:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.38365v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38365v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommender systems (RSs) are the algorithmic backbone for various personalization applications, and location-based services are no exception. Although a core task in such services is recommending points of interest like hotels and restaurants that users will visit, discussions are scarce on comparing recommendation quality between two user groups: users with accessibility needs and general users without them. Users with accessibility needs often have specialized demands when visiting a venue, yet their minority status severely challenges data-driven RSs to capture these needs. Current fairness studies in RSs typically define user groups by demographic attributes or statistics (e.g., age, gender, or interaction frequency), leaving a data gap for accessibility needs because this information is never recorded in existing datasets. To fill this gap and facilitate accessibility-oriented fairness research, we curate AccessRec from two platforms, Yelp and TripAdvisor, spanning 3 regions and comprising 130,161 users. Through the analysis of nearly one million reviews, three human annotators jointly identify 5,522 users who self-disclose accessibility needs based on textual evidence. Employing AccessRec, we evaluate 17 recommenders from various paradigms. Despite having more interactions on average, users with accessibility needs consistently receive lower accuracy than the general group. We investigate this disparity through interaction patterns and learned representations, evaluate 5 plug-in debiasing methods, and find a lack of consistent solutions for balancing intra-group utility and inter-group parity across all settings. These findings highlight the urgency of accessibility-aware RSs, positioning AccessRec as a foundational resource for advancing research on historically overlooked users with accessibility needs. AccessRec is available at https://anonymous.4open.science/r/AccessRec/.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T05:25:30Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Van Quoc Chuong Nguyen</name>
+    </author>
+    <author>
+      <name>Tong Chen</name>
+    </author>
+    <author>
+      <name>Hung Vinh Tran</name>
+    </author>
+    <author>
+      <name>Shazia Sadiq</name>
+    </author>
+    <author>
+      <name>Jie Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38339v1</id>
+    <title>Composed Document Image Retrieval via Edit-Localized Patch Prediction</title>
+    <updated>2026-12-23T05:03:39Z</updated>
+    <link href="https://arxiv.org/abs/2612.38339v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38339v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Composed image retrieval (CIR) uses a reference image and a short modification text to retrieve a target image. Existing CIR benchmarks pair separately collected images of natural scenes or fashion products, with text describing their differences. We study composed document image retrieval, where the target is a edited version of the reference, with page elements added, removed, replaced, moved, or restyled. We introduce CDocIR, the first benchmark for this setting, with 22,925 triplets, each containing a reference image, modification text, and a target image, built from public documents across five classes. For evaluation, the galleries include same-source distractors with different edits, requiring methods to distinguish versions of the same document. On CDocIR, the reference image alone is a strong baseline, while text alone performs poorly but improves retrieval when paired with the reference. Benchmarking existing CIR methods and multimodal large language models (MLLMs) shows that methods combining the image and text into a single query embedding struggle to distinguish edited document versions. Building on these findings, we propose EditPointer, a baseline which uses the text to predict how each reference patch feature should change. An edit gate gives greater weight to patches with larger predicted changes, and relative-edit matching favors candidate patches that match the predicted features more closely than the original ones. With a frozen CLIP encoder and 1.84M trainable parameters, EditPointer achieves 60.1 R@1, exceeding the strongest trained CIR method and zero-shot MLLMs by 4.8 and 7.1 points, respectively. The gate also supports sparse scoring and post-hoc delta-consistency reranking, which reaches 62.3 R@1 with hubness correction.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T05:03:39Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Samyak Rawlekar</name>
+    </author>
+    <author>
+      <name>Yuanwei Wu</name>
+    </author>
+    <author>
+      <name>Zhiyuan Ruan</name>
+    </author>
+    <author>
+      <name>Paribesh Regmi</name>
+    </author>
+    <author>
+      <name>Pallav Patel</name>
+    </author>
+    <author>
+      <name>Hongcheng Wang</name>
+    </author>
+    <author>
+      <name>Narendra Ahuja</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38304v1</id>
+    <title>Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task</title>
+    <updated>2026-12-23T04:34:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.38304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper provides an overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct) task, a new pilot task that evaluates the confidence scores of responses returned by RAG (Retrieval-Augmented Generation) systems. The task hosted two subtasks: PR (Passage Retrieval) and AC (Answering with Confidence). Eight teams participated in the task; the results represent efforts from seven countries.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T04:34:27Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Sijie Tao, Hanpei Fang, Atsuya Ishikawa, Nuo Chen, Ziliang Zhao, Yujia Zhou, Young-In Song, and Tetsuya Sakai. 2026. Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task. In Proceedings of the NTCIR-19 Conference</arxiv:journal_ref>
+    <author>
+      <name>Sijie Tao</name>
+    </author>
+    <author>
+      <name>Hanpei Fang</name>
+    </author>
+    <author>
+      <name>Atsuya Ishikawa</name>
+    </author>
+    <author>
+      <name>Nuo Chen</name>
+    </author>
+    <author>
+      <name>Ziliang Zhao</name>
+    </author>
+    <author>
+      <name>Yujia Zhou</name>
+    </author>
+    <author>
+      <name>Young-In Song</name>
+    </author>
+    <author>
+      <name>Tetsuya Sakai</name>
+    </author>
+    <arxiv:doi>10.20736/0002002557</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.20736/0002002557" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38114v1</id>
+    <title>Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation</title>
+    <updated>2026-12-23T01:04:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.38114v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38114v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>E-commerce platforms allocate scarce impressions across member benefits and campaigns using short-term engagement signals, yet the business cares about long-term outcomes such as gross merchandise value (GMV) and retention. Optimizing the short-term proxy directly, or plugging correlational predictions of the long-term metric into an optimizer, systematically misallocates spend. We propose Robust Causal Predict-Then-Optimize (RC-PTO), a framework that (i) treats short-term usage as a continuous causal dose on a causal chain from impressions to usage to long-term value and estimates segment-level average dose-response functions with a cross-fitted doubly robust estimator; (ii) discretizes the dose space so that non-concave, saturating, and even harmful (fatiguing) responses enter a multiple-choice knapsack linear program whose relaxation is exact for randomized traffic-splitting policies; and (iii) propagates causal uncertainty through a hierarchical, correlation-preserving scenario generator into a mean-CVaR objective that remains a linear program and admits a distributionally robust interpretation. We prove a sparsity bound on fractional allocations, an estimation-to-regret bound that explains why local linearization fails, and a dual characterization that turns the allocation into a serving-time arbitration score. On a semi-synthetic benchmark with 8 benefits x 4 member segments, confounded logs, and structural deployment uncertainty, causal PTO raises realized long-term GMV uplift by 54% over engagement maximization and by 39% over correlational PTO. The robust layer keeps the expected uplift (83.6% vs. 83.5% of the oracle) while improving the lower tail (CVaR at 5%: +5%; shortfall probability: -64%), with larger gains under tight budgets (CVaR at 10%: +17% to +34%). Extensive ablations isolate the contribution of each component.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T01:04:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Keerthi Gopalakrishnan</name>
+    </author>
+    <author>
+      <name>Yiming Che</name>
+    </author>
+    <author>
+      <name>Parisa Kaghazgaran</name>
+    </author>
+    <author>
+      <name>Yokila Arora</name>
+    </author>
+    <author>
+      <name>Sushant Kumar</name>
+    </author>
+    <author>
+      <name>Kannan Achan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37952v1</id>
+    <title>A Parsing Benchmark's Scorer Is a Measuring Instrument: OmniParseBench</title>
+    <updated>2026-12-22T21:30:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.37952v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37952v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Public document-parsing benchmarks disagree: two of them order a pair of parsers the same way 58% of the time on average, and they differ in how they score outputs. Edit distance can charge more for rewriting a correct table from HTML to Markdown than for a wrong price, model judges change between versions, and reference answers contain errors as large as the gaps between systems. We treat the scorer as a measuring instrument whose behavior should be specified and tested. OmniParseBench (OPB v1.1) grades parsers with 57,697 pass/fail tests on 4,532 pages in 100 languages, across text, tables and layout; each test checks one claim under a declared matching rule and records where its answer came from. The scorer contains no model: content that renders alike reads alike, and numbers are never edited. Metamorphic relations, checked on generated inputs and on a sample of the released tests, cover rewrites the scorer must ignore and errors it must catch. Among the 54 systems with a headline score, 13 of 53 gaps between adjacent systems are statistically resolved (Holm-corrected).</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T21:30:44Z</published>
+    <arxiv:comment>42 pages. Code: https://github.com/datalab-to/omni_parse_bench ; data: https://huggingface.co/datasets/datalab-to/omni_parse_bench</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hunter Heidenreich</name>
+    </author>
+    <author>
+      <name>Vikas Paruchuri</name>
+    </author>
+    <author>
+      <name>Paul Scemama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37936v1</id>
+    <title>Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation</title>
+    <updated>2026-12-22T21:14:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.37936v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37936v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work evaluates the Mapper algorithm from Topological Data Analysis (TDA) as a text segmentation strategy for Retrieval-Augmented Generation (RAG) over Spanish-language documents that lack explicit structure. Fixed-size chunking, the predominant technique in frameworks such as LangChain, is agnostic to semantic content. We built retrieval units from the Mapper graph of sentence embeddings produced by the open-source multilingual-e5-large model, using three strategies ($M_1$, $M_2$, $M_4$), and compared them with fixed-size and semantic baselines on a corpus of 1733 sentences and 320 test queries, after calibrating every method on a separate set of queries. Retrieval was compared at equal token budgets. Mapper did not outperform the best fixed-size baseline: $M_1$ was close to one-sentence chunks under small budgets and fell behind three-sentence chunks under large ones, and expanding retrieval along the Mapper graph added no signal beyond direct similarity of e5 embeddings. On segmentation, $M_1$ and $M_2$ produced chunks with higher internal coherence than random contiguous blocks, and all Mapper strategies placed cuts at points of lower similarity between adjacent sentences than random cuts, but they did not reproduce the reference boundaries between answers. We also found that Mapper's parameters must be calibrated to the embedding model: the usual clustering threshold disabled clustering under e5. These results characterize what topological segmentation captures and where it falls short, rather than establishing a retrieval advantage.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T21:14:36Z</published>
+    <arxiv:comment>21 pages, 9 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yilber Díaz Morera</name>
+    </author>
+    <author>
+      <name>Julián Bojaca Mejía</name>
+    </author>
+    <author>
+      <name>Fernando Díaz Morera</name>
+    </author>
+    <author>
+      <name>Emiliano Rodríguez Arango</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37853v1</id>
+    <title>Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions</title>
+    <updated>2026-12-22T19:41:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.37853v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37853v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) is a natural approach for chatbots that answer questions about public regulations. Normative collections, however, constitute a particularly challenging domain because they usually combine running text with tables and figures, and their answers often depend on relations among acts spread across several documents. This paper investigates RAG for the regulatory documents of a Brazilian federal agency. We propose a pipeline that combines typed chunks with contextual descriptions, hybrid dense and sparse retrieval suited to the identifiers of normative acts, and an optional knowledge graph in which acronyms and full names of entities are unified. To evaluate the proposed pipeline, we developed a methodology to generate questions according to different user profiles and built a benchmark of 200 questions in Brazilian Portuguese, including multi-hop and multi-intent questions and questions that depend on tables and images. The proposed pipeline and RAG-Anything significantly outperformed four additional baselines in all metrics judged by an LLM, with the largest gaps on questions that depend on tables and on hard questions. Evidence from the knowledge graph did not significantly improve either pipeline.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T19:41:45Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Thiago B. Pereira</name>
+    </author>
+    <author>
+      <name>Maria Laura P. V. Lima</name>
+    </author>
+    <author>
+      <name>Frederico L. Strey</name>
+    </author>
+    <author>
+      <name>Elaine C. R. de Oliveira</name>
+    </author>
+    <author>
+      <name>Frederico G. A. Comério</name>
+    </author>
+    <author>
+      <name>Hilário T. A. de Oliveira</name>
+    </author>
+    <author>
+      <name>Thiago M. Paixão</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37843v1</id>
+    <title>RevLLM: Training LLMs as Judges for Web-Scale Search Relevance</title>
+    <updated>2026-12-22T19:20:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.37843v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37843v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurately estimating query-document relevance is fundamental to delivering high-quality search experiences. In this work, we systematically investigate how to build reliable LLM-based relevance judges for web-scale search, addressing key industrial challenges such as noisy supervision, heterogeneous content, uneven data coverage, stringent inference latency requirements, and the high cost of human annotation. We introduce RevLLM, an LLM-based relevance judge trained via a two-stage curriculum learning process that progresses from large-scale LLM-generated supervision to challenging human-annotated samples guided by established relevance judgment guidelines. We further study prompt design and training strategies, and provide practical insights into building and deploying LLM-based judges at industrial scale. Extensive experiments and in-production analyses show that RevLLM consistently improves relevance accuracy, stability, and discriminative power, achieving significant gains over widely used baselines, including encoder-based models, frontier APIs, and vanilla SFT LLMs.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T19:20:53Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Zhaoqiong Huang</name>
+    </author>
+    <author>
+      <name>Shenyang Huang</name>
+    </author>
+    <author>
+      <name>Xiaodi Sun</name>
+    </author>
+    <author>
+      <name>Izzie Lau</name>
+    </author>
+    <author>
+      <name>Arpita Das</name>
+    </author>
+    <author>
+      <name>Thomas Reeves</name>
+    </author>
+    <author>
+      <name>Michelle Chang</name>
+    </author>
+    <author>
+      <name>Dongrong Xu</name>
+    </author>
+    <author>
+      <name>Xiaolong Huang</name>
+    </author>
+    <author>
+      <name>Siyue Huang</name>
+    </author>
+    <author>
+      <name>Zhaotai Pan</name>
+    </author>
+    <author>
+      <name>Shijie Zhou</name>
+    </author>
+    <author>
+      <name>Ming Li</name>
+    </author>
+    <author>
+      <name>Anbang Hu</name>
+    </author>
+    <author>
+      <name>Ethan C. Chau</name>
+    </author>
+    <author>
+      <name>Jingwen Lu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37739v1</id>
+    <title>Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation</title>
+    <updated>2026-12-22T18:58:13Z</updated>
+    <link href="https://arxiv.org/abs/2612.37739v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37739v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two conflicting preference dynamics: stable long-term preferences and volatile short-term interests. We propose PMFlow, a Personalized Multi-Flow matching framework for sequential recommendation that addresses both issues. PMFlow initializes generation from a Personalized Prior derived from the user's history, which shortens the flow trajectory, and models these dual preference dynamics with a Multi-Flow Architecture: a Global Preference Flow for long-term taste and an Instant Interest Flow for immediate, context-driven transitions. Fusing the two flows at inference balances historical consistency with immediate context. Experiments on four benchmark datasets show that PMFlow consistently outperforms state-of-the-art discriminative, diffusion-based, and flow-based baselines.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T18:58:13Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Chengkai Liu</name>
+    </author>
+    <author>
+      <name>Jianling Wang</name>
+    </author>
+    <author>
+      <name>Kai Yin</name>
+    </author>
+    <author>
+      <name>Lingfeng Shi</name>
+    </author>
+    <author>
+      <name>James Caverlee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37646v1</id>
+    <title>Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors</title>
+    <updated>2026-12-22T18:19:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.37646v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37646v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector database (VDB) benchmarks have not kept pace with the scale and complexity of modern retrieval workloads. Many lack filtered, sparse, or multi-vector retrieval; payloads and metadata; and ground-truth results for recall evaluation. Constructing more representative benchmarks, however, is challenging. Embedding generation must scale across diverse models and frameworks, while nearest-neighbor search (NN-search) must process billions of vectors that exceed the storage capacity of a single node. To address these needs, we present Supernova, an open-source toolkit for distributed embedding generation and scalable NN-search. Using Supernova, we release three benchmarks, including Qdrant-FineWeb-10B (Q-FineWeb-10B), a 50+ TiB benchmark with 10 billion dense and 10 billion sparse vectors alongside FineWeb text and metadata. Across dense, sparse, multi-vector, and filtered search, Supernova matches or exceeds existing baselines, outperforming FAISS's and cuVS's dense search by up to 2.17x and 3.65x, respectively. Furthermore, we compute exact ground truth for 120,000 dense, sparse, and filtered queries over Q-FineWeb-10B in 41.6 minutes using 20 EC2 instances for only $32.41. Together, these results establish Supernova as a practical tool for large-scale benchmark generation and a high-performance baseline for exact search across diverse retrieval workloads.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T18:19:52Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Seth Ockerman</name>
+    </author>
+    <author>
+      <name>Nathan LeRoy</name>
+    </author>
+    <author>
+      <name>Athos Georgiou</name>
+    </author>
+    <author>
+      <name>Marco Vasquez</name>
+    </author>
+    <author>
+      <name>Seth Wolfgang</name>
+    </author>
+    <author>
+      <name>Kyle Chard</name>
+    </author>
+    <author>
+      <name>Matthieu Dorier</name>
+    </author>
+    <author>
+      <name>Ian Foster</name>
+    </author>
+    <author>
+      <name>Amal Gueroudji</name>
+    </author>
+    <author>
+      <name>Robert Latham</name>
+    </author>
+    <author>
+      <name>Tanwi Mallick</name>
+    </author>
+    <author>
+      <name>Alexis Musaelyan</name>
+    </author>
+    <author>
+      <name>Brian O'Grady</name>
+    </author>
+    <author>
+      <name>Song Young Oh</name>
+    </author>
+    <author>
+      <name>Robert Ross</name>
+    </author>
+    <author>
+      <name>Robert Underwood</name>
+    </author>
+    <author>
+      <name>Shivaram Venkataraman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37623v1</id>
+    <title>BR-Tax-Law: A Test Collection for Statutory Article Retrieval in Brazilian Portuguese</title>
+    <updated>2026-12-22T18:10:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.37623v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37623v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce BR-Tax-Law, a test collection for retrieving statutory articles in response to Brazilian Portuguese tax questions. It connects questions from the Federal Revenue Service's official guidance to a corpus of complete legal articles, using citation-derived question-article pairs for relevance assessment. The collection provides three primary qrels configurations: binary source citations, graded automatic judgments, and automatic judgments calibrated against a stratified human review. Supplementary human annotations support analysis of contextual usefulness and direct answer support. We characterize the collection through annotator agreement, probability calibration, judgment stability, and retrieval experiments with BM25 and nine embedding models. The seven highest-ranked systems retain their nDCG@10 order across the three qrels configurations, indicating that the relative ordering of the leading systems is stable across these judgment choices. Calibration improves event probability estimates but does not consistently improve agreement on relevance grades. BR-Tax-Law provides a resource for evaluating article-level legal retrieval in Portuguese and studying the effects of alternative relevance judgments.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T18:10:18Z</published>
+    <arxiv:comment>Dataset: https://huggingface.co/datasets/ufca-llms/brtax-law</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jayr Pereira</name>
+    </author>
+    <author>
+      <name>Eduardo Seiti de Oliveira</name>
+    </author>
+    <author>
+      <name>Roberto Lotufo</name>
+    </author>
+    <author>
+      <name>Leandro Carísio Fernandes</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37492v1</id>
+    <title>HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering</title>
+    <updated>2026-12-22T17:08:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.37492v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37492v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training. While large language models (LLMs) offer a promising interface for knowledge access, they often underperform on specialized industrial queries, cannot access external and proprietary domain-specific knowledge, and are prone to hallucination. These limitations highlight the need for personalized industrial knowledge systems that can effectively organize heterogeneous technical documents and deliver reliable, evidence-grounded answers. To this end, we propose HAT-RAG, a hierarchical agentic retrieval-augmented generation (RAG) framework that transforms unstructured document collections into a queryable knowledge base for industrial question answering (QA). It coordinates four specialized LLM agents to progressively organize documents, interpret queries, retrieve relevant content through coarse-to-fine filtering, and synthesize verified answers via iterative reasoning with cross-document evidence accumulation. The framework requires no additional model training or fine-tuning, facilitating its adaptation to different industrial knowledge domains. To support quantitative assessment of system reliability, an LLM-driven benchmark generation pipeline is developed for automated quality assessment with human-in-the-loop refinement. Experimental results on two complementary benchmarks, IndustrialQA covering diverse industrial systems and BioPrintQA focusing on 3D bioprinting, demonstrate that HAT-RAG outperforms existing RAG baselines, achieving accuracies of 96.00% and 87.65% and precisions of 97.06% and 92.25%, respectively.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T17:08:36Z</published>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Hanqi Su</name>
+    </author>
+    <author>
+      <name>Chenrui Fan</name>
+    </author>
+    <author>
+      <name>Jay Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37218v1</id>
+    <title>Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism</title>
+    <updated>2026-12-22T14:54:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.37218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) systems are increasingly deployed in production environments; however, systematic methods for testing their reliability remain underdeveloped. This work adapts mutation testing to RAG pipelines by defining a set of operators across four stages: retrieval, context assembly, generation configuration, and query formulation. The approach is evaluated on a deployed heritage RAG system encompassing a multilingual collection of 15th-century incunabula, utilizing multiple independent large language model (LLM) judges and validation across two generator models. The results indicate that retrieval and context mutations primarily degrade relevance while preserving faithfulness, whereas removal of the grounding instruction leads to substantial hallucination, with the stronger generator exhibiting increased hallucination. Introduction of a novel adversarial context operator demonstrates that the LLM relies on retrieved context rather than parametric knowledge within this specialized domain. Statistical testing confirms significance for generation mutations and non-significance for all retrieval mutations. The proposed operators are system-agnostic and applicable to any RAG pipeline.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T14:54:35Z</published>
+    <arxiv:comment>Accepted at QRS 2026 (26th IEEE Conference on Software Quality, Reliability, and Security), Florence, Italy, July 22-25, 2026. This is a preprint</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yahya Momtaz</name>
+    </author>
+    <author>
+      <name>Massimo Brescia</name>
+    </author>
+    <author>
+      <name>Adriano Ettari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.37124v1</id>
+    <title>MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters</title>
+    <updated>2026-12-22T14:09:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.37124v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.37124v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharing in MAG, which uses the first four layers of one 4B model for retrieval, twelve for filtering, and all 32 for rescoring and planning. MAG achieves 94.85% final recall@10 on MuSiQue. Training separate task adapters improves test recall by 0.7 percentage points but raises peak GPU memory from 13.7 to 20.9 GB when the adapters are merged for inference.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T14:09:55Z</published>
+    <arxiv:comment>19 pages, 6 figures. Model: https://huggingface.co/DeepLethe/MAG-4B; code: https://github.com/deeplethe/mag</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Dongxu Yang</name>
+    </author>
+    <author>
+      <name>Yuyu Luo</name>
+    </author>
+    <author>
+      <name>Youmin Chen</name>
+    </author>
+    <author>
+      <name>Ying Zhao</name>
+    </author>
+    <author>
+      <name>Xiaojian Liao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36958v1</id>
+    <title>Read Grouping and the Capacity of DNA Storage Channels</title>
+    <updated>2026-12-22T12:55:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.36958v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36958v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study how read grouping affects the capacity of DNA storage channels. The pooled decoder observes an unordered multiset of reads. The grouped decoder also knows which reads come from the same strand. Neither decoder knows the strand indices. We first consider a discrete memoryless read channel with independent and identically distributed read counts of finite mean. We determine the grouped and pooled capacities as the number of strands $M$ and the strand length $L$ tend to infinity with $(\log_2 M)/L\to r&lt;\infty$. For a fixed input distribution, we bound the contribution of each read count to the pooled rate in two ways. A random coding argument shows that joint decoding without prior clustering achieves the expected minimum of the two bounds. Maximizing this expectation over the input distribution gives the pooled capacity. Grouping can strictly increase capacity even when both capacities are positive. Let $c_j$ denote the capacity with $j$ conditionally independent reads per input symbol. If $c_j&gt;c_1$ for some $j$ that occurs with positive probability, the grouping gain is positive on a single open interval. Its unique maximum occurs at $r=c_1$, where the pooled capacity vanishes. If no such $j$ exists, the capacities coincide for all $r$. We extend the capacity formulas to channels with synchronization errors. At equal mean coverage, independent Poisson sampling and a fixed number of uniform draws with replacement give the same capacity. We identify the rate intervals on which fixing the total strictly increases the optimal error exponent below capacity and the optimal correct-decoding exponent~above~capacity.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T12:55:29Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Guanjin Qu</name>
+    </author>
+    <author>
+      <name>Zixin Zhang</name>
+    </author>
+    <author>
+      <name>Huaming Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36907v1</id>
+    <title>HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval</title>
+    <updated>2026-12-22T12:23:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.36907v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36907v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-hop question answering (QA) requires large language models to combine evidence from multiple passages. Graph-based retrieval-augmented generation (GraphRAG) links passages through entities and retrieves evidence using graph algorithms such as Personalized PageRank (PPR). However, iterative PPR repeatedly updates passage and entity scores, increasing online retrieval cost. To identify which evidence benefits most from graph propagation, we compare coverage across retrieval methods: graph propagation provides greater gains for evidence whose retrieval depends on intermediate answers, while dense retrieval already covers most evidence for initial reasoning steps at low cost. These complementary strengths motivate dense passage seeding followed by efficient passage-to-passage propagation. We therefore propose HighwayRAG, which compiles entity-mediated PPR walks offline into weighted passage highways. Each highway aggregates multi-step walk contributions, allowing a small, fixed number of online passage-level propagation steps without updating intermediate entities. Finally, candidates from graph propagation, dense retrieval, and lexical retrieval are fused for complementary evidence coverage. Controlled experiments on MuSiQue show a 13.3-fold propagation-module speedup over original-graph PPR with nearly unchanged coverage. Across three multi-hop QA benchmarks, HighwayRAG achieves leading retrieval and answer quality while accelerating retrieval. This efficiency advantage persists on a larger corpus pooling passages from all three benchmarks, with over $550\times$ faster retrieval than LinearRAG, the fastest competing graph-based baseline.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T12:23:01Z</published>
+    <arxiv:comment>12 pages, 9 figures, 13 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Shuning Tang</name>
+    </author>
+    <author>
+      <name>Wei Peng</name>
+    </author>
+    <author>
+      <name>Xu Liu</name>
+    </author>
+    <author>
+      <name>Tingsong Jiang</name>
+    </author>
+    <author>
+      <name>Yang Yang</name>
+    </author>
+    <author>
+      <name>Benrong Zhang</name>
+    </author>
+    <author>
+      <name>Peng Wu</name>
+    </author>
+    <author>
+      <name>Wen Yao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36801v1</id>
+    <title>B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems</title>
+    <updated>2026-12-22T11:14:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.36801v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36801v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rigorous anonymization process, we release an analysis pipeline that characterizes the domain's distinctive statistical properties, including a strong popularity skew, marked seasonality, and a pronounced dominance of repeat purchases over item discovery. Furthermore, we provide a reproducible evaluation framework for sequential recommendation models, including a repeat-aware baseline, considering two complementary evaluation protocols. To demonstrate that our dataset indeed contains features suitable for designing novel B2B recommendation models, we conduct experiments with a two-stage hybrid re-ranking approach, FASER (Feature-Augmented Sequential Ranking). FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features, such as machine compatibility and purchase recency, can lead to marked performance gains over existing sequential baselines. All code is publicly available at https://github.com/Infraste03/B2B-Parts-Rec, and the dataset is archived on Zenodo at https://zenodo.org/records/19492687.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T11:14:10Z</published>
+    <arxiv:comment>12 pages. Accepted at the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027), Datasets and Benchmarks Track</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Francesca Stefano</name>
+    </author>
+    <author>
+      <name>Francesco Zanichelli</name>
+    </author>
+    <author>
+      <name>Dietmar Jannach</name>
+    </author>
+    <arxiv:doi>10.1145/3862868.3871548</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3862868.3871548" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.36729v1</id>
+    <title>Break the Chain, Gain a Margin: A Theory of Multi-Step Reasoning in LLMs</title>
+    <updated>2026-12-22T10:32:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.36729v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.36729v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite advances in retrieval-augmented reasoning through reinforcement learning (RL), it remains unclear when and why language models struggle with multi-step reasoning. We study this issue using a graph-based mathematical framework, in which a language model (LM) identifies valid reasoning steps by using statements as nodes and correct links as edges. We present a key theoretical result suggesting that such LMs are capable of internally identifying long reasoning chains. However, without multi-step reasoning, their confidence (margin) in distinguishing true from false links decreases as chains grow longer, making long-range dependencies increasingly error-prone. Motivated by this analysis, we develop theoretical principles for multi-step reasoning that break long chains into shorter segments with larger training margins. We instantiate these principles in PHyRR (Plan-Conditioned Hypergraph Retrieval-Reasoning), a RL framework for question answering (QA). PHyRR first decomposes queries into smaller sub-goals during planning, then performs hypergraph retrieval and reasoning adaptively based on the resulting plan. Its RL rewards further encourage reasoning steps that are theoretically predicted to be more effective. Experiments confirm the predicted margin behavior and show that PHyRR outperforms baselines across four QA benchmarks, with the largest improvements on multi-hop reasoning tasks.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T10:32:04Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Elham Ghanbari</name>
+    </author>
+    <author>
+      <name>Ashkan Panahi</name>
+    </author>
+  </entry>
+</feed>

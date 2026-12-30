@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "F1_all5": {
+      "delta": 5,
+      "b": 6,
+      "c": 1,
+      "tie": 17
+    },
+    "F1_all10": {
+      "delta": 2,
+      "b": 4,
+      "c": 2,
+      "tie": 18
+    }
+  },
+  "token_check": {
+    "n_pairs": 2400,
+    "min": 32,
+    "med": 144,
+    "p95": 166,
+    "max": 206,
+    "n_gt512": 0,
+    "unique_chunks": 935,
+    "unique_chunks_gt512": 0,
+    "unique_chunks_max": 205,
+    "tokenizer_model_max_length": 512,
+    "tokenizer_json_sha256": "9eb652ac4e40cc093272bbbe0f55d521cf67570060227109b5cdc20945a4489e"
+  },
+  "constant_score_tie_negative_control": true,
+  "bootstrap_seed_changes": true,
+  "protected_sha_match_p2r12_manifest": {
+    "p2r10_bank.json": true,
+    "p2r11_gold_units.json": true,
+    "p2r11_queries_en.json": true,
+    "p2r11_retrieval_raw.json": true,
+    "p2r11_retrieval_results.json": true,
+    "p2r12_retrieval_raw.json": true,
+    "p2r12_retrieval_results.json": true,
+    "p2r5_retrieval_results.json": true,
+    "rag_p2_arxiv_ext_bge_b.db": true,
+    "rag_p2_arxiv_bge.db": true,
+    "definitions_v3.py": true,
+    "definitions_spec.md": true,
+    "metric_registry.md": true
+  },
+  "report_scanner_selftest": true,
+  "deviation_notes": [
+    "pass2 used sorted-order input (not identical order); no same-order full repeat on bank; Worker20 independent synthetic same-order repeat max|Δ|=0",
+    "raw p2r13 preflight did not record unique_chunks_gt512; post-run tokenizer check records unique_chunks=935, unique_chunks_gt512=0",
+    "prereg label rerankB=100 relabeled canonical B=100 in results meta; no data changed",
+    "raw constant-score tie check was weak; proper shuffled negative control in this selfcheck"
+  ]
+}

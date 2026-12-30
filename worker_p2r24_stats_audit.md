@@ -1,0 +1,6 @@
+# Worker/统计审计（运行前；由本会话子代理返回，2026-12-29）
+硬伤：pairs16 32/32 A/B_text=DB body chunks join（≈500/约100重叠/断词），非真abstract；跨边界/重叠区quote可致0/2 chunks；先修正。（已改用 p2r9b_ext_docs.json 原始全文重建）
+1) 定义：unit原子，A_u=doc内N(quote) chunks，D_u singleton、不跨unit union；仅|A_u|=1时unit≡唯一chunk，>1仍按任一命中计1。all@5/10分母n，各@k;B=100；micro分母2n（全eligible，否则2n_eligible），m=2时≡macro；any=OR（必要非充分）；docrep=两doc各在top5有任意chunk≠all；cand@100=top100上界/同池恒等，非recall。
+2) 0/多chunk：A_u=∅=label/index defect，v3排除报因；预注册Stop或exclude，禁记0/静默删。>1允许，报multi及chunk数；要求唯一须确定性gate。N=NFKC→casefold→去Unicode空白，两侧同N，禁lower/re.sub；去空白20–80写明N或原文；body-only匹配（heading硬切伪匹配）。
+3) n/转移：结果不写≈；16 pairs全跑/clean PASS，<8 Stop不检索不分析，8–15继续或直接描述性写死；n=eligible clean query（≤16，非32 docs/units），报n/n_eligible/n_m0/排除。配对2×2分母=n；micro分母=2n（cluster=query，非独立）；无p/CI/bootstrap/McNemar，只exact counts+分母。
+4) prereg：Stop=抽样/余弦/185池/去重、模型/翻译/检索栈版本hash温度prompt冻结、确定性/审计fail、<8 clean、0/多chunk、n/units偏差、截断/OOM/NaN/hash、protected/扫描失败；事后改题/指标/臂/primary即Stop；Stop后不分析。损耗=逐阶段（16pairs→eligible）计数+逐pair原因；报n_m0/ineligible/multi/outside/0-chunk/排除；全报n与分母（n,2n），负向也报。禁语=confirmatory/独立/外部/验证/泛化/准确率/显著/证明/提升/优于/有效/趋势/非劣/等效/稳定/可复现/因果/机制/跨bank一致/第三bank；不pool旧bank；标exploratory_only/confirmatory_supported=0，披露非随机/高相似/author见文本/同corpus/author/非盲。

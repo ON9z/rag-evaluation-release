@@ -1,0 +1,192 @@
+[
+  {
+    "arm": "NO_CONTEXT",
+    "batch": 1,
+    "expected": [
+      "HQ32",
+      "HQ33",
+      "HQ34",
+      "HQ35"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_NO_CONTEXT_1.md"
+      }
+    ]
+  },
+  {
+    "arm": "NO_CONTEXT",
+    "batch": 2,
+    "expected": [
+      "HQ36",
+      "HQ38",
+      "HQ39",
+      "HQ40"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_NO_CONTEXT_2.md"
+      }
+    ]
+  },
+  {
+    "arm": "BASE5",
+    "batch": 1,
+    "expected": [
+      "HQ32",
+      "HQ33",
+      "HQ34",
+      "HQ36"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_BASE5_1.md"
+      }
+    ]
+  },
+  {
+    "arm": "BASE5",
+    "batch": 2,
+    "expected": [
+      "HQ35",
+      "HQ38",
+      "HQ39",
+      "HQ40"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_BASE5_2.md"
+      }
+    ]
+  },
+  {
+    "arm": "RERANK5",
+    "batch": 1,
+    "expected": [
+      "HQ32",
+      "HQ33",
+      "HQ34",
+      "HQ35"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_RERANK5_1.md"
+      }
+    ]
+  },
+  {
+    "arm": "RERANK5",
+    "batch": 2,
+    "expected": [
+      "HQ36",
+      "HQ38",
+      "HQ39",
+      "HQ40"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_RERANK5_2.md"
+      }
+    ]
+  },
+  {
+    "arm": "FUSE5",
+    "batch": 1,
+    "expected": [
+      "HQ32",
+      "HQ33",
+      "HQ34",
+      "HQ35"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_FUSE5_1.md"
+      }
+    ]
+  },
+  {
+    "arm": "FUSE5",
+    "batch": 2,
+    "expected": [
+      "HQ36",
+      "HQ38",
+      "HQ39",
+      "HQ40"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_FUSE5_2.md"
+      }
+    ]
+  },
+  {
+    "arm": "ORACLE2",
+    "batch": 1,
+    "expected": [
+      "HQ32",
+      "HQ33",
+      "HQ34",
+      "HQ35"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_ORACLE2_1.md"
+      }
+    ]
+  },
+  {
+    "arm": "ORACLE2",
+    "batch": 2,
+    "expected": [
+      "HQ36",
+      "HQ38",
+      "HQ39",
+      "HQ40"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r23_gen_reply_ORACLE2_2.md"
+      }
+    ]
+  }
+]

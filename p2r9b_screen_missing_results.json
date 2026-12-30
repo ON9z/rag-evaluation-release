@@ -1,0 +1,258 @@
+{
+  "n": 41,
+  "counts": {
+    "Not": 40,
+    "Partial": 1
+  },
+  "items": {
+    "1000": {
+      "idx": 1000,
+      "label": "Not",
+      "evidence": "候选仅泛涉事实核查/Claim验证，未提FactIR或检索器事实能力诊断",
+      "doc_ids": []
+    },
+    "1001": {
+      "idx": 1001,
+      "label": "Not",
+      "evidence": "均涉其他视觉、医学或图任务，未提SCR、GraphOracle及统一表示机制",
+      "doc_ids": []
+    },
+    "1002": {
+      "idx": 1002,
+      "label": "Not",
+      "evidence": "候选无LLM评判提示模板设计与人类评估一致性的具体信息",
+      "doc_ids": []
+    },
+    "1003": {
+      "idx": 1003,
+      "label": "Not",
+      "evidence": "候选均未见表示重塑或异常词元对STS、聚类、检索的影响",
+      "doc_ids": []
+    },
+    "1004": {
+      "idx": 1004,
+      "label": "Not",
+      "evidence": "候选未涉及显式CoT词元作用或激活空间诱导推理",
+      "doc_ids": []
+    },
+    "1005": {
+      "idx": 1005,
+      "label": "Not",
+      "evidence": "候选无评判提示模板选择、可靠性及人类评价对齐的相关结论",
+      "doc_ids": []
+    },
+    "1006": {
+      "idx": 1006,
+      "label": "Not",
+      "evidence": "候选未提RPO或EDC2-RAG，也无其检索信号与文档压缩机制",
+      "doc_ids": []
+    },
+    "1007": {
+      "idx": 1007,
+      "label": "Not",
+      "evidence": "候选未提SR-RAG或Zero-RAG及其减少不必要外部检索的机制",
+      "doc_ids": []
+    },
+    "1008": {
+      "idx": 1008,
+      "label": "Not",
+      "evidence": "候选未提GLoSS、CVGR²或生成推荐中的稠密语义利用方式",
+      "doc_ids": []
+    },
+    "1009": {
+      "idx": 1009,
+      "label": "Not",
+      "evidence": "候选未涉及概念级提示修改或线性人格方向干预的适用边界",
+      "doc_ids": []
+    },
+    "1010": {
+      "idx": 1010,
+      "label": "Not",
+      "evidence": "候选未提ClueAnchor或查询级扰动，无法定位两类RAG失效来源",
+      "doc_ids": []
+    },
+    "1011": {
+      "idx": 1011,
+      "label": "Not",
+      "evidence": "候选无疾病本体扩充、跨本体关联或临床记录训练KG嵌入的信息",
+      "doc_ids": []
+    },
+    "1012": {
+      "idx": 1012,
+      "label": "Not",
+      "evidence": "候选仅泛及记忆或遗忘，未提主动话题转移或多粒度记忆机制",
+      "doc_ids": []
+    },
+    "1013": {
+      "idx": 1013,
+      "label": "Not",
+      "evidence": "候选未提DALI、Tulun或低资源机器翻译领域适配策略",
+      "doc_ids": []
+    },
+    "1014": {
+      "idx": 1014,
+      "label": "Not",
+      "evidence": "候选未提多智能体联合优化或紧凑线索选择及其RAG优化取向",
+      "doc_ids": []
+    },
+    "1015": {
+      "idx": 1015,
+      "label": "Not",
+      "evidence": "top10无CoT准确率收益、开销或LRM效率质量不匹配内容",
+      "doc_ids": []
+    },
+    "1016": {
+      "idx": 1016,
+      "label": "Not",
+      "evidence": "top10无句子嵌入、对比提示干预或嵌入几何分析相关内容",
+      "doc_ids": []
+    },
+    "1017": {
+      "idx": 1017,
+      "label": "Not",
+      "evidence": "top10无参数/检索知识协调、BRIDGE或查询变化检索退化",
+      "doc_ids": []
+    },
+    "1018": {
+      "idx": 1018,
+      "label": "Not",
+      "evidence": "top10无Finetune-RAG或Zero-RAG机制与裁剪加速信息",
+      "doc_ids": []
+    },
+    "1019": {
+      "idx": 1019,
+      "label": "Not",
+      "evidence": "top10无文本嵌入适配、对比微调或自监督增强策略",
+      "doc_ids": []
+    },
+    "1020": {
+      "idx": 1020,
+      "label": "Not",
+      "evidence": "top10无分块重排、紧凑特征重排或科学检索候选细排内容",
+      "doc_ids": []
+    },
+    "1021": {
+      "idx": 1021,
+      "label": "Not",
+      "evidence": "top10仅在长期记忆等主题偶有近似，未涉及TaciTree或MemGAS",
+      "doc_ids": []
+    },
+    "1022": {
+      "idx": 1022,
+      "label": "Not",
+      "evidence": "top10无候选聚合缓存内积、测试时扩展或教师蒸馏排序信息",
+      "doc_ids": []
+    },
+    "1023": {
+      "idx": 1023,
+      "label": "Not",
+      "evidence": "top10无CoT词元干预、潜状态谱聚类或马尔可夫链刻画",
+      "doc_ids": []
+    },
+    "1024": {
+      "idx": 1024,
+      "label": "Not",
+      "evidence": "top10无两套信息检索评测基准及其模型能力侧重点",
+      "doc_ids": []
+    },
+    "1025": {
+      "idx": 1025,
+      "label": "Not",
+      "evidence": "top10无用户历史直觉嵌入或自然语言偏好约束推荐方法",
+      "doc_ids": []
+    },
+    "1026": {
+      "idx": 1026,
+      "label": "Not",
+      "evidence": "top10无金融判断提示新闻或情绪技术择时偏差调节内容",
+      "doc_ids": []
+    },
+    "1027": {
+      "idx": 1027,
+      "label": "Not",
+      "evidence": "top10无Rankify/E²Rank及框架统一或嵌入检索重排瓶颈",
+      "doc_ids": []
+    },
+    "1028": {
+      "idx": 1028,
+      "label": "Not",
+      "evidence": "top10无MMOA-RAG统一奖励或BRIDGE知识可信决策内容",
+      "doc_ids": []
+    },
+    "1029": {
+      "idx": 1029,
+      "label": "Not",
+      "evidence": "top10无CoT token留存机制或长短链自适应训练选择内容",
+      "doc_ids": []
+    },
+    "1030": {
+      "idx": 1030,
+      "label": "Not",
+      "evidence": "仅有检索粒度与效率片段，无内部知识剪枝、Mastery-Score或Query Router等关键机制。",
+      "doc_ids": []
+    },
+    "1031": {
+      "idx": 1031,
+      "label": "Not",
+      "evidence": "仅见越狱与护栏内容，无隐藏偏见实验，也无SACD偏见判定和迭代去偏信息。",
+      "doc_ids": []
+    },
+    "1032": {
+      "idx": 1032,
+      "label": "Partial",
+      "evidence": "仅见SAE及解码时隐藏状态steering，缺CoT诱导和长短链组奖励、模式切换损失。",
+      "doc_ids": [
+        "arxiv:2503.11127",
+        "arxiv:2601.23149"
+      ]
+    },
+    "1033": {
+      "idx": 1033,
+      "label": "Not",
+      "evidence": "仅有具身CoT模板等，未出现CoT-RAG知识图谱调制或CoT-Evo轨迹演化检索。",
+      "doc_ids": []
+    },
+    "1034": {
+      "idx": 1034,
+      "label": "Not",
+      "evidence": "无CoR多范式整合，也无多位乘法和动态规划任务的CoT token作用分析。",
+      "doc_ids": []
+    },
+    "1035": {
+      "idx": 1035,
+      "label": "Not",
+      "evidence": "只有LLM一致性标题及置信问答，无金融重复运行一致性或FOMC多模态融合评估。",
+      "doc_ids": []
+    },
+    "1036": {
+      "idx": 1036,
+      "label": "Not",
+      "evidence": "无LRanker或Constella，未涉及K-means候选聚合、缓存内积或查找表查询编码。",
+      "doc_ids": []
+    },
+    "1037": {
+      "idx": 1037,
+      "label": "Not",
+      "evidence": "候选为MCP、数学等基准，未涉及MCBench字符串核验或LexInstructEval三元组规则引擎。",
+      "doc_ids": []
+    },
+    "1038": {
+      "idx": 1038,
+      "label": "Not",
+      "evidence": "无Token Democracy或对齐综述，未涉及token平等、指令特权与多要素对齐融合。",
+      "doc_ids": []
+    },
+    "1039": {
+      "idx": 1039,
+      "label": "Not",
+      "evidence": "无句子嵌入表示塑形或CASE条件池化及非线性投影，仅泛见Transformer预训练。",
+      "doc_ids": []
+    },
+    "1040": {
+      "idx": 1040,
+      "label": "Not",
+      "evidence": "无Rankify、BRIGHT、Anserini/Pyserini/RankLLM等工具组织或复现信息。",
+      "doc_ids": []
+    }
+  }
+}

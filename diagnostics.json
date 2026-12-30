@@ -1,0 +1,309 @@
+{
+  "n_chunks": 3504,
+  "n_docs": 55,
+  "minilm_max_len": 128,
+  "reranker_max_len": 512,
+  "minilm_tokens": {
+    "min": 28,
+    "median": 295,
+    "p90": 596,
+    "max": 820,
+    "over_128": 3095,
+    "over_256": 2078,
+    "over_512": 706
+  },
+  "reranker_tokens": {
+    "min": 28,
+    "median": 295,
+    "p90": 596,
+    "max": 820,
+    "over_128": 3095,
+    "over_256": 2078,
+    "over_512": 706
+  },
+  "mean_query_doc_token_overlap": 0.757,
+  "mean_random_evidence@5": 0.0123,
+  "queries_with_random@5_gt_0.05": 2,
+  "per_query": [
+    {
+      "id": "q01",
+      "gold_doc": "finagent/docs/beta-guide.md",
+      "keyword": "127.0.0.1:8900",
+      "chunks_with_keyword": 2,
+      "docs_with_keyword": 2,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.556,
+      "random_evidence@5": 0.0029
+    },
+    {
+      "id": "q02",
+      "gold_doc": "finagent/docs/beta-guide.md",
+      "keyword": "Bearer key",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.833,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q03",
+      "gold_doc": "finagent/docs/beta-guide.md",
+      "keyword": "61 个原子因子",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q04",
+      "gold_doc": "finagent/docs/ARCHITECTURE.md",
+      "keyword": "猎豹 Hunter",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q05",
+      "gold_doc": "finagent/docs/ARCHITECTURE.md",
+      "keyword": "230",
+      "chunks_with_keyword": 38,
+      "docs_with_keyword": 8,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.0531
+    },
+    {
+      "id": "q06",
+      "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+      "keyword": "信息提取 Agent",
+      "chunks_with_keyword": 2,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 2,
+      "query_doc_token_overlap": 0.75,
+      "random_evidence@5": 0.0029
+    },
+    {
+      "id": "q07",
+      "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+      "keyword": "1.0000",
+      "chunks_with_keyword": 15,
+      "docs_with_keyword": 5,
+      "gold_doc_chunks_with_keyword": 6,
+      "query_doc_token_overlap": 0.5,
+      "random_evidence@5": 0.0212
+    },
+    {
+      "id": "q08",
+      "gold_doc": "finagent/docs/mc4-face-register-20261210.md",
+      "keyword": "金融面总登记册",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.667,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q09",
+      "gold_doc": "finagent/docs/mc4-capability-matrix.md",
+      "keyword": "必须超",
+      "chunks_with_keyword": 6,
+      "docs_with_keyword": 3,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.0085
+    },
+    {
+      "id": "q10",
+      "gold_doc": "finagent/docs/adaptation-path-decision-20261130.md",
+      "keyword": "43/601",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.667,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q11",
+      "gold_doc": "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+      "keyword": "665",
+      "chunks_with_keyword": 7,
+      "docs_with_keyword": 5,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 0.875,
+      "random_evidence@5": 0.01
+    },
+    {
+      "id": "q12",
+      "gold_doc": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "keyword": "314 s/微批",
+      "chunks_with_keyword": 2,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 2,
+      "query_doc_token_overlap": 0.75,
+      "random_evidence@5": 0.0029
+    },
+    {
+      "id": "q13",
+      "gold_doc": "finagent/docs/anatomy-verdict-20261212.md",
+      "keyword": "201 vs 47",
+      "chunks_with_keyword": 5,
+      "docs_with_keyword": 3,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 0.429,
+      "random_evidence@5": 0.0071
+    },
+    {
+      "id": "q14",
+      "gold_doc": "finagent/docs/mc4-anatomy-r-20261212.md",
+      "keyword": "L26",
+      "chunks_with_keyword": 4,
+      "docs_with_keyword": 2,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 0.571,
+      "random_evidence@5": 0.0057
+    },
+    {
+      "id": "q15",
+      "gold_doc": "finagent/docs/mc4-surpass-round-20261213.md",
+      "keyword": "150/150",
+      "chunks_with_keyword": 3,
+      "docs_with_keyword": 2,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.714,
+      "random_evidence@5": 0.0043
+    },
+    {
+      "id": "q16",
+      "gold_doc": "futures_thesis/thesis_paper.md",
+      "keyword": "七个角色",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q17",
+      "gold_doc": "futures_thesis/thesis_paper.md",
+      "keyword": "20 个商品期货品种",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q18",
+      "gold_doc": "futures_thesis/FINAL_README.md",
+      "keyword": "0.10%",
+      "chunks_with_keyword": 10,
+      "docs_with_keyword": 3,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.75,
+      "random_evidence@5": 0.0142
+    },
+    {
+      "id": "q19",
+      "gold_doc": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+      "keyword": "0.0072",
+      "chunks_with_keyword": 4,
+      "docs_with_keyword": 2,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 0.8,
+      "random_evidence@5": 0.0057
+    },
+    {
+      "id": "q20",
+      "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "keyword": "7/7",
+      "chunks_with_keyword": 34,
+      "docs_with_keyword": 5,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.9,
+      "random_evidence@5": 0.0476
+    },
+    {
+      "id": "q21",
+      "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "keyword": "1.38",
+      "chunks_with_keyword": 5,
+      "docs_with_keyword": 4,
+      "gold_doc_chunks_with_keyword": 2,
+      "query_doc_token_overlap": 0.636,
+      "random_evidence@5": 0.0071
+    },
+    {
+      "id": "q22",
+      "gold_doc": "finagent/docs/allocation-engine-riskbudget.md",
+      "keyword": "10.71%",
+      "chunks_with_keyword": 2,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 2,
+      "query_doc_token_overlap": 0.667,
+      "random_evidence@5": 0.0029
+    },
+    {
+      "id": "q23",
+      "gold_doc": "finagent/docs/pead-result-20261002.md",
+      "keyword": "163,826",
+      "chunks_with_keyword": 12,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 12,
+      "query_doc_token_overlap": 1.0,
+      "random_evidence@5": 0.017
+    },
+    {
+      "id": "q24",
+      "gold_doc": "factor-falsification/README.md",
+      "keyword": "0 / 42",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.7,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q25",
+      "gold_doc": "factor-falsification/validation-standard.md",
+      "keyword": "BASE_COST",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.667,
+      "random_evidence@5": 0.0014
+    },
+    {
+      "id": "q26",
+      "gold_doc": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "keyword": "16 面",
+      "chunks_with_keyword": 19,
+      "docs_with_keyword": 6,
+      "gold_doc_chunks_with_keyword": 3,
+      "query_doc_token_overlap": 0.4,
+      "random_evidence@5": 0.0268
+    },
+    {
+      "id": "q27",
+      "gold_doc": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "keyword": "137",
+      "chunks_with_keyword": 65,
+      "docs_with_keyword": 8,
+      "gold_doc_chunks_with_keyword": 8,
+      "query_doc_token_overlap": 0.6,
+      "random_evidence@5": 0.0894
+    },
+    {
+      "id": "q28",
+      "gold_doc": "finagent/docs/benchmark-20261209.md",
+      "keyword": "15 角色",
+      "chunks_with_keyword": 1,
+      "docs_with_keyword": 1,
+      "gold_doc_chunks_with_keyword": 1,
+      "query_doc_token_overlap": 0.75,
+      "random_evidence@5": 0.0014
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+[
+  {
+    "pid": "P01",
+    "status": "ok",
+    "qid": "M01",
+    "swapped": false,
+    "A": {
+      "quote": "**再写「判据匹配的单位」**；两者**必须相等**，不等 ⇒ 输出的只能是**候选集，不是计数**；",
+      "match": "exact",
+      "len": 51,
+      "acceptable_chunks": [
+        5030
+      ],
+      "source_chunk_0": 5030
+    },
+    "B": {
+      "quote": "四项在预注册里**声明过、但结果文件 §6 记着「未跑」**的稳健性对照，本次**全部跑完**。",
+      "match": "exact",
+      "len": 48,
+      "acceptable_chunks": [
+        5782
+      ],
+      "source_chunk_0": 5782
+    },
+    "query": "当聚合时采用的单位与判据所依据的单位不一致时，报告只能给出什么、还必须并列哪两个分母？在补跑四项此前已声明却未执行的稳健性对照后，原判决和新增的口径缺陷分别是什么？",
+    "answer": "A：只能输出候选集而非计数，并同时给题面 n 与事实 n。B：冻结判决“不足”维持，新增口径缺陷 D-6。",
+    "max_common_substring_query_sources": 6
+  },
+  {
+    "pid": "P02",
+    "status": "ok",
+    "qid": "M02",
+    "swapped": false,
+    "A": {
+      "quote": "实测 08-28：猎豹 `by_gate`（真闸门拒绝）为**空**，`execution`（top-3 截断）= 67 —— **top-3 执行上限才是真实瓶颈**",
+      "match": "exact",
+      "len": 84,
+      "acceptable_chunks": [
+        4371
+      ],
+      "source_chunk_0": 4371
+    },
+    "B": {
+      "quote": "`--selftest` 现 **共 14 项全绿**（6 内容节 + 4 容器 + 解析器 + 容器识别 + 2 端到端）",
+      "match": "exact",
+      "len": 62,
+      "acceptable_chunks": [
+        7005,
+        7006
+      ],
+      "source_chunk_0": 7006
+    },
+    "query": "在一次架构实测中，哪项执行限制被认定为真正瓶颈，哪个计数为空？该论文项目的自检现在共有多少项全部通过，且曾因一次期望值写错把子节字数从多少改成了多少？",
+    "answer": "A：真正瓶颈是 top-3 执行上限，`by_gate` 为空（`execution`=67）。B：自检 14 项全绿；曾把 100 字子节误期望为“骨架”，实际应为“空”，已改 250 字。",
+    "max_common_substring_query_sources": 5
+  },
+  {
+    "pid": "P03",
+    "status": "ok",
+    "qid": "M03",
+    "swapped": false,
+    "A": {
+      "quote": "判据（写在脚本头，⛔ 跑完没改）：`≥11/12` ⇒ 该轴**无失败面**，就地收线；`≤9/12` ⇒ 值得预注册 v6。",
+      "match": "exact",
+      "len": 63,
+      "acceptable_chunks": [
+        4913
+      ],
+      "source_chunk_0": 4913
+    },
+    "B": {
+      "quote": "✅ **重启后数据还在**：放 `/mnt/workspace` 可以跨容器重启保留。",
+      "match": "exact",
+      "len": 43,
+      "acceptable_chunks": [
+        5988
+      ],
+      "source_chunk_0": 5988
+    },
+    "query": "12 行题目达到哪个正确行数阈值时就可判定该轴没有失败面？某工作区卷虽然能在容器重启后保留数据，却明确无法解决哪两类运行问题，唤醒后又需要如何处理？",
+    "answer": "A：≥11/12 判该轴无失败面（≤9/12 才值得预注册 v6）。B：能跨容器重启保数据，但不解决休眠时进程停止和后台任务暂停，唤醒后需重新触发。",
+    "max_common_substring_query_sources": 5
+  },
+  {
+    "pid": "P04",
+    "status": "ok",
+    "qid": "M04",
+    "swapped": false,
+    "A": {
+      "quote": "**硬条件必须由代码执行**（估值、流动性、涨跌幅、技术指标阈值",
+      "match": "exact",
+      "len": 32,
+      "acceptable_chunks": [
+        585
+      ],
+      "source_chunk_0": 585
+    },
+    "B": {
+      "quote": "WorkBuddy 10 条：均 CANDIDATE_FLAGGED 待人工复核；flags 保留；未签字不训练。",
+      "match": "exact",
+      "len": 57,
+      "acceptable_chunks": [
+        39
+      ],
+      "source_chunk_0": 39
+    },
+    "query": "在权威分工中，哪些可验证逻辑应交给程序执行，哪些软判断留给模型？WorkBuddy 的 10 条工具记录与 i问财 58 条数据目前分别处于什么人工复核或抽检状态？",
+    "answer": "A：估值、流动性、涨跌幅、技术指标阈值等硬条件由代码执行，LLM 只做新闻语义、相对排序、行业标签、催化、风险摘要等软判断。B：WorkBuddy 10 条待人工复核、未签字不训练；i问财 58 条 clean/audit 58/58，数值/口径/人工抽检仍 pending。",
+    "max_common_substring_query_sources": 10
+  },
+  {
+    "pid": "P05",
+    "status": "ok",
+    "qid": "M05",
+    "swapped": false,
+    "A": {
+      "quote": "本仓 16 面中，**已量的 7 面**：判决件最深只到**第 2 层**调用，第 1 层命中 **0**；",
+      "match": "exact",
+      "len": 54,
+      "acceptable_chunks": [
+        7154,
+        7155
+      ],
+      "source_chunk_0": 7155
+    },
+    "B": {
+      "quote": "默认 A=base 4-bit、B=`_adapter_v3_schema_rawv1_pilot`；同 system「你是金融分析助手。按用户要求输出。」、同解码/同 max_new（默认 3000）",
+      "match": "exact",
+      "len": 101,
+      "acceptable_chunks": [
+        116
+      ],
+      "source_chunk_0": 116
+    },
+    "query": "在 16 个面中实际已经测量了几个面，首层命中为多少？新脚本默认给两路模型分别配置了什么标识，最大新增长度默认设为多少？",
+    "answer": "A：已量 7 面，第 1 层命中 0（其余 9 面接线未核）。B：默认 A=base 4-bit、B=_adapter_v3_schema_rawv1_pilot；max_new 默认 3000。",
+    "max_common_substring_query_sources": 4
+  },
+  {
+    "pid": "P06",
+    "status": "ok",
+    "qid": "M06",
+    "swapped": false,
+    "A": {
+      "quote": "**OOD-dev 200（混合 horizon/窗口/量级）：v4 final 0.99**（dupont 0.95）⇒ 预注册的「v5 相对 v4 Δ≥0.05」",
+      "match": "exact",
+      "len": 83,
+      "acceptable_chunks": [
+        288
+      ],
+      "source_chunk_0": 288
+    },
+    "B": {
+      "quote": "允许为追溯调用，但只能写入 `tool_call_log` 标 `discarded`、不得用于计算/评分/结论/阻塞 conflicts；",
+      "match": "exact",
+      "len": 70,
+      "acceptable_chunks": [
+        394
+      ],
+      "source_chunk_0": 394
+    },
+    "query": "在混合开发集上，v4 的 0.99 为什么会使 v5 的改进闸门从结构上无法达到？对于官方字段或分档尚未公布的资金流工具值，允许怎样留痕，又禁止用于哪些用途？",
+    "answer": "A：v4 final 0.99 已无失误空间，使预注册的 v5 相对 v4 Δ≥0.05 结构上不可达。B：允许追溯调用但只能写入 tool_call_log 标 discarded，不得用于计算/评分/结论/阻塞 conflicts，下游标记排除。",
+    "max_common_substring_query_sources": 5
+  },
+  {
+    "pid": "P07",
+    "status": "ok",
+    "qid": "M07",
+    "swapped": false,
+    "A": {
+      "quote": "起因（审计）：此前判「推理不迁移」只用了 **107 条**（A=2/10、A2=0/10），而模板在 **1803 条**下远好于 107 ⇒ **剂量混杂**",
+      "match": "exact",
+      "len": 81,
+      "acceptable_chunks": [
+        5289
+      ],
+      "source_chunk_0": 5289
+    },
+    "B": {
+      "quote": "**S1 流动性** ✗（⭐ 20 日均量 ÷ 250 日均量 · ⭐ 扩张中位阈值 · ⭐ 严格事前 ✗）⇒ ⭐ 共线性体检 **3/3 过** ✓",
+      "match": "exact",
+      "len": 75,
+      "acceptable_chunks": [
+        4623
+      ],
+      "source_chunk_0": 4623
+    },
+    "query": "预注册要检验老师的推理轨迹在全剂量下能否向学生迁移什么？此前 107 条结果为什么不能外推到全剂量？对流动性因子 S1 得到怎样的切换价值结论，基差因子 S2 又为什么只是功效不足而不能判定？",
+    "answer": "A：检验老师推理轨迹能否把“执行”迁移给学生；此前只 107 条，与 1803 条模板剂量混杂，不能推到全剂量。B：S1 两态都出现，无切换价值；S2 因半样本事件 12~17 低于下限 15/20，属功效问题不可判，不等于基差不影响。",
+    "max_common_substring_query_sources": 7
+  },
+  {
+    "pid": "P08",
+    "status": "ok",
+    "qid": "M08",
+    "swapped": false,
+    "A": {
+      "quote": "框架 §2「注明前复权」vs 同节 raw close+as-of 因子 vs PIT 口径表：文本链未清。",
+      "match": "exact",
+      "len": 54,
+      "acceptable_chunks": [
+        378
+      ],
+      "source_chunk_0": 378
+    },
+    "B": {
+      "quote": "更严重的是 **sector 中性化（活闸门）本身有偏**——银行偏大盘/医药偏小盘，若历史行业归属错了，Frisch-Waugh-Lovell 的残差也错。",
+      "match": "exact",
+      "len": 79,
+      "acceptable_chunks": [
+        6261
+      ],
+      "source_chunk_0": 6261
+    },
+    "query": "在同一章节中，关于前复权的标注与所用价格及因子口径之间的文本链，涉及哪些尚未厘清的口径？行业分类缺少 PIT 会损害哪个仍在生效的闸门，补修时又缺什么历史表？",
+    "answer": "A：与同节 raw close+as-of 因子及 PIT 口径表的文本链未清。B：sector 中性化（活闸门）本身有偏；需申万历史行业调整 PIT 表，当前无源。",
+    "max_common_substring_query_sources": 5
+  }
+]

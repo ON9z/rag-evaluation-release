@@ -1,0 +1,16 @@
+{
+  "source": "arxiv_public_abstracts",
+  "ndocs": 330,
+  "nchunks": 1524,
+  "dim": 512,
+  "db": "rag_p2_arxiv_bge.db",
+  "max_chars": 500,
+  "min_chars": 10,
+  "overlap_chars": 100,
+  "emb_max_seq_length": 512,
+  "skipped_heading_only": 2,
+  "old_quote_leak_chunks": 0,
+  "device": "cuda",
+  "docs_sha256": "26e00cb2e39e75ee31d8621fbea20132d8ef5204c2c2426fa0fb73b7472c336d",
+  "created_at": "2026-12-25T00:04:40"
+}

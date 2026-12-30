@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "ok": true,
+    "note": "hashes recorded after P2R-37 retrieval run; prereg was written before run; source files unchanged",
+    "protected_hashes": {
+      "p2r37_prereg.md": "437b4d1c2874d15335b631064230fb267aaf8e9d97d60feb316489736600222a",
+      "p2r31_gold_units.json": "9ede1ed63aa34a165541869d4ad58cec408222ef38a228e5efc96620d13309b8",
+      "p2r31_queries_en.json": "2536a4fc2ca50f39a313ca5132c3f7b52018168ed69ad284265b5fb9cca90d1d",
+      "p2r31_results.json": "bbb528a6f50782c4066a43dee51d64ffa8b1c533304d2d22d9fb6f35eeaf0229",
+      "rag_p2r31_corpus_bge.db": "39b8bb4aa66af56596d99fdcbfffda6d3f02775bb39400044b44386696842df1",
+      "models/bge-reranker-base/config.json": "289adf7ada1eb6b4afa7589a48a032d45a076cf2e46dcdb3b4cabc33be14f708",
+      "models/bge-reranker-base/model.safetensors": "ced967c45fd1902eb92716c9ceeca7c95a936770ea9db611f5a841b926e33fbd",
+      "models/bge-reranker-base/tokenizer.json": "9eb652ac4e40cc093272bbbe0f55d521cf67570060227109b5cdc20945a4489e"
+    }
+  },
+  "pass": true
+}

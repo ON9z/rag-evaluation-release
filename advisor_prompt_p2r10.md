@@ -1,0 +1,6 @@
+你是 RAG 实验审稿人。P2R-9B ext-only corpus Audit Pass with caveats：255 docs/1241 chunks（20 new topics；与旧330及P2R-9 ext ID/title 0 overlap；full 546 quotes exact 0、full 314 QA semantic screening Full0/Partial1=0.32%≤5%；old330 正控48/48 Full6/Partial32）。现拟 **P2R-10 fresh-for-P2R-9B query bank**（exploratory/non-confirmatory；仅该 ext corpus；不动旧 P2R-6B/final24）：
+- 候选 pairs：同 topic batch（255 docs/20 topics；all same-topic 1738 pairs；取每 doc 同 topic 内 BGE top-2 邻居并集 → 390 pairs）；无旧 pair（新 docs）；relation judge 全判 390（DeepSeek v4 flash，同 relation prompt head 12ed5e43；预计 26 batches）。
+- 从 relation-yes 用 seed 20261239 抽 40 attempt（doc cap≤2；若不足则同 seed 重抽 cap≤3；仍不足 Stop；不手工挑）；与旧 bank/最终集 pair/doc 均不重叠（ext docs 0 overlap）。
+- Author prompt v4.2（self-contained 规则+generic deictic regex；同 P2R-6B）；Validator v4.2；attempt 40 全跑；Hy4.1 独立审计全部 valid; clean 定义同前; target 24 clean（clean≥24 取前24；20–23 actual N；<20 feasibility）；不补样；bank 冻结前不检索/decomp；后续验证另名。
+- 风险：255 docs 各 topic 7–20（12/20 <12 underpowered）；relation 率未知；author v4.2 clean yield ~60%（P2R-6B 24/40）。
+问短答：1) 方案/抽样是否可冻结？2) 390 relation judge all vs sample？3) 40 attempt target 24 是否合理（255 docs下是否需改 N/扩 docs）？4) 停止线/不能说的话。请短答。

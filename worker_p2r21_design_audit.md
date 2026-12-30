@@ -1,0 +1,5 @@
+# Worker/专家设计审计（运行前；由本会话子代理返回，2026-12-28）
+1) 仅部分能：可描述给context后各臂/迁移，不能孤立缺context：D0→D1混context+rubric；H0→H1再混10×12→20×6/组成/时间。缺D_ctx_old、H_ref(同20×6)、重测(P2R-20 C1 17/48变)、人锚、NO_CONTEXT统一提示。C3“context矛盾→0”在5-chunk噪声下可罚对答案，需gold-primary。
+2) 混淆/修正：①5-chunk 1.6–2.9k vs ORACLE2 1.1–1.2k，支持面更大；只描述，ORACLE2标长度混淆，加5-chunk-only；context暴露臂，非真盲。②NO_CONTEXT=[]+“未提供”披露；每20×6批含1–2空→宜C3原文+[]或单列，作批级spillover。③原批2个3臂+3个2臂，按位置切必失衡；约束拆（半批1–2臂、6pid、避HQ16/20与HQ17/26同现）+seed；双倍臂做sensitivity。④10×12 context实18–22k（非35k），P2R-20 21k已通；能保则保，否则H_ref同20×6；旧6–10批同doc同现。⑤DeepSeek=generator非独立；H1同bank clean gate家族；仅同judge描述。⑥批内随机化+arm×position；D0→D1标joint，H0→H1禁因果。
+3) Stop/敏感：preflight 120/120 context与生成ref一致（已核0）、批/JID/8字段/顺序/页脚/模型/哈希；失败同prompt重试1次仍败→全Stop，不补/不分析部分/记JID。敏感：重测、剔共享doc、双倍臂、5-chunk-only、NO_CONTEXT/冲突单列、顺序；不事后剔/改；无p/CI/bootstrap；n非独立；exact/adjacent/direction，QWK仅描述；coverage×score仅描述。
+4) 必禁：accuracy/正确率/事实正确；因果/确认/验证/独立/复现/原判错/更准/偏见或假幻觉消除；臂提升/排序/RERANK-FUSE提升质量/ORACLE2可部署/等预算/等量上界/all@5必要充分/长度因果；两judge合真值/一致=校准/DeepSeek独立/真盲/human gold/n独立/泛化/显著；纯context/NO_CONTEXT空对照。

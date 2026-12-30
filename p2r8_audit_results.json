@@ -1,0 +1,1157 @@
+{
+  "fidelity": {
+    "HP02": {
+      "pid": "HP02",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "两子查询分别对应两个比较，均聚焦结论侧重点，可按原关系组合。"
+    },
+    "HP03": {
+      "pid": "HP03",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别覆盖长链奖励设计与Think When You Need，保持奖励设计比较轴。"
+    },
+    "HP04": {
+      "pid": "HP04",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问XIFBench与MCBench的可验证方式，覆盖完整且顺序一致。"
+    },
+    "HP06": {
+      "pid": "HP06",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别覆盖LMT两策略与HY框架，保持多语言翻译能力提升策略轴。"
+    },
+    "HP07": {
+      "pid": "HP07",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别抽取综述与MSTS的评估启示，均保留结合关系，可综合回答。"
+    },
+    "HP08": {
+      "pid": "HP08",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应自适应RAG与Zero-RAG，保持外部检索同内部知识关系轴。"
+    },
+    "HP09": {
+      "pid": "HP09",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问MULTITAT与m3TQA的原始数据来源，覆盖完整，顺序正确。"
+    },
+    "HP10": {
+      "pid": "HP10",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应GRIT与BERT表示塑造方法，保持预训练模型处理轴。"
+    },
+    "HP12": {
+      "pid": "HP12",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应TWYN与CoT作用分析，保持减少冗余依赖信号或结构轴。"
+    },
+    "HP13": {
+      "pid": "HP13",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应Imit-MNMT与实证研究，保持灾难性遗忘缓解机制或条件轴。"
+    },
+    "HP15": {
+      "pid": "HP15",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问两方法的长度控制途径，互补覆盖原比较，顺序一致。"
+    },
+    "HP17": {
+      "pid": "HP17",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": true,
+      "complementary_cover": false,
+      "pass": false,
+      "evidence": "两子查询互为反向，均问同一互补关系，语义近重复；未分侧抽取贡献。"
+    },
+    "HP18": {
+      "pid": "HP18",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何不同”却仅含一方，缺比较对象，无法分别给出机制后比较；类型与轴正确。"
+    },
+    "HP19": {
+      "pid": "HP19",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何异同”但只含单一对象，比较对照缺失，不能组合成原问题；类型轴正确。"
+    },
+    "HP20": {
+      "pid": "HP20",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各问单项“如何互补”，均缺互补对象，未保留可组合的互补关系；类型轴正确。"
+    },
+    "HP21": {
+      "pid": "HP21",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询分别只问一方却保留“共同揭示”，把A与B的跨源综合误置为各自综合；类型轴正确。"
+    },
+    "HP23": {
+      "pid": "HP23",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何不同”但仅含GLoSS或IntuRec一方，缺比较对象；类型与轴正确。"
+    },
+    "HP25": {
+      "pid": "HP25",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何关键差异”却只含DualSpec或CVGR^2一方，无法独立回答差异；类型轴正确。"
+    },
+    "HP26": {
+      "pid": "HP26",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何异同”但只含单一基准或CUS-QA，缺比较对侧；类型轴正确。"
+    },
+    "HP28": {
+      "pid": "HP28",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何关键差异”却仅含TaciTree或Memory-T1一方，比较对象缺失；类型轴正确。"
+    },
+    "HP31": {
+      "pid": "HP31",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各问DocBlocks或You Are What You Train“有何关键差异”，均缺对比对象；类型轴正确。"
+    },
+    "HP32": {
+      "pid": "HP32",
+      "faithful_split": false,
+      "relation_preserved": false,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": false,
+      "evidence": "两子查询各保留“有何关键差异”却只含KEEP或迁移学习方法一方，不能独立回答；类型轴正确。"
+    },
+    "HP37": {
+      "pid": "HP37",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "按原顺序拆出两实体各自采用的模型结构组织方式，子查询完整自洽，可合并回答比较问题；类型轴正确。"
+    },
+    "HP39": {
+      "pid": "HP39",
+      "faithful_split": true,
+      "relation_preserved": true,
+      "relation_type_ok": true,
+      "axis_ok": true,
+      "order_matches_mention": true,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "按原顺序拆出两方法各自获得可训练长链思维轨迹的处理流程，子查询自洽，可合并回答；类型轴正确。"
+    }
+  },
+  "fidelity_bad": [
+    [
+      "HP17",
+      {
+        "faithful_split": true,
+        "relation_preserved": true,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": false,
+        "pass": false,
+        "evidence": "两子查询互为反向，均问同一互补关系，语义近重复；未分侧抽取贡献。"
+      }
+    ],
+    [
+      "HP18",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何不同”却仅含一方，缺比较对象，无法分别给出机制后比较；类型与轴正确。"
+      }
+    ],
+    [
+      "HP19",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何异同”但只含单一对象，比较对照缺失，不能组合成原问题；类型轴正确。"
+      }
+    ],
+    [
+      "HP20",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各问单项“如何互补”，均缺互补对象，未保留可组合的互补关系；类型轴正确。"
+      }
+    ],
+    [
+      "HP21",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询分别只问一方却保留“共同揭示”，把A与B的跨源综合误置为各自综合；类型轴正确。"
+      }
+    ],
+    [
+      "HP23",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何不同”但仅含GLoSS或IntuRec一方，缺比较对象；类型与轴正确。"
+      }
+    ],
+    [
+      "HP25",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何关键差异”却只含DualSpec或CVGR^2一方，无法独立回答差异；类型轴正确。"
+      }
+    ],
+    [
+      "HP26",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何异同”但只含单一基准或CUS-QA，缺比较对侧；类型轴正确。"
+      }
+    ],
+    [
+      "HP28",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何关键差异”却仅含TaciTree或Memory-T1一方，比较对象缺失；类型轴正确。"
+      }
+    ],
+    [
+      "HP31",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各问DocBlocks或You Are What You Train“有何关键差异”，均缺对比对象；类型轴正确。"
+      }
+    ],
+    [
+      "HP32",
+      {
+        "faithful_split": false,
+        "relation_preserved": false,
+        "relation_type_ok": true,
+        "axis_ok": true,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [],
+        "added_facts_or_external_knowledge": false,
+        "complementary_cover": true,
+        "pass": false,
+        "evidence": "两子查询各保留“有何关键差异”却只含KEEP或迁移学习方法一方，不能独立回答；类型轴正确。"
+      }
+    ]
+  ],
+  "leakage": {
+    "HP02": {
+      "pid": "HP02",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP03": {
+      "pid": "HP03",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP04": {
+      "pid": "HP04",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP06": {
+      "pid": "HP06",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP07": {
+      "pid": "HP07",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP08": {
+      "pid": "HP08",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP09": {
+      "pid": "HP09",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP10": {
+      "pid": "HP10",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP12": {
+      "pid": "HP12",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP13": {
+      "pid": "HP13",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP15": {
+      "pid": "HP15",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP17": {
+      "pid": "HP17",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP18": {
+      "pid": "HP18",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP19": {
+      "pid": "HP19",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP20": {
+      "pid": "HP20",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP21": {
+      "pid": "HP21",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP23": {
+      "pid": "HP23",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP25": {
+      "pid": "HP25",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP26": {
+      "pid": "HP26",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP28": {
+      "pid": "HP28",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP31": {
+      "pid": "HP31",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP32": {
+      "pid": "HP32",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP37": {
+      "pid": "HP37",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    },
+    "HP39": {
+      "pid": "HP39",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": ""
+    }
+  },
+  "translation_subq": {
+    "HP02-S1": {
+      "id": "HP02-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "语义一致，术语与比较对象准确，无增补"
+    },
+    "HP02-S2": {
+      "id": "HP02-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "GCAT及两类对比方法完整，问法忠实"
+    },
+    "HP03-S1": {
+      "id": "HP03-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "奖励设计与平衡条件均准确对应"
+    },
+    "HP03-S2": {
+      "id": "HP03-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "方法名保留，句式与原文一致"
+    },
+    "HP04-S1": {
+      "id": "HP04-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "XIFBench及可验证方式译法忠实"
+    },
+    "HP04-S2": {
+      "id": "HP04-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "MCBench及评估维度准确，无扩展"
+    },
+    "HP06-S1": {
+      "id": "HP06-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "LMT与两项策略名原样保留，语义一致"
+    },
+    "HP06-S2": {
+      "id": "HP06-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "HY-MT1.5准确，训练框架译法无误"
+    },
+    "HP07-S1": {
+      "id": "HP07-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "两篇文献及指向Survey的问法均保留"
+    },
+    "HP07-S2": {
+      "id": "HP07-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "两篇文献及指向MSTS的问法均保留"
+    },
+    "HP08-S1": {
+      "id": "HP08-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "短答案评分与内外知识关系准确"
+    },
+    "HP08-S2": {
+      "id": "HP08-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "Zero-RAG实体准确，无新增内容"
+    },
+    "HP09-S1": {
+      "id": "HP09-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": "",
+      "no_expansion": true,
+      "issue": "",
+      "reason": "语义与实体一致，未添加答案或扩展"
+    },
+    "HP09-S2": {
+      "id": "HP09-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "实体替换正确，问法与S1完全对应"
+    },
+    "HP10-S1": {
+      "id": "HP10-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "处理对象与动作均准确对应"
+    },
+    "HP10-S2": {
+      "id": "HP10-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "面向BERT的表示塑造方法译法准确"
+    },
+    "HP12-S1": {
+      "id": "HP12-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "信号或结构及CoT冗余均忠实"
+    },
+    "HP12-S2": {
+      "id": "HP12-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "任务名与修饰关系准确，无增补"
+    },
+    "HP13-S1": {
+      "id": "HP13-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "机制或条件与遗忘对象均对应"
+    },
+    "HP13-S2": {
+      "id": "HP13-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "实证研究定语完整，语义一致"
+    },
+    "HP15-S1": {
+      "id": "HP15-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "零样本长度可控摘要译法准确"
+    },
+    "HP15-S2": {
+      "id": "HP15-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "专有名词保留，途径询问一致"
+    },
+    "HP17-S1": {
+      "id": "HP17-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "互补方向及两个实体均保持"
+    },
+    "HP17-S2": {
+      "id": "HP17-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "主宾互补关系与中文一致，无扩展"
+    },
+    "HP18-S1": {
+      "id": "HP18-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "问法与术语准确对应，MMOA-RAG保留，无增补"
+    },
+    "HP18-S2": {
+      "id": "HP18-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练机制与比较语义一致，Finetune-RAG无误"
+    },
+    "HP19-S1": {
+      "id": "HP19-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "异同问法与提示成分译法准确，ZIP未改"
+    },
+    "HP19-S2": {
+      "id": "HP19-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "五项策略及构念识别均忠实，无额外信息"
+    },
+    "HP20-S1": {
+      "id": "HP20-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "查询级扰动与互补问法对应准确"
+    },
+    "HP20-S2": {
+      "id": "HP20-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "检索贡献与LLM能力条件译法忠实，无扩写"
+    },
+    "HP21-S1": {
+      "id": "HP21-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "长上下文、RAG及忠实性方向均准确对应"
+    },
+    "HP21-S2": {
+      "id": "HP21-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "幻觉位置分布与共同揭示语义一致"
+    },
+    "HP23-S1": {
+      "id": "HP23-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "核心机制与用户历史语义准确，GLoSS保留"
+    },
+    "HP23-S2": {
+      "id": "HP23-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "IntuRec实体无误，推荐场景译法忠实"
+    },
+    "HP25-S1": {
+      "id": "HP25-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "压缩致信息缺失与弥补关系准确，DualSpec保留"
+    },
+    "HP25-S2": {
+      "id": "HP25-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "CVGR^2写法保留，关键差异问法忠实"
+    },
+    "HP26-S1": {
+      "id": "HP26-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": "",
+      "no_expansion": true,
+      "issue": "",
+      "reason": "译文语义与问法一致，实体保留，无增补"
+    },
+    "HP26-S2": {
+      "id": "HP26-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "译文语义与问法一致，实体保留，无增补"
+    },
+    "HP28-S1": {
+      "id": "HP28-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "机制与场景翻译准确，无新增信息"
+    },
+    "HP28-S2": {
+      "id": "HP28-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "机制与场景翻译准确，无新增信息"
+    },
+    "HP31-S1": {
+      "id": "HP31-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练路径及目标对应准确，无扩展"
+    },
+    "HP31-S2": {
+      "id": "HP31-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "标题实体保留，训练路径翻译准确"
+    },
+    "HP32-S1": {
+      "id": "HP32-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "实体与融合方式问法完全对应"
+    },
+    "HP32-S2": {
+      "id": "HP32-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "方法限定语翻译准确，无增删"
+    },
+    "HP37-S1": {
+      "id": "HP37-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "结构与联合优化表述忠实原文"
+    },
+    "HP37-S2": {
+      "id": "HP37-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "结构与联合优化表述忠实原文"
+    },
+    "HP39-S1": {
+      "id": "HP39-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "论文名保留，处理流程翻译准确"
+    },
+    "HP39-S2": {
+      "id": "HP39-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "实体与流程问法对应，无增补"
+    }
+  }
+}

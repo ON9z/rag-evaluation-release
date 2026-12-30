@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "design_label": "second_judge_family_reliability_diagnostic",
+    "blind_to_trigger_evidence": false,
+    "p2r18b_result_visible": true,
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "judge2": "DeepSeek v4 flash API (same model as generator/bank author; not independent of generator); judge1 Hy4.1 flash single; 48 items from 24 paired queries (non-independent); no p/CI/bootstrap",
+    "items": 48,
+    "paired_queries": 24
+  },
+  "inter_judge_agreement": {
+    "n_items": 48,
+    "exact_n": 34,
+    "exact_pct": 70.83,
+    "adjacent_n": 39,
+    "adjacent_pct": 81.25,
+    "direction_agree_n": 38,
+    "direction_agree_pct": 79.17,
+    "matrix_hy41_rows_deepseek_cols": {
+      "0->0": 4,
+      "0->1": 1,
+      "0->2": 0,
+      "1->0": 3,
+      "1->1": 4,
+      "1->2": 1,
+      "2->0": 9,
+      "2->1": 0,
+      "2->2": 26
+    },
+    "hy41_marginals": {
+      "0": 5,
+      "1": 8,
+      "2": 35
+    },
+    "deepseek_marginals": {
+      "0": 16,
+      "1": 5,
+      "2": 27
+    },
+    "qwk_quadratic_descriptive": 0.4079,
+    "note": "QWK descriptive only; identical rows/cols expected under independence; no CI/p"
+  },
+  "deepseek_arm_summaries": {
+    "ORACLE2": {
+      "n": 24,
+      "score_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 14
+      },
+      "mean_score": 1.3333,
+      "both_sides": 24,
+      "difference_correct": 23,
+      "hallucinated_or_unsupported": 6,
+      "refusal_or_empty": 0
+    },
+    "ORACLE_DOCS": {
+      "n": 24,
+      "score_counts": {
+        "0": 10,
+        "1": 1,
+        "2": 13
+      },
+      "mean_score": 1.125,
+      "both_sides": 24,
+      "difference_correct": 24,
+      "hallucinated_or_unsupported": 10,
+      "refusal_or_empty": 0
+    }
+  },
+  "deepseek_paired": {
+    "score2_oracle2": 14,
+    "score2_oracle_docs": 13,
+    "score2_diff": -1,
+    "matrix": {
+      "0->0": 4,
+      "0->1": 0,
+      "0->2": 2,
+      "1->0": 3,
+      "1->1": 0,
+      "1->2": 1,
+      "2->0": 3,
+      "2->1": 1,
+      "2->2": 10
+    },
+    "improved_pids": [
+      "HQ13",
+      "HQ22",
+      "HQ25"
+    ],
+    "same_pids": [
+      "HQ01",
+      "HQ02",
+      "HQ03",
+      "HQ07",
+      "HQ09",
+      "HQ10",
+      "HQ11",
+      "HQ17",
+      "HQ18",
+      "HQ19",
+      "HQ20",
+      "HQ21",
+      "HQ26",
+      "HQ27"
+    ],
+    "worse_pids": [
+      "HQ04",
+      "HQ06",
+      "HQ12",
+      "HQ14",
+      "HQ15",
+      "HQ16",
+      "HQ24"
+    ],
+    "mean_delta_score": -0.2083
+  },
+  "hy41_paired_direction": {
+    "hy41_score2_diff": 3,
+    "deepseek_score2_diff": -1,
+    "same_sign_descriptive": false
+  },
+  "disagreements": [
+    {
+      "jid": "K046",
+      "pid": "HQ04",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "LoRA梯度解码迁移与紧凑子空间定位加反事实重绑定均覆盖准确",
+      "deepseek_reason": "核心机制虽覆盖，但额外称VKCR面向多模态推理模型及跨模态遗忘，gold不支持，按规则判错。"
+    },
+    {
+      "jid": "K025",
+      "pid": "HQ06",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧梯度机制与关键差异准确，效果表述略有简化但无矛盾。",
+      "deepseek_reason": "核心梯度机制正确，但把RLCP后果说成与逻辑能力解耦，与gold的推理行为变化相矛盾且无支撑。"
+    },
+    {
+      "jid": "K034",
+      "pid": "HQ12",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧整合路径与关键差异均覆盖：子空间双重正则与幅度合并对比功能重叠专家池分解。",
+      "deepseek_reason": "核心对比正确，但额外声称冻结历史检索键、正交惩罚新键及无需再训练，gold均不支持。"
+    },
+    {
+      "jid": "K002",
+      "pid": "HQ14",
+      "arm": "ORACLE2",
+      "hy41_score": 1,
+      "deepseek_score": 2,
+      "hy41_reason": "覆盖两侧组织方式，但遗漏单适配器侧两项重要结论。",
+      "deepseek_reason": "HAM分组合并与单适配器漂移补偿的组织差异一致。"
+    },
+    {
+      "jid": "K010",
+      "pid": "HQ19",
+      "arm": "ORACLE2",
+      "hy41_score": 1,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧路径基本正确，但漏无示范/微调及无验证器/标注限定，并额外引入互联网规模知识",
+      "deepseek_reason": "两侧路径基本抓到，但加入“互联网规模知识”无依据，且漏掉关键监督限定。"
+    },
+    {
+      "jid": "K041",
+      "pid": "HQ16",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧修改对象及反面参考表示均与gold等价，无编造",
+      "deepseek_reason": "主体目标覆盖正确，但将反面参考具体化为“答案强化参考表示的反极”，无可支持依据。"
+    },
+    {
+      "jid": "K023",
+      "pid": "HQ20",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 1,
+      "deepseek_score": 0,
+      "hy41_reason": "核心范围差异正确，但额外称保留开卷检索与一般推理，gold未支持，且漏强于BalancedSubnet",
+      "deepseek_reason": "范围差异基本正确，但增造“按曲率区分记忆/非记忆点”及保留开卷检索与一般推理等结论。"
+    },
+    {
+      "jid": "K032",
+      "pid": "HQ18",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 1,
+      "deepseek_score": 0,
+      "hy41_reason": "计算环节差异正确，但PrediT在高动态区域校正无gold依据，漏动态步调制与误差累积抑制",
+      "deepseek_reason": "核心环节差异正确，但增造“高动态区域校正”等细节，并漏掉动态步调制与误差累积机制。"
+    },
+    {
+      "jid": "K040",
+      "pid": "HQ26",
+      "arm": "ORACLE2",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧均覆盖：前者用内在不确定性评分视觉输入，后者为诊断性压力测试基准，定位差异正确。",
+      "deepseek_reason": "两侧定位基本正确，但擅自加入视觉搜索、长视频理解、时序定位等具体任务名称，gold不支持。"
+    },
+    {
+      "jid": "K044",
+      "pid": "HQ24",
+      "arm": "ORACLE2",
+      "hy41_score": 0,
+      "deepseek_score": 1,
+      "hy41_reason": "仅覆盖LoRA/QLoRA与Super，明确称无法确认Supra策略，未完成两侧比较。",
+      "deepseek_reason": "覆盖前者与Super稀疏支持集，但称无法确认Supra，遗漏其与LoRA混合的关键机制。"
+    },
+    {
+      "jid": "K021",
+      "pid": "HQ24",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确对照低秩适配与Wanda式稀疏支持选择，并涵盖Supra混合LoRA及预算匹配。",
+      "deepseek_reason": "核心对比正确，但“QLoRA还结合量化”为gold未支持的额外事实。"
+    },
+    {
+      "jid": "K020",
+      "pid": "HQ26",
+      "arm": "ORACLE_DOCS",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分自主聚焦数据的改进框架与五类探针的诊断性压力测试基准，定位无误。",
+      "deepseek_reason": "定位对比正确，但新增视觉搜索、长视频理解、时间定位等未受支持任务。"
+    },
+    {
+      "jid": "K028",
+      "pid": "HQ25",
+      "arm": "ORACLE2",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分叙事角色多模态构造与M2S模板进化搜索，核心机制对照正确。",
+      "deepseek_reason": "核心对比正确，但“成功阈值维持选择压力”是gold未支持的机制细节。"
+    },
+    {
+      "jid": "K047",
+      "pid": "HQ22",
+      "arm": "ORACLE2",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分当前模型与历史检查点合并、低秩适配器分组缩放合并两条实现路径。",
+      "deepseek_reason": "核心机制正确，但“模型平均”及“促进相关任务迁移”超出gold支持。"
+    }
+  ]
+}

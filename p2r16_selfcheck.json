@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "F1_all5": {
+      "delta": 1,
+      "b": 2,
+      "c": 1,
+      "tie": 5
+    },
+    "F1_all10": {
+      "delta": 2,
+      "b": 2,
+      "c": 0,
+      "tie": 6
+    },
+    "F2_all5": {
+      "delta": -1,
+      "b": 0,
+      "c": 1,
+      "tie": 7
+    },
+    "F2_all10": {
+      "delta": 1,
+      "b": 1,
+      "c": 0,
+      "tie": 7
+    },
+    "arm_all5": {
+      "BASE": 3,
+      "RERANK": 5,
+      "FUSE": 4
+    },
+    "arm_all10": {
+      "BASE": 6,
+      "RERANK": 7,
+      "FUSE": 8
+    }
+  },
+  "gold_16_16": 16,
+  "chunk632_units": [
+    "HQ34-B"
+  ],
+  "token_check": {
+    "n_pairs": 800,
+    "min": 34,
+    "med": 138,
+    "p95": 161,
+    "max": 196,
+    "n_gt512": 0,
+    "unique_chunks": 532,
+    "unique_chunks_gt512": 0
+  },
+  "protected_ok": true,
+  "report_scan_pass": true,
+  "translation_audit_pass": 8,
+  "constant_tie_negative_control": true,
+  "notes": [
+    "n=8 held-out query checkpoint; same corpus/author; 1 doc/1 chunk overlap; 5/8 topic overlap; 7/8 author batch 5; non-blind; no p/bootstrap/CI/topic inference; confirmatory_supported=0"
+  ]
+}

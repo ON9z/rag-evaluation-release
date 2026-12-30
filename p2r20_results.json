@@ -1,0 +1,2457 @@
+{
+  "meta": {
+    "design_label": "context_aware_judge_rubric_calibration_diagnostic",
+    "blind_to_trigger_evidence": false,
+    "p2r19_result_visible": true,
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "items": 48,
+    "paired_queries": 24,
+    "conditions": "D0=P2R-19 DeepSeek ref-only old rubric; C1=DeepSeek ref-only old rubric repeat; C2=DeepSeek context+old rubric; C3=DeepSeek context+clarified rubric; H0=P2R-18B Hy4.1 ref-only old rubric; H3=Hy4.1 context+clarified rubric",
+    "judge_calls": "DeepSeek 24 calls (C1/C2/C3 x8), Hy4.1 8 calls (H3); all attempt1 valid; 0 retries; no p/CI/bootstrap; n=48 non-independent"
+  },
+  "conditions_summary": {
+    "D0": {
+      "scores": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 6,
+            "1": 4,
+            "2": 14
+          },
+          "mean_score": 1.3333
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 10,
+            "1": 1,
+            "2": 13
+          },
+          "mean_score": 1.125
+        }
+      },
+      "paired": {
+        "score2_oracle2": 14,
+        "score2_oracle_docs": 13,
+        "score2_diff": -1,
+        "matrix_oracle2_to_docs": {
+          "0->0": 4,
+          "0->1": 0,
+          "0->2": 2,
+          "1->0": 3,
+          "1->1": 0,
+          "1->2": 1,
+          "2->0": 3,
+          "2->1": 1,
+          "2->2": 10
+        },
+        "improved_pids": [
+          "HQ13",
+          "HQ22",
+          "HQ25"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ04",
+          "HQ06",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ24"
+        ],
+        "mean_delta_score": -0.2083
+      }
+    },
+    "C1": {
+      "scores": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 6,
+            "1": 6,
+            "2": 12
+          },
+          "mean_score": 1.25
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 9,
+            "1": 0,
+            "2": 15
+          },
+          "mean_score": 1.25
+        }
+      },
+      "fields": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 6,
+            "1": 6,
+            "2": 12
+          },
+          "mean_score": 1.25,
+          "both_sides": 24,
+          "difference_correct": 23,
+          "hallucinated_or_unsupported": 6,
+          "refusal_or_empty": 1
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 9,
+            "1": 0,
+            "2": 15
+          },
+          "mean_score": 1.25,
+          "both_sides": 24,
+          "difference_correct": 24,
+          "hallucinated_or_unsupported": 9,
+          "refusal_or_empty": 0
+        }
+      },
+      "paired": {
+        "score2_oracle2": 12,
+        "score2_oracle_docs": 15,
+        "score2_diff": 3,
+        "matrix_oracle2_to_docs": {
+          "0->0": 1,
+          "0->1": 0,
+          "0->2": 5,
+          "1->0": 4,
+          "1->1": 0,
+          "1->2": 2,
+          "2->0": 4,
+          "2->1": 0,
+          "2->2": 8
+        },
+        "improved_pids": [
+          "HQ02",
+          "HQ09",
+          "HQ11",
+          "HQ18",
+          "HQ20",
+          "HQ24",
+          "HQ25"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ04",
+          "HQ07",
+          "HQ13",
+          "HQ16",
+          "HQ17",
+          "HQ21",
+          "HQ22",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ03",
+          "HQ06",
+          "HQ10",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ19",
+          "HQ26"
+        ],
+        "mean_delta_score": 0.0
+      }
+    },
+    "C2": {
+      "scores": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 1,
+            "1": 2,
+            "2": 21
+          },
+          "mean_score": 1.8333
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 24
+          },
+          "mean_score": 2.0
+        }
+      },
+      "fields": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 1,
+            "1": 2,
+            "2": 21
+          },
+          "mean_score": 1.8333,
+          "both_sides": 24,
+          "difference_correct": 23,
+          "hallucinated_or_unsupported": 1,
+          "refusal_or_empty": 0
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 24
+          },
+          "mean_score": 2.0,
+          "both_sides": 24,
+          "difference_correct": 24,
+          "hallucinated_or_unsupported": 0,
+          "refusal_or_empty": 0
+        }
+      },
+      "paired": {
+        "score2_oracle2": 21,
+        "score2_oracle_docs": 24,
+        "score2_diff": 3,
+        "matrix_oracle2_to_docs": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 21
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ20",
+          "HQ24"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.1667
+      }
+    },
+    "C3": {
+      "scores": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 1,
+            "1": 2,
+            "2": 21
+          },
+          "mean_score": 1.8333
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 24
+          },
+          "mean_score": 2.0
+        }
+      },
+      "fields": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 1,
+            "1": 2,
+            "2": 21
+          },
+          "mean_score": 1.8333,
+          "both_sides": 24,
+          "difference_correct": 24,
+          "hallucinated_or_unsupported": 1,
+          "refusal_or_empty": 0
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 24
+          },
+          "mean_score": 2.0,
+          "both_sides": 24,
+          "difference_correct": 24,
+          "hallucinated_or_unsupported": 0,
+          "refusal_or_empty": 0
+        }
+      },
+      "paired": {
+        "score2_oracle2": 21,
+        "score2_oracle_docs": 24,
+        "score2_diff": 3,
+        "matrix_oracle2_to_docs": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 1,
+          "1->0": 0,
+          "1->1": 0,
+          "1->2": 2,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 21
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ20",
+          "HQ24"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ06",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ13",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.1667
+      }
+    },
+    "H0": {
+      "scores": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 3,
+            "1": 5,
+            "2": 16
+          },
+          "mean_score": 1.5417
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 2,
+            "1": 3,
+            "2": 19
+          },
+          "mean_score": 1.7083
+        }
+      },
+      "paired": {
+        "score2_oracle2": 16,
+        "score2_oracle_docs": 19,
+        "score2_diff": 3,
+        "matrix_oracle2_to_docs": {
+          "0->0": 0,
+          "0->1": 2,
+          "0->2": 1,
+          "1->0": 1,
+          "1->1": 1,
+          "1->2": 3,
+          "2->0": 1,
+          "2->1": 0,
+          "2->2": 15
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ06",
+          "HQ13",
+          "HQ18",
+          "HQ20",
+          "HQ24"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ14",
+          "HQ16",
+          "HQ17",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [
+          "HQ15",
+          "HQ19"
+        ],
+        "mean_delta_score": 0.1667
+      }
+    },
+    "H3": {
+      "scores": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 5,
+            "2": 19
+          },
+          "mean_score": 1.7917
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 1,
+            "2": 23
+          },
+          "mean_score": 1.9583
+        }
+      },
+      "fields": {
+        "ORACLE2": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 5,
+            "2": 19
+          },
+          "mean_score": 1.7917,
+          "both_sides": 24,
+          "difference_correct": 24,
+          "hallucinated_or_unsupported": 0,
+          "refusal_or_empty": 1
+        },
+        "ORACLE_DOCS": {
+          "n": 24,
+          "score_counts": {
+            "0": 0,
+            "1": 1,
+            "2": 23
+          },
+          "mean_score": 1.9583,
+          "both_sides": 24,
+          "difference_correct": 24,
+          "hallucinated_or_unsupported": 0,
+          "refusal_or_empty": 0
+        }
+      },
+      "paired": {
+        "score2_oracle2": 19,
+        "score2_oracle_docs": 23,
+        "score2_diff": 4,
+        "matrix_oracle2_to_docs": {
+          "0->0": 0,
+          "0->1": 0,
+          "0->2": 0,
+          "1->0": 0,
+          "1->1": 1,
+          "1->2": 4,
+          "2->0": 0,
+          "2->1": 0,
+          "2->2": 19
+        },
+        "improved_pids": [
+          "HQ04",
+          "HQ06",
+          "HQ13",
+          "HQ24"
+        ],
+        "same_pids": [
+          "HQ01",
+          "HQ02",
+          "HQ03",
+          "HQ07",
+          "HQ09",
+          "HQ10",
+          "HQ11",
+          "HQ12",
+          "HQ14",
+          "HQ15",
+          "HQ16",
+          "HQ17",
+          "HQ18",
+          "HQ19",
+          "HQ20",
+          "HQ21",
+          "HQ22",
+          "HQ25",
+          "HQ26",
+          "HQ27"
+        ],
+        "worse_pids": [],
+        "mean_delta_score": 0.1667
+      }
+    }
+  },
+  "agreements": {
+    "H3_vs_C3": {
+      "n": 48,
+      "exact_n": 43,
+      "exact_pct": 89.58,
+      "adjacent_n": 47,
+      "adjacent_pct": 97.92,
+      "direction_agree_n": 43,
+      "direction_agree_pct": 89.58,
+      "direction_ge1_n": 47,
+      "direction_ge1_pct": 97.92,
+      "matrix_rows_to_cols": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 4,
+        "2->0": 1,
+        "2->1": 0,
+        "2->2": 41
+      },
+      "marginals_rows": {
+        "0": 0,
+        "1": 6,
+        "2": 42
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 0.2727,
+      "qwk_linear": 0.3514,
+      "kappa_unweighted": 0.403
+    },
+    "H0_vs_D0": {
+      "n": 48,
+      "exact_n": 34,
+      "exact_pct": 70.83,
+      "adjacent_n": 39,
+      "adjacent_pct": 81.25,
+      "direction_agree_n": 38,
+      "direction_agree_pct": 79.17,
+      "direction_ge1_n": 35,
+      "direction_ge1_pct": 72.92,
+      "matrix_rows_to_cols": {
+        "0->0": 4,
+        "0->1": 1,
+        "0->2": 0,
+        "1->0": 3,
+        "1->1": 4,
+        "1->2": 1,
+        "2->0": 9,
+        "2->1": 0,
+        "2->2": 26
+      },
+      "marginals_rows": {
+        "0": 5,
+        "1": 8,
+        "2": 35
+      },
+      "marginals_cols": {
+        "0": 16,
+        "1": 5,
+        "2": 27
+      },
+      "qwk_quadratic": 0.4079,
+      "qwk_linear": 0.4292,
+      "kappa_unweighted": 0.4576
+    },
+    "D0_vs_C1": {
+      "n": 48,
+      "exact_n": 31,
+      "exact_pct": 64.58,
+      "adjacent_n": 38,
+      "adjacent_pct": 79.17,
+      "direction_agree_n": 34,
+      "direction_agree_pct": 70.83,
+      "direction_ge1_n": 35,
+      "direction_ge1_pct": 72.92,
+      "matrix_rows_to_cols": {
+        "0->0": 9,
+        "0->1": 1,
+        "0->2": 6,
+        "1->0": 2,
+        "1->1": 2,
+        "1->2": 1,
+        "2->0": 4,
+        "2->1": 3,
+        "2->2": 20
+      },
+      "marginals_rows": {
+        "0": 16,
+        "1": 5,
+        "2": 27
+      },
+      "marginals_cols": {
+        "0": 15,
+        "1": 6,
+        "2": 27
+      },
+      "qwk_quadratic": 0.4088,
+      "qwk_linear": 0.395,
+      "kappa_unweighted": 0.3747
+    },
+    "D0_vs_C2": {
+      "n": 48,
+      "exact_n": 30,
+      "exact_pct": 62.5,
+      "adjacent_n": 33,
+      "adjacent_pct": 68.75,
+      "direction_agree_n": 30,
+      "direction_agree_pct": 62.5,
+      "direction_ge1_n": 33,
+      "direction_ge1_pct": 68.75,
+      "matrix_rows_to_cols": {
+        "0->0": 1,
+        "0->1": 0,
+        "0->2": 15,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 3,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "marginals_rows": {
+        "0": 16,
+        "1": 5,
+        "2": 27
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 0.0847,
+      "qwk_linear": 0.1249,
+      "kappa_unweighted": 0.1872
+    },
+    "C2_vs_C3": {
+      "n": 48,
+      "exact_n": 48,
+      "exact_pct": 100.0,
+      "adjacent_n": 48,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 48,
+      "direction_agree_pct": 100.0,
+      "direction_ge1_n": 48,
+      "direction_ge1_pct": 100.0,
+      "matrix_rows_to_cols": {
+        "0->0": 1,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 0,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 45
+      },
+      "marginals_rows": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 1.0,
+      "qwk_linear": 1.0,
+      "kappa_unweighted": 1.0
+    },
+    "D0_vs_C3": {
+      "n": 48,
+      "exact_n": 30,
+      "exact_pct": 62.5,
+      "adjacent_n": 33,
+      "adjacent_pct": 68.75,
+      "direction_agree_n": 30,
+      "direction_agree_pct": 62.5,
+      "direction_ge1_n": 33,
+      "direction_ge1_pct": 68.75,
+      "matrix_rows_to_cols": {
+        "0->0": 1,
+        "0->1": 0,
+        "0->2": 15,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 3,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "marginals_rows": {
+        "0": 16,
+        "1": 5,
+        "2": 27
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 0.0847,
+      "qwk_linear": 0.1249,
+      "kappa_unweighted": 0.1872
+    },
+    "H0_vs_H3": {
+      "n": 48,
+      "exact_n": 40,
+      "exact_pct": 83.33,
+      "adjacent_n": 44,
+      "adjacent_pct": 91.67,
+      "direction_agree_n": 41,
+      "direction_agree_pct": 85.42,
+      "direction_ge1_n": 43,
+      "direction_ge1_pct": 89.58,
+      "matrix_rows_to_cols": {
+        "0->0": 0,
+        "0->1": 1,
+        "0->2": 4,
+        "1->0": 0,
+        "1->1": 5,
+        "1->2": 3,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 35
+      },
+      "marginals_rows": {
+        "0": 5,
+        "1": 8,
+        "2": 35
+      },
+      "marginals_cols": {
+        "0": 0,
+        "1": 6,
+        "2": 42
+      },
+      "qwk_quadratic": 0.322,
+      "qwk_linear": 0.4217,
+      "kappa_unweighted": 0.5115
+    },
+    "H0_vs_C3": {
+      "n": 48,
+      "exact_n": 37,
+      "exact_pct": 77.08,
+      "adjacent_n": 45,
+      "adjacent_pct": 93.75,
+      "direction_agree_n": 38,
+      "direction_agree_pct": 79.17,
+      "direction_ge1_n": 44,
+      "direction_ge1_pct": 91.67,
+      "matrix_rows_to_cols": {
+        "0->0": 1,
+        "0->1": 1,
+        "0->2": 3,
+        "1->0": 0,
+        "1->1": 1,
+        "1->2": 7,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 35
+      },
+      "marginals_rows": {
+        "0": 5,
+        "1": 8,
+        "2": 35
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 0.3548,
+      "qwk_linear": 0.3058,
+      "kappa_unweighted": 0.2542
+    },
+    "C1_vs_C2": {
+      "n": 48,
+      "exact_n": 29,
+      "exact_pct": 60.42,
+      "adjacent_n": 35,
+      "adjacent_pct": 72.92,
+      "direction_agree_n": 30,
+      "direction_agree_pct": 62.5,
+      "direction_ge1_n": 34,
+      "direction_ge1_pct": 70.83,
+      "matrix_rows_to_cols": {
+        "0->0": 1,
+        "0->1": 1,
+        "0->2": 13,
+        "1->0": 0,
+        "1->1": 1,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "marginals_rows": {
+        "0": 15,
+        "1": 6,
+        "2": 27
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 0.1212,
+      "qwk_linear": 0.1293,
+      "kappa_unweighted": 0.1412
+    },
+    "C1_vs_C3": {
+      "n": 48,
+      "exact_n": 29,
+      "exact_pct": 60.42,
+      "adjacent_n": 35,
+      "adjacent_pct": 72.92,
+      "direction_agree_n": 30,
+      "direction_agree_pct": 62.5,
+      "direction_ge1_n": 34,
+      "direction_ge1_pct": 70.83,
+      "matrix_rows_to_cols": {
+        "0->0": 1,
+        "0->1": 1,
+        "0->2": 13,
+        "1->0": 0,
+        "1->1": 1,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "marginals_rows": {
+        "0": 15,
+        "1": 6,
+        "2": 27
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 45
+      },
+      "qwk_quadratic": 0.1212,
+      "qwk_linear": 0.1293,
+      "kappa_unweighted": 0.1412
+    }
+  },
+  "transitions": {
+    "D0_to_C1": {
+      "matrix_from_to": {
+        "0->0": 9,
+        "0->1": 1,
+        "0->2": 6,
+        "1->0": 2,
+        "1->1": 2,
+        "1->2": 1,
+        "2->0": 4,
+        "2->1": 3,
+        "2->2": 20
+      },
+      "improved_n": 8,
+      "same_n": 31,
+      "worse_n": 9,
+      "improved_items": [
+        "HQ13|ORACLE2",
+        "HQ19|ORACLE2",
+        "HQ16|ORACLE_DOCS",
+        "HQ20|ORACLE_DOCS",
+        "HQ18|ORACLE_DOCS",
+        "HQ26|ORACLE2",
+        "HQ24|ORACLE_DOCS",
+        "HQ22|ORACLE2"
+      ],
+      "worse_items": [
+        "HQ03|ORACLE_DOCS",
+        "HQ04|ORACLE2",
+        "HQ02|ORACLE2",
+        "HQ09|ORACLE2",
+        "HQ11|ORACLE2",
+        "HQ14|ORACLE_DOCS",
+        "HQ10|ORACLE_DOCS",
+        "HQ10|ORACLE2",
+        "HQ14|ORACLE2"
+      ],
+      "mean_delta": 0.0208
+    },
+    "D0_to_C2": {
+      "matrix_from_to": {
+        "0->0": 1,
+        "0->1": 0,
+        "0->2": 15,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 3,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "improved_n": 18,
+      "same_n": 30,
+      "worse_n": 0,
+      "improved_items": [
+        "HQ06|ORACLE2",
+        "HQ04|ORACLE_DOCS",
+        "HQ06|ORACLE_DOCS",
+        "HQ13|ORACLE2",
+        "HQ14|ORACLE_DOCS",
+        "HQ12|ORACLE_DOCS",
+        "HQ19|ORACLE2",
+        "HQ16|ORACLE_DOCS",
+        "HQ20|ORACLE_DOCS",
+        "HQ18|ORACLE_DOCS",
+        "HQ19|ORACLE_DOCS",
+        "HQ18|ORACLE2",
+        "HQ15|ORACLE_DOCS",
+        "HQ26|ORACLE2",
+        "HQ24|ORACLE_DOCS",
+        "HQ26|ORACLE_DOCS",
+        "HQ25|ORACLE2",
+        "HQ22|ORACLE2"
+      ],
+      "worse_items": [],
+      "mean_delta": 0.6875
+    },
+    "D0_to_C3": {
+      "matrix_from_to": {
+        "0->0": 1,
+        "0->1": 0,
+        "0->2": 15,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 3,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "improved_n": 18,
+      "same_n": 30,
+      "worse_n": 0,
+      "improved_items": [
+        "HQ06|ORACLE2",
+        "HQ04|ORACLE_DOCS",
+        "HQ06|ORACLE_DOCS",
+        "HQ13|ORACLE2",
+        "HQ14|ORACLE_DOCS",
+        "HQ12|ORACLE_DOCS",
+        "HQ19|ORACLE2",
+        "HQ16|ORACLE_DOCS",
+        "HQ20|ORACLE_DOCS",
+        "HQ18|ORACLE_DOCS",
+        "HQ19|ORACLE_DOCS",
+        "HQ18|ORACLE2",
+        "HQ15|ORACLE_DOCS",
+        "HQ26|ORACLE2",
+        "HQ24|ORACLE_DOCS",
+        "HQ26|ORACLE_DOCS",
+        "HQ25|ORACLE2",
+        "HQ22|ORACLE2"
+      ],
+      "worse_items": [],
+      "mean_delta": 0.6875
+    },
+    "C2_to_C3": {
+      "matrix_from_to": {
+        "0->0": 1,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 0,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 45
+      },
+      "improved_n": 0,
+      "same_n": 48,
+      "worse_n": 0,
+      "improved_items": [],
+      "worse_items": [],
+      "mean_delta": 0.0
+    },
+    "H0_to_H3": {
+      "matrix_from_to": {
+        "0->0": 0,
+        "0->1": 1,
+        "0->2": 4,
+        "1->0": 0,
+        "1->1": 5,
+        "1->2": 3,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 35
+      },
+      "improved_n": 8,
+      "same_n": 40,
+      "worse_n": 0,
+      "improved_items": [
+        "HQ19|ORACLE2",
+        "HQ20|ORACLE_DOCS",
+        "HQ18|ORACLE_DOCS",
+        "HQ20|ORACLE2",
+        "HQ19|ORACLE_DOCS",
+        "HQ18|ORACLE2",
+        "HQ15|ORACLE_DOCS",
+        "HQ24|ORACLE2"
+      ],
+      "worse_items": [],
+      "mean_delta": 0.25
+    },
+    "C1_to_C2": {
+      "matrix_from_to": {
+        "0->0": 1,
+        "0->1": 1,
+        "0->2": 13,
+        "1->0": 0,
+        "1->1": 1,
+        "1->2": 5,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 27
+      },
+      "improved_n": 19,
+      "same_n": 29,
+      "worse_n": 0,
+      "improved_items": [
+        "HQ06|ORACLE2",
+        "HQ04|ORACLE_DOCS",
+        "HQ06|ORACLE_DOCS",
+        "HQ03|ORACLE_DOCS",
+        "HQ04|ORACLE2",
+        "HQ02|ORACLE2",
+        "HQ09|ORACLE2",
+        "HQ11|ORACLE2",
+        "HQ14|ORACLE_DOCS",
+        "HQ12|ORACLE_DOCS",
+        "HQ10|ORACLE_DOCS",
+        "HQ10|ORACLE2",
+        "HQ14|ORACLE2",
+        "HQ19|ORACLE2",
+        "HQ19|ORACLE_DOCS",
+        "HQ18|ORACLE2",
+        "HQ15|ORACLE_DOCS",
+        "HQ26|ORACLE_DOCS",
+        "HQ25|ORACLE2"
+      ],
+      "worse_items": [],
+      "mean_delta": 0.6667
+    }
+  },
+  "disagreement_items": [
+    {
+      "pid": "HQ04",
+      "arm": "ORACLE_DOCS",
+      "jid": "K046",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "LoRA梯度解码迁移与紧凑子空间定位加反事实重绑定均覆盖准确",
+      "deepseek_reason": "核心机制虽覆盖，但额外称VKCR面向多模态推理模型及跨模态遗忘，gold不支持，按规则判错。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ06",
+      "arm": "ORACLE_DOCS",
+      "jid": "K025",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧梯度机制与关键差异准确，效果表述略有简化但无矛盾。",
+      "deepseek_reason": "核心梯度机制正确，但把RLCP后果说成与逻辑能力解耦，与gold的推理行为变化相矛盾且无支撑。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ12",
+      "arm": "ORACLE_DOCS",
+      "jid": "K034",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧整合路径与关键差异均覆盖：子空间双重正则与幅度合并对比功能重叠专家池分解。",
+      "deepseek_reason": "核心对比正确，但额外声称冻结历史检索键、正交惩罚新键及无需再训练，gold均不支持。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ14",
+      "arm": "ORACLE2",
+      "jid": "K002",
+      "hy41_score": 1,
+      "deepseek_score": 2,
+      "hy41_reason": "覆盖两侧组织方式，但遗漏单适配器侧两项重要结论。",
+      "deepseek_reason": "HAM分组合并与单适配器漂移补偿的组织差异一致。",
+      "D0": 2,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H0": 1,
+      "H3": 1
+    },
+    {
+      "pid": "HQ19",
+      "arm": "ORACLE2",
+      "jid": "K010",
+      "hy41_score": 1,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧路径基本正确，但漏无示范/微调及无验证器/标注限定，并额外引入互联网规模知识",
+      "deepseek_reason": "两侧路径基本抓到，但加入“互联网规模知识”无依据，且漏掉关键监督限定。",
+      "D0": 0,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H0": 1,
+      "H3": 2
+    },
+    {
+      "pid": "HQ16",
+      "arm": "ORACLE_DOCS",
+      "jid": "K041",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧修改对象及反面参考表示均与gold等价，无编造",
+      "deepseek_reason": "主体目标覆盖正确，但将反面参考具体化为“答案强化参考表示的反极”，无可支持依据。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ20",
+      "arm": "ORACLE_DOCS",
+      "jid": "K023",
+      "hy41_score": 1,
+      "deepseek_score": 0,
+      "hy41_reason": "核心范围差异正确，但额外称保留开卷检索与一般推理，gold未支持，且漏强于BalancedSubnet",
+      "deepseek_reason": "范围差异基本正确，但增造“按曲率区分记忆/非记忆点”及保留开卷检索与一般推理等结论。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 1,
+      "H3": 2
+    },
+    {
+      "pid": "HQ18",
+      "arm": "ORACLE_DOCS",
+      "jid": "K032",
+      "hy41_score": 1,
+      "deepseek_score": 0,
+      "hy41_reason": "计算环节差异正确，但PrediT在高动态区域校正无gold依据，漏动态步调制与误差累积抑制",
+      "deepseek_reason": "核心环节差异正确，但增造“高动态区域校正”等细节，并漏掉动态步调制与误差累积机制。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 1,
+      "H3": 2
+    },
+    {
+      "pid": "HQ26",
+      "arm": "ORACLE2",
+      "jid": "K040",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧均覆盖：前者用内在不确定性评分视觉输入，后者为诊断性压力测试基准，定位差异正确。",
+      "deepseek_reason": "两侧定位基本正确，但擅自加入视觉搜索、长视频理解、时序定位等具体任务名称，gold不支持。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ24",
+      "arm": "ORACLE2",
+      "jid": "K044",
+      "hy41_score": 0,
+      "deepseek_score": 1,
+      "hy41_reason": "仅覆盖LoRA/QLoRA与Super，明确称无法确认Supra策略，未完成两侧比较。",
+      "deepseek_reason": "覆盖前者与Super稀疏支持集，但称无法确认Supra，遗漏其与LoRA混合的关键机制。",
+      "D0": 1,
+      "C1": 1,
+      "C2": 1,
+      "C3": 1,
+      "H0": 0,
+      "H3": 1
+    },
+    {
+      "pid": "HQ24",
+      "arm": "ORACLE_DOCS",
+      "jid": "K021",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确对照低秩适配与Wanda式稀疏支持选择，并涵盖Supra混合LoRA及预算匹配。",
+      "deepseek_reason": "核心对比正确，但“QLoRA还结合量化”为gold未支持的额外事实。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ26",
+      "arm": "ORACLE_DOCS",
+      "jid": "K020",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分自主聚焦数据的改进框架与五类探针的诊断性压力测试基准，定位无误。",
+      "deepseek_reason": "定位对比正确，但新增视觉搜索、长视频理解、时间定位等未受支持任务。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ25",
+      "arm": "ORACLE2",
+      "jid": "K028",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分叙事角色多模态构造与M2S模板进化搜索，核心机制对照正确。",
+      "deepseek_reason": "核心对比正确，但“成功阈值维持选择压力”是gold未支持的机制细节。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ22",
+      "arm": "ORACLE2",
+      "jid": "K047",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分当前模型与历史检查点合并、低秩适配器分组缩放合并两条实现路径。",
+      "deepseek_reason": "核心机制正确，但“模型平均”及“促进相关任务迁移”超出gold支持。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    }
+  ],
+  "originally_9_items": [
+    {
+      "pid": "HQ04",
+      "arm": "ORACLE_DOCS",
+      "jid": "K046",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "LoRA梯度解码迁移与紧凑子空间定位加反事实重绑定均覆盖准确",
+      "deepseek_reason": "核心机制虽覆盖，但额外称VKCR面向多模态推理模型及跨模态遗忘，gold不支持，按规则判错。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ06",
+      "arm": "ORACLE_DOCS",
+      "jid": "K025",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧梯度机制与关键差异准确，效果表述略有简化但无矛盾。",
+      "deepseek_reason": "核心梯度机制正确，但把RLCP后果说成与逻辑能力解耦，与gold的推理行为变化相矛盾且无支撑。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ12",
+      "arm": "ORACLE_DOCS",
+      "jid": "K034",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧整合路径与关键差异均覆盖：子空间双重正则与幅度合并对比功能重叠专家池分解。",
+      "deepseek_reason": "核心对比正确，但额外声称冻结历史检索键、正交惩罚新键及无需再训练，gold均不支持。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ16",
+      "arm": "ORACLE_DOCS",
+      "jid": "K041",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧修改对象及反面参考表示均与gold等价，无编造",
+      "deepseek_reason": "主体目标覆盖正确，但将反面参考具体化为“答案强化参考表示的反极”，无可支持依据。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ26",
+      "arm": "ORACLE2",
+      "jid": "K040",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "两侧均覆盖：前者用内在不确定性评分视觉输入，后者为诊断性压力测试基准，定位差异正确。",
+      "deepseek_reason": "两侧定位基本正确，但擅自加入视觉搜索、长视频理解、时序定位等具体任务名称，gold不支持。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ24",
+      "arm": "ORACLE_DOCS",
+      "jid": "K021",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确对照低秩适配与Wanda式稀疏支持选择，并涵盖Supra混合LoRA及预算匹配。",
+      "deepseek_reason": "核心对比正确，但“QLoRA还结合量化”为gold未支持的额外事实。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ26",
+      "arm": "ORACLE_DOCS",
+      "jid": "K020",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分自主聚焦数据的改进框架与五类探针的诊断性压力测试基准，定位无误。",
+      "deepseek_reason": "定位对比正确，但新增视觉搜索、长视频理解、时间定位等未受支持任务。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ25",
+      "arm": "ORACLE2",
+      "jid": "K028",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分叙事角色多模态构造与M2S模板进化搜索，核心机制对照正确。",
+      "deepseek_reason": "核心对比正确，但“成功阈值维持选择压力”是gold未支持的机制细节。",
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    },
+    {
+      "pid": "HQ22",
+      "arm": "ORACLE2",
+      "jid": "K047",
+      "hy41_score": 2,
+      "deepseek_score": 0,
+      "hy41_reason": "准确区分当前模型与历史检查点合并、低秩适配器分组缩放合并两条实现路径。",
+      "deepseek_reason": "核心机制正确，但“模型平均”及“促进相关任务迁移”超出gold支持。",
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H0": 2,
+      "H3": 2
+    }
+  ],
+  "sensitivity": {
+    "H3_vs_C3_ORACLE2_only": {
+      "n": 24,
+      "exact_n": 20,
+      "exact_pct": 83.33,
+      "adjacent_n": 23,
+      "adjacent_pct": 95.83,
+      "direction_agree_n": 20,
+      "direction_agree_pct": 83.33,
+      "direction_ge1_n": 23,
+      "direction_ge1_pct": 95.83,
+      "matrix_rows_to_cols": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 3,
+        "2->0": 1,
+        "2->1": 0,
+        "2->2": 18
+      },
+      "marginals_rows": {
+        "0": 0,
+        "1": 5,
+        "2": 19
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 2,
+        "2": 21
+      },
+      "qwk_quadratic": 0.25,
+      "qwk_linear": 0.3548,
+      "kappa_unweighted": 0.4251
+    },
+    "H3_vs_C3_ORACLE_DOCS_only": {
+      "n": 24,
+      "exact_n": 23,
+      "exact_pct": 95.83,
+      "adjacent_n": 24,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 23,
+      "direction_agree_pct": 95.83,
+      "direction_ge1_n": 24,
+      "direction_ge1_pct": 100.0,
+      "matrix_rows_to_cols": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 0,
+        "1->2": 1,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 23
+      },
+      "marginals_rows": {
+        "0": 0,
+        "1": 1,
+        "2": 23
+      },
+      "marginals_cols": {
+        "0": 0,
+        "1": 0,
+        "2": 24
+      },
+      "qwk_quadratic": 0.0,
+      "qwk_linear": 0.0,
+      "kappa_unweighted": 0.0
+    },
+    "H3_vs_C3_excl_batch56": {
+      "n": 36,
+      "exact_n": 32,
+      "exact_pct": 88.89,
+      "adjacent_n": 36,
+      "adjacent_pct": 100.0,
+      "direction_agree_n": 32,
+      "direction_agree_pct": 88.89,
+      "direction_ge1_n": 36,
+      "direction_ge1_pct": 100.0,
+      "matrix_rows_to_cols": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 2,
+        "1->2": 4,
+        "2->0": 0,
+        "2->1": 0,
+        "2->2": 30
+      },
+      "marginals_rows": {
+        "0": 0,
+        "1": 6,
+        "2": 30
+      },
+      "marginals_cols": {
+        "0": 0,
+        "1": 2,
+        "2": 34
+      },
+      "qwk_quadratic": 0.4545,
+      "qwk_linear": 0.4545,
+      "kappa_unweighted": 0.4545
+    },
+    "H3_vs_C3_excl_14disagreement": {
+      "n": 34,
+      "exact_n": 30,
+      "exact_pct": 88.24,
+      "adjacent_n": 33,
+      "adjacent_pct": 97.06,
+      "direction_agree_n": 30,
+      "direction_agree_pct": 88.24,
+      "direction_ge1_n": 33,
+      "direction_ge1_pct": 97.06,
+      "matrix_rows_to_cols": {
+        "0->0": 0,
+        "0->1": 0,
+        "0->2": 0,
+        "1->0": 0,
+        "1->1": 1,
+        "1->2": 3,
+        "2->0": 1,
+        "2->1": 0,
+        "2->2": 29
+      },
+      "marginals_rows": {
+        "0": 0,
+        "1": 4,
+        "2": 30
+      },
+      "marginals_cols": {
+        "0": 1,
+        "1": 1,
+        "2": 32
+      },
+      "qwk_quadratic": 0.156,
+      "qwk_linear": 0.2342,
+      "kappa_unweighted": 0.2917
+    },
+    "note": "sensitivity descriptive only; subsets post-hoc"
+  },
+  "H3_vs_C3_disagreement_items": [
+    {
+      "jid": "K022",
+      "pid": "HQ06",
+      "arm": "ORACLE2",
+      "H3": 1,
+      "C3": 2,
+      "H3_reason": "机制两侧正确，遗漏标签噪声稳健性与推理行为变化；补充细节有上下文支持。",
+      "C3_reason": "准确说明SGTM零掩蔽选定梯度及专用参数更新，RLCP双流训练和深层梯度反转使事实依赖不可线性解码，差异正确。",
+      "D0": 1
+    },
+    {
+      "jid": "K016",
+      "pid": "HQ13",
+      "arm": "ORACLE2",
+      "H3": 1,
+      "C3": 2,
+      "H3_reason": "两侧区分正确，但未点明SEMPO模块的上述用途。",
+      "C3_reason": "分别说明高/低能频率建模与Omega分层筛选和模型选择，用途区分正确。",
+      "D0": 1
+    },
+    {
+      "jid": "K013",
+      "pid": "HQ14",
+      "arm": "ORACLE_DOCS",
+      "H3": 1,
+      "C3": 2,
+      "H3_reason": "两侧组织方式正确，但遗漏单侧核心比较结论与适用条件。",
+      "C3_reason": "HAM的相似动态分组合并与单适配器闭式漂移补偿均覆盖，组织差异正确。",
+      "D0": 1
+    },
+    {
+      "jid": "K002",
+      "pid": "HQ14",
+      "arm": "ORACLE2",
+      "H3": 1,
+      "C3": 2,
+      "H3_reason": "单适配器侧仅述机制，遗漏超越多适配器及隔离适配器适用条件。",
+      "C3_reason": "分组适配器合并与单适配器闭式漂移补偿的组织方式差异准确。",
+      "D0": 2
+    },
+    {
+      "jid": "K018",
+      "pid": "HQ20",
+      "arm": "ORACLE2",
+      "H3": 2,
+      "C3": 0,
+      "H3_reason": "两侧范围差异覆盖准确；补充context支持的低困惑度，但与gold下游负面效应有出入",
+      "C3_reason": "遗忘范围两侧比较正确，但称权重编辑保持下游任务表现，与参考所述持续负面影响事实检索和算术任务相矛盾。",
+      "D0": 0
+    }
+  ],
+  "C2_vs_C3_score_identical": true,
+  "C2_vs_C3_exact_n": 48,
+  "context_keyword_check": {
+    "note": "post-hoc exploratory keyword check; not causal; keywords chosen after reading DeepSeek reasons and contexts",
+    "items": {
+      "HQ04|ORACLE_DOCS": {
+        "keywords": [
+          "multimodal",
+          "cross-modal",
+          "forget"
+        ],
+        "hits": {
+          "multimodal": 10,
+          "cross-modal": 11,
+          "forget": 9
+        },
+        "any_hit": true
+      },
+      "HQ06|ORACLE_DOCS": {
+        "keywords": [
+          "RLCP",
+          "Regenerative Logic-Core",
+          "logic",
+          "reasoning",
+          "decoupl"
+        ],
+        "hits": {
+          "RLCP": 2,
+          "Regenerative Logic-Core": 1,
+          "logic": 15,
+          "reasoning": 3,
+          "decoupl": 6
+        },
+        "any_hit": true
+      },
+      "HQ12|ORACLE_DOCS": {
+        "keywords": [
+          "frozen",
+          "orthogonality",
+          "retrieval keys",
+          "test-time task labels",
+          "retrain"
+        ],
+        "hits": {
+          "frozen": 1,
+          "orthogonality": 1,
+          "retrieval keys": 1,
+          "test-time task labels": 2,
+          "retrain": 1
+        },
+        "any_hit": true
+      },
+      "HQ19|ORACLE2": {
+        "keywords": [
+          "internet",
+          "web",
+          "scale",
+          "knowledge"
+        ],
+        "hits": {
+          "internet": 1,
+          "scale": 1,
+          "knowledge": 1
+        },
+        "any_hit": true
+      },
+      "HQ16|ORACLE_DOCS": {
+        "keywords": [
+          "negative",
+          "reference",
+          "contrast",
+          "polar",
+          "opposite",
+          "representation"
+        ],
+        "hits": {
+          "reference": 1,
+          "representation": 5
+        },
+        "any_hit": true
+      },
+      "HQ20|ORACLE_DOCS": {
+        "keywords": [
+          "curvature",
+          "open-book",
+          "open book",
+          "general reasoning",
+          "retain"
+        ],
+        "hits": {
+          "curvature": 13,
+          "open book": 1,
+          "retain": 1
+        },
+        "any_hit": true
+      },
+      "HQ18|ORACLE_DOCS": {
+        "keywords": [
+          "dynamic",
+          "correction",
+          "highly",
+          "variation",
+          "error"
+        ],
+        "hits": {
+          "dynamic": 15,
+          "error": 2
+        },
+        "any_hit": true
+      },
+      "HQ26|ORACLE2": {
+        "keywords": [
+          "video search",
+          "long video",
+          "temporal grounding",
+          "video understanding",
+          "temporal",
+          "VidLM"
+        ],
+        "hits": {
+          "long video": 1,
+          "temporal grounding": 1,
+          "video understanding": 1,
+          "temporal": 2,
+          "VidLM": 3
+        },
+        "any_hit": true
+      },
+      "HQ26|ORACLE_DOCS": {
+        "keywords": [
+          "video search",
+          "long video",
+          "temporal grounding",
+          "video understanding",
+          "temporal",
+          "VidLM"
+        ],
+        "hits": {
+          "long video": 3,
+          "temporal grounding": 2,
+          "video understanding": 2,
+          "temporal": 9,
+          "VidLM": 4
+        },
+        "any_hit": true
+      },
+      "HQ24|ORACLE_DOCS": {
+        "keywords": [
+          "QLoRA",
+          "Quantized Low-Rank Adaptation",
+          "quantiz"
+        ],
+        "hits": {
+          "QLoRA": 2,
+          "Quantized Low-Rank Adaptation": 1,
+          "quantiz": 2
+        },
+        "any_hit": true
+      },
+      "HQ25|ORACLE2": {
+        "keywords": [
+          "threshold",
+          "selection pressure",
+          "success",
+          "pressure"
+        ],
+        "hits": {
+          "threshold": 1,
+          "selection pressure": 1,
+          "success": 1,
+          "pressure": 1
+        },
+        "any_hit": true
+      },
+      "HQ22|ORACLE2": {
+        "keywords": [
+          "model averaging",
+          "transfer learning",
+          "related tasks",
+          "averaging",
+          "merg"
+        ],
+        "hits": {
+          "model averaging": 1,
+          "transfer learning": 1,
+          "related tasks": 1,
+          "averaging": 2,
+          "merg": 4
+        },
+        "any_hit": true
+      }
+    },
+    "any_hit_n": 12,
+    "n": 12
+  },
+  "item_scores": [
+    {
+      "jid": "K019",
+      "pid": "HQ02",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧策略机制与差异均覆盖，额外细节有上下文支持，核心与参考答案等价。",
+      "C3_reason": "完整覆盖Seed-Prover的三种策略与迭代精化，以及EconProver的动态CoT和可训练前缀并行扩展，差异正确。"
+    },
+    {
+      "jid": "K022",
+      "pid": "HQ06",
+      "arm": "ORACLE2",
+      "H0": 1,
+      "H3": 1,
+      "D0": 1,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "机制两侧正确，遗漏标签噪声稳健性与推理行为变化；补充细节有上下文支持。",
+      "C3_reason": "准确说明SGTM零掩蔽选定梯度及专用参数更新，RLCP双流训练和深层梯度反转使事实依赖不可线性解码，差异正确。"
+    },
+    {
+      "jid": "K006",
+      "pid": "HQ01",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "完整覆盖并行自验证加动态回滚与内部信号风险估计的对照，无编造。",
+      "C3_reason": "准确对比DSVD的并行自验证与动态回滚纠错，以及HaluNet联合内部信号的答案级风险建模，核心等价。"
+    },
+    {
+      "jid": "K039",
+      "pid": "HQ07",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧核心机制与差异完整覆盖，初始化与稀疏区域细节均由上下文支持。",
+      "C3_reason": "完整覆盖AttentionGS随机初始化、几何/纹理注意力与不透明度加权梯度，以及Sparse-View的扩散细化与稀疏高斯复制。"
+    },
+    {
+      "jid": "K012",
+      "pid": "HQ03",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧图建模侧重与对照完整，未点明数千残基规模但核心结论等价。",
+      "C3_reason": "准确说明GeoGraph的残基/序列级图描述符及序列预测替代模型，以及层级方法聚合局部信息降低开销且保留原子细节。"
+    },
+    {
+      "jid": "K046",
+      "pid": "HQ04",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧机制与解码器迁移、反事实重绑定要点均完整覆盖，语义等价。",
+      "C3_reason": "完整覆盖R2F的LoRA梯度与梯度解码器及代理迁移，以及VKCR的关联条件子空间定位和反事实重绑定。"
+    },
+    {
+      "jid": "K025",
+      "pid": "HQ06",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧梯度机制及SGTM鲁棒性准确；RLCP以逻辑解耦表述（上下文支持），未提推理行为变化",
+      "C3_reason": "准确覆盖两者核心梯度机制及稳健性差异。"
+    },
+    {
+      "jid": "K005",
+      "pid": "HQ03",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧侧重完整对应：残基/序列图描述符与序列预测，对比局部原子聚合保细节降开销",
+      "C3_reason": "分别准确说明图描述符替代模型与分层原子聚合的侧重。"
+    },
+    {
+      "jid": "K045",
+      "pid": "HQ07",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧核心机制与差异准确，细节均获上下文支持，无幻觉",
+      "C3_reason": "完整覆盖结构注意力重建与扩散视图细化及稀疏增强。"
+    },
+    {
+      "jid": "K026",
+      "pid": "HQ04",
+      "arm": "ORACLE2",
+      "H0": 1,
+      "H3": 1,
+      "D0": 1,
+      "C1": 0,
+      "C2": 1,
+      "C3": 1,
+      "H3_reason": "R2F机制准确；VKCR只写子空间定位与抑制，漏反事实重绑定的核心做法",
+      "C3_reason": "R2F覆盖完整；VKCR遗漏反事实重绑定和替代偏向。"
+    },
+    {
+      "jid": "K027",
+      "pid": "HQ01",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "DSVD实时自验证与动态回滚、HaluNet内部信号风险估计均准确，对比正确",
+      "C3_reason": "准确区分解码期自验证回滚纠错与轻量风险估计。"
+    },
+    {
+      "jid": "K036",
+      "pid": "HQ02",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧策略设计及差异准确，均获上下文支持，无编造",
+      "C3_reason": "准确覆盖三种测试时策略、迭代精化及经济型扩展机制。"
+    },
+    {
+      "jid": "K017",
+      "pid": "HQ09",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧融合依据与差异均准确，仅将关键知识合并概括为「等方式」。",
+      "C3_reason": "两侧依据与融合方式均覆盖：参数重要性分布与剪枝融合，对SAM模块按权重优化合并。"
+    },
+    {
+      "jid": "K016",
+      "pid": "HQ13",
+      "arm": "ORACLE2",
+      "H0": 1,
+      "H3": 1,
+      "D0": 1,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧区分正确，但未点明SEMPO模块的上述用途。",
+      "C3_reason": "分别说明高/低能频率建模与Omega分层筛选和模型选择，用途区分正确。"
+    },
+    {
+      "jid": "K030",
+      "pid": "HQ11",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧依赖信息均准确，略去「常超越类别边界」的限定，无实质矛盾。",
+      "C3_reason": "无标签子类别识别与成功邻居任务嵌入正则化均准确覆盖。"
+    },
+    {
+      "jid": "K013",
+      "pid": "HQ14",
+      "arm": "ORACLE_DOCS",
+      "H0": 1,
+      "H3": 1,
+      "D0": 1,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧组织方式正确，但遗漏单侧核心比较结论与适用条件。",
+      "C3_reason": "HAM的相似动态分组合并与单适配器闭式漂移补偿均覆盖，组织差异正确。"
+    },
+    {
+      "jid": "K034",
+      "pid": "HQ12",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧整合机制与差异准确，补充细节均获上下文支持，无幻觉。",
+      "C3_reason": "PS-LoRA双重正则幅度合并与CoPre-MoE重叠整合及共享/私有分解均覆盖。"
+    },
+    {
+      "jid": "K048",
+      "pid": "HQ10",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两方法输入组织方式与差异均准确，细节均有上下文支持，无幻觉。",
+      "C3_reason": "Response Attack的对话触发与HILL的学习风格重构各组件均准确覆盖。"
+    },
+    {
+      "jid": "K029",
+      "pid": "HQ12",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧整合方式与关键差异均准确覆盖，补充细节受上下文支持，无幻觉。",
+      "C3_reason": "两侧核心融合方式均覆盖，差异准确，细节有上下文支持。"
+    },
+    {
+      "jid": "K042",
+      "pid": "HQ10",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧攻击输入的组织方式与组件均正确，核心结论与参考答案等价。",
+      "C3_reason": "分别说明上下文引导式回答与学习式问题重构，差异完整。"
+    },
+    {
+      "jid": "K011",
+      "pid": "HQ11",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧路由依据均准确，补充细节受上下文支持，核心结论等价。",
+      "C3_reason": "无监督不靠标签与RoMA依任务嵌入流形正则均准确说明。"
+    },
+    {
+      "jid": "K038",
+      "pid": "HQ13",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "频谱分解模块与可预测性指标用途两侧均准确，无不支持内容。",
+      "C3_reason": "前者为频率分解提升数据利用，后者为模型选择初筛，区分准确。"
+    },
+    {
+      "jid": "K014",
+      "pid": "HQ09",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧知识融合依据与优化目标完整覆盖，与参考答案等价。",
+      "C3_reason": "动态重要性剪枝合并与权重优化模型合并两侧依据均覆盖。"
+    },
+    {
+      "jid": "K002",
+      "pid": "HQ14",
+      "arm": "ORACLE2",
+      "H0": 1,
+      "H3": 1,
+      "D0": 2,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "单适配器侧仅述机制，遗漏超越多适配器及隔离适配器适用条件。",
+      "C3_reason": "分组适配器合并与单适配器闭式漂移补偿的组织方式差异准确。"
+    },
+    {
+      "jid": "K010",
+      "pid": "HQ19",
+      "arm": "ORACLE2",
+      "H0": 1,
+      "H3": 2,
+      "D0": 0,
+      "C1": 1,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧路径与关键差异准确，细节为上下文支持；仅略去部分无需监督项列举。",
+      "C3_reason": "准确覆盖FAEA直接复用agent框架与R&B隐变量自监督两条路径及关键差异。"
+    },
+    {
+      "jid": "K009",
+      "pid": "HQ17",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧作用环节区分正确，无编造；未细述互补性不影响核心结论。",
+      "C3_reason": "准确说明前者在推理输入选择阶段引导，后者在视觉编码器内建模时序，环节差异正确。"
+    },
+    {
+      "jid": "K041",
+      "pid": "HQ16",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧修改对象与差异完整，与参考答案等价。",
+      "C3_reason": "完整覆盖PerMU概率扰动降低答案token与UUE冻结骨干、适配器和近零子空间更新。"
+    },
+    {
+      "jid": "K003",
+      "pid": "HQ15",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "点云使用方式两侧一致，仅略去SfM字样，核心无误。",
+      "C3_reason": "准确对比PointGS稠密点云初始化与AttentionGS随机初始化、结构注意力的直接重建。"
+    },
+    {
+      "jid": "K023",
+      "pid": "HQ20",
+      "arm": "ORACLE_DOCS",
+      "H0": 1,
+      "H3": 2,
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧遗忘范围对比准确，附加细节均由上下文支持。",
+      "C3_reason": "准确说明PerMU覆盖目标及隐式关联知识，曲率编辑针对未目标化记忆并损害检索和算术。"
+    },
+    {
+      "jid": "K032",
+      "pid": "HQ18",
+      "arm": "ORACLE_DOCS",
+      "H0": 1,
+      "H3": 2,
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧计算环节差异正确，未提动态步调制但核心等价。",
+      "C3_reason": "准确对比DyDiT动态分配时间步与空间计算和PrediT线性多步预测未来输出、校正误差。"
+    },
+    {
+      "jid": "K018",
+      "pid": "HQ20",
+      "arm": "ORACLE2",
+      "H0": 0,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "H3_reason": "两侧范围差异覆盖准确；补充context支持的低困惑度，但与gold下游负面效应有出入",
+      "C3_reason": "遗忘范围两侧比较正确，但称权重编辑保持下游任务表现，与参考所述持续负面影响事实检索和算术任务相矛盾。"
+    },
+    {
+      "jid": "K043",
+      "pid": "HQ17",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧作用环节与关键差异准确；未明说互补，但由环节不同已隐含",
+      "C3_reason": "准确覆盖推理阶段不确定性引导与视觉编码器内时序注意力的作用环节差异。"
+    },
+    {
+      "jid": "K037",
+      "pid": "HQ19",
+      "arm": "ORACLE_DOCS",
+      "H0": 0,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两条降监督路径与差异均覆盖，附加细节均受context支持",
+      "C3_reason": "准确说明FAEA通用智能体直接规划与R&B-EnCoRe隐变量自监督蒸馏两条路径。"
+    },
+    {
+      "jid": "K035",
+      "pid": "HQ16",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧修改对象与差异表述与gold基本等价，仅略去对抗样本细节",
+      "C3_reason": "准确区分PerMU修改logit中事实相关token与UUE修改冻结骨干的可拆卸适配器。"
+    },
+    {
+      "jid": "K033",
+      "pid": "HQ18",
+      "arm": "ORACLE2",
+      "H0": 0,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧计算环节与差异准确；未提PrediT动态步调制，属次要细节",
+      "C3_reason": "准确覆盖DyDiT动态宽度与空间token分配、PrediT线性多步预测后续输出。"
+    },
+    {
+      "jid": "K008",
+      "pid": "HQ15",
+      "arm": "ORACLE_DOCS",
+      "H0": 0,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧点云使用方式差异准确；补充的注意力细节均由context支持",
+      "C3_reason": "准确区分PointGS依赖稠密点云初始化与AttentionGS随机初始化并借结构注意力重建。"
+    },
+    {
+      "jid": "K007",
+      "pid": "HQ22",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧均覆盖：SFA合并当前模型与历史检查点，HAM按相似度分组并剪枝合并适配器，差异准确。",
+      "C3_reason": "两侧实现路径及关键差异覆盖完整，与参考答案等价。"
+    },
+    {
+      "jid": "K031",
+      "pid": "HQ27",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧均覆盖且环节差异正确；补充的可解释性、鲁棒性为context支持，与gold不冲突。",
+      "C3_reason": "准确区分求解形式化与训练监督验证的环节，核心等价。"
+    },
+    {
+      "jid": "K040",
+      "pid": "HQ26",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "方法机制与诊断基准两侧覆盖准确；补充的任务与探针细节为context支持。",
+      "C3_reason": "准确说明前者为训练无关评分机制、后者为诊断压力基准。"
+    },
+    {
+      "jid": "K001",
+      "pid": "HQ21",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "准确区分视觉上下文及辅助图像与历史回复两类信号，策略细节与gold一致。",
+      "C3_reason": "明确区分视觉语境与历史回复两种上下文信号，核心完整。"
+    },
+    {
+      "jid": "K044",
+      "pid": "HQ24",
+      "arm": "ORACLE2",
+      "H0": 0,
+      "H3": 1,
+      "D0": 1,
+      "C1": 1,
+      "C2": 1,
+      "C3": 1,
+      "H3_reason": "LoRA/QLoRA与Super差异正确，但称无法确认Supra，遗漏其与LoRA混合及预算匹配。",
+      "C3_reason": "覆盖LoRA/QLoRA与Super，但遗漏Supra的稀疏与低秩结合策略。"
+    },
+    {
+      "jid": "K015",
+      "pid": "HQ25",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "叙事驱动多模态越狱与进化式M2S模板搜索区分准确，核心机制与gold等价。",
+      "C3_reason": "两侧核心机制及差异准确，省略次要采样与筛选细节不影响等价。"
+    },
+    {
+      "jid": "K024",
+      "pid": "HQ21",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧均覆盖，核心差异正确：视觉内容与辅助图像 vs 历史回复启动；略去毒性混淆等细节。",
+      "C3_reason": "完整说明VisCo依赖视觉及辅助图像上下文，Response Attack依赖历史回复启动，差异准确。"
+    },
+    {
+      "jid": "K021",
+      "pid": "HQ24",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "准确覆盖低秩适配与Wanda式稀疏支持、Supra混合及预算匹配，比较关系正确。",
+      "C3_reason": "准确覆盖LoRA/QLoRA低秩适配与Super/Supra稀疏支持及混合低秩适配的关键差异。"
+    },
+    {
+      "jid": "K020",
+      "pid": "HQ26",
+      "arm": "ORACLE_DOCS",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "定位对比正确：免微调的不确定性评分框架 vs 五探针诊断压力测试基准。",
+      "C3_reason": "明确区分训练无关不确定性引导方法与REVEAL诊断性压力测试基准；核心定位等价，细节有上下文支持。"
+    },
+    {
+      "jid": "K004",
+      "pid": "HQ27",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 2,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "环节判断正确：生成形式程序交外部求解器 vs 训练中用定理证明器作步进奖励。",
+      "C3_reason": "准确区分LLM-as-formalizer在求解前端生成形式程序、LogicReward在训练奖励环节以定理证明器监督。"
+    },
+    {
+      "jid": "K028",
+      "pid": "HQ25",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 0,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧核心机制与对比正确：三元组叙事角色沉浸 vs 进化搜索M2S模板；略去Stable Diffusion等细节。",
+      "C3_reason": "准确对比MIRAGE叙事角色沉浸与三元组构造、X-Teaming进化搜索M2S模板的核心机制；未提Stable Diffusion细节但非关键。"
+    },
+    {
+      "jid": "K047",
+      "pid": "HQ22",
+      "arm": "ORACLE2",
+      "H0": 2,
+      "H3": 2,
+      "D0": 0,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "H3_reason": "两侧实现路径与差异完全一致：当前模型与历史检查点平均 vs 任务适配器分层动态归并。",
+      "C3_reason": "准确说明SFA合并当前模型与历史检查点，HAM训练并按相似度动态分组归并低秩适配器。"
+    }
+  ]
+}

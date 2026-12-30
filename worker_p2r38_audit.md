@@ -1,0 +1,2 @@
+# Worker/独立审计（运行后复核；由本会话子代理返回，2026-12-30）
+仅属内部自洽，不能称效果阴性/确认：脚本用硬编码期望比对 JSON 汇总字段，未对账本/报告正文、未从 rows 重算，且漏 P2R24（已补 3 条，现 96 claims/0 mismatch）。抽查：P2R20 C2=C3 48/48（退化，24 问）；P2R34 BASE_nf improved=4/5 bank（bank 级非样本，n=76，无 p/CI）；P2R37 RERANK_nf all@5=4/9；三者均 post-hoc、exploratory_only。报告须写边界：单快照、小样本、仅两 judge、body-only、方向异质、不可外推、无显著性。禁语：阴性、无效果、确认、显著、证明、可交付结论。缺：冻结快照+哈希、claims-报告/账本逐行真值表、独立复核签核、mismatch 分级修复；齐备才可称可交付收束。

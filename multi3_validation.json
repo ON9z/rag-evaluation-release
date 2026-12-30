@@ -1,0 +1,490 @@
+[
+  {
+    "pid": "R01",
+    "status": "ok",
+    "qid": "R01",
+    "swapped": false,
+    "A": {
+      "quote": "校准曲线；拒答 P/R 曲线；能力/遗忘矩阵热图；反事实翻转率；多样性曲线；消融表",
+      "match": "exact",
+      "len": 41,
+      "acceptable_chunks": [
+        204
+      ],
+      "source_chunk_0": 204
+    },
+    "B": {
+      "quote": "宽表曾把 38,469 条含「没有/不是」的普通句误列为否定。",
+      "match": "exact",
+      "len": 31,
+      "acceptable_chunks": [
+        354,
+        355
+      ],
+      "source_chunk_0": 354
+    },
+    "query": "在需要提交的图表清单里，校准、拒答和反事实类应包含哪些曲线或指标？否定词表收窄前，曾把多少条包含普通判断词的句子错误归为否定？",
+    "answer": "需要列入的包括校准曲线、拒答P/R曲线、能力/遗忘矩阵热图、反事实翻转率、多样性曲线和消融表等；否定词表收窄前，宽表把38,469条含“没有/不是”的普通句误列为否定。",
+    "max_common_substring_query_sources": 6
+  },
+  {
+    "pid": "R02",
+    "status": "ok",
+    "qid": "R02",
+    "swapped": false,
+    "A": {
+      "quote": "> 本文件在 v3 运行前冻结；`scripts/thesis/analyze.py` 必须校验其哈希。\n> 冻结日期：2026-12-10。",
+      "match": "exact",
+      "len": 71,
+      "acceptable_chunks": [
+        6364
+      ],
+      "source_chunk_0": 6364
+    },
+    "B": {
+      "quote": "**JSON schema/权重和/日期字段只作硬闸，⛔ 不进主分**（防格式刷分）。",
+      "match": "exact",
+      "len": 43,
+      "acceptable_chunks": [
+        381
+      ],
+      "source_chunk_0": 381
+    },
+    "query": "一项金融智能体编排实验的预注册文件何时冻结、由哪个脚本校验哈希？主评价里哪些字段只起硬闸作用而不计入主分，目的是什么？",
+    "answer": "预注册文件在2026-12-10冻结，由scripts/thesis/analyze.py校验哈希；JSON schema、权重和日期字段只作硬闸，不进主分，目的是防止格式刷分。",
+    "max_common_substring_query_sources": 7
+  },
+  {
+    "pid": "R03",
+    "status": "ok",
+    "qid": "R03",
+    "swapped": false,
+    "A": {
+      "quote": "**复核后推翻**：那 4 个「代码」全是从**提示词模板自己**里匹配出来的 ——\n模板里写着「万元 ×**10000**、亿元 ×**100000000**」，`000000` 正好被我的正则吞下。",
+      "match": "exact",
+      "len": 101,
+      "acceptable_chunks": [
+        4256
+      ],
+      "source_chunk_0": 4256
+    },
+    "B": {
+      "quote": "**教师的 99.80% 里有 1.12 个百分点是「选举增益」**：单票 98.68%、三票多数 99.80%；\n   19 题混票**全部 2-1 落在正确侧**。⇒ 在**单次调用**口径下，教师是 98.7% 的模型",
+      "match": "exact",
+      "len": 112,
+      "acceptable_chunks": [
+        4910
+      ],
+      "source_chunk_0": 4910
+    },
+    "query": "一次正则排查中，所谓4个“有代码”的金标题实际是从哪里匹配出来的？三票多数显示的高教师一致率，在单次调用口径下应如何折算，差额来自什么？",
+    "answer": "那4个所谓“代码”是提示词模板自身里的10000/100000000等数字片段被正则误吞，并非金标题中真有代码；教师的99.80%中有1.12个百分点来自三票选举增益（单票98.68%），单次调用口径应视为98.7%的模型。",
+    "max_common_substring_query_sources": 6
+  },
+  {
+    "pid": "R04",
+    "status": "ok",
+    "qid": "R04",
+    "swapped": false,
+    "A": {
+      "quote": "判据（先写死）：答案在 **L<20** 就比随机 token 高 ≥ **0.5 nat** ⇒ 计算在中层；只在末 2 层出现 ⇒ 读出层性质",
+      "match": "exact",
+      "len": 73,
+      "acceptable_chunks": [
+        314
+      ],
+      "source_chunk_0": 314
+    },
+    "B": {
+      "quote": "对现有 schema pilot manifest 实测报 `manifest_system_mismatch`：manifest `system_prompt` 写 RAW_SYSTEM 旧代码提示",
+      "match": "exact",
+      "len": 100,
+      "acceptable_chunks": [
+        106
+      ],
+      "source_chunk_0": 106
+    },
+    "query": "在逐层logit lens诊断中，判断答案位于中层的阈值是什么？用manifest校验现有schema pilot时，为何出现系统提示不一致的报错，元数据写成了哪套旧提示？",
+    "answer": "答案在L<20时若比随机token高≥0.5 nat，则判为中层计算；报manifest_system_mismatch是因manifest的system_prompt仍写RAW_SYSTEM旧代码提示，与raw语料里的系统提示不一致。",
+    "max_common_substring_query_sources": 12
+  },
+  {
+    "pid": "R05",
+    "status": "ok",
+    "qid": "R05",
+    "swapped": false,
+    "A": {
+      "quote": "需要澄清“多 Agent”的含义：约束校验与反馈调度是**确定性模块**（`constraints_adapter.py`/`feedback.py`），不是额外的 LLM agent",
+      "match": "exact",
+      "len": 92,
+      "acceptable_chunks": [
+        6304
+      ],
+      "source_chunk_0": 6304
+    },
+    "B": {
+      "quote": "wigolo `search` 池**仍** `healthy=1/5` · `pool_collapsed`，\n一次调用连 bing 都 `dedup_kept: 0` ⇒ ⭐ **同一现象在两个时点重现 ⇒ 由「一次性」升级为「复发性」**",
+      "match": "exact",
+      "len": 122,
+      "acceptable_chunks": [
+        537
+      ],
+      "source_chunk_0": 537
+    },
+    "query": "这套编排器中的约束校验与反馈调度属于什么模块，模块名是什么？外部检索池复测出现了什么故障，并被升级为什么性质的问题？",
+    "answer": "约束校验与反馈调度是确定性模块，对应constraints_adapter.py和feedback.py，并非额外LLM agent；检索池复测仍healthy=1/5且pool_collapsed，连Bing调用也dedup_kept为0，同一现象在两个时点重现，性质从一次性升为复发性。",
+    "max_common_substring_query_sources": 9
+  },
+  {
+    "pid": "R06",
+    "status": "ok",
+    "qid": "R06",
+    "swapped": false,
+    "A": {
+      "quote": "**v4 的判决是 VOID**，不是 TIE / LOSS。任何拿 v4 说「学生不如/超过老师」的说法都无效。",
+      "match": "exact",
+      "len": 57,
+      "acceptable_chunks": [
+        4880
+      ],
+      "source_chunk_0": 4880
+    },
+    "B": {
+      "quote": "一个安装、一个 SQLite 数据集、**没有用户账号/角色/多租户隔离**。",
+      "match": "exact",
+      "len": 39,
+      "acceptable_chunks": [
+        4406
+      ],
+      "source_chunk_0": 4406
+    },
+    "query": "这轮学生对照教师的评测为何只能判为无效，而不是平局或失败？公开部署在账号、角色与租户方面又设了什么隔离？",
+    "answer": "该轮评测真失败比例极低，判决只能为VOID而不是TIE/LOSS，拿它比较学生与教师都无效；公测只有一个安装和一个SQLite数据集，没有用户账号、角色或多租户隔离。",
+    "max_common_substring_query_sources": 2
+  },
+  {
+    "pid": "R07",
+    "status": "ok",
+    "qid": "R07",
+    "swapped": false,
+    "A": {
+      "quote": "**留作证据**：删掉之后「改之前原本怎么写」就只剩记忆，而记忆不是证据。\n⛔ **不进正文、⛔ 不引用、⛔ 不改它的 mtime、⛔ 不重新生成**。",
+      "match": "exact",
+      "len": 76,
+      "acceptable_chunks": [
+        6999
+      ],
+      "source_chunk_0": 6999
+    },
+    "B": {
+      "quote": "生死簿挡死的 momentum/量比/形态/异动/北向 是「**已证伪**」不是「未证伪」，**不进孵化**。",
+      "match": "exact",
+      "len": 55,
+      "acceptable_chunks": [
+        5910
+      ],
+      "source_chunk_0": 5910
+    },
+    "query": "保留的那份改稿前快照为何不能删除，能否进入正文或被引用？因子孵化准入中，哪些已被证伪的方向明确不能进入？",
+    "answer": "该快照是改稿前状态的证据，删掉后只剩记忆，故不得删，且不进正文、不引用、不改mtime、不重新生成；已被证伪的momentum、量比、形态、异动、北向等方向不进孵化。",
+    "max_common_substring_query_sources": 2
+  },
+  {
+    "pid": "R08",
+    "status": "ok",
+    "qid": "R08",
+    "swapped": false,
+    "A": {
+      "quote": "**这 957 条还没进过任何训练** —— 四臂链用的 `arms_L0` 语料**不含**理由字段。\n   ⇒ 现状是「**语料已就绪**」，⛔ 不是「蒸馏已完成」。",
+      "match": "exact",
+      "len": 85,
+      "acceptable_chunks": [
+        5064
+      ],
+      "source_chunk_0": 5064
+    },
+    "B": {
+      "quote": "**迁移成立**：`A − A′ ≥ 15`（McNemar 净翻正；按 b+c≈60 时 2σ≈15.5 —— 取整为 15）**且** A > 208（mixed1803 的 300 读数）。",
+      "match": "exact",
+      "len": 98,
+      "acceptable_chunks": [
+        5292
+      ],
+      "source_chunk_0": 5292
+    },
+    "query": "这批957条蒸馏理由语料为何只能称为已就绪而非蒸馏完成？迁移实验判定成立的门槛是什么？",
+    "answer": "957条还没进过任何训练，四臂链语料不含理由字段，所以只是语料就绪而非蒸馏完成；迁移成立需A−A′≥15且A>208。",
+    "max_common_substring_query_sources": 3
+  },
+  {
+    "pid": "R09",
+    "status": "ok",
+    "qid": "R09",
+    "swapped": false,
+    "A": {
+      "quote": "strict 下学生 **212 / 200 / 194**、老师 **67**；差异集中在**一个轴** —— 老师 **60/240 (25.0%)** 的答案给的是**口语名**，学生只有 **4/240 (1.7%)**",
+      "match": "exact",
+      "len": 114,
+      "acceptable_chunks": [
+        2339
+      ],
+      "source_chunk_0": 2339
+    },
+    "B": {
+      "quote": "工具失败/无授权写 unknown；禁止浏览器 WorkBuddy/live 无日期 WebSearch。",
+      "match": "exact",
+      "len": 53,
+      "acceptable_chunks": [
+        392
+      ],
+      "source_chunk_0": 392
+    },
+    "query": "在严格主判口径下，学生与教师的分差集中在什么现象，双方口语名比例各是多少？工具失败或未授权时应输出什么，且禁止哪种检索方式？",
+    "answer": "严格主判下学生为212/200/194、教师67，差异集中于口语名：教师60/240（25.0%），学生4/240（1.7%）；工具失败或无授权应写unknown，并禁止浏览器WorkBuddy/live无日期WebSearch。",
+    "max_common_substring_query_sources": 4
+  },
+  {
+    "pid": "R10",
+    "status": "ok",
+    "qid": "R10",
+    "swapped": false,
+    "A": {
+      "quote": "是 **`§复核58`（`docs/lifecycle-face-census-20261018.md:4848`）**",
+      "match": "exact",
+      "len": 60,
+      "acceptable_chunks": [
+        7179
+      ],
+      "source_chunk_0": 7179
+    },
+    "B": {
+      "quote": "本仓**真正的**龙虎榜写者是 `src/data/market/dragon_tiger.py`（**另一个端点** `RPT_DAILYBILLBOARD_DETAILSNEW`）",
+      "match": "exact",
+      "len": 92,
+      "acceptable_chunks": [
+        4385
+      ],
+      "source_chunk_0": 4385
+    },
+    "query": "当前引用面级合计应指向哪份复核位置？真正写龙虎榜的代码文件和另一个端点分别是什么？",
+    "answer": "当前面级合计应引§复核58（docs/lifecycle-face-census-20261018.md:4848）；真正的龙虎榜写者是src/data/market/dragon_tiger.py，使用另一个端点RPT_DAILYBILLBOARD_DETAILSNEW。",
+    "max_common_substring_query_sources": 5
+  },
+  {
+    "pid": "R11",
+    "status": "ok",
+    "qid": "R11",
+    "swapped": false,
+    "A": {
+      "quote": "任一为空（⚠ 实测生产**全是 NULL**）⇒ 用\n`round(ref × (1 ± 幅度), 2)` 现算，比较容差 1e-6。",
+      "match": "exact",
+      "len": 67,
+      "acceptable_chunks": [
+        6109
+      ],
+      "source_chunk_0": 6109
+    },
+    "B": {
+      "quote": "`mc4_preflight_gate.py` **0 命中**。现状 = **有生产者 · 无消费者**（≠「已接」）。",
+      "match": "exact",
+      "len": 61,
+      "acceptable_chunks": [
+        4728
+      ],
+      "source_chunk_0": 4728
+    },
+    "query": "当交易所涨跌停价字段为空时，校验边界如何按参考价计算、容差多少？语料版本到训练步数的换算为何只能算“有生产者无消费者”？",
+    "answer": "字段为空时按round(ref×(1±幅度),2)现算边界，比较容差1e-6；预检闸对该符号0命中，现状是有生产者无消费者，并非已接入。",
+    "max_common_substring_query_sources": 4
+  },
+  {
+    "pid": "R12",
+    "status": "ok",
+    "qid": "R12",
+    "swapped": false,
+    "A": {
+      "quote": "⭐ **终局判决不依赖这个分歧** —— 因为 **line 131 的硬门**逐字把 `Q3d = not_computable` 单列成\n> 「不许闭行」的独立条件。⇒ 无论 ② 怎么读，**都不可闭**。",
+      "match": "exact",
+      "len": 105,
+      "acceptable_chunks": [
+        4573
+      ],
+      "source_chunk_0": 4573
+    },
+    "B": {
+      "quote": "结论：**流程贡献成立，Alpha 贡献不成立。**",
+      "match": "exact",
+      "len": 26,
+      "acceptable_chunks": [
+        7262,
+        7263
+      ],
+      "source_chunk_0": 7263
+    },
+    "query": "当Q3d被标为无法计算时，为什么最终闭行判断不受计划中两处相反口径影响？研究对流程贡献与Alpha贡献分别下了什么结论？",
+    "answer": "因为另有硬门把Q3d=not_computable单列为不许闭行条件，所以两处口径冲突不影响最终不可闭；研究结论是流程贡献成立、Alpha贡献不成立。",
+    "max_common_substring_query_sources": 5
+  },
+  {
+    "pid": "R13",
+    "status": "ok",
+    "qid": "R13",
+    "swapped": false,
+    "A": {
+      "quote": "**空仓即 85.82 分（rank 81/407）**、13.41% 回撤掉 ~19 分。⇒ 这是**规则套利**，⛔ 不是「模型变强」",
+      "match": "exact",
+      "len": 69,
+      "acceptable_chunks": [
+        4806
+      ],
+      "source_chunk_0": 4806
+    },
+    "B": {
+      "quote": "**累计收益会把风格暴露算成能力**，要看**因子调整后的选择 alpha**（arXiv 2605.28359 的 Barra 归因：十家 agent 的选择 alpha 从 +29% 到 −77.8%，与累计收益排序分歧）。",
+      "match": "exact",
+      "len": 114,
+      "acceptable_chunks": [
+        584
+      ],
+      "source_chunk_0": 584
+    },
+    "query": "把零回撤满分当作验收为何被斥为规则套利，合理的A股长期回撤目标与≤5%闸有什么冲突？标准多因子流程评估时为何不能只看累计收益，而要看哪类归因后的选择alpha？",
+    "answer": "空仓即可得85.82分（排名81/407），13.41%回撤只掉约19分，因此这是规则套利而非模型变强；现实目标约15–25%回撤，≤5%闸对A股long-only不切实际。评估要看因子调整后的选择alpha，而非累计收益，因为后者会把风格暴露算成能力。",
+    "max_common_substring_query_sources": 7
+  },
+  {
+    "pid": "R14",
+    "status": "ok",
+    "qid": "R14",
+    "swapped": false,
+    "A": {
+      "quote": "`三值` = `recomputed`（账行的命令本轮重跑得出同数）/ `reprinted`（账行只是重印结论，无可跑命令）/ `no`（连账行都没有）。",
+      "match": "exact",
+      "len": 78,
+      "acceptable_chunks": [
+        7125
+      ],
+      "source_chunk_0": 7125
+    },
+    "B": {
+      "quote": "**stop_when ③（判不了）**：E1/E2/E5 任一不成立 ⇒ **实验设计坏了**，⛔ 不许解释成「近似等价」，重做。",
+      "match": "exact",
+      "len": 66,
+      "acceptable_chunks": [
+        5311
+      ],
+      "source_chunk_0": 5311
+    },
+    "query": "这套字段化矩阵里的三值各表示什么？哪类不成立时必须判定实验设计坏了并重做，且不得解释成近似等价？",
+    "answer": "recomputed为本轮重跑同数，reprinted为仅重印结论且无可跑命令，no为连账行都没有；若E1/E2/E5任一不成立，就必须判实验设计坏了重做，不得说近似等价。",
+    "max_common_substring_query_sources": 6
+  },
+  {
+    "pid": "R15",
+    "status": "ok",
+    "qid": "R15",
+    "swapped": false,
+    "A": {
+      "quote": "dt_inst_net 裸 net(h=20) 是 **fading 不是 sign-flip**：6 个市场维度全部净正（危机 +1.53% / 熊市 +1.23%），强度随\n「低波（ir 0.517 vs 高波 0.224）+ 浅回撤（高位 0.525 vs 危机 0.265）+ 牛市」变强。",
+      "match": "exact",
+      "len": 149,
+      "acceptable_chunks": [
+        6275
+      ],
+      "source_chunk_0": 6275
+    },
+    "B": {
+      "quote": "**候选晋级**：≥1 个候选进 10 闸门（同宇宙、同成本、DSR 用累计 T）；**停**：连续 2 个候选被同一闸拒绝 ⇒ 改假设，不调闸。",
+      "match": "exact",
+      "len": 73,
+      "acceptable_chunks": [
+        274
+      ],
+      "source_chunk_0": 274
+    },
+    "query": "dt_inst_net在六个市场维度上到底是符号翻转还是衰减，哪些状态更强？候选晋级时，哪种连续拒绝会要求改假设而不是调闸？",
+    "answer": "dt_inst_net是fading而非sign-flip，六个市场维度全净正，且在低波、浅回撤、牛市时更强；连续2个候选被同一闸拒绝时要求改假设，不调闸。",
+    "max_common_substring_query_sources": 11
+  },
+  {
+    "pid": "R16",
+    "status": "ok",
+    "qid": "R16",
+    "swapped": false,
+    "A": {
+      "quote": "**不是新发明一套，也不只服务 i问财**：它们是现有 `raw → clean → audit → step_records → buckets` 流水线的来源适配器补充",
+      "match": "exact",
+      "len": 86,
+      "acceptable_chunks": [
+        25
+      ],
+      "source_chunk_0": 25
+    },
+    "B": {
+      "quote": "本期 Docker beta 是**只读快照**：`panel/*.json` 直接烤进镜像，不需要\n`/mnt/workspace`。这样最简单，也不会因为持久卷权限/旧数据导致启动失败。",
+      "match": "exact",
+      "len": 95,
+      "acceptable_chunks": [
+        5989
+      ],
+      "source_chunk_0": 5989
+    },
+    "query": "这套流水线的来源适配器是否只服务某一个问答来源，统一环节是什么？当前Docker镜像为何采用只读快照？",
+    "answer": "来源适配器不是新发明一套，也不只服务i问财，而是现有raw→clean→audit→step_records→buckets流水线的补充，统一硬闸面向所有相关来源；Docker beta把panel/*.json烤进只读镜像，不必依赖/mnt/workspace持久卷。",
+    "max_common_substring_query_sources": 9
+  },
+  {
+    "pid": "R17",
+    "status": "ok",
+    "qid": "R17",
+    "swapped": false,
+    "A": {
+      "quote": "`market_data.db` **全库没有指数成分股表** —— 表名含 `index`/`const`/`member`/`component`\n  的只有 `concept_member_snapshot`（概念成分，32,109 行），⛔ 不是指数成分。",
+      "match": "exact",
+      "len": 132,
+      "acceptable_chunks": [
+        5856
+      ],
+      "source_chunk_0": 5856
+    },
+    "B": {
+      "quote": "⭐ 且 `mom120` 与我已建的慢复合分 `slow` 的逐日 rank 相关只有 **+0.0073**（近正交）✗。",
+      "match": "exact",
+      "len": 62,
+      "acceptable_chunks": [
+        5468
+      ],
+      "source_chunk_0": 5468
+    },
+    "query": "计算中证1000成分市值分位时为何缺少可用成分表，数据库里只有哪类概念表？mom120与慢复合分的正交性用什么指标衡量，相关值多少？",
+    "answer": "market_data.db全库没有指数成分股表，只有概念成分快照concept_member_snapshot，index_daily也无成分名单；mom120与slow用逐日rank相关衡量，值仅+0.0073，近乎正交。",
+    "max_common_substring_query_sources": 6
+  },
+  {
+    "pid": "R18",
+    "status": "ok",
+    "qid": "R18",
+    "swapped": false,
+    "A": {
+      "quote": "唯一升级门只能是重新预注册后的完整门：PIT placebo 绝对值小、NW≥2.5、聚类≥3。",
+      "match": "exact",
+      "len": 48,
+      "acceptable_chunks": [
+        5812
+      ],
+      "source_chunk_0": 5812
+    },
+    "B": {
+      "quote": "⇒ **本轮的「GATE PASS」无效**：由我的窗口题面缺陷贡献了 25 条 b；在两个干净族上学生不占优。",
+      "match": "exact",
+      "len": 56,
+      "acceptable_chunks": [
+        290
+      ],
+      "source_chunk_0": 290
+    },
+    "query": "外部复核意见规定，只有满足哪些条件才允许把PEAD升级为成立？本轮GATE PASS为何被判无效，在两个干净族上学生是否占优？",
+    "answer": "只有重新预注册后的完整门满足PIT placebo绝对值小、NW≥2.5、聚类≥3，才可升级；GATE PASS因窗口题面缺陷贡献25条b而无效，两个干净族上学生不占优。",
+    "max_common_substring_query_sources": 9
+  }
+]

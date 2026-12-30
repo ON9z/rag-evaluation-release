@@ -1,0 +1,386 @@
+{
+  "n_candidates": 24,
+  "parsed_n": 24,
+  "valid_n": 23,
+  "invalid_n": 1,
+  "invalid_rate_pct": 4.2,
+  "valid": [
+    {
+      "pid": "PP01",
+      "usable": true,
+      "query": "面对 BRIGHT 这类长而推理密集的查询，查询侧 BM25 所揭示的复现差异与 E²Rank 的嵌入式统一重排应如何在检索排序流程中区分作用层面，才不至于把二者误当作同一层面的替代？",
+      "answer": "查询侧 BM25 涉及查询向量构造与词法匹配的复现口径：BRIGHT 的 BM25 在查询文本上应用 BM25，而 Anserini 等通常用词袋方式构造查询向量，这会显著影响长查询和 RAG 提示上的 BM25 分数，因此相关工具集成了 query-side BM25。E²Rank 则是在统一嵌入框架中让同一文本嵌入模型同时完成高质量检索与列表重排，通过列表排序目标继续训练，并用查询—文档嵌入的余弦相似度作为统一排序函数，把列表重排提示视为类似伪相关反馈的增强查询；它在 BRIGHT 上表现有竞争力且重排延迟低。二者分属查询与词法评分口径问题和嵌入检索—重排架构及效率问题。",
+      "quote1": "BRIGHT's implementation of BM25, which applies BM25 on the query rather than using the standard bag-of-words approach",
+      "quote2": "extends a single text embedding model to perform both high-quality retrieval and listwise reranking",
+      "A_doc": "arxiv:2509.02558",
+      "B_doc": "arxiv:2510.22733",
+      "acc1": [
+        102
+      ],
+      "acc2": [
+        145
+      ]
+    },
+    {
+      "pid": "PP02",
+      "usable": true,
+      "query": "当检索结果不可靠或与模型内部知识冲突时，SR-RAG 的检索或自答动态选择与 BRIDGE 在生成前的知识采用或拒答策略，在决策机制上有何不同？",
+      "answer": "SR-RAG 让 LLM 动态选择检索外部知识或表达自身参数知识，并用联合优化知识来源选择、知识表达和回答生成的多任务目标，同时在推理时加入最近邻搜索以应对域偏移；其结果显示相对最强选择性检索基线减少 29% 检索且性能提升 5.1%。BRIDGE 则针对生成前内部与外部知识冲突或不可靠的问题，用名为 soft bias 的自适应加权引导知识收集，再由 Maximum Soft-bias Decision Tree 判断应信任内部知识、外部知识还是拒答；在含 36,266 个问题、覆盖四种 RAG 设置的 TRD 上，准确率比基线高 5–15%。",
+      "quote1": "SR-RAG enables an LLM to dynamically decide whether to retrieve external knowledge or verbalize its own parametric knowledge.",
+      "quote2": "an adaptive weighting mechanism named soft bias to guide knowledge collection, followed by a Maximum Soft-bias Decision Tree",
+      "A_doc": "arxiv:2504.01018",
+      "B_doc": "arxiv:2505.17118",
+      "acc1": [
+        52
+      ],
+      "acc2": [
+        82
+      ]
+    },
+    {
+      "pid": "PP03",
+      "usable": true,
+      "query": "同样考察大语言模型在金融判断中的作用时，ChatGPT 精炼贷款评估中贡献最大的分析内容，与通过“脑扫描”从经济预测中映射并可调节的概念，在可解释线索和干预方式上有何差异？",
+      "answer": "前者显示，ChatGPT 对借款人拖欠情况的分析对提高违约预测准确率的贡献最大，精炼文本还总体提升预测并常在盈利性上优于人工文本，且关键词作用高度依赖语境。后者把 LLM 生成的经济预测映射到情绪、技术分析和择时等可解释概念，计算其相对重要性且不降低表现，还可把模型调节得更规避或偏好风险、更乐观或更悲观。前者是可验证的文本内容贡献与业务结果，后者是可映射、可操控的预测概念。",
+      "quote1": "we find that ChatGPT's analysis of borrower delinquency contributes the most to improving predictive accuracy.",
+      "quote2": "map LLM-generated economic forecasts to concepts such as sentiment, technical analysis, and timing",
+      "A_doc": "arxiv:2503.18029",
+      "B_doc": "arxiv:2508.21285",
+      "acc1": [
+        1316
+      ],
+      "acc2": [
+        1340
+      ]
+    },
+    {
+      "pid": "PP04",
+      "usable": true,
+      "query": "面对长文档关键信息丢失和总结结果忠实度不足，计划引导的小模型方案与分块聚类后用马尔可夫链组织语义顺序的混合方案，在处理单元和控制方式上有何不同取向？",
+      "answer": "计划引导方案在长叙事总结中即使紧贴计划，计划本身也可能与总结一样出现幻觉，因此两种计划方案在总结质量和忠实度上都未显著超过无计划基线。分块聚类—马尔可夫链方案则先切分长文档、对向量嵌入聚类并为各簇生成代表要点的总结，再用马尔可夫链图选择要点的语义顺序来构造最终总结，主要流程取向是以抽取式分块聚类和顺序组织缓解长文关键信息丢失。",
+      "quote1": "neither approach significantly improves on a baseline without planning in either summary quality or faithfulness.",
+      "quote2": "constructs the final summary by relying on a Markov chain graph when selecting the semantic order of ideas",
+      "A_doc": "arxiv:2504.09071",
+      "B_doc": "arxiv:2506.18036",
+      "acc1": [
+        542
+      ],
+      "acc2": [
+        508
+      ]
+    },
+    {
+      "pid": "PP05",
+      "usable": true,
+      "query": "在长篇叙事总结这类长文本生成中，计划引导小模型方案因计划本身也会出现幻觉而未能改善忠实度，这一局限与 LongGuide 用指标指南和输出约束指南补足示例学习对任务分布暴露不足的做法有何不同？",
+      "answer": "计划引导的小模型方案试图把生成总结锚定到源文本，但计划本身与总结一样可能出现幻觉，因而在长叙事任务上未能显著改善质量或忠实度。LongGuide 认为单靠上下文示例不足以教 LLM 生成所需的任务语言与格式分布，于是生成指标指南和输出约束指南两路显式规则，自动选择最佳组合，在零样本和少样本设置中把开源与闭源强模型的性能提高超过 5%。前者暴露的是计划层幻觉风险，后者重在显式补足任务分布和格式约束。",
+      "quote1": "plans are equally likely to contain hallucinations compared to summaries",
+      "quote2": "two parallel streams of guidelines capturing task language and format properties",
+      "A_doc": "arxiv:2504.09071",
+      "B_doc": "arxiv:2506.01265",
+      "acc1": [
+        542,
+        543
+      ],
+      "acc2": [
+        546
+      ]
+    },
+    {
+      "pid": "PP06",
+      "usable": true,
+      "query": "同样面向长文本生成，LongGuide 的显式任务指南与 Cosmos 的压缩平滑潜在空间扩散生成，在应对上下文示例不足和生成架构效率瓶颈上分别位于什么层面？",
+      "answer": "LongGuide 针对上下文学习示范不足以暴露任务语言与格式分布的问题，用指标指南和输出约束指南从提示层面约束长文本生成，并在零样本与少样本下带来超过 5% 的提升。Cosmos 则针对自回归生成解码慢和全局连贯性问题，在压缩、平滑且为扩散设计的潜在空间中生成，通过同时做词级重建和与冻结语言编码器激活对齐的自编码器学习该空间，实现约 8 倍表示压缩，在四类生成任务上保持相当或更优质量且推理快两倍以上。二者分别属于提示与任务分布对齐层和生成架构与效率层。",
+      "quote1": "ICL demonstrations alone are insufficient to teach LLMs the task language and format distributions for generation.",
+      "quote2": "operates entirely in a compressed, smooth latent space tailored specifically for diffusion",
+      "A_doc": "arxiv:2506.01265",
+      "B_doc": "arxiv:2506.21170",
+      "acc1": [
+        546
+      ],
+      "acc2": [
+        568
+      ]
+    },
+    {
+      "pid": "PP07",
+      "usable": true,
+      "query": "在需要利用多轮历史推进交流的对话系统中，MapDia 的检索增强历史话题机制与 ContingentChat 面向在 100M 词上训练的 BabyLM 的师生后训练，各自侧重培养哪一层面的对话能力？",
+      "answer": "MapDia 把长期记忆与主动对话统一起来，面向历史中的用户属性和偏好，通过 RAG 的话题总结、话题检索及主动话题转移检测与生成，在合适时机把对话引向相关历史话题，并构建了 ChMapData。ContingentChat 则聚焦多轮交流中的回合间契合性，以师生框架和新的对齐数据后训练一个在 1 亿词上训练的 BabyLM，使其回应更合语法、更连贯；自适应教师解码只带来有限额外收益，而且回合间契合性仍是难点。前者侧重长期历史记忆驱动的话题主动性，后者侧重多轮回合的即时契合与连贯。",
+      "quote1": "featuring three modules: Topic Summarization, Topic Retrieval, and Proactive Topic-shifting Detection and Generation",
+      "quote2": "benchmarks and improves multi-turn contingency in a BabyLM trained on 100M words",
+      "A_doc": "arxiv:2503.05150",
+      "B_doc": "arxiv:2510.20411",
+      "acc1": [
+        973
+      ],
+      "acc2": [
+        994
+      ]
+    },
+    {
+      "pid": "PP08",
+      "usable": true,
+      "query": "在评估大语言模型能力时，以故事情节漏洞检测为核心的 FlawedFictions 与要求按步骤执行字符串匹配指标的 MCBench，在推理对象和评分客观性上有何不同？",
+      "answer": "FlawedFictions 用情节漏洞检测考察叙事推理，需要跟踪实体事件及其互动，还涉及抽象、语用叙事理解、常识与社会推理、心理理论等；它通过 FlawedFictionsMaker 可控合成漏洞并经人工筛选以抗污染，结果显示最先进 LLM 无论允许多少推理努力都难以准确解决，故事越长表现越差，且模型做故事总结或生成更易引入漏洞。MCBench 则考察模型能否严格按逐步指令执行字符串匹配类 NLP 指标，覆盖指令遵循、数值计算和中间结果的长程一致性，采用确定、可代码验证的评估并提供并行参考代码、三种指标和三种变体。前者侧重复杂叙事推理，后者侧重客观可验证的程序化指令执行。",
+      "quote1": "state-of-the-art LLMs struggle in accurately solving FlawedFictions regardless of the reasoning effort allowed",
+      "quote2": "execute string-matching NLP metrics by strictly following step-by-step instructions",
+      "A_doc": "arxiv:2504.11900",
+      "B_doc": "arxiv:2510.07892",
+      "acc1": [
+        322
+      ],
+      "acc2": [
+        267
+      ]
+    },
+    {
+      "pid": "PP09",
+      "usable": true,
+      "query": "对LLM-as-a-Judge对齐评估和对预测分析能力的系统评估，各自揭示的模型可靠性或能力短板有什么不同？",
+      "answer": "前者表明提示模板会显著影响LLM裁判的表现，而且被测裁判与人工评价者的一致性仅为中等；后者通过覆盖1130个查询、44个数据集和8个领域的PredictiQ评估发现，现有LLM在预测分析上仍面临相当大的挑战。",
+      "quote1": "Our results indicate a significant impact of prompt templates on LLM judge performance",
+      "quote2": "existing LLMs still face considerable challenges in conducting predictive analysis",
+      "A_doc": "arxiv:2408.13006",
+      "B_doc": "arxiv:2505.17149",
+      "acc1": [
+        328
+      ],
+      "acc2": [
+        337
+      ]
+    },
+    {
+      "pid": "PP10",
+      "usable": true,
+      "query": "当长文档摘要等长输出中的幻觉被发现不成比例地集中在回复后段时，Cosmos在压缩、平滑潜空间中做扩散生成所报告的质量与速度结果，能为改善这类长输出提供怎样的效率依据？",
+      "answer": "长输出中的幻觉倾向于集中在生成回复的后段，并引导研究针对结尾片段提升忠实性；Cosmos则表明压缩、平滑潜空间可支持与词元级扩散模型相当的生成质量，同时提供超过2倍的推理加速，说明扩散式生成可在保持质量的同时改善长文本生成效率。",
+      "quote1": "hallucinations tend to concentrate disproportionately in the latter parts of the generated long response",
+      "quote2": "Cosmos achieves comparable or superior generation quality while offering more than $2\\times$ faster inference.",
+      "A_doc": "arxiv:2505.15291",
+      "B_doc": "arxiv:2506.21170",
+      "acc1": [
+        551
+      ],
+      "acc2": [
+        570
+      ]
+    },
+    {
+      "pid": "PP11",
+      "usable": true,
+      "query": "在RAG中抑制低质量检索干扰时，SR-RAG让模型在外部检索和自身参数知识表达之间作选择，与EDC2-RAG依赖文档间潜在关系清除无关和冗余内容，这两种路线在核心机制上有什么差异？",
+      "answer": "SR-RAG通过多任务目标联合优化知识源选择、知识表达和回复生成，并在推理时用最近邻搜索改善域偏移下的决策，相对最强选择性检索基线减少29%的检索量并提升5.1%的表现；EDC2-RAG利用文档间的潜在关系进行动态聚类压缩，以去除无关信息和冗余内容，并在多种知识问答与幻觉检测场景中稳定改善表现。",
+      "quote1": "SR-RAG enables an LLM to dynamically decide whether to retrieve external knowledge or verbalize its own parametric knowledge.",
+      "quote2": "utilizes latent inter-document relationships while simultaneously removing irrelevant information and redundant content",
+      "A_doc": "arxiv:2504.01018",
+      "B_doc": "arxiv:2504.03165",
+      "acc1": [
+        52
+      ],
+      "acc2": [
+        86
+      ]
+    },
+    {
+      "pid": "PP12",
+      "usable": true,
+      "query": "普适超参数缩放律对哪些模型和数据变化保持稳健，与冻结接口上逐层增长方案在何种受约束条件下仍能继续学习，这两者所覆盖的条件范围有何关键差异？",
+      "answer": "缩放律在模型稀疏度、训练数据分布和模型形状变化下仍表现稳健，并统一了混合专家与稠密Transformer等结构；逐层增长方案只支持较窄的可行性主张，即在冻结令牌接口、不重开已训练块且活跃可训练参数预算受限时仍可继续学习，但最终困惑度相对稠密单体训练存在明显取舍。",
+      "quote1": "These laws demonstrate remarkable robustness across variations in model sparsity, training data distribution, and model shape.",
+      "quote2": "useful continued learning can proceed above a frozen minimal interface under a bounded active trainable-parameter budget",
+      "A_doc": "arxiv:2503.04715",
+      "B_doc": "arxiv:2507.07129",
+      "acc1": [
+        373
+      ],
+      "acc2": [
+        368
+      ]
+    },
+    {
+      "pid": "PP13",
+      "usable": true,
+      "query": "面对长文本生成中少量示例和单一指标反馈不足以指导模型的问题，CriSPO的多面向批评—建议与LongGuide的任务语言和格式指南在指导内容上有什么互补差异？",
+      "answer": "CriSPO自动发现多个评价面向，比较生成文本与参考文本并据此给出具体修改建议，还通过自动后缀调优支持多指标优化，在摘要任务上带来3%至4%的ROUGE提升；LongGuide针对示例不足以传授任务语言和格式分布的问题，生成分别优化自评指标以及约束词元和句子层面输出的两类并行指南，在零样本和少样本设置中均提升超过5%。",
+      "quote1": "compares generated and reference texts across these aspects, providing specific suggestions for prompt modification",
+      "quote2": "generates two parallel streams of guidelines capturing task language and format properties",
+      "A_doc": "arxiv:2410.02748",
+      "B_doc": "arxiv:2506.01265",
+      "acc1": [
+        577
+      ],
+      "acc2": [
+        546
+      ]
+    },
+    {
+      "pid": "PP14",
+      "usable": true,
+      "query": "在提升对话智能体的类人交互时，显式操纵信念、欲望和意图的ToM对齐与基于词性词汇画像的词汇对齐，在依赖的信息类型及所报告的效果或资源取舍上有什么不同？",
+      "answer": "ToM对齐显式操纵信念、欲望和意图等心理状态信息，在两个LLaMA 3变体上把回复质量胜率分别提高到67%和63%；词汇对齐则从转写口语中构建按词性组织的个性化词汇画像，发现用10分钟语音形成、含5个形容词和连词条目及各10个其他词类条目的较小画像，能在表现与数据效率之间取得最佳平衡。",
+      "quote1": "Experiments on two LLaMA 3 variants demonstrate that incorporating ToM informed alignment improves response quality",
+      "quote2": "offered the best balance in both performance and data efficiency",
+      "A_doc": "arxiv:2502.14171",
+      "B_doc": "arxiv:2509.04104",
+      "acc1": [
+        950
+      ],
+      "acc2": [
+        999
+      ]
+    },
+    {
+      "pid": "PP15",
+      "usable": true,
+      "query": "当检索与推荐系统都要在计算成本和输出有效性之间取舍时，Constella以查表编码器加速查询的时延—相关性结果，与B2B-Parts-Rec用业务上下文特征增强序列推荐的做法，各自依赖什么依据来证明值得采用？",
+      "answer": "Constella允许在同一冻结索引上按请求切换编码器，其中查表式Zero把查询编码与搜索的中位耗时从21.3毫秒降到1.1毫秒，速度提升19倍并保留Stella相关分数的85%；B2B-Parts-Rec的FASER把SASRec与LightGBM结合，证明显式编码机器兼容性和购买近期性等B2B上下文特征可相对现有序列基线带来明显性能增益。",
+      "quote1": "Zero took 1.1 ms, a 19x speedup, and retained 85% of Stella's relevance score.",
+      "quote2": "FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features",
+      "A_doc": "arxiv:2612.32363",
+      "B_doc": "arxiv:2612.36801",
+      "acc1": [
+        768
+      ],
+      "acc2": [
+        759
+      ]
+    },
+    {
+      "pid": "PP16",
+      "usable": true,
+      "query": "SACD依靠迭代式偏差辨析来降低单偏差和多偏差决策中的平均偏差，与S2LPP利用小模型选择模板以匹配大模型最优提示并降低成本，这两种提示适配思路所依赖的判断依据有何不同？",
+      "answer": "SACD依据偏差判定、偏差分析和认知去偏三个顺序步骤反复改进提示，从而在金融、医疗和法律任务中处理单偏差及多偏差情形；S2LPP则依据不同规模LLM在问答和自然语言推理等任务上表现出的提示偏好一致性，让小模型为大模型挑选有效模板，在14个LLM上以较低提示工程成本匹配候选中的最优提示表现。",
+      "quote1": "SACD achieves the lowest average bias scores in both single-bias and multi-bias settings.",
+      "quote2": "use a smaller model to select effective prompt templates for a larger model",
+      "A_doc": "arxiv:2504.04141",
+      "B_doc": "arxiv:2505.20097",
+      "acc1": [
+        823
+      ],
+      "acc2": [
+        805
+      ]
+    },
+    {
+      "pid": "PP17",
+      "usable": true,
+      "query": "同样利用知识图谱增强表示学习时，GOProteinGNN 对整张蛋白质知识图谱及氨基酸层级信息的整合方式，与 SCR 面向跨领域图任务所采用的统一推理框架相比，在信息建模层级和评测覆盖上有什么不同？",
+      "answer": "GOProteinGNN 将蛋白质知识图谱信息整合到单个氨基酸层级和整个蛋白质层级的表示中，并在训练时学习整张蛋白质知识图谱，从而超越仅利用三元组的方式，捕捉蛋白质与其功能注释之间的复杂关系，并在多个下游任务上取得更优表现。SCR 则通过为不同任务格式设计任务特定的知识图谱结构来建立统一拓扑，并用语义条件消息传递联合建模结构与语义不变性，以支持跨任务和跨领域的图推理；其评测覆盖 38 个不同图数据集，涉及多领域的节点级、链接级和图级任务，并相较现有基础模型和有监督基线取得明显提升。",
+      "quote1": "GOProteinGNN uniquely learns the entire protein knowledge graph during training",
+      "quote2": "SCR, a unified graph reasoning framework designed to train on knowledge graphs and effectively generalize across a wide range of graph tasks",
+      "A_doc": "arxiv:2408.00057",
+      "B_doc": "arxiv:2410.12609",
+      "acc1": [
+        936
+      ],
+      "acc2": [
+        896
+      ]
+    },
+    {
+      "pid": "PP18",
+      "usable": true,
+      "query": "既然 AlignVLM 能把视觉特征映射为语言模型文本嵌入的加权平均以改善视觉—文本对齐，为什么在评估多模态讽刺理解时还不能仅凭与数据集标签的一致程度来判断模型真正理解了讽刺？",
+      "answer": "AlignVLM 通过将视觉特征映射到语言模型文本嵌入的加权平均来提升视觉—文本特征对齐；但多模态讽刺评估发现，模型在解释性推理任务上的表现会明显分化，且“中性”等模糊案例与讽刺主观性说明二元标签不足以刻画真正理解，因此标签一致性不能单独作为判据。",
+      "quote1": "AlignVLM, that maps visual features to a weighted average of LLM text embeddings.",
+      "quote2": "models diverge markedly when tasked with interpretive reasoning.",
+      "A_doc": "arxiv:2502.01341",
+      "B_doc": "arxiv:2503.12149",
+      "acc1": [
+        1231
+      ],
+      "acc2": [
+        1274,
+        1275
+      ]
+    },
+    {
+      "pid": "PP19",
+      "usable": true,
+      "query": "在评估大语言模型的代码能力时，为什么仅看它能否生成并通过功能校验的跨语言互操作代码，还不足以说明它具备定位程序首个错误的能力？",
+      "answer": "CrossPL 针对跨编程语言互操作代码生成，以基于有限状态机的验证检查功能正确性，且表现最好的模型在该类场景中仍会受挫；而过程奖励模型可能能把正确代码行排在错误替代方案之前，却仍难以定位程序中的首个错误，首个错误 F1 与区分能力也可能不同步，因此功能校验通过不等于具备首错定位能力。",
+      "quote1": "Results reveal that even the best-performing models struggle with CPL scenarios",
+      "quote2": "can rank a correct line of code above a faulty alternative yet struggle to locate the first error in a program",
+      "A_doc": "arxiv:2507.19904",
+      "B_doc": "arxiv:2612.34913",
+      "acc1": [
+        1112
+      ],
+      "acc2": [
+        1102
+      ]
+    },
+    {
+      "pid": "PP20",
+      "usable": true,
+      "query": "既然通过注入激活空间向量可以在不使用自然语言提示的情况下诱发出链式思维推理并获得与常规链式思维提示相当甚至更好的表现，为什么训练模型时不能直接惩罚较长的推理内容？",
+      "answer": "激活空间向量说明推理模式可以不依赖自然语言提示而被诱发，但推理长度并非越短越好；直接惩罚推理长度没有考虑问题复杂度差异，可能无法区分简单问题上的过度思考与复杂问题所需的长推理，而基于长度和质量比较的奖励能在保持准确率的同时生成更简洁的解释。",
+      "quote1": "these vectors can induce Chain-of-Thought (CoT) reasoning in LMs without the need for natural language prompting.",
+      "quote2": "existing approaches directly penalizing reasoning length fail to account for varying problem complexity.",
+      "A_doc": "arxiv:2409.14026",
+      "B_doc": "arxiv:2504.03234",
+      "acc1": [
+        593
+      ],
+      "acc2": [
+        590
+      ]
+    },
+    {
+      "pid": "PP21",
+      "usable": true,
+      "query": "面对平行语料稀缺与微调后既有能力遗忘这两类翻译难题，TRANS-ZERO 和同步自审 OCR 的做法如何借助模型已有能力来兼顾翻译表现与能力保持？",
+      "answer": "TRANS-ZERO 仅利用单语数据和 LLM 内在的多语言知识，通过自博弈、遗传蒙特卡洛树搜索与偏好优化来提升翻译，可媲美大规模平行数据监督训练；同步自审 OCR 则让模型先产生 OCR 文本再产生译文，借助其较强的单语 OCR 能力学习跨语言翻译，从而缓解灾难性遗忘并提升 OCR 与文档图像机器翻译的泛化。",
+      "quote1": "TRANS-ZERO, a self-play framework that leverages only monolingual data and the intrinsic multilingual knowledge of LLM.",
+      "quote2": "SSR learning helps mitigate catastrophic forgetting, improving the generalization ability of MLLMs on both OCR and DIMT tasks.",
+      "A_doc": "arxiv:2504.14669",
+      "B_doc": "arxiv:2507.08309",
+      "acc1": [
+        452
+      ],
+      "acc2": [
+        450
+      ]
+    },
+    {
+      "pid": "PP23",
+      "usable": true,
+      "query": "把由最优传输量化出的动作不确定性分数并入决策目标的安全时序差分学习，与通过对目标函数作指数变换使策略梯度约化为MPPI的统一框架，都把调整点落在哪一种对象上？",
+      "answer": "两者都把调整点落在目标函数（决策或优化目标）上：前者把动作不确定性分数并入决策目标，以鼓励智能体偏好后果更可预测的动作；后者通过对目标函数作指数变换，使策略梯度方法约化为MPPI。",
+      "quote1": "the agent is encouraged to favor actions with more predictable outcomes.",
+      "quote2": "Policy Gradient methods reduce to MPPI by applying an exponential transformation to the objective function.",
+      "A_doc": "arxiv:2502.16328",
+      "B_doc": "arxiv:2502.20476",
+      "acc1": [
+        1144
+      ],
+      "acc2": [
+        1161
+      ]
+    },
+    {
+      "pid": "PP24",
+      "usable": true,
+      "query": "在TANQ最佳基线Gemini Flash总体F1仅为60.7并落后人类12.3分的复杂开放域表格问答评估背景下，经DIVER-QA验证的NLI加词面匹配方案在长式问答准确率和计算开销上表现如何，从而可作为低成本评测选择？",
+      "answer": "TANQ中最佳基线仍落后人类12.3分，显示该任务涉及多种技能且模型失败常见；而DIVER-QA验证的低成本NLI加词面匹配方案在长式问答上以少几个数量级的参数达到与GPT-4o相当的89.9%准确率，并有跨五个QA数据集和五个候选模型的3000样本人工标注基准支持其人类对齐性。",
+      "quote1": "Our best-performing baseline, Gemini Flash reaches an overall F1 score of 60.7, lagging behind human performance by 12.3 points.",
+      "quote2": "matches GPT-4o's accuracy (89.9%) on long-form QA, while requiring orders-of-magnitude fewer parameters.",
+      "A_doc": "arxiv:2405.07765",
+      "B_doc": "arxiv:2511.07659",
+      "acc1": [
+        242
+      ],
+      "acc2": [
+        175
+      ]
+    }
+  ],
+  "invalid": [
+    [
+      "PP22",
+      "quote_not_in_any_chunk"
+    ]
+  ],
+  "semantic_audit": "pending"
+}

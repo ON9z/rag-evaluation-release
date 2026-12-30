@@ -1,0 +1,383 @@
+{
+  "summary": {
+    "pass": 10,
+    "excluded_unusable": 6,
+    "excluded_deterministic": 0
+  },
+  "pass_pids": [
+    "P2R24C003",
+    "P2R24C004",
+    "P2R24C009",
+    "P2R24C010",
+    "P2R24C011",
+    "P2R24C012",
+    "P2R24C013",
+    "P2R24C014",
+    "P2R24C015",
+    "P2R24C016"
+  ],
+  "items": {
+    "P2R24C001": {
+      "pid": "P2R24C001",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇同为综述，主题重合但分类维度互不对应，缺少可验证的共同结论或直接对照"
+    },
+    "P2R24C002": {
+      "pid": "P2R24C002",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别针对模态角色区分与不规则采样，仅有时间序列基础模型的宽泛主题重合，无共同评价维度或直接对照"
+    },
+    "P2R24C003": {
+      "pid": "P2R24C003",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 83,
+          "nonwhite": 72,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 73,
+          "nonwhite": 63,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 33,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C004": {
+      "pid": "P2R24C004",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 52,
+          "nonwhite": 44,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 68,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 43,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C005": {
+      "pid": "P2R24C005",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇实证在线肌电解码中联邦学习的性能张力，另一篇设计安全激励与差分隐私框架，仅宽泛主题重合，无共同维度"
+    },
+    "P2R24C006": {
+      "pid": "P2R24C006",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅同属模型微调主题，一为多数据集适配器集成，一为低资源语音微调，缺少共享评价维度或可验证对照"
+    },
+    "P2R24C007": {
+      "pid": "P2R24C007",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "仅同属前馈三维高斯泼溅，分别针对深度边界与像素对齐采样，无共同维度或可验证互补关系"
+    },
+    "P2R24C008": {
+      "pid": "P2R24C008",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅宽泛同属因果推断主题，缺乏共同评价维度与可验证对照或互补关系"
+    },
+    "P2R24C009": {
+      "pid": "P2R24C009",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 66,
+          "nonwhite": 56,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 79,
+          "nonwhite": 69,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 46,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 5,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C010": {
+      "pid": "P2R24C010",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 87,
+          "nonwhite": 76,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 85,
+          "nonwhite": 72,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 34,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C011": {
+      "pid": "P2R24C011",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 88,
+          "nonwhite": 80,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 71,
+          "nonwhite": 64,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 53,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C012": {
+      "pid": "P2R24C012",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 58,
+          "nonwhite": 50,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 79,
+          "nonwhite": 69,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 37,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C013": {
+      "pid": "P2R24C013",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 90,
+          "nonwhite": 77,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 80,
+          "nonwhite": 70,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 51,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C014": {
+      "pid": "P2R24C014",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 50,
+          "nonwhite": 43,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 60,
+          "nonwhite": 53,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 53,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C015": {
+      "pid": "P2R24C015",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 88,
+          "nonwhite": 76,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 89,
+          "nonwhite": 79,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 42,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 0,
+        "lcs_q_q2": 0
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R24C016": {
+      "pid": "P2R24C016",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 87,
+          "nonwhite": 79,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 61,
+          "nonwhite": 55,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 55,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 5,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    }
+  }
+}

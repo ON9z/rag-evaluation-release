@@ -1,0 +1,80 @@
+{
+  "evidence_units": {
+    "n": 90,
+    "match_mode": {
+      "exact": 89,
+      "whitespace_stripped": 1
+    },
+    "required_true": 90,
+    "human_certified_true": 0
+  },
+  "scope_multi39": {
+    "total_units": 78,
+    "units_with_global_hits_outside_acceptable": 0,
+    "acceptable_not_global": 0,
+    "examples": []
+  },
+  "scope_single24": {
+    "total_units": 24,
+    "units_with_global_hits_outside_acceptable": 0,
+    "acceptable_not_global": 0,
+    "examples": []
+  },
+  "scope_para24": {
+    "total_units": 24,
+    "units_with_global_hits_outside_acceptable": 0,
+    "acceptable_not_global": 0,
+    "examples": []
+  },
+  "single24_fields": {
+    "n": 24,
+    "empty_gold_keywords_occurrences": 24,
+    "present_but_empty_occurrences": 12,
+    "acceptable_vs_keyword_diff": 0,
+    "acceptable_vs_quote_diff": 0
+  },
+  "para24_fields": {
+    "n": 24,
+    "empty_gold_keywords_occurrences": 24,
+    "present_but_empty_occurrences": 0,
+    "acceptable_vs_keyword_diff": 0,
+    "acceptable_vs_quote_diff": 0
+  },
+  "keyword_norm_v2_77": {
+    "records": 50,
+    "raw_lower_vs_collapsed_lower_diff": 0
+  },
+  "doc_first_depth": {
+    "b50": {
+      "depth": 50,
+      "hit@5": 36,
+      "mrr10": 0.6186
+    },
+    "b100": {
+      "depth": 100,
+      "hit@5": 35,
+      "mrr10": 0.6007
+    },
+    "hit5_diff_b100_minus_b50": -1
+  },
+  "multi39_keys": [
+    "advisor_authored",
+    "blind_to_retrieval_outputs",
+    "chunk_id_scheme",
+    "corpus",
+    "gold_answer",
+    "gold_doc",
+    "gold_docs",
+    "gold_keyword",
+    "human_blind",
+    "id",
+    "pid",
+    "query",
+    "query_type",
+    "quote_swapped",
+    "required_quotes",
+    "set",
+    "uid"
+  ],
+  "annotation_protocol_answerability_mentions": 4
+}

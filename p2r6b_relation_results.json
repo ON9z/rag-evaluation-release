@@ -1,0 +1,1982 @@
+{
+ "meta": {
+  "expected_n": 394,
+  "parsed_n": 394,
+  "missing_n": 0,
+  "missing": [],
+  "yes_n": 93,
+  "input_ids_sha256": "347c67e1d0b344ade6867da2ac7d4058735a637f4167f7a63e8f98e2338bc57a"
+ },
+ "results": {
+  "P2R2C0002": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享对比学习文本嵌入的宽泛方法，任务与评测不同"
+  },
+  "P2R2C0003": {
+   "related": true,
+   "connection": "两文均研究对比学习 authorship embeddings，STARGate针对PART类风格表征的内容解耦与风格退化问题",
+   "reason": "同一作者表征任务，且直接涉及对比学习中的风格保持"
+  },
+  "P2R2C0007": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属知识图谱/图嵌入，对象分别为分子与空间实体"
+  },
+  "P2R2C0008": {
+   "related": true,
+   "connection": "两文均将知识图谱关系与分子/蛋白表示融合以增强生物化学预测，可比较双层对比融合与关系对齐加跨注意力机制",
+   "reason": "均为知识增强分子/蛋白表示预测，融合机制可实质对比"
+  },
+  "P2R2C0009": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属生物医学知识图谱嵌入，一是分子表示方法一是嵌入服务"
+  },
+  "P2R2C0017": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅都涉及多语言/跨语言对齐，任务与模型对象不同"
+  },
+  "P2R2C0018": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多语言机器翻译，分别关注新语言扩展与文档级翻译"
+  },
+  "P2R2C0019": {
+   "related": true,
+   "connection": "两文均针对多语言翻译的平行数据稀缺与灾难性遗忘，可对比专家伪平行模仿学习与单语自博弈机制",
+   "reason": "共享低资源多语言翻译及防遗忘问题，机制互补可比较"
+  },
+  "P2R2C0023": {
+   "related": true,
+   "connection": "Imit-MNMT以模仿学习缓解扩展新语言时的灾难性遗忘，第二文系统诊断其触发条件",
+   "reason": "同一遗忘问题，一方缓解、一方诊断触发条件"
+  },
+  "P2R2C0024": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅都使用多语言机器翻译模型，一为语言扩展一为词对齐"
+  },
+  "P2R2C0025": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多语言机器翻译扩展，具体问题与方法无直接交集"
+  },
+  "P2R2C0026": {
+   "related": true,
+   "connection": "两文均研究从预训练Transformer获取高质量文本/句嵌入，可对比指令微调统一生成表示与免训练聚合后处理方法",
+   "reason": "共享文本/句嵌入获取任务，两种表示构建路线可比较"
+  },
+  "P2R2C0030": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享文本嵌入/STS宽泛主题，未形成具体方法或评测连接"
+  },
+  "P2R2C0031": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属嵌入表示学习，分别面向通用生成表示与作者风格"
+  },
+  "P2R2C0034": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属思维链研究，分别关注偏见合理化与长思维链涌现"
+  },
+  "P2R2C0035": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属CoT与问答，前者减偏，后者改推理提示，无具体连接。"
+  },
+  "P2R2C0037": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属CoT训练，前者减偏，后者控制推理长度。"
+  },
+  "P2R2C0042": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属CoT效果研究，前者减偏，后者评通用有效性。"
+  },
+  "P2R2C0043": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享CoT可解释性与一致性术语，分析对象不同。"
+  },
+  "P2R2C0045": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅都涉及CoT微调，前者减偏，后者蒸馏科学推理。"
+  },
+  "P2R2C0048": {
+   "related": true,
+   "connection": "均处理需整合文本与表格等多源异构数据的复杂问答，可作为同一任务下的数据集与方法对照。",
+   "reason": "同为多源异构复杂问答，任务层面直接相关。"
+  },
+  "P2R2C0051": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅提供摘要任务背景，与临床时序摘要无具体关联。"
+  },
+  "P2R2C0052": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅泛谈幻觉挑战，SCOPE为具体保真方法，连接宽泛。"
+  },
+  "P2R2C0054": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅涉及摘要任务，与叙事小模型计划引导方法无关。"
+  },
+  "P2R2C0055": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅泛述幻觉挑战，后者研究长摘要幻觉位置。"
+  },
+  "P2R2C0056": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅泛述长文生成，LongGuide为具体ICL方法。"
+  },
+  "P2R2C0058": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅涉及长文摘要，后者具体聚类与马尔可夫方法。"
+  },
+  "P2R2C0061": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅涉及摘要评测，后者为具体长度控制嵌入方法。"
+  },
+  "P2R2C0063": {
+   "related": true,
+   "connection": "均针对多语言翻译的零样本/低资源困境：前者分析编码器表示迁移，后者用自博弈免平行数据提升翻译。",
+   "reason": "同为零样本/低资源多语言翻译问题，机制互补。"
+  },
+  "P2R2C0065": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同用多语言MT编码器，前者零样本翻译，后者词对齐。"
+  },
+  "P2R2C0066": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉提示词与LLM行为，但一为偏见越狱评测，一为零样本提示词重要性分析，任务不同。"
+  },
+  "P2R2C0069": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享LLM偏见与提示词宽泛主题，前者社会偏见越狱，后者位置偏见跨语言研究。"
+  },
+  "P2R2C0070": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "偏见越狱鲁棒性与指令微调对齐综述仅宽泛同属安全对齐，未共享具体任务或方法。"
+  },
+  "P2R2C0072": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同为VLM但一为脑活动对齐建模，一为多模态安全测试套件，任务与评测对象不同。"
+  },
+  "P2R2C0073": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同为VLM但一研究人类概念脑表征，一评测多模态实体追踪，无具体任务或机制连接。"
+  },
+  "P2R2C0076": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均属VLM研究但一为脑活动对齐，一为事实问答基准，仅共享模型类别。"
+  },
+  "P2R2C0081": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一建模VLM与人脑概念表征，一研究VLM形式化规划，问题与机制无关。"
+  },
+  "P2R2C0082": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为VLM脑表征研究，一为多语言VLM综述，仅共享VLM大类，无具体连接。"
+  },
+  "P2R2C0085": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为知识图谱表示学习但一针对蛋白质GO图，一针对地理实体RDF2Vec，任务与机制不同。"
+  },
+  "P2R2C0086": {
+   "related": true,
+   "connection": "两文均将Gene Ontology/知识图谱信息融入蛋白质表示学习，分别服务于蛋白表示与结合亲和力预测。",
+   "reason": "共享GO知识图谱增强蛋白表示的具体机制，任务互补可比较。"
+  },
+  "P2R2C0087": {
+   "related": true,
+   "connection": "两文均研究句子嵌入构建并在语义文本相似度上评估，分别优化通用提取聚合与条件感知嵌入。",
+   "reason": "共享句子嵌入与STS评测对象，方法互补。"
+  },
+  "P2R2C0091": {
+   "related": true,
+   "connection": "两文均致力于从预训练Transformer获得高质量文本嵌入，分别优化无训练提取聚合与自监督微调增强。",
+   "reason": "共享文本嵌入质量目标与Transformer层表征机制。"
+  },
+  "P2R2C0095": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者研究句子嵌入提取，后者检验心理测量中命名嵌入分数的解释效度，任务不同。"
+  },
+  "P2R2C0097": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属RAG但一为弱监督稠密检索方法，一为PyTerrier流水线工具，仅泛化主题重叠。"
+  },
+  "P2R2C0098": {
+   "related": true,
+   "connection": "两文均以LLM下游效用指导RAG检索重排，前者弱监督重排训练稠密检索器，后者轻量LambdaMART效用重排。",
+   "reason": "共享效用驱动检索重排问题，可比较两种机制。"
+  },
+  "P2R2C0099": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "任务分别为OpenQA稠密检索与ToT已知项检索，仅共享检索/重排通用词。"
+  },
+  "P2R2C0100": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属对齐主题，一为LLM评审评估，一为System-2安全对齐。"
+  },
+  "P2R2C0108": {
+   "related": true,
+   "connection": "两文均实证考察提示模板/策略如何影响LLM判断与人类（专家）判断的一致性。",
+   "reason": "同一提示敏感性—人类对齐问题，可互补。"
+  },
+  "P2R2C0109": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为LLM裁判评估，一为人格线性探针控制，无具体关联。"
+  },
+  "P2R2C0110": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为程序/代码合成但任务与机制差异大，仅共享合成主题。"
+  },
+  "P2R2C0112": {
+   "related": true,
+   "connection": "前者用多种示例做对话式代码生成，后者分析ICL代码示例特征对生成效果的影响。",
+   "reason": "同属ICL代码示例对代码生成的作用。"
+  },
+  "P2R2C0113": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为对话式协作机器人代码合成，一为自改进编码智能体，无具体连接。"
+  },
+  "P2R2C0115": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为协作机器人指令代码生成，一为文本智能体世界模型归纳，任务不同。"
+  },
+  "P2R2C0116": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "后者是跨领域代码接口综述，仅提供宽泛背景，无具体连接。"
+  },
+  "P2R2C0119": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为协作机器人代码合成，一为表格可执行推理监督，任务不同。"
+  },
+  "P2R2C0120": {
+   "related": true,
+   "connection": "两文都关乎RAG评估可靠性：前者建端到端多跳QA基准，后者检验LLM评审在RAG中的自偏好偏差。",
+   "reason": "同属RAG评估对象的不同诊断。"
+  },
+  "P2R2C0133": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "后者为RAG宽泛综述，仅提供背景，无具体方法或评测连接。"
+  },
+  "P2R2C0134": {
+   "related": true,
+   "connection": "两文都权衡RAG中外部检索与LLM内部知识：前者测多跳检索增益，后者剪除已被LLM掌握的冗余知识。",
+   "reason": "同属RAG检索必要性与知识冗余问题。"
+  },
+  "P2R2C0136": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属CoT主题，一为推理时激活干预，一为长CoT训练条件，连接宽泛。"
+  },
+  "P2R2C0141": {
+   "related": true,
+   "connection": "两文都研究如何控制/触发LLM推理模式：前者用激活向量诱导CoT，后者用RL自适应切换长短CoT。",
+   "reason": "同一推理模式触发控制问题的不同机制。"
+  },
+  "P2R2C0143": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "两文仅共享CoT主题，分别研究激活干预与组合泛化训练，无具体连接"
+  },
+  "P2R2C0146": {
+   "related": true,
+   "connection": "两文都针对LLM中CoT推理的潜在表征：一篇用激活空间转向向量诱导推理，另一篇用状态转移框架解释推理轨迹。",
+   "reason": "共享潜在CoT表征这一具体分析对象，分别用于控制与解释"
+  },
+  "P2R2C0149": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属摘要任务，分别关注提示优化与长度控制，问题不同"
+  },
+  "P2R2C0151": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属条件文本生成，分别优化提示与提升忠实性，机制不同"
+  },
+  "P2R2C0153": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属摘要，分别做自动提示优化与计划引导叙事摘要，无直接机制连接"
+  },
+  "P2R2C0154": {
+   "related": true,
+   "connection": "两文均以提示方法改进LLM摘要生成：CriSPO自动优化多方面提示，QA-prompting以问答作为中间提示步骤。",
+   "reason": "同属摘要任务的提示式改进方法，可互补比较"
+  },
+  "P2R2C0155": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属摘要，一篇优化提示，一篇用EOS权重控长，任务焦点不同"
+  },
+  "P2R2C0161": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属Transformer预训练，分别研究嵌入解耦与长序列注意力失稳"
+  },
+  "P2R2C0162": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属对话系统，分别研究推荐规划和心理理论对齐，任务不同"
+  },
+  "P2R2C0165": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属Transformer理论研究，分别研究ICL机制与OOD鲁棒性"
+  },
+  "P2R2C0167": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "都涉及Transformer深度结构，但一篇ICL理论、一篇模块化生长预训练"
+  },
+  "P2R2C0168": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅都涉及Transformer/LoRA，分别研究ICL理论与远程微调"
+  },
+  "P2R2C0169": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属Transformer理论分析，分别研究ICL与知识存取，问题不同"
+  },
+  "P2R2C0170": {
+   "related": true,
+   "connection": "两文都从理论层面研究Transformer的上下文学习动力学：前者给出多步梯度下降机制，后者刻画n-gram损失的近驻点结构。",
+   "reason": "共同聚焦上下文学习优化动力学，机制与损失景观可互补"
+  },
+  "P2R2C0182": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛属代码生成/程序合成，分别做DSL合成与ICL代码特征分析"
+  },
+  "P2R2C0183": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属代码/程序生成，方法与任务目标不同"
+  },
+  "P2R2C0185": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛涉及QA评测，具体研究对象与方法不同"
+  },
+  "P2R2C0187": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享知识图谱术语，任务与机制无实质关联"
+  },
+  "P2R2C0191": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及RAG但一为偏差诊断一为短答案评分，对象不同"
+  },
+  "P2R2C0204": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属机器翻译与上下文建模，粒度与机制不同"
+  },
+  "P2R2C0206": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视觉语言模型，任务与训练机制无具体连接"
+  },
+  "P2R2C0207": {
+   "related": true,
+   "connection": "两文均评估视觉语言模型对多语言多模态有害内容的识别/安全性，可结合文化标注偏差与非英语测试风险。",
+   "reason": "同为VLM多语言多模态安全评测，文化偏差与危险内容测试互补"
+  },
+  "P2R2C0210": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享VLM与多模态标注，任务完全不同"
+  },
+  "P2R2C0211": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为VLM评测但一为仇恨言论一为事实问答，无具体连接"
+  },
+  "P2R2C0213": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视觉语言模型，应用领域与问题不同"
+  },
+  "P2R2C0214": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多语言多模态VLM评测，具体任务不同"
+  },
+  "P2R2C0215": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为VLM评测但一为仇恨言论一为视觉数学，无具体连接"
+  },
+  "P2R2C0227": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛同属金融LLM，一是具体投资研究一是综述"
+  },
+  "P2R2C0232": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属对齐安全，一为具体System-2研究一是宽泛综述"
+  },
+  "P2R2C0233": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享提示工程，安全对齐与心理学分类任务不同"
+  },
+  "P2R2C0239": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属金融领域RAG，前者数据收集，后者多模态时序问答评测。"
+  },
+  "P2R2C0242": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同涉金融文本与结构化信息，但任务分别为披露抽取和货币政策预测。"
+  },
+  "P2R2C0245": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为IR检索基准，但前者通用自动生成，后者事实核查真实日志，任务不同。"
+  },
+  "P2R2C0247": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享检索评测宽泛主题，前者构建基准，后者解决低精度评分并列问题。"
+  },
+  "P2R2C0248": {
+   "related": true,
+   "connection": "两文均解决摘要生成长度控制：前者用零样本推理策略，后者用EOS令牌加权训练，可比较或组合。",
+   "reason": "同一长度控制任务，两种可互补机制。"
+  },
+  "P2R2C0249": {
+   "related": true,
+   "connection": "两文均研究生成文本的精确长度控制：前者提出零样本策略，后者以进度比嵌入改造模型。",
+   "reason": "同一长度控制问题，推理策略与架构方法可直接比较。"
+  },
+  "P2R2C0251": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛涉表示学习与聚类分析，前者短文聚类，后者LLM嵌入几何修正。"
+  },
+  "P2R2C0254": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "都使用嵌入，但任务分别为短文本聚类和文学平行文本对齐。"
+  },
+  "P2R2C0255": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同涉文本相似性学习，前者短文聚类，后者STS标注分歧建模。"
+  },
+  "P2R2C0257": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享强化学习术语，前者评分型RL调参，后者混合精度求解器选择。"
+  },
+  "P2R2C0260": {
+   "related": true,
+   "connection": "两文均面向有限人类评分/反馈的强化学习：前者分析评分型RL超参数，后者选择应标注的奖励样本。",
+   "reason": "同属有限人类奖励反馈下的RL，可结合超参与选样。"
+  },
+  "P2R2C0261": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为VLM评测基准，但前者测多模态安全，后者测实体跟踪。"
+  },
+  "P2R2C0262": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为VLM基准评测，但前者关注安全风险，后者关注跨模态实体对齐。"
+  },
+  "P2R2C0263": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属VLM研究，前者安全测试，后者3D视觉语言CoT对齐。"
+  },
+  "P2R2C0266": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为VLM相关，但前者安全测试套件，后者医学多模态统一模型。"
+  },
+  "P2R2C0269": {
+   "related": true,
+   "connection": "MSTS的跨语言安全测试与综述关注的翻译式多语言VLM评测及跨语言能力差异直接对应。",
+   "reason": "共享多语言VLM评测且都涉及翻译评测缺口。"
+  },
+  "P2R2C0271": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属VLM基准评测，安全与泰语OCR任务不同。"
+  },
+  "P2R2C0272": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛共享LLM CoT推理，训练问题与多范式框架无具体对应。"
+  },
+  "P2R2C0275": {
+   "related": true,
+   "connection": "CoR的符号/算法推理依赖中间结果，该文揭示CoT token如程序变量存储中间结果。",
+   "reason": "均关涉数学推理中CoT中间表示的机制。"
+  },
+  "P2R2C0281": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "多党对话与个性化多轮RLHF任务和方法均不同。"
+  },
+  "P2R2C0282": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛共享对话上下文建模，生成与选择任务不同。"
+  },
+  "P2R2C0301": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享RAG框架，通用流水线优化与教育评分任务不同。"
+  },
+  "P2R2C0302": {
+   "related": true,
+   "connection": "MMOA-RAG联合优化RAG模块，Finetune-RAG微调模型抵抗无关检索导致幻觉。",
+   "reason": "同一RAG事实性/幻觉问题下的互补机制。"
+  },
+  "P2R2C0307": {
+   "related": true,
+   "connection": "MMOA-RAG联合优化查询改写等模块，该文诊断查询扰动下RAG各模块脆弱性。",
+   "reason": "均聚焦RAG查询层/流水线鲁棒性的诊断与改进。"
+  },
+  "P2R2C0308": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "该文为RAG综述，仅提供背景与挑战，无具体方法连接。"
+  },
+  "P2R2C0310": {
+   "related": true,
+   "connection": "Token Democracy指出微调对齐的架构局限，指令微调综述梳理对齐方法与安全约束。",
+   "reason": "同属LLM对齐问题，形成方法综述与架构限制的直接对照。"
+  },
+  "P2R2C0315": {
+   "related": true,
+   "connection": "两者均用嵌入实现高效重排：前者块级长文重排，后者嵌入模型统一列表式重排。",
+   "reason": "同一重排任务上的效率与效果互补比较。"
+  },
+  "P2R2C0316": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享IR重排组件，长文重排与ToT查询改写任务不同。"
+  },
+  "P2R2C0320": {
+   "related": true,
+   "connection": "临床纵向长文摘要评估与长摘要末尾幻觉诊断均关注长上下文摘要的幻觉问题。",
+   "reason": "前者临床长摘要，后者位置性幻觉，可形成直接诊断关联。"
+  },
+  "P2R2C0322": {
+   "related": true,
+   "connection": "临床纵向长摘要评估发现长上下文局限，Markov聚类方法正针对长文摘要中间信息丢失。",
+   "reason": "同一长文摘要任务下的局限诊断与方法缓解。"
+  },
+  "P2R2C0323": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享视觉语言对齐宽泛主题，一为连接器方法一为实体链接评测"
+  },
+  "P2R2C0324": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享多模态对齐宽泛主题，一为特征连接器一为3D CoT标注"
+  },
+  "P2R2C0325": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属VLM/医疗多模态，连接器与统一编码器无具体衔接"
+  },
+  "P2R2C0327": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属VLM应用，对齐方法与规划形式化任务无具体技术连接"
+  },
+  "P2R2C0329": {
+   "related": true,
+   "connection": "AlignVLM面向扫描文档图文映射，ThaiOCRBench评测泰语文档OCR理解，属同一文档理解任务的方法与评测。",
+   "reason": "同属文档/OCR图文理解，可构成方法-评测关系"
+  },
+  "P2R2C0333": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为QA基准但一为歧义条件消歧，一为多语长文检索式QA，任务不同"
+  },
+  "P2R2C0334": {
+   "related": true,
+   "connection": "两文均处理多答案QA：CondAmbigQA用条件消歧，NATCONFQA检测冲突答案对，评测可互补。",
+   "reason": "同为多答案/歧义QA基准与细粒度评测"
+  },
+  "P2R2C0339": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为QA数据集但一为阿姆哈拉语抽取式，一为区域开放多模态QA"
+  },
+  "P2R2C0341": {
+   "related": true,
+   "connection": "两文均以翻译构建低资源QA基准：AmaSQuAD解决答案对齐，M3TQA设计多语表格QA翻译流程。",
+   "reason": "共享翻译式低资源QA数据构建方法"
+  },
+  "P2R2C0343": {
+   "related": true,
+   "connection": "Rankify统一检索重排与RAG评测，BRIGHT在Anserini/Pyserini/RankLLM上建可复现重排基线。",
+   "reason": "同为可复现检索重排工具/基线，可比较集成"
+  },
+  "P2R2C0346": {
+   "related": true,
+   "connection": "Rankify提供检索重排与RAG工具，LURE-RAG提出面向RAG的轻量效用重排方法，任务直接对应。",
+   "reason": "同为RAG重排，工具与方法互补"
+  },
+  "P2R2C0347": {
+   "related": true,
+   "connection": "Rankify支持稀疏/稠密检索与重排，可承载ToT的多阶段混合重排管线并与查询改写流程比较。",
+   "reason": "同属检索重排，工具链与特定管线可对接"
+  },
+  "P2R2C0350": {
+   "related": true,
+   "connection": "前者揭示长CoT涌现依赖SFT/RL与奖励塑形，后者用长度质量奖励实现按需短/长CoT，直接互补。",
+   "reason": "同为长CoT训练与长度控制，问题衔接紧密"
+  },
+  "P2R2C0351": {
+   "related": true,
+   "connection": "前者研究长CoT经RL涌现及纠错，后者证明CoT仅中间结果token如程序变量般关键，机制可对照。",
+   "reason": "共享CoT机制问题：长轨迹与中间token作用"
+  },
+  "P2R2C0353": {
+   "related": true,
+   "connection": "前者分析长CoT涌现和奖励塑形，后者用长短自适应奖励与切换损失按复杂度选推理链，直接互补。",
+   "reason": "同为长短CoT自适应与RL奖励设计"
+  },
+  "P2R2C0356": {
+   "related": true,
+   "connection": "均研究LLM思维链推理：前者解析长CoT的训练涌现机制，后者评估CoT提示在推理模型上的收益递减。",
+   "reason": "同一CoT机制的训练与提示效果互补"
+  },
+  "P2R2C0359": {
+   "related": true,
+   "connection": "均针对复杂科学推理的CoT数据质量：前者过滤噪声解法，后者进化蒸馏精炼故障轨迹。",
+   "reason": "同解决科学推理CoT训练数据质量问题"
+  },
+  "P2R2C0361": {
+   "related": true,
+   "connection": "均分析提示词具体成分对LLM效果的影响：前者量化单词重要性，后者比较提示策略并识别关键特征。",
+   "reason": "共同研究对象为提示措辞/特征的重要性"
+  },
+  "P2R2C0362": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "提示词重要性 vs 人格线性探测/引导，主题无关"
+  },
+  "P2R2C0364": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "人格问卷评估 vs 预测分析基准，无共同任务"
+  },
+  "P2R2C0365": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "人格特质评估 vs 语言创造力比较，对象不同"
+  },
+  "P2R2C0366": {
+   "related": true,
+   "connection": "同属LLM词元表示的子空间/流形投影改进：二者均以结构化投影提升表示质量与可分性。",
+   "reason": "同一表示投影机制与改进目标"
+  },
+  "P2R2C0368": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "词元流形投影 vs 科学文档三元组嵌入聚类，层次不同"
+  },
+  "P2R2C0370": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "深度/归一化训练问题 vs 表格数据合成架构，无交集"
+  },
+  "P2R2C0372": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "深度层有效性问题 vs 形式逻辑证明学习，任务不同"
+  },
+  "P2R2C0376": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "深度归一化 vs 远程LoRA微调，无具体技术关联"
+  },
+  "P2R2C0377": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "深度层训练问题 vs n-gram损失景观，仅有宽泛训练主题"
+  },
+  "P2R2C0378": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "Pre-LN深度问题 vs 表示可逆性，问题不同"
+  },
+  "P2R2C0379": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "事实核查证据检索 vs 多条件检索，仅同属检索评测"
+  },
+  "P2R2C0381": {
+   "related": true,
+   "connection": "均评测多语言指令遵循能力：BenchMAX提供跨语言多能力比较，XIFBench细粒度诊断约束遵循。",
+   "reason": "同一多语言指令遵循评测对象，互补"
+  },
+  "P2R2C0385": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及嵌入投影但任务与评价对象不同，仅宽泛关联"
+  },
+  "P2R2C0389": {
+   "related": true,
+   "connection": "同聚焦CoT中间步骤：SQuARE生成辅助子问题，另一篇验证中间结果型CoT token的变量作用。",
+   "reason": "同一CoT中间推理机制的具体关联"
+  },
+  "P2R2C0391": {
+   "related": true,
+   "connection": "同属LLM CoT推理改进：SQuARE以辅助子问题扩展推理，另一篇按问题复杂度自适应切换长短链。",
+   "reason": "同一推理任务上的互补机制"
+  },
+  "P2R2C0394": {
+   "related": true,
+   "connection": "均考察CoT提示效果：SQuARE提出增强式CoT，报告分析CoT收益随任务/模型递减及成本。",
+   "reason": "可对照增强CoT增益与CoT有效性边界"
+  },
+  "P2R2C0399": {
+   "related": true,
+   "connection": "均构建跨模态实体基准：MET-Bench跟踪实体状态，MATE对齐实体属性，均测VLM实体一致性。",
+   "reason": "同一跨模态实体对齐/追踪能力评测"
+  },
+  "P2R2C0400": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享CoT与多模态推理宽泛主题，具体任务不同"
+  },
+  "P2R2C0403": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属VLM，应用领域与评测对象不同"
+  },
+  "P2R2C0404": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为VLM视觉推理局限，但具体任务与评测对象不同"
+  },
+  "P2R2C0405": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享视觉语言模型宽泛主题，无具体任务连接"
+  },
+  "P2R2C0406": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属VLM基准，任务与评测对象不同"
+  },
+  "P2R2C0420": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属知识图谱应用，研究对象和任务不同"
+  },
+  "P2R2C0422": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为知识图谱表示，但理论表达力与多模态补全任务不同"
+  },
+  "P2R2C0423": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享关系表示学习宽泛主题，无具体机制连接"
+  },
+  "P2R2C0424": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属KG与LLM宽泛主题，任务与对象不同"
+  },
+  "P2R2C0425": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为KG嵌入相关但一项研究表达力，一项提供动态服务"
+  },
+  "P2R2C0428": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "任务分别为LLM评分权重与心理构念分类，仅共享提示工程和人机对齐宽泛主题。"
+  },
+  "P2R2C0431": {
+   "related": true,
+   "connection": "均评测神经检索/重排模型在复杂约束查询下的鲁棒性，一者聚焦否定排除，一者聚焦多条件。",
+   "reason": "共享约束型查询下的检索与重排评测对象，诊断互补。"
+  },
+  "P2R2C0434": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属神经IR重排，QDER未涉及否定或约束查询问题。"
+  },
+  "P2R2C0435": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一者研究否定鲁棒性，一者为多语言检索评测集，仅共享IR评测。"
+  },
+  "P2R2C0436": {
+   "related": true,
+   "connection": "同研究摘要等条件生成的忠实性与幻觉，一者用自监督偏好训练缓解，一者诊断长输出后段幻觉位置并缓解。",
+   "reason": "共享摘要幻觉/忠实性具体问题，方法诊断互补。"
+  },
+  "P2R2C0437": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "虽同涉长文/摘要生成，LongGuide关注格式与任务分布而非幻觉忠实性。"
+  },
+  "P2R2C0440": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "共享摘要等生成任务但分别聚焦忠实性与解码速度，无具体机制连接。"
+  },
+  "P2R2C0442": {
+   "related": true,
+   "connection": "同提升对话代理对用户内在状态/特质的适应，前者显式ToM对齐，后者用好奇心奖励推断用户特质。",
+   "reason": "共享对话个性化与用户状态建模问题，机制互补。"
+  },
+  "P2R2C0443": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属对话代理，LC-RAG聚焦教学检索接地，未连接ToM对齐。"
+  },
+  "P2R2C0444": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属拟人对话代理，但一者ToM对齐、一者群聊时序架构，任务机制不同。"
+  },
+  "P2R2C0445": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属QA，比较性答案评估与个人异构数据复杂问答无具体连接。"
+  },
+  "P2R2C0446": {
+   "related": true,
+   "connection": "同关注QA答案质量评估中LLM/自动指标与人工判断的一致性，比较性QA与开放问答互为补充证据。",
+   "reason": "共享QA自动评价可信度问题，评测发现可互补。"
+  },
+  "P2R2C0447": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属QA但分别做比较性答案评估与冲突多答案检测，无同一评测问题。"
+  },
+  "P2R2C0460": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一者研究指令层级失效，一者奖励模型元优化，仅属LLM对齐宽泛主题。"
+  },
+  "P2R2C0461": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享提示对LLM行为的影响，指令层级失效与概念级解释/引导任务不同。"
+  },
+  "P2R2C0462": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛属LLM对齐/提示研究，任务与机制不同"
+  },
+  "P2R2C0464": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享对齐与提示词宽泛主题，无具体任务连接"
+  },
+  "P2R2C0469": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属多语言QA基准，但表格文本与口语QA任务不同"
+  },
+  "P2R2C0470": {
+   "related": true,
+   "connection": "二者均为多语言表格问答基准，可对比表文混合与纯表格任务、语言覆盖和评测设计",
+   "reason": "同一多语言表格QA任务，基准互补"
+  },
+  "P2R2C0471": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "交互戏剧与个性化多轮对话任务、方法无直接关联"
+  },
+  "P2R2C0472": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM对话智能体，戏剧与教育RAG场景不同"
+  },
+  "P2R2C0475": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "交互戏剧与群聊协调器仅泛属对话系统"
+  },
+  "P2R2C0479": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享RL优化宽泛概念，控制统一与气动设计无直接关系"
+  },
+  "P2R2C0481": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "MPPI统一理论与分支定界规划任务无具体机制连接"
+  },
+  "P2R2C0482": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "虽均涉轨迹/控制规划，但具体RL方法和任务连接弱"
+  },
+  "P2R2C0483": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "检索评测判断稳定性与检索器事实鲁棒性属不同问题"
+  },
+  "P2R2C0484": {
+   "related": true,
+   "connection": "均聚焦现代检索测试集的相关性判断，可讨论判断变化对集合寿命与系统区分力的影响",
+   "reason": "同一测试集相关判断与评测可靠性"
+  },
+  "P2R2C0485": {
+   "related": true,
+   "connection": "均评估生物医学知识图谱表示与嵌入对预测的影响，且都考察模式/语义丰富度的作用",
+   "reason": "共享KG嵌入预测与模式影响分析"
+  },
+  "P2R2C0486": {
+   "related": true,
+   "connection": "均将医学知识图谱/本体与患者临床数据结合用于临床结果预测或表示学习",
+   "reason": "共享医学KG与临床数据融合预测"
+  },
+  "P2R2C0488": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属强化学习理论/应用，LLM微调与可复现RL无具体连接"
+  },
+  "P2R2C0505": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "表格合成与超参数缩放律任务不同，仅同属LLM领域"
+  },
+  "P2R2C0506": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "表格数据合成与逻辑证明训练任务不同，无同一机制"
+  },
+  "P2R2C0507": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "MoE表格合成与表示可逆性研究无具体任务交集"
+  },
+  "P2R2C0510": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "跨模态实体链接与讽刺感知任务不同，仅同评VLM"
+  },
+  "P2R2C0511": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "实体跨模态对齐与医学多模态模型任务不同"
+  },
+  "P2R2C0513": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "实体链接评测与规划形式化任务不同，联系仅为VLM"
+  },
+  "P2R2C0516": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "超参数缩放律与逻辑推理训练无具体技术连接"
+  },
+  "P2R2C0519": {
+   "related": true,
+   "connection": "两者均利用多会话历史记忆：前者以RAG检索历史主题驱动主动对话，后者以强化学习选择时间相关记忆进行推理。",
+   "reason": "共享多会话对话记忆利用任务，机制互补"
+  },
+  "P2R2C0520": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "金融多模态RAG评测与输出一致性研究任务不同"
+  },
+  "P2R2C0521": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "金融RAG基准与LLM金融应用综述仅为背景关系"
+  },
+  "P2R2C0522": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "金融多模态RAG基准与美联储利率预测任务不同"
+  },
+  "P2R2C0523": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "多模态RAG基准与金融知识图谱抽取评测任务不同"
+  },
+  "P2R2C0530": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "3D思维链对齐与事实问答解耦评测任务不同"
+  },
+  "P2R2C0533": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "3D思维链研究与多语言VLM综述无具体连接"
+  },
+  "P2R2C0534": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "3D思维链基准与泰语OCR基准仅同属VLM评测"
+  },
+  "P2R2C0535": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为事实型视觉问答评测，后者为多模态讽刺理解，任务对象不同。"
+  },
+  "P2R2C0536": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者评测事实型视觉问答，后者构建医学多模态模型，任务不同。"
+  },
+  "P2R2C0542": {
+   "related": true,
+   "connection": "两者都面向多轮会话历史中的信息筛选与推理，分别提出树状分层检索和RL时序记忆选择。",
+   "reason": "同属多会话长历史推理/记忆选择问题，方法互补。"
+  },
+  "P2R2C0545": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者做多语言指令遵循评测，后者做答案错误归因，非同一具体任务。"
+  },
+  "P2R2C0548": {
+   "related": true,
+   "connection": "两者都构建约束型指令遵循评测基准，分别覆盖多语言约束与可代码验证的复杂步骤执行。",
+   "reason": "同一指令遵循评测任务的不同约束与验证设计。"
+  },
+  "P2R2C0555": {
+   "related": true,
+   "connection": "两者都评测检索系统鲁棒性：LongEval考察时间漂移，后者考察事实扰动与干扰项敏感。",
+   "reason": "同一检索评测对象的不同鲁棒性诊断。"
+  },
+  "P2R2C0556": {
+   "related": true,
+   "connection": "两文都报告LongEval CLEF 2025第三届评测，均围绕Web与科研检索的纵向时间鲁棒性。",
+   "reason": "同一评测活动及任务数据集的不同概述。"
+  },
+  "P2R2C0558": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者研究程序合成中的任务分解，后者分析代码生成ICL示例特征。"
+  },
+  "P2R2C0559": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者研究程序合成任务分解，后者提出半连续扩散语言模型。"
+  },
+  "P2R2C0560": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为程序合成，后者为德国法规合并LLM流程，无具体连接。"
+  },
+  "P2R2C0561": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同为LLM代码生成评测，但FPGA HDL资源与跨语言互操作任务不同。"
+  },
+  "P2R2C0563": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为FPGA HDL资源评测，后者为代码智能综述，非同一具体问题。"
+  },
+  "P2R2C0564": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为FPGA HDL资源评测，后者为扩散语言模型生成机制。"
+  },
+  "P2R2C0566": {
+   "related": true,
+   "connection": "两者都聚焦摘要生成中的源文本忠实性与幻觉问题，分别用注意力编辑和计划引导方法。",
+   "reason": "同一摘要幻觉问题，分别提出缓解方法与诊断其局限。"
+  },
+  "P2R2C0567": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为摘要/开放问答的注意力幻觉缓解，后者为新闻生成RAG框架。"
+  },
+  "P2R2C0568": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为多模态讽刺识别诊断，一为医学VLM框架，任务与机制无交集"
+  },
+  "P2R2C0570": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同为VLM评测，讽刺感知与泰语OCR任务无具体技术连接"
+  },
+  "P2R2C0574": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇审计输出一致性，一篇用ChatGPT改写文本做违约预测，无共同任务或方法比较"
+  },
+  "P2R2C0575": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇实证一致性审计，一篇综述，仅领域并列"
+  },
+  "P2R2C0576": {
+   "related": true,
+   "connection": "均分析FOMC文本：一篇检验LLM输出一致性，一篇检验文本情感对利率预测的增益",
+   "reason": "共享FOMC文本评测对象，可组合回答一致性与预测价值问题"
+  },
+  "P2R2C0577": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "组合优化RL框架与LLM输出一致性审计任务不同，仅同属金融LLM"
+  },
+  "P2R2C0578": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇审计一致性，一篇用新闻稿文本预测收益，任务与数据无交集"
+  },
+  "P2R2C0581": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇实证信用违约研究，一篇金融LLM综述，属背景性关联"
+  },
+  "P2R2C0582": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "信用违约预测与AI披露句级检测任务不同，仅共享金融文本Transformer"
+  },
+  "P2R2C0584": {
+   "related": true,
+   "connection": "均用生物医学KG嵌入做疾病相关预测，一篇跨数据集诊断，一篇比较链接预测与节点对分类",
+   "reason": "同属生物医学KG嵌入预测，方法机制直接可比"
+  },
+  "P2R2C0585": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "地理感知KG嵌入与基因表达KG诊断无任务或机制交集"
+  },
+  "P2R2C0587": {
+   "related": true,
+   "connection": "均将医学KG嵌入与患者实证数据结合做临床预测，可对比知识融合方式与增益",
+   "reason": "同属KG知识+实证数据融合的医学预测，连接具体"
+  },
+  "P2R2C0588": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "两篇综述一宽一窄，仅主题覆盖关系，无具体任务连接"
+  },
+  "P2R2C0591": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述与应用型RL组合优化框架并列，无具体技术连接"
+  },
+  "P2R2C0595": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "量子语言处理情感方法与金融LLM综述无具体连接"
+  },
+  "P2R2C0596": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属金融文本分析；综述与对冲基金具体应用无共享任务或方法机制"
+  },
+  "P2R2C0598": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为选择性检索与知识口语化，一为查询扰动鲁棒性，非同一具体问题"
+  },
+  "P2R2C0610": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多轮对话；个性化奖励与话语级响应选择无具体连接"
+  },
+  "P2R2C0611": {
+   "related": true,
+   "connection": "均面向LLM教育对话个性化：前者用好奇心奖励推断用户特质，后者用日志上下文化RAG检索个性化引导",
+   "reason": "共享教育对话个性化任务，机制互补"
+  },
+  "P2R2C0618": {
+   "related": true,
+   "connection": "均关注CoT推理冗长：前者按长度与质量奖励自适应缩短，后者揭示仅有中间结果token关键",
+   "reason": "共享CoT token冗余与必要性诊断，互补支持精简推理"
+  },
+  "P2R2C0623": {
+   "related": true,
+   "connection": "均讨论CoT何时值得使用：前者学习按需推理，后者实证其收益下降且显著增加token成本",
+   "reason": "共享CoT收益-成本权衡，自适应方法与实证发现互补"
+  },
+  "P2R2C0629": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM偏差；认知去偏与位置偏差跨语言研究无同一机制或任务"
+  },
+  "P2R2C0632": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属RAG；短答案评分自适应检索与内外知识冲突响应策略属不同问题"
+  },
+  "P2R2C0635": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属RAG；评分检索与低资源语言检索模型无具体任务连接"
+  },
+  "P2R2C0636": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "评分自适应检索与通用查询扰动鲁棒性仅共享RAG宽泛主题"
+  },
+  "P2R2C0638": {
+   "related": true,
+   "connection": "均解决RAG中按需使用外部知识：前者按题目和答案自适应检索，后者剪枝冗余知识并用查询路由",
+   "reason": "共享减少无效检索、平衡内外知识的具体问题"
+  },
+  "P2R2C0640": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉生物医药KG但任务不同：基因-疾病关联与蛋白-配体亲和力预测"
+  },
+  "P2R2C0641": {
+   "related": true,
+   "connection": "均研究知识图谱链接预测：前者系统评估基因-疾病KG嵌入，后者提出GCAT注意力图模型",
+   "reason": "共享KG链接预测任务，方法评估与架构创新互补"
+  },
+  "P2R2C0644": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属对话系统；话语级响应选择与情感任务导向对话无具体连接"
+  },
+  "P2R2C0645": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多轮对话；话语级响应选择与用户语言模型模拟无具体连接"
+  },
+  "P2R2C0647": {
+   "related": true,
+   "connection": "均研究多语言LLM的跨语言迁移：前者用对齐指标诊断翻译/理解表现，后者用辅助语言提示增强迁移。",
+   "reason": "共享跨语言对齐/迁移与翻译任务，可形成诊断-方法关联。"
+  },
+  "P2R2C0649": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM评测，分别关注情节漏洞推理与选择题位置偏差。"
+  },
+  "P2R2C0650": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM鲁棒性/推理评测，任务与诊断对象不同。"
+  },
+  "P2R2C0652": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM机器翻译，分别处理文档级上下文与无平行数据自博弈。"
+  },
+  "P2R2C0655": {
+   "related": true,
+   "connection": "均针对上下文感知/文档级机器翻译，前者用文档级数据微调，后者分析上下文训练数据稀疏与构成策略。",
+   "reason": "共享上下文感知MT任务及训练数据构成问题，属互补方法。"
+  },
+  "P2R2C0657": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多语言翻译微调，分别关注文档上下文与灾难性遗忘。"
+  },
+  "P2R2C0658": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属Transformer训练/泛化，分别研究OOD理论界与优化器批大小。"
+  },
+  "P2R2C0660": {
+   "related": true,
+   "connection": "均针对CoT推理可靠性，前者以知识图谱/RAG约束生成，后者用检索知识演化蒸馏CoT。",
+   "reason": "共享检索/知识增强CoT可靠性机制，属互补方法。"
+  },
+  "P2R2C0662": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐排序研究，分别关注预测校准与生成式统一检索排序。"
+  },
+  "P2R2C0663": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐排序，分别关注概率校准与高效生成式重排。"
+  },
+  "P2R2C0664": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐系统，分别关注排序校准与LLM潜在推理推荐。"
+  },
+  "P2R2C0665": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属Kuaishou系列推荐，分别关注预测校准与跨阶段融合。"
+  },
+  "P2R2C0666": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐系统，分别关注排序校准与负样本重采样。"
+  },
+  "P2R2C0667": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐系统，分别关注排序校准与多视图生成推荐。"
+  },
+  "P2R2C0669": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属强化学习应用，分别用于数值求解器精度与航天轨迹控制。"
+  },
+  "P2R2C0670": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "医学多模态VLM与视觉数学方程任务无共同具体任务或机制。"
+  },
+  "P2R2C0672": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "医学影像多模态与泰语OCR基准领域和任务均不同。"
+  },
+  "P2R2C0675": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属生成式推荐但分别解决检索排序统一与请求约束控制，问题不同。"
+  },
+  "P2R2C0676": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者统一检索排序，后者做序列推荐光谱蒸馏，无具体连接。"
+  },
+  "P2R2C0677": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为LLM评估IR的有效性，一为PyTerrier中RAG流水线构建，任务不同。"
+  },
+  "P2R2C0678": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "虽都关IR评估，但分别为LLM判断偏差与低精度并列分数问题。"
+  },
+  "P2R2C0679": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者讨论LLM评估者偏差，后者评估检索器事实鲁棒性，对象不同。"
+  },
+  "P2R2C0680": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为奖励模型元优化，一为指令微调综述，仅同属对齐主题。"
+  },
+  "P2R2C0681": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "形式逻辑推理训练评测与1.58位量化微调无具体关联。"
+  },
+  "P2R2C0692": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "概念级解释与提示模板跨模型选择分别服务解释安全和提示工程，无具体连接。"
+  },
+  "P2R2C0693": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "概念级提示归因与金融结构化CoT提示，任务和机制不同。"
+  },
+  "P2R2C0694": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "概念级可解释性转向与指令微调综述仅同属LLM对齐宽泛主题。"
+  },
+  "P2R2C0700": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇微调生成器抗不完美检索幻觉，一篇做低资源检索器，组件与场景不同。"
+  },
+  "P2R2C0701": {
+   "related": true,
+   "connection": "两文都针对RAG在非理想检索/查询扰动下的鲁棒性：前者微调生成器并设不完美检索评测，后者系统评估查询扰动。",
+   "reason": "共享RAG输入鲁棒性评测对象，可连接生成抗噪与查询扰动诊断。"
+  },
+  "P2R2C0704": {
+   "related": true,
+   "connection": "两文均面向知识图谱链接预测：GraphOracle以关系依赖图基础模型统一推理，GCAT用协同注意力增强KG补全。",
+   "reason": "同一KG链接预测任务上的不同建模范式，可直接对比。"
+  },
+  "P2R2C0705": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者做知识图谱推理基础模型，后者做子图匹配表示空间，任务不同"
+  },
+  "P2R2C0706": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属问答任务，分别涉及个人数据分解与安全策略攻击评测"
+  },
+  "P2R2C0707": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及问答，但个人异质数据分解与气候披露RAG评测无具体关联"
+  },
+  "P2R2C0709": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属问答基准或方法，但个人多源问答与区域开放问答无具体连接"
+  },
+  "P2R2C0711": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者递归分解个人异质数据问答，后者法律多跳检索问答，任务不同"
+  },
+  "P2R2C0730": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及LLM问答评测，但安全策略泄露与冲突答案检测不同"
+  },
+  "P2R2C0736": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM评测，伦理维度评估与选项位置偏差去偏无具体连接"
+  },
+  "P2R2C0737": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM评测，伦理评估与词汇指令遵循评测任务不同"
+  },
+  "P2R2C0749": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属RAG，但分别处理生成前知识冲突决策与低资源检索器，环节不同"
+  },
+  "P2R2C0754": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM能力或答案评测，预测分析与错误归因框架无具体连接"
+  },
+  "P2R2C0760": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及对话交互，但教学RAG个性化与用户语言模型模拟任务不同"
+  },
+  "P2R2C0768": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均构建多语言低资源问答集，但语音问答与文本信息寻求QA任务不同"
+  },
+  "P2R2C0769": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属多语言或区域问答数据集，语音日常问答与图文开放QA无具体连接"
+  },
+  "P2R2C0770": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属多语言问答评测，语音问答与多语言表格问答任务不同"
+  },
+  "P2R2C0771": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及口语或对话问答，但多语言语音QA与长对话多问答题评测不同"
+  },
+  "P2R2C0772": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为长时记忆检索，一为临床RL问诊策略，任务不同"
+  },
+  "P2R2C0773": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "记忆检索与响应时机预测，问题与机制不同"
+  },
+  "P2R2C0774": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "长时记忆检索与群聊拟人化调度，无具体共享机制"
+  },
+  "P2R2C0776": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "临床多轮RL与BabyLM会话连贯性训练，任务不同"
+  },
+  "P2R2C0777": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同用RL于对话，任务分别为问诊策略和时态记忆选择"
+  },
+  "P2R2C0787": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "推理效率评估与多轮答案稳定性，评测对象不同"
+  },
+  "P2R2C0799": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "负约束检索方法与长文档检索综述，对象不同"
+  },
+  "P2R2C0800": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "组合泛化CoT与数学NL/P-CoT互增强，问题不同"
+  },
+  "P2R2C0811": {
+   "related": true,
+   "connection": "同属LLM序列推荐：GLoSS用语义检索候选引导生成，IntuRec用候选集直觉嵌入锚定潜在推理",
+   "reason": "同一LLM序列推荐任务，候选集引导机制互补"
+  },
+  "P2R2C0813": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "新闻RAG事实生成与文本长度控制，目标不同"
+  },
+  "P2R2C0815": {
+   "related": true,
+   "connection": "均研究金融领域LLM推理可解释性：综述归类解释机制，Brain Scan以概念归因与引导实现透明化",
+   "reason": "同为金融LLM可解释性，分类与概念归因方法对应"
+  },
+  "P2R2C0816": {
+   "related": true,
+   "connection": "同为摘要生成训练时长度控制：EOS损失加权与进展比例嵌入分别调节生成长度",
+   "reason": "同一摘要长度控制任务，两种训练机制"
+  },
+  "P2R2C0822": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "CoT提示收益评估与CoT状态可解释性分析，侧重点不同"
+  },
+  "P2R2C0832": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "RAG流水线框架与低精度检索评测协议，仅同属IR宽泛主题"
+  },
+  "P2R2C0833": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "PyTerrier框架与检索器事实鲁棒性诊断，仅同属RAG宽泛主题"
+  },
+  "P2R2C0838": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为知识增强亲和力预测，一为KG链接预测，任务与机制不同"
+  },
+  "P2R2C0841": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "金融结构化CoT提示与指令微调综述仅同属LLM领域"
+  },
+  "P2R2C0842": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "金融推理提示与人格线性探测/操控无共享具体任务"
+  },
+  "P2R2C0846": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "人群响应分布对齐与指令微调综述仅泛谈LLM对齐"
+  },
+  "P2R2C0847": {
+   "related": true,
+   "connection": "都研究用提示或监督使LLM输出对齐人群/专家判断，并比较不同提示策略效果",
+   "reason": "共享人类判断对齐问题与提示/监督机制比较"
+  },
+  "P2R2C0848": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉金融报告但一为句子级披露检测，一为KG抽取评测"
+  },
+  "P2R2C0851": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "两文仅共享强化学习优化框架，应用任务与机制不同"
+  },
+  "P2R2C0852": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "DRAM均衡器RL与航天轨迹RL仅属通用RL应用"
+  },
+  "P2R2C0859": {
+   "related": true,
+   "connection": "都关注RAG检索失败条件；前者实证查询扰动影响，后者综述RAG失效与适用场景",
+   "reason": "同属RAG成败条件且涉及检索质量"
+  },
+  "P2R2C0862": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "冻结生长与单层知识获取理论仅泛共享Transformer/LoRA"
+  },
+  "P2R2C0864": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "KG增强可解释RAG与动态生物医学KG嵌入服务无具体连接"
+  },
+  "P2R2C0866": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "错误归因评测与多轮答案不稳定性是不同故障维度"
+  },
+  "P2R2C0869": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "竞赛系统与综述仅泛属多语言多模态VLM主题"
+  },
+  "P2R2C0873": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "可复制RL采样复杂度与奖励选择少反馈RL约束不同"
+  },
+  "P2R2C0874": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "表格可复制RL与LLM Best-of-N RLVR无共享任务或机制"
+  },
+  "P2R2C0878": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别评估语言创造力与道德一致性，仅同属LLM评测。"
+  },
+  "P2R2C0879": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为视觉多模态检索重排，一为文本BRIGHT检索基线，任务对象不同。"
+  },
+  "P2R2C0889": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别面向气动外形和MILP分支定界，优化对象不同。"
+  },
+  "P2R2C0891": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别研究嵌入粘滞词异常和命名嵌入分数的效度，问题不同。"
+  },
+  "P2R2C0895": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别做投资组合优化与金融知识图谱评测，任务不同。"
+  },
+  "P2R2C0900": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "跨语言代码生成评测与法律条文整合，领域任务无关。"
+  },
+  "P2R2C0909": {
+   "related": true,
+   "connection": "两文均分析简化Transformer的训练动态/损失景观，前者刻画知识获取提取的梯度收敛，后者揭示n-gram子模式的近驻点。",
+   "reason": "同属简化Transformer训练动力学的理论分析，可互补解释学习阶段。"
+  },
+  "P2R2C0913": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别研究嵌入增强微调与知识三元组嵌入，虽均涉聚类分类但对象不同。"
+  },
+  "P2R2C0914": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉对比学习文本嵌入，但一比较数据增强，一处理作者风格退化。"
+  },
+  "P2R2C0917": {
+   "related": true,
+   "connection": "两文均研究推荐系统重排序，分别以多目标集成和多视图生成式信息融合多路候选信号。",
+   "reason": "同一推荐重排序任务下的互补融合方法，可比较。"
+  },
+  "P2R2C0919": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "具体ICL代码特征消融与代码模型综述，仅宽泛代码生成主题。"
+  },
+  "P2R2C0922": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "代码示例ICL与半连续扩散模型，仅都涉及代码生成基准。"
+  },
+  "P2R2C0924": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别研究代码ICL示例特征与表格程序推理监督，任务不同。"
+  },
+  "P2R2C0926": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一评估多答案冲突检测，一验证NLI答案评价指标，评测对象不同。"
+  },
+  "P2R2C0927": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "程序合成逻辑相似性与扩散语言模型生成，无具体连接。"
+  },
+  "P2R2C0928": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM对齐宽泛主题"
+  },
+  "P2R2C0930": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM行为对齐与控制泛域"
+  },
+  "P2R2C0932": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属检索/重排，任务与评测对象不同"
+  },
+  "P2R2C0935": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享CoT术语，分析与蒸馏目标不同"
+  },
+  "P2R2C0937": {
+   "related": true,
+   "connection": "两者均面向LLM问答输出提出自动评测指标，可比较条款支撑的法律保真度与轻量NLI度量。",
+   "reason": "同一问答评测对象，分别提出专用与通用自动指标"
+  },
+  "P2R2C0939": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属检索重排，数据集与优化目标不同"
+  },
+  "P2R2C0940": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属对话代理，分别关注词汇与互动连贯性"
+  },
+  "P2R2C0942": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属检索，长文档与工具文档任务不同"
+  },
+  "P2R2C0943": {
+   "related": true,
+   "connection": "两者分别用视觉方程求解与多模态PDDL形式化诊断VLM，均指向视觉感知而非语言是符号推理瓶颈。",
+   "reason": "不同VLM视觉符号任务得到同一瓶颈诊断"
+  },
+  "P2R2C0953": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属QA，多问题与评测指标任务不同"
+  },
+  "P2R2C0954": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多模态VLM，任务与问题不同"
+  },
+  "P2R2C0956": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享PPO/R素，应用领域与任务不同"
+  },
+  "P2R2C0957": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属金融文本分析，任务和方法不同"
+  },
+  "P2R2C0960": {
+   "related": true,
+   "connection": "两者均构建程序化可验证的细粒度指令遵循评测基准，分别覆盖复杂指标执行与词汇约束。",
+   "reason": "同为可验证指令遵循基准，评测机制可直接比较"
+  },
+  "P2R2C0965": {
+   "related": true,
+   "connection": "两者都研究多语言机器翻译微调中的语言迁移与退化，可检验LMT的降采样与PMP是否缓解灾难性遗忘。",
+   "reason": "同一多语言微调任务，遗忘条件与训练策略互补"
+  },
+  "P2R2C0966": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为自改进编码智能体方法，一为代码大模型综述，仅同属编码智能体大主题"
+  },
+  "P2R2C0967": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者自修改树搜索，后者跨领域代码接口综述，无具体技术连接"
+  },
+  "P2R2C0969": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛同属QA评估，一评记忆系统，一评评测指标，对象不同"
+  },
+  "P2R2C0970": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为生成式重排，一为LLM潜在偏好推理，仅同属推荐领域"
+  },
+  "P2R2C0972": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐排序且同在快手部署，问题与机制不同，属宽泛并列"
+  },
+  "P2R2C0973": {
+   "related": true,
+   "connection": "同为生成式推荐重排，GReF统一生成-评估，CVGR²多视图生成加重排，可直接对比",
+   "reason": "共享生成式重排任务，机制互补可对比"
+  },
+  "P2R2C0977": {
+   "related": true,
+   "connection": "同为中英为轴的大规模机器翻译模型家族，语言覆盖与训练策略可直接对比",
+   "reason": "同任务同对象，翻译模型家族可直接比较"
+  },
+  "P2R2C0982": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为代码模型综述，一为扩散语言模型转换，仅涉代码生成基准"
+  },
+  "P2R2C0986": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "孟加拉语代码生成 vs 代码作跨领域生成接口，仅同属代码生成"
+  },
+  "P2R2C0988": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为百万候选排序效率，一为LLM推荐潜在推理，仅同属LLM推荐"
+  },
+  "P2R2C0989": {
+   "related": true,
+   "connection": "均面对百万级候选评分成本，LRanker用聚类聚合，另一文用重要性重采样近似全softmax",
+   "reason": "共享百万候选评分成本问题，机制互补"
+  },
+  "P2R2C0990": {
+   "related": true,
+   "connection": "均在冻结大规模嵌入索引上做查询-候选匹配降本，同在MS MARCO评测，可比较延迟-相关性权衡",
+   "reason": "同一检索场景的降本方法，共享索引与基准"
+  },
+  "P2R2C0992": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "文本智能体可执行世界模型 vs 半连续扩散语言模型，无关"
+  },
+  "P2R2C0995": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为LLM潜在推理推荐，一为图对比推荐，仅同属推荐领域"
+  },
+  "P2R2C0999": {
+   "related": true,
+   "connection": "同属快手工业排序，均解决独立模块难联合优化：跨阶段融合 vs 特征交互与序列建模统一",
+   "reason": "共享模块间联合优化问题，机制互补"
+  },
+  "P2R2C1001": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者做扩散LLM转换，后者做循环层后训练，任务与机制均不同。"
+  },
+  "P2R2C1003": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为扩散语言模型，后者为Text-to-SQL数据构建，无共同具体问题。"
+  },
+  "P2R2C1004": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者关注扩散LLM生成，后者关注表格推理程序溯源监督，无实质关联。"
+  },
+  "P2R2C1005": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为生成式推荐请求约束控制，后者为CVR跨入口订单监督，任务不同。"
+  },
+  "P2R2C1006": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者做生成式推荐约束引导，后者诊断沉睡用户目标可达性，问题不同。"
+  },
+  "P2R2C1007": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为请求引导生成推荐，后者为序贯推荐谱蒸馏，仅同属推荐领域。"
+  },
+  "P2R2C1010": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者研究策略控制向量搜索的访问与排序，后者研究序贯推荐负采样。"
+  },
+  "P2R2C1011": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为受限向量搜索曝光分析，后者为IR重排模型，无具体技术连接。"
+  },
+  "P2R2C1015": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为策略控制向量搜索，后者为生成式推荐多视图建模，对象不同。"
+  },
+  "P2R2C1016": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为序贯推荐负采样训练，后者为冻结索引稠密检索加速，任务不同。"
+  },
+  "P2R2C1017": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者研究大目录推荐负采样，后者诊断沉睡推荐目标可达性，无具体连接。"
+  },
+  "P2R2C1019": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为负采样训练近似softmax，后者为生成式推荐多视图，仅泛推荐。"
+  },
+  "P2R2C1020": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者压缩查询编码器加速稠密检索，后者保真文本嵌入用于序贯推荐。"
+  },
+  "P2R2C1021": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为稠密检索查询编码成本问题，后者为生成式推荐SID信息损失。"
+  },
+  "P2R2C1022": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为IR文档重排，后者为推荐多视图重排，仅共享宽泛重排概念。"
+  },
+  "P2R2C1023": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同涉重排，IR文档重排与B2B推荐数据集任务不同"
+  },
+  "P2R2C1024": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属推荐系统，CVR监督与生成式重排无具体连接"
+  },
+  "P2R2C1025": {
+   "related": true,
+   "connection": "均针对推荐系统压缩物品表示造成的细粒度信息损失，分别以语言嵌入重构蒸馏、多SID视图与稠密表示补偿。",
+   "reason": "同一信息压缩损失问题，机制互补且均用于推荐"
+  },
+  "P2R2C1027": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM训练应用，推理循环与Text-to-SQL数据策展无具体连接"
+  }
+ }
+}

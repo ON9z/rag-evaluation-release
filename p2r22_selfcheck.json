@@ -1,0 +1,92 @@
+{
+  "items": 120,
+  "runs_per_condition": 3,
+  "within_exact": {
+    "D1": [
+      115,
+      114,
+      119
+    ],
+    "D2": [
+      115,
+      114,
+      117
+    ],
+    "H1": [
+      106,
+      108,
+      107
+    ]
+  },
+  "cross_exact": {
+    "D2_vs_D1": [
+      111,
+      114,
+      115,
+      112,
+      113,
+      112,
+      113,
+      112,
+      111
+    ],
+    "H1_vs_D1": [
+      109,
+      108,
+      107,
+      107,
+      112,
+      111,
+      102,
+      105,
+      104
+    ]
+  },
+  "rules": {
+    "D2_vs_D1": "mixed",
+    "H1_vs_D1": "mixed",
+    "H1_vs_D2": "mixed"
+  },
+  "H1_score2_runs": [
+    [
+      0,
+      13,
+      16,
+      18,
+      21
+    ],
+    [
+      3,
+      15,
+      15,
+      16,
+      21
+    ],
+    [
+      1,
+      12,
+      14,
+      17,
+      21
+    ]
+  ],
+  "retries": [
+    [
+      "p2r22_deepseek_run_log_A.json",
+      20,
+      1
+    ],
+    [
+      "p2r22_deepseek_run_log_B.json",
+      20,
+      0
+    ],
+    [
+      "p2r22_hy41_run_log.json",
+      20,
+      0
+    ]
+  ],
+  "prompts_unchanged": true,
+  "report_scan_pass": true
+}

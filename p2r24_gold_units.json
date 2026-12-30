@@ -1,0 +1,395 @@
+{
+ "definition_version": "rag-def-v3-20261224",
+ "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+ "unicode_version": "16.0.0",
+ "source": "p2r24 new-doc mini-bank (Hy4.1 author; DeepSeek clean audit PASS; deterministic gate pass)",
+ "pids": [
+  "P2R24C003",
+  "P2R24C004",
+  "P2R24C009",
+  "P2R24C010",
+  "P2R24C011",
+  "P2R24C012",
+  "P2R24C013",
+  "P2R24C014",
+  "P2R24C015",
+  "P2R24C016"
+ ],
+ "n_queries": 10,
+ "n_units": 20,
+ "multi_acceptable_units": [],
+ "units": [
+  {
+   "pid": "P2R24C003",
+   "label": "A",
+   "doc_id": "arxiv:2507.23534",
+   "quote": "EB has two components: (1) latent-space noise injection to synthesize boundary data",
+   "acceptable": [
+    836
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 83,
+   "quote_len_nonwhite": 72
+  },
+  {
+   "pid": "P2R24C003",
+   "label": "B",
+   "doc_id": "arxiv:2612.38495",
+   "quote": "Muon takes smaller update steps that spread over more singular directions",
+   "acceptable": [
+    882
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 73,
+   "quote_len_nonwhite": 63
+  },
+  {
+   "pid": "P2R24C004",
+   "label": "A",
+   "doc_id": "arxiv:2501.04409",
+   "quote": "The global sum of all noise differences remains zero",
+   "acceptable": [
+    454
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 52,
+   "quote_len_nonwhite": 44
+  },
+  {
+   "pid": "P2R24C004",
+   "label": "B",
+   "doc_id": "arxiv:2510.17480",
+   "quote": "This yields tighter privacy accounting for existing DP-DL algorithms",
+   "acceptable": [
+    464
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 68,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R24C009",
+   "label": "A",
+   "doc_id": "arxiv:2501.11755",
+   "quote": "We present 3DINO, a cutting-edge SSL method adapted to 3D datasets",
+   "acceptable": [
+    916
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 66,
+   "quote_len_nonwhite": 56
+  },
+  {
+   "pid": "P2R24C009",
+   "label": "B",
+   "doc_id": "arxiv:2506.08849",
+   "quote": "HT freezes the visual backbone and integrates a specialized lightweight adapter",
+   "acceptable": [
+    1007
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 79,
+   "quote_len_nonwhite": 69
+  },
+  {
+   "pid": "P2R24C010",
+   "label": "A",
+   "doc_id": "arxiv:2509.21892",
+   "quote": "EMoE significantly expands the effective scaling range to 2-3\\times the training-time k",
+   "acceptable": [
+    1240
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 87,
+   "quote_len_nonwhite": 76
+  },
+  {
+   "pid": "P2R24C010",
+   "label": "B",
+   "doc_id": "arxiv:2602.06154",
+   "quote": "each expert has a nested, slimmable structure that can be executed at variable widths",
+   "acceptable": [
+    1179
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 85,
+   "quote_len_nonwhite": 72
+  },
+  {
+   "pid": "P2R24C011",
+   "label": "A",
+   "doc_id": "arxiv:2505.03380",
+   "quote": "SyRe strengthens bidirectional interaction between visual and linguistic representations",
+   "acceptable": [
+    973
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 88,
+   "quote_len_nonwhite": 80
+  },
+  {
+   "pid": "P2R24C011",
+   "label": "B",
+   "doc_id": "arxiv:2601.15888",
+   "quote": "correlates with greater performance improvements and faster convergence",
+   "acceptable": [
+    949
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 71,
+   "quote_len_nonwhite": 64
+  },
+  {
+   "pid": "P2R24C012",
+   "label": "A",
+   "doc_id": "arxiv:2602.08373",
+   "quote": "provides causal and pedagogical feedback to an LLM planner",
+   "acceptable": [
+    1062
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 58,
+   "quote_len_nonwhite": 50
+  },
+  {
+   "pid": "P2R24C012",
+   "label": "B",
+   "doc_id": "arxiv:2609.03565",
+   "quote": "augments latent prediction with inverse dynamics (IDM) and state alignment (SA)",
+   "acceptable": [
+    1066
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 79,
+   "quote_len_nonwhite": 69
+  },
+  {
+   "pid": "P2R24C013",
+   "label": "A",
+   "doc_id": "arxiv:2504.10957",
+   "quote": "the success of task negation in unlearning one task from irrelevant or contradictory tasks",
+   "acceptable": [
+    271
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 90,
+   "quote_len_nonwhite": 77
+  },
+  {
+   "pid": "P2R24C013",
+   "label": "B",
+   "doc_id": "arxiv:2511.19561",
+   "quote": "discovering common masks applied to task vectors through optimal transport plans",
+   "acceptable": [
+    827
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 80,
+   "quote_len_nonwhite": 70
+  },
+  {
+   "pid": "P2R24C014",
+   "label": "A",
+   "doc_id": "arxiv:2510.16411",
+   "quote": "a social graph to model interactions among experts",
+   "acceptable": [
+    1153
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 50,
+   "quote_len_nonwhite": 43
+  },
+  {
+   "pid": "P2R24C014",
+   "label": "B",
+   "doc_id": "arxiv:2601.03577",
+   "quote": "imposing geometric orthogonality in the expert feature space",
+   "acceptable": [
+    1219
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 60,
+   "quote_len_nonwhite": 53
+  },
+  {
+   "pid": "P2R24C015",
+   "label": "A",
+   "doc_id": "arxiv:2502.13022",
+   "quote": "derive a semi-parametrically efficient estimator for a sharp bound on the value function",
+   "acceptable": [
+    524
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 88,
+   "quote_len_nonwhite": 76
+  },
+  {
+   "pid": "P2R24C015",
+   "label": "B",
+   "doc_id": "arxiv:2604.03772",
+   "quote": "the resulting prediction intervals achieve desired coverage rates with faster convergence",
+   "acceptable": [
+    509
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 89,
+   "quote_len_nonwhite": 79
+  },
+  {
+   "pid": "P2R24C016",
+   "label": "A",
+   "doc_id": "arxiv:2605.04515",
+   "quote": "pairs prior-aligned events with semantically matched but prior-conflicting counterparts",
+   "acceptable": [
+    552
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 87,
+   "quote_len_nonwhite": 79
+  },
+  {
+   "pid": "P2R24C016",
+   "label": "B",
+   "doc_id": "arxiv:2612.32203",
+   "quote": "modifying answer-critical objects, appearance, and scene text",
+   "acceptable": [
+    574
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 61,
+   "quote_len_nonwhite": 55
+  }
+ ],
+ "queries": [
+  {
+   "pid": "P2R24C003",
+   "query": "EB 与 Muon 变体在持续学习中缓解灾难性遗忘的机制有何不同？",
+   "A_doc": "arxiv:2507.23534",
+   "B_doc": "arxiv:2612.38495",
+   "acc1": [
+    836
+   ],
+   "acc2": [
+    882
+   ],
+   "cos": 0.911
+  },
+  {
+   "pid": "P2R24C004",
+   "query": "LPPA 与 MAFALDA-SGD 在去中心化学习中通过噪声保护隐私的机制有何不同？",
+   "A_doc": "arxiv:2501.04409",
+   "B_doc": "arxiv:2510.17480",
+   "acc1": [
+    454
+   ],
+   "acc2": [
+    464
+   ],
+   "cos": 0.911
+  },
+  {
+   "pid": "P2R24C009",
+   "query": "3DINO-ViT与Hybrid Tuning在面向多模态医学影像泛化时的设计路径有何不同？",
+   "A_doc": "arxiv:2501.11755",
+   "B_doc": "arxiv:2506.08849",
+   "acc1": [
+    916
+   ],
+   "acc2": [
+    1007
+   ],
+   "cos": 0.888
+  },
+  {
+   "pid": "P2R24C010",
+   "query": "EMoE与MoSE在推理阶段实现精度—算力可调扩展的机制上有何差异？",
+   "A_doc": "arxiv:2509.21892",
+   "B_doc": "arxiv:2602.06154",
+   "acc1": [
+    1240
+   ],
+   "acc2": [
+    1179
+   ],
+   "cos": 0.887
+  },
+  {
+   "pid": "P2R24C011",
+   "query": "SyRe 与 ProFound、ProViCNet 在应对临床影像基础模型跨任务迁移问题时的做法有何不同？",
+   "A_doc": "arxiv:2505.03380",
+   "B_doc": "arxiv:2601.15888",
+   "acc1": [
+    973
+   ],
+   "acc2": [
+    949
+   ],
+   "cos": 0.884
+  },
+  {
+   "pid": "P2R24C012",
+   "query": "VIRF 与 JEPA 世界模型在具身规划中提升可靠性的核心机制有何差异？",
+   "A_doc": "arxiv:2602.08373",
+   "B_doc": "arxiv:2609.03565",
+   "acc1": [
+    1062
+   ],
+   "acc2": [
+    1066
+   ],
+   "cos": 0.878
+  },
+  {
+   "pid": "P2R24C013",
+   "query": "在多任务模型融合中，task arithmetic 与 OTMF 基于任务向量进行操作的方式有何不同？",
+   "A_doc": "arxiv:2504.10957",
+   "B_doc": "arxiv:2511.19561",
+   "acc1": [
+    271
+   ],
+   "acc2": [
+    827
+   ],
+   "cos": 0.877
+  },
+  {
+   "pid": "P2R24C014",
+   "query": "SymphonySMoE 的专家社交图与专家特征空间正交正则化在 MoE 专家关系建模上的侧重点有何不同？",
+   "A_doc": "arxiv:2510.16411",
+   "B_doc": "arxiv:2601.03577",
+   "acc1": [
+    1153
+   ],
+   "acc2": [
+    1219
+   ],
+   "cos": 0.876
+  },
+  {
+   "pid": "P2R24C015",
+   "query": "未观测混杂下的离线策略学习与运行时混杂下的反事实保形预测在推断有效性保证上有何差异？",
+   "A_doc": "arxiv:2502.13022",
+   "B_doc": "arxiv:2604.03772",
+   "acc1": [
+    524
+   ],
+   "acc2": [
+    509
+   ],
+   "cos": 0.876
+  },
+  {
+   "pid": "P2R24C016",
+   "query": "PriorPair 与 CoVE 对视频语言模型答案可靠性的检验，共同揭示了视觉证据与模型得分之间的什么关系？",
+   "A_doc": "arxiv:2605.04515",
+   "B_doc": "arxiv:2612.32203",
+   "acc1": [
+    552
+   ],
+   "acc2": [
+    574
+   ],
+   "cos": 0.875
+  }
+ ]
+}

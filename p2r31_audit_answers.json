@@ -1,0 +1,86 @@
+{
+  "n": 9,
+  "answers": {
+    "P2R31C001": {
+      "pid": "P2R31C001",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query 为单一比较问句且答案必须结合两篇评测框架；未泄漏答案；两者均属代理评测框架，具有可比性；两处引文均逐字来自对应文本并支撑核心差异。"
+    },
+    "P2R31C002": {
+      "pid": "P2R31C002",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query 是单一自然问句，需结合两篇分别回答选择倾向；未泄漏具体倾向；两篇均考察模型在机器人情境中的动作或对象选择，具有可比性；引文逐字来自文本并支撑答案。"
+    },
+    "P2R31C004": {
+      "pid": "P2R31C004",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query 为单一机制比较问句且必须综合两篇；未泄漏具体机制；两篇均涉及 LLM 代理记忆的保留内容选择，关系真实；引文分别支撑 Super-Mem 与 MemVista 的核心机制。"
+    },
+    "P2R31C005": {
+      "pid": "P2R31C005",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query 是单一自然问句，答案需两篇分别说明注意力信号用法；未泄漏具体做法；两者均为免训练方法并利用模型注意力，具有可比性；引文逐字来自对应文本并支撑答案。"
+    },
+    "P2R31C006": {
+      "pid": "P2R31C006",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query 为单一比较问句且必须结合两篇；未泄漏答案细节；两篇均讨论推荐或检索结果的取舍，具有可比性；两条引文均逐字来自对应文本并支撑核心回答。"
+    },
+    "P2R31C009": {
+      "pid": "P2R31C009",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一自然问句，需综合两篇论文的实验设计作答；未直接泄漏答案或引文；两篇均在音频干预与声学模态依赖诊断上具有可比性；两条引文逐字来自对应文本并支撑答案要点。"
+    },
+    "P2R31C012": {
+      "pid": "P2R31C012",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一自然问句，回答必须结合两篇论文的任务分工结构；查询未泄漏层级、模块或供受体计算等答案细节；两篇分别提供模块化分工和嫁接模型分工，具有真实可比关系；引文均逐字出现并支撑答案。"
+    },
+    "P2R31C013": {
+      "pid": "P2R31C013",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一自然问句，需分别依据两篇论文说明核验重点；未泄漏潮流稳定或几何违背等具体答案；两篇系统均涉及自主任务中的核验问题，比较关系成立；两条引文逐字来自相应文本并直接支撑回答。"
+    },
+    "P2R31C016": {
+      "pid": "P2R31C016",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一自然问句，需两篇论文说明两种链信息处理方式；未泄漏读段按链归属、短头或数字映射等具体答案；两篇均讨论DNA存储中的链顺序与分组信息，具有明确可比性；引文逐字来自对应文本并支撑答案。"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "arm": "NO_CONTEXT",
+    "batch": 1,
+    "expected": [
+      "HQ32",
+      "HQ33",
+      "HQ34",
+      "HQ35"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 1,
+        "valid": false,
+        "why": "missing",
+        "out": "p2r23b_gen_reply_NO_CONTEXT_1.md"
+      },
+      {
+        "attempt": 2,
+        "rc": 1,
+        "valid": false,
+        "why": "missing",
+        "out": "p2r23b_gen_reply_NO_CONTEXT_1_retry1.md"
+      }
+    ]
+  }
+]

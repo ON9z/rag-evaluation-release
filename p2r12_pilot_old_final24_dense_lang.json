@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "purpose": "old-panel hypothesis generation only; NOT P2R-10 bank; not for confirmation",
+    "db": "rag_p2_arxiv_bge.db",
+    "db_sha256": "96d6a1158eb6d2ccfad268c7b67479acd136bcdca1e1430516a2f815996c000e",
+    "bank": "p2r3_final24.json",
+    "bank_sha256": "950302e8dace6048312ac2eebb53119239b72b08b1937589fd5075f03bea7b46",
+    "queries_en": "p2r5_queries_en.json",
+    "queries_en_sha256": "8a25d7a4965cc5d57d9c5e90c48725a4d4371a66b5ec71b7f6bba625c5347e64",
+    "minilm_snapshot": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "max_seq_length": 256,
+    "token_min_med_max": [
+      12,
+      124,
+      191
+    ],
+    "python": "3.11.9",
+    "unicodedata": "14.0.0"
+  },
+  "zh": {
+    "all5": 0,
+    "all10": 4,
+    "cand_all50": 14,
+    "any5": 11,
+    "details": [
+      {
+        "pid": "RP02",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          15,
+          null
+        ]
+      },
+      {
+        "pid": "RP03",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          15,
+          24
+        ]
+      },
+      {
+        "pid": "RP04",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          1,
+          null
+        ]
+      },
+      {
+        "pid": "RP05",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          4,
+          16
+        ]
+      },
+      {
+        "pid": "RP06",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          1,
+          9
+        ]
+      },
+      {
+        "pid": "RP07",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          39,
+          24
+        ]
+      },
+      {
+        "pid": "RP08",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          5,
+          10
+        ]
+      },
+      {
+        "pid": "RP09",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          5,
+          9
+        ]
+      },
+      {
+        "pid": "RP13",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          null,
+          6
+        ]
+      },
+      {
+        "pid": "RP14",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          26,
+          2
+        ]
+      },
+      {
+        "pid": "RP16",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          12,
+          1
+        ]
+      },
+      {
+        "pid": "RP17",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          8,
+          null
+        ]
+      },
+      {
+        "pid": "RP18",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          21,
+          null
+        ]
+      },
+      {
+        "pid": "RP19",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          null,
+          15
+        ]
+      },
+      {
+        "pid": "RP20",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          8,
+          null
+        ]
+      },
+      {
+        "pid": "RP25",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          49,
+          15
+        ]
+      },
+      {
+        "pid": "RP26",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          39,
+          2
+        ]
+      },
+      {
+        "pid": "RP27",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          8,
+          33
+        ]
+      },
+      {
+        "pid": "RP28",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          null,
+          45
+        ]
+      },
+      {
+        "pid": "RP29",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          6,
+          4
+        ]
+      },
+      {
+        "pid": "RP31",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          28,
+          44
+        ]
+      },
+      {
+        "pid": "RP32",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          10,
+          null
+        ]
+      },
+      {
+        "pid": "RP34",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          5,
+          null
+        ]
+      },
+      {
+        "pid": "RP35",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          2,
+          14
+        ]
+      }
+    ]
+  },
+  "en": {
+    "all5": 1,
+    "all10": 6,
+    "cand_all50": 17,
+    "any5": 17,
+    "details": [
+      {
+        "pid": "RP02",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          14,
+          45
+        ]
+      },
+      {
+        "pid": "RP03",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          1,
+          30
+        ]
+      },
+      {
+        "pid": "RP04",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          1,
+          null
+        ]
+      },
+      {
+        "pid": "RP05",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          5,
+          14
+        ]
+      },
+      {
+        "pid": "RP06",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          6,
+          5
+        ]
+      },
+      {
+        "pid": "RP07",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          9,
+          3
+        ]
+      },
+      {
+        "pid": "RP08",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          5,
+          6
+        ]
+      },
+      {
+        "pid": "RP09",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          5,
+          8
+        ]
+      },
+      {
+        "pid": "RP13",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          34,
+          2
+        ]
+      },
+      {
+        "pid": "RP14",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          44,
+          2
+        ]
+      },
+      {
+        "pid": "RP16",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          22,
+          1
+        ]
+      },
+      {
+        "pid": "RP17",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          13,
+          null
+        ]
+      },
+      {
+        "pid": "RP18",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          1,
+          null
+        ]
+      },
+      {
+        "pid": "RP19",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          null,
+          3
+        ]
+      },
+      {
+        "pid": "RP20",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          5,
+          null
+        ]
+      },
+      {
+        "pid": "RP25",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          35,
+          13
+        ]
+      },
+      {
+        "pid": "RP26",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          20,
+          2
+        ]
+      },
+      {
+        "pid": "RP27",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          6,
+          30
+        ]
+      },
+      {
+        "pid": "RP28",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          26,
+          2
+        ]
+      },
+      {
+        "pid": "RP29",
+        "all5": 0,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          6,
+          3
+        ]
+      },
+      {
+        "pid": "RP31",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 1,
+        "ranks": [
+          22,
+          37
+        ]
+      },
+      {
+        "pid": "RP32",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          11,
+          null
+        ]
+      },
+      {
+        "pid": "RP34",
+        "all5": 0,
+        "all10": 0,
+        "cand50": 0,
+        "ranks": [
+          10,
+          null
+        ]
+      },
+      {
+        "pid": "RP35",
+        "all5": 1,
+        "all10": 1,
+        "cand50": 1,
+        "ranks": [
+          3,
+          5
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "n": 16,
+  "answers": {
+    "P2R24C011": {
+      "pid": "P2R24C011",
+      "usable": true,
+      "query": "SyRe 与 ProFound、ProViCNet 在应对临床影像基础模型跨任务迁移问题时的做法有何不同？",
+      "answer": "SyRe 通过协同视觉语言强化增强视觉与语言表征的双向交互，并配合多样化提示形式支持开放提示、无效提示拒绝与单多目标切换，在涵盖9种模态和229项分割任务的SyReData上训练后，于28个未见外部数据集上稳健泛化；ProFound与ProViCNet分别代表重建式和对比学习式预训练，在五项前列腺多参数MRI任务上的评估显示，预训练目标与下游任务越对齐，性能提升越大且收敛越快，这种对齐可用微调前后同一特征的MMD衡量。两者应对临床影像基础模型跨任务迁移的路径不同，前者侧重语义提示与多任务训练设计，后者侧重预训练目标与下游需求的匹配。",
+      "quote1": "SyRe strengthens bidirectional interaction between visual and linguistic representations",
+      "quote2": "correlates with greater performance improvements and faster convergence",
+      "note": ""
+    },
+    "P2R24C013": {
+      "pid": "P2R24C013",
+      "usable": true,
+      "query": "在多任务模型融合中，task arithmetic 与 OTMF 基于任务向量进行操作的方式有何不同？",
+      "answer": "task arithmetic在非线性Transformer上通过对任务向量加权求和实现多任务学习与遗忘，理论上证明任务取反可从无关或矛盾任务中卸载单一任务，恰当选择线性系数可保证域外泛化，且结论同时适用于稠密参数与低秩近似；OTMF指出权重空间插值会造成特征分布偏移并损害任务知识，转而通过最优传输规划为任务向量发现共同掩码，选择性提取可迁移且与任务无关的成分并保留各任务独特结构，还支持无需重访旧任务的持续融合。前者依靠线性组合及任务关系与系数条件，后者依靠最优传输掩码对齐。",
+      "quote1": "the success of task negation in unlearning one task from irrelevant or contradictory tasks",
+      "quote2": "discovering common masks applied to task vectors through optimal transport plans",
+      "note": ""
+    },
+    "P2R24C014": {
+      "pid": "P2R24C014",
+      "usable": true,
+      "query": "SymphonySMoE 的专家社交图与专家特征空间正交正则化在 MoE 专家关系建模上的侧重点有何不同？",
+      "answer": "SymphonySMoE在专家之间引入社交图建模交互，并以该图结构增强token路由过程，缓解常规稀疏专家混合模型在分布偏移与数据污染下的鲁棒性问题，可嵌入XMoE和Generalist Language Model；统一理论从贝叶斯与信息论视角指出，专家表征互相关过高会形成一致性壁垒，使贪心路由在理论上无法恢复最优专家子集，而在专家特征空间施加几何正交性足以缩小NP难全局最优与多项式贪心近似之间的差距，是大规模模型的工程松弛。前者以显式交互图提升路由鲁棒性，后者以特征几何约束保障路由近似质量。",
+      "quote1": "a social graph to model interactions among experts",
+      "quote2": "imposing geometric orthogonality in the expert feature space",
+      "note": ""
+    },
+    "P2R24C006": {
+      "pid": "P2R24C006",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅同属模型微调主题，一为多数据集适配器集成，一为低资源语音微调，缺少共享评价维度或可验证对照"
+    },
+    "P2R24C004": {
+      "pid": "P2R24C004",
+      "usable": true,
+      "query": "LPPA 与 MAFALDA-SGD 在去中心化学习中通过噪声保护隐私的机制有何不同？",
+      "answer": "LPPA 在发送与接收的噪声之间注入噪声差，并通过噪声流守恒使所有噪声差的全局总和保持为零，从而在不影响梯度聚合精度的前提下增强隐私保护；矩阵分解推广得到的隐私核算框架则利用时间噪声相关性为现有差分隐私去中心化学习算法给出更紧的隐私核算，并据此提出采用用户级相关噪声的 MAFALDA-SGD，在合成与真实图上优于既有方法。两者分别以噪声差的全局抵消与噪声相关性的核算两条路径处理去中心化学习中的隐私与噪声问题。",
+      "quote1": "The global sum of all noise differences remains zero",
+      "quote2": "This yields tighter privacy accounting for existing DP-DL algorithms",
+      "note": ""
+    },
+    "P2R24C007": {
+      "pid": "P2R24C007",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "仅同属前馈三维高斯泼溅，分别针对深度边界与像素对齐采样，无共同维度或可验证互补关系"
+    },
+    "P2R24C003": {
+      "pid": "P2R24C003",
+      "usable": true,
+      "query": "EB 与 Muon 变体在持续学习中缓解灾难性遗忘的机制有何不同？",
+      "answer": "EB 由潜空间噪声注入合成边界附近数据，与回放样本联合训练并采用双模型聚合，使决策边界附近的表示更丰富，在 CIFAR-10、CIFAR-100 和 Tiny ImageNet 上超过强基线；Muon 变体则通过正交化更新采取分布在更多奇异方向上的更小更新步，保留更多域外性能却使训练域验证损失下降得少得多。两者分别在数据表示合成与优化器更新两个层面应对持续学习中的遗忘，作用路径与代价不同。",
+      "quote1": "EB has two components: (1) latent-space noise injection to synthesize boundary data",
+      "quote2": "Muon takes smaller update steps that spread over more singular directions",
+      "note": ""
+    },
+    "P2R24C001": {
+      "pid": "P2R24C001",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇同为综述，主题重合但分类维度互不对应，缺少可验证的共同结论或直接对照"
+    },
+    "P2R24C016": {
+      "pid": "P2R24C016",
+      "usable": true,
+      "query": "PriorPair 与 CoVE 对视频语言模型答案可靠性的检验，共同揭示了视觉证据与模型得分之间的什么关系？",
+      "answer": "PriorPair 把与先验一致的事件和语义匹配但违背先验的对应事件配对，借此检验模型在视觉证据与语义预期冲突时是否仍按预期作答；CoVE 则改动视频中影响答案的对象、外观和场景文字而保留其余内容，比较微调前后在原题与改动版本上的表现，发现接触原题会提高原题得分却降低改动版本得分。两者共同表明，视频语言模型的回答与基准得分可能由语义先验或题目记忆支撑，而非随视觉证据变化，因此高分并不等于真正理解了视频内容。",
+      "quote1": "pairs prior-aligned events with semantically matched but prior-conflicting counterparts",
+      "quote2": "modifying answer-critical objects, appearance, and scene text",
+      "note": ""
+    },
+    "P2R24C002": {
+      "pid": "P2R24C002",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别针对模态角色区分与不规则采样，仅有时间序列基础模型的宽泛主题重合，无共同评价维度或直接对照"
+    },
+    "P2R24C012": {
+      "pid": "P2R24C012",
+      "usable": true,
+      "query": "VIRF 与 JEPA 世界模型在具身规划中提升可靠性的核心机制有何差异？",
+      "answer": "VIRF 依托形式化安全本体，由确定性的逻辑导师向大语言模型规划器提供因果与教学反馈，使规划器能够修复不安全计划而非仅拒绝执行；JEPA 世界模型则在潜变量预测之外引入逆动力学与状态对齐，由状态对齐把连续表征锚定到对应的物理构型与运动，使表征保留与机器人控制相关的信息。前者以符号化安全约束引导规划修复，后者以物理状态约束塑造潜表征，二者从不同层面补足学习式规划缺少显式依据的问题。",
+      "quote1": "provides causal and pedagogical feedback to an LLM planner",
+      "quote2": "augments latent prediction with inverse dynamics (IDM) and state alignment (SA)",
+      "note": ""
+    },
+    "P2R24C005": {
+      "pid": "P2R24C005",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇实证在线肌电解码中联邦学习的性能张力，另一篇设计安全激励与差分隐私框架，仅宽泛主题重合，无共同维度"
+    },
+    "P2R24C015": {
+      "pid": "P2R24C015",
+      "usable": true,
+      "query": "未观测混杂下的离线策略学习与运行时混杂下的反事实保形预测在推断有效性保证上有何差异？",
+      "answer": "离线策略学习采用因果敏感性分析，推导半参数有效的价值函数紧界估计量，避开基于逆倾向加权结果的不稳定极小极大优化，并给出最优抗混杂策略；反事实保形预测则在目标人群仅测得部分混杂因素时，利用去偏机器学习构建预测区间，达到所需覆盖率且收敛更快。二者的有效性保证分别落在策略价值紧界与策略最优性、以及反事实结果的区间覆盖上。",
+      "quote1": "derive a semi-parametrically efficient estimator for a sharp bound on the value function",
+      "quote2": "the resulting prediction intervals achieve desired coverage rates with faster convergence",
+      "note": ""
+    },
+    "P2R24C008": {
+      "pid": "P2R24C008",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅宽泛同属因果推断主题，缺乏共同评价维度与可验证对照或互补关系"
+    },
+    "P2R24C009": {
+      "pid": "P2R24C009",
+      "usable": true,
+      "query": "3DINO-ViT与Hybrid Tuning在面向多模态医学影像泛化时的设计路径有何不同？",
+      "answer": "3DINO-ViT把自监督学习方法适配到三维数据，在涵盖十多个器官约十万例扫描的多模态三维医学影像上预训练，从而支持跨模态、跨器官乃至分布外任务；Hybrid Tuning则冻结预训练视觉主干，嵌入带频率滤波与噪声估计模块的轻量适配器以抑制超声伪影与噪声，在六个多中心数据集的分割和分类上优于现有适配器与医学视觉语言模型。两者分别以大规模三维自监督预训练与冻结主干下的轻量适配来应对影像差异。",
+      "quote1": "We present 3DINO, a cutting-edge SSL method adapted to 3D datasets",
+      "quote2": "HT freezes the visual backbone and integrates a specialized lightweight adapter",
+      "note": ""
+    },
+    "P2R24C010": {
+      "pid": "P2R24C010",
+      "usable": true,
+      "query": "EMoE与MoSE在推理阶段实现精度—算力可调扩展的机制上有何差异？",
+      "answer": "EMoE针对推理时增加激活专家数反而导致性能迅速退化的问题，通过同时训练专家在多种组合下协作并提升路由器选择质量，使单一模型可弹性调整激活专家数并将有效扩展范围提升至训练时k的2至3倍；MoSE则为每个专家引入可窄化的嵌套结构以支持可变宽度执行，结合多宽度训练与运行时宽度判定，在固定预算下提供更连续的精度—算力权衡并以更少FLOPs改进Pareto前沿。二者分别调节激活专家的数量与单个专家的执行宽度。",
+      "quote1": "EMoE significantly expands the effective scaling range to 2-3\\times the training-time k",
+      "quote2": "each expert has a nested, slimmable structure that can be executed at variable widths",
+      "note": ""
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "n": 20,
+  "answers": {
+    "P2R35C010": {
+      "pid": "P2R35C010",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "深度学习教材概览与PPG基础模型研究仅领域宽泛相关，缺少共同可比较事实，无法构成单一问题"
+    },
+    "P2R35C014": {
+      "pid": "P2R35C014",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "人工语言预预训练研究与多语言情感校准研究的问题、任务和评价维度不同，仅共享多语言主题"
+    },
+    "P2R35C007": {
+      "pid": "P2R35C007",
+      "usable": true,
+      "query": "Retrieval-augmented modular prompt tuning与FreqRoute在适配各自目标任务时发挥作用的位置有何不同？",
+      "answer": "Retrieval-augmented modular prompt tuning通过构造贴合输入数据的提示，弥合大语言模型与结构化输入之间的差距；FreqRoute则在解码器的Q/K/V投影中分离文本与视觉适配，并利用按局部视觉内容组合更新的词元路由器处理空间、低频和高频专家输入。因此前者作用于提示构造，后者作用于解码器内部适配。",
+      "quote1": "constructs prompts that fit the input data closely",
+      "quote2": "FreqRoute separates textual and visual adaptation within the decoder Q/K/V projections",
+      "note": ""
+    },
+    "P2R35C019": {
+      "pid": "P2R35C019",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "生成式推荐与低轨卫星协同推理的问题、对象和评价维度不同，仅协作一词表面重合"
+    },
+    "P2R35C005": {
+      "pid": "P2R35C005",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "生成式推荐与LLM职业偏见评估仅同属AI领域，无共享问题或可验证关系"
+    },
+    "P2R35C018": {
+      "pid": "P2R35C018",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "数据代理规则发现与多机器人定向发射源搜索无共同维度，无法共同作答"
+    },
+    "P2R35C013": {
+      "pid": "P2R35C013",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "多模态LLM视觉令牌路由与LLM代理运行时异常检测无直接对照或互补"
+    },
+    "P2R35C006": {
+      "pid": "P2R35C006",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "LLM评估方差缩减与语音去混响方法无共同问题或可验证关系"
+    },
+    "P2R35C012": {
+      "pid": "P2R35C012",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅共享LLM宽泛主题，Engram推理机制与VRP求解器模型合并无共同评价维度或可验证关系"
+    },
+    "P2R35C017": {
+      "pid": "P2R35C017",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅共享查询相关性这一宽泛信息检索主题，tQL估计与长输入截断证据召回无共同任务或直接对照"
+    },
+    "P2R35C009": {
+      "pid": "P2R35C009",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅共享无训练标签，扩散数据集蒸馏与CLIP异常检测无共同问题、评价维度或互补关系"
+    },
+    "P2R35C016": {
+      "pid": "P2R35C016",
+      "usable": true,
+      "query": "越狱和提示注入的ASR评测与编码器小样本分类器拟合评测在评分失真的主导来源上有何不同？",
+      "answer": "越狱与提示注入的ASR评测中测量误差占主导，分别占研究变异的77%和81%，且来源随任务而变：越狱是裁判选择，提示注入是攻击措辞；编码器小样本拟合评测中，分类器在16个数据集的2600次拟合里有2599次漏掉仅有两个示例的类，其充分条件是嵌入向量的变化不足以抵消多数类的分数优势。",
+      "quote1": "measurement error is 77% of the study variation for jailbreak and 81% for prompt injection",
+      "quote2": "Across 16 datasets the classifier omits the class given two examples in 2,599 of 2,600 fits.",
+      "note": ""
+    },
+    "P2R35C015": {
+      "pid": "P2R35C015",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究视觉质量评估与持续学习优化，没有共享问题或可对照的实质维度"
+    },
+    "P2R35C020": {
+      "pid": "P2R35C020",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅“设计”词面重合，分别研究视觉设计与在线实验设计，无真实关联"
+    },
+    "P2R35C011": {
+      "pid": "P2R35C011",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究POI序列推荐与有损图像特征重放，无共同问题或对照维度"
+    },
+    "P2R35C008": {
+      "pid": "P2R35C008",
+      "usable": true,
+      "query": "WPSF相对未过滤SeaKR与AgreRank相对Dense+CE的性能变化有何差异？",
+      "answer": "在HotpotQA与2WikiMultiHopQA上，WPSF相对未过滤SeaKR未产生显著差异；AgreRank在TREC Deep Learning 2021和2022上相对Dense+CE提升3.4-5.7%。",
+      "quote1": "yet neither differs significantly from the unfiltered baseline (SeaKR)",
+      "quote2": "AgreRank improves over Dense+CE by 3.4-5.7%",
+      "note": ""
+    },
+    "P2R35C004": {
+      "pid": "P2R35C004",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究视觉文档检索与视觉事实组合，仅有视觉语言模型这一宽泛交集，无法形成共同承重关系。"
+    },
+    "P2R35C002": {
+      "pid": "P2R35C002",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别关注多用户共享检索的隐私与覆盖权衡和长时对话记忆的稀有标识召回，缺少共同评价维度。"
+    },
+    "P2R35C003": {
+      "pid": "P2R35C003",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究固态电解质数据库检索和中尺度对流系统预测，主题无关且无共享问题或互补关系。"
+    },
+    "P2R35C001": {
+      "pid": "P2R35C001",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究技能培训推荐与生理自适应语言模型，个人化交集过宽且不存在直接对照或互补关系。"
+    }
+  }
+}

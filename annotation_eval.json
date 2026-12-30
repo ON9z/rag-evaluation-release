@@ -1,0 +1,792 @@
+{
+  "results_500_bge.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 78.57,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.75,
+      "top5_repeat_slot_rate_pct": 45.0,
+      "top5_gold_acceptable_slots_mean": 0.71
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 46.43,
+      "gold_doc_keyword_chunk_hit@5": 75.0,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 1.0
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 39.29,
+      "gold_doc_keyword_chunk_hit@5": 64.29,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.64,
+      "top5_repeat_slot_rate_pct": 47.14,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 53.57,
+      "gold_doc_keyword_chunk_hit@5": 85.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 2.75,
+      "top5_repeat_slot_rate_pct": 45.0,
+      "top5_gold_acceptable_slots_mean": 1.29
+    }
+  },
+  "results_500_bge_bgererank.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 78.57,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.75,
+      "top5_repeat_slot_rate_pct": 45.0,
+      "top5_gold_acceptable_slots_mean": 0.71
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 46.43,
+      "gold_doc_keyword_chunk_hit@5": 75.0,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 1.0
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 39.29,
+      "gold_doc_keyword_chunk_hit@5": 64.29,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.64,
+      "top5_repeat_slot_rate_pct": 47.14,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 53.57,
+      "gold_doc_keyword_chunk_hit@5": 89.29,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 96.43,
+      "top5_unique_docs_mean": 2.82,
+      "top5_repeat_slot_rate_pct": 43.57,
+      "top5_gold_acceptable_slots_mean": 1.25
+    }
+  },
+  "results_500_bge_paraphrase.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 14.29,
+      "gold_doc_keyword_chunk_hit@5": 42.86,
+      "doc_first_occ_hit@5": 71.43,
+      "keyword_in_top5": 53.57,
+      "top5_unique_docs_mean": 2.61,
+      "top5_repeat_slot_rate_pct": 47.86,
+      "top5_gold_acceptable_slots_mean": 0.57
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 42.86,
+      "gold_doc_keyword_chunk_hit@5": 67.86,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.82,
+      "top5_repeat_slot_rate_pct": 43.57,
+      "top5_gold_acceptable_slots_mean": 0.89
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 28.57,
+      "gold_doc_keyword_chunk_hit@5": 71.43,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.68,
+      "top5_repeat_slot_rate_pct": 46.43,
+      "top5_gold_acceptable_slots_mean": 0.96
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 60.71,
+      "gold_doc_keyword_chunk_hit@5": 85.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 1.18
+    }
+  },
+  "results_500_bge_bgererank_paraphrase.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 14.29,
+      "gold_doc_keyword_chunk_hit@5": 42.86,
+      "doc_first_occ_hit@5": 71.43,
+      "keyword_in_top5": 53.57,
+      "top5_unique_docs_mean": 2.61,
+      "top5_repeat_slot_rate_pct": 47.86,
+      "top5_gold_acceptable_slots_mean": 0.57
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 42.86,
+      "gold_doc_keyword_chunk_hit@5": 67.86,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.82,
+      "top5_repeat_slot_rate_pct": 43.57,
+      "top5_gold_acceptable_slots_mean": 0.89
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 28.57,
+      "gold_doc_keyword_chunk_hit@5": 71.43,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.68,
+      "top5_repeat_slot_rate_pct": 46.43,
+      "top5_gold_acceptable_slots_mean": 0.96
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 57.14,
+      "gold_doc_keyword_chunk_hit@5": 85.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 92.86,
+      "top5_unique_docs_mean": 2.89,
+      "top5_repeat_slot_rate_pct": 42.14,
+      "top5_gold_acceptable_slots_mean": 1.11
+    }
+  },
+  "results_new22_mmarco.json": {
+    "dense": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 22.73,
+      "gold_doc_keyword_chunk_hit@5": 31.82,
+      "doc_first_occ_hit@5": 86.36,
+      "keyword_in_top5": 40.91,
+      "top5_unique_docs_mean": 3.18,
+      "top5_repeat_slot_rate_pct": 36.36,
+      "top5_gold_acceptable_slots_mean": 0.45
+    },
+    "bm25": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 40.91,
+      "gold_doc_keyword_chunk_hit@5": 77.27,
+      "doc_first_occ_hit@5": 90.91,
+      "keyword_in_top5": 81.82,
+      "top5_unique_docs_mean": 2.59,
+      "top5_repeat_slot_rate_pct": 48.18,
+      "top5_gold_acceptable_slots_mean": 1.18
+    },
+    "hybrid_rrf": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 22.73,
+      "gold_doc_keyword_chunk_hit@5": 54.55,
+      "doc_first_occ_hit@5": 95.45,
+      "keyword_in_top5": 68.18,
+      "top5_unique_docs_mean": 3.14,
+      "top5_repeat_slot_rate_pct": 37.27,
+      "top5_gold_acceptable_slots_mean": 0.59
+    },
+    "hybrid_rerank": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 36.36,
+      "gold_doc_keyword_chunk_hit@5": 86.36,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 95.45,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.73,
+      "top5_gold_acceptable_slots_mean": 1.32
+    }
+  },
+  "results_new22_bgererank.json": {
+    "dense": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 22.73,
+      "gold_doc_keyword_chunk_hit@5": 31.82,
+      "doc_first_occ_hit@5": 86.36,
+      "keyword_in_top5": 40.91,
+      "top5_unique_docs_mean": 3.18,
+      "top5_repeat_slot_rate_pct": 36.36,
+      "top5_gold_acceptable_slots_mean": 0.45
+    },
+    "bm25": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 40.91,
+      "gold_doc_keyword_chunk_hit@5": 77.27,
+      "doc_first_occ_hit@5": 90.91,
+      "keyword_in_top5": 81.82,
+      "top5_unique_docs_mean": 2.59,
+      "top5_repeat_slot_rate_pct": 48.18,
+      "top5_gold_acceptable_slots_mean": 1.18
+    },
+    "hybrid_rrf": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 22.73,
+      "gold_doc_keyword_chunk_hit@5": 54.55,
+      "doc_first_occ_hit@5": 95.45,
+      "keyword_in_top5": 68.18,
+      "top5_unique_docs_mean": 3.14,
+      "top5_repeat_slot_rate_pct": 37.27,
+      "top5_gold_acceptable_slots_mean": 0.59
+    },
+    "hybrid_rerank": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 45.45,
+      "gold_doc_keyword_chunk_hit@5": 95.45,
+      "doc_first_occ_hit@5": 95.45,
+      "keyword_in_top5": 95.45,
+      "top5_unique_docs_mean": 2.77,
+      "top5_repeat_slot_rate_pct": 44.55,
+      "top5_gold_acceptable_slots_mean": 1.41
+    }
+  },
+  "results_expanded22_mmarco.json": {
+    "dense": {
+      "n": 21,
+      "excluded": [
+        "x21"
+      ],
+      "gold_doc_keyword_chunk_hit@1": 28.57,
+      "gold_doc_keyword_chunk_hit@5": 52.38,
+      "doc_first_occ_hit@5": 90.48,
+      "keyword_in_top5": 57.14,
+      "top5_unique_docs_mean": 3.38,
+      "top5_repeat_slot_rate_pct": 32.38,
+      "top5_gold_acceptable_slots_mean": 0.57
+    },
+    "bm25": {
+      "n": 21,
+      "excluded": [
+        "x21"
+      ],
+      "gold_doc_keyword_chunk_hit@1": 28.57,
+      "gold_doc_keyword_chunk_hit@5": 66.67,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.76
+    },
+    "hybrid_rrf": {
+      "n": 21,
+      "excluded": [
+        "x21"
+      ],
+      "gold_doc_keyword_chunk_hit@1": 38.1,
+      "gold_doc_keyword_chunk_hit@5": 71.43,
+      "doc_first_occ_hit@5": 95.24,
+      "keyword_in_top5": 76.19,
+      "top5_unique_docs_mean": 3.24,
+      "top5_repeat_slot_rate_pct": 35.24,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 21,
+      "excluded": [
+        "x21"
+      ],
+      "gold_doc_keyword_chunk_hit@1": 52.38,
+      "gold_doc_keyword_chunk_hit@5": 80.95,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 90.48,
+      "top5_unique_docs_mean": 2.81,
+      "top5_repeat_slot_rate_pct": 43.81,
+      "top5_gold_acceptable_slots_mean": 0.95
+    }
+  },
+  "results_expanded_original28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 67.86,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.71
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 39.29,
+      "gold_doc_keyword_chunk_hit@5": 71.43,
+      "doc_first_occ_hit@5": 85.71,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.96
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 35.71,
+      "gold_doc_keyword_chunk_hit@5": 60.71,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.75
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 53.57,
+      "gold_doc_keyword_chunk_hit@5": 82.14,
+      "doc_first_occ_hit@5": 92.86,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 3.07,
+      "top5_repeat_slot_rate_pct": 38.57,
+      "top5_gold_acceptable_slots_mean": 1.25
+    }
+  },
+  "results_v2_55_orig28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 78.57,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.75,
+      "top5_repeat_slot_rate_pct": 45.0,
+      "top5_gold_acceptable_slots_mean": 0.68
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 46.43,
+      "gold_doc_keyword_chunk_hit@5": 75.0,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 1.0
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 35.71,
+      "gold_doc_keyword_chunk_hit@5": 64.29,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.64,
+      "top5_repeat_slot_rate_pct": 47.14,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 53.57,
+      "gold_doc_keyword_chunk_hit@5": 85.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 2.79,
+      "top5_repeat_slot_rate_pct": 44.29,
+      "top5_gold_acceptable_slots_mean": 1.29
+    }
+  },
+  "results_v2_55_para28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 14.29,
+      "gold_doc_keyword_chunk_hit@5": 42.86,
+      "doc_first_occ_hit@5": 71.43,
+      "keyword_in_top5": 53.57,
+      "top5_unique_docs_mean": 2.61,
+      "top5_repeat_slot_rate_pct": 47.86,
+      "top5_gold_acceptable_slots_mean": 0.54
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 42.86,
+      "gold_doc_keyword_chunk_hit@5": 67.86,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.89
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 25.0,
+      "gold_doc_keyword_chunk_hit@5": 71.43,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.64,
+      "top5_repeat_slot_rate_pct": 47.14,
+      "top5_gold_acceptable_slots_mean": 0.93
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 60.71,
+      "gold_doc_keyword_chunk_hit@5": 85.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 2.61,
+      "top5_repeat_slot_rate_pct": 47.86,
+      "top5_gold_acceptable_slots_mean": 1.18
+    }
+  },
+  "results_v2_55_new22_mmarco.json": {
+    "dense": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 22.73,
+      "gold_doc_keyword_chunk_hit@5": 36.36,
+      "doc_first_occ_hit@5": 86.36,
+      "keyword_in_top5": 45.45,
+      "top5_unique_docs_mean": 3.18,
+      "top5_repeat_slot_rate_pct": 36.36,
+      "top5_gold_acceptable_slots_mean": 0.5
+    },
+    "bm25": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 40.91,
+      "gold_doc_keyword_chunk_hit@5": 77.27,
+      "doc_first_occ_hit@5": 90.91,
+      "keyword_in_top5": 81.82,
+      "top5_unique_docs_mean": 2.59,
+      "top5_repeat_slot_rate_pct": 48.18,
+      "top5_gold_acceptable_slots_mean": 1.18
+    },
+    "hybrid_rrf": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 22.73,
+      "gold_doc_keyword_chunk_hit@5": 54.55,
+      "doc_first_occ_hit@5": 95.45,
+      "keyword_in_top5": 72.73,
+      "top5_unique_docs_mean": 3.18,
+      "top5_repeat_slot_rate_pct": 36.36,
+      "top5_gold_acceptable_slots_mean": 0.59
+    },
+    "hybrid_rerank": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 36.36,
+      "gold_doc_keyword_chunk_hit@5": 86.36,
+      "doc_first_occ_hit@5": 95.45,
+      "keyword_in_top5": 95.45,
+      "top5_unique_docs_mean": 2.77,
+      "top5_repeat_slot_rate_pct": 44.55,
+      "top5_gold_acceptable_slots_mean": 1.32
+    }
+  },
+  "results_v2_77_expanded22_mmarco.json": {
+    "dense": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 31.82,
+      "gold_doc_keyword_chunk_hit@5": 54.55,
+      "doc_first_occ_hit@5": 95.45,
+      "keyword_in_top5": 59.09,
+      "top5_unique_docs_mean": 3.36,
+      "top5_repeat_slot_rate_pct": 32.73,
+      "top5_gold_acceptable_slots_mean": 0.59
+    },
+    "bm25": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 36.36,
+      "gold_doc_keyword_chunk_hit@5": 68.18,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 72.73,
+      "top5_unique_docs_mean": 2.95,
+      "top5_repeat_slot_rate_pct": 40.91,
+      "top5_gold_acceptable_slots_mean": 0.77
+    },
+    "hybrid_rrf": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 40.91,
+      "gold_doc_keyword_chunk_hit@5": 72.73,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 77.27,
+      "top5_unique_docs_mean": 3.36,
+      "top5_repeat_slot_rate_pct": 32.73,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 22,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 54.55,
+      "gold_doc_keyword_chunk_hit@5": 81.82,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 90.91,
+      "top5_unique_docs_mean": 2.91,
+      "top5_repeat_slot_rate_pct": 41.82,
+      "top5_gold_acceptable_slots_mean": 0.95
+    }
+  },
+  "results_v2_77_orig28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 67.86,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.82,
+      "top5_repeat_slot_rate_pct": 43.57,
+      "top5_gold_acceptable_slots_mean": 0.68
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 39.29,
+      "gold_doc_keyword_chunk_hit@5": 71.43,
+      "doc_first_occ_hit@5": 85.71,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.89,
+      "top5_repeat_slot_rate_pct": 42.14,
+      "top5_gold_acceptable_slots_mean": 0.96
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 60.71,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.75
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 53.57,
+      "gold_doc_keyword_chunk_hit@5": 82.14,
+      "doc_first_occ_hit@5": 92.86,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 3.04,
+      "top5_repeat_slot_rate_pct": 39.29,
+      "top5_gold_acceptable_slots_mean": 1.25
+    }
+  },
+  "results_300_orig28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 21.43,
+      "gold_doc_keyword_chunk_hit@5": 50.0,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 64.29,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 0.68
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 35.71,
+      "gold_doc_keyword_chunk_hit@5": 75.0,
+      "doc_first_occ_hit@5": 92.86,
+      "keyword_in_top5": 82.14,
+      "top5_unique_docs_mean": 2.5,
+      "top5_repeat_slot_rate_pct": 50.0,
+      "top5_gold_acceptable_slots_mean": 0.93
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 28.57,
+      "gold_doc_keyword_chunk_hit@5": 60.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 2.46,
+      "top5_repeat_slot_rate_pct": 50.71,
+      "top5_gold_acceptable_slots_mean": 0.89
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 42.86,
+      "gold_doc_keyword_chunk_hit@5": 82.14,
+      "doc_first_occ_hit@5": 100.0,
+      "keyword_in_top5": 85.71,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 1.25
+    }
+  },
+  "results_800_orig28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 25.0,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 78.57,
+      "keyword_in_top5": 64.29,
+      "top5_unique_docs_mean": 3.29,
+      "top5_repeat_slot_rate_pct": 34.29,
+      "top5_gold_acceptable_slots_mean": 0.68
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 39.29,
+      "gold_doc_keyword_chunk_hit@5": 75.0,
+      "doc_first_occ_hit@5": 92.86,
+      "keyword_in_top5": 75.0,
+      "top5_unique_docs_mean": 2.71,
+      "top5_repeat_slot_rate_pct": 45.71,
+      "top5_gold_acceptable_slots_mean": 0.96
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 35.71,
+      "gold_doc_keyword_chunk_hit@5": 60.71,
+      "doc_first_occ_hit@5": 92.86,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 46.43,
+      "gold_doc_keyword_chunk_hit@5": 89.29,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 92.86,
+      "top5_unique_docs_mean": 2.79,
+      "top5_repeat_slot_rate_pct": 44.29,
+      "top5_gold_acceptable_slots_mean": 1.25
+    }
+  },
+  "results_ov0_orig28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 28.57,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 78.57,
+      "keyword_in_top5": 64.29,
+      "top5_unique_docs_mean": 2.89,
+      "top5_repeat_slot_rate_pct": 42.14,
+      "top5_gold_acceptable_slots_mean": 0.71
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 42.86,
+      "gold_doc_keyword_chunk_hit@5": 67.86,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.57,
+      "top5_repeat_slot_rate_pct": 48.57,
+      "top5_gold_acceptable_slots_mean": 0.93
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 32.14,
+      "gold_doc_keyword_chunk_hit@5": 53.57,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 60.71,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 0.71
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 50.0,
+      "gold_doc_keyword_chunk_hit@5": 85.71,
+      "doc_first_occ_hit@5": 96.43,
+      "keyword_in_top5": 89.29,
+      "top5_unique_docs_mean": 2.86,
+      "top5_repeat_slot_rate_pct": 42.86,
+      "top5_gold_acceptable_slots_mean": 1.21
+    }
+  },
+  "results_ov0_para28_mmarco.json": {
+    "dense": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 17.86,
+      "gold_doc_keyword_chunk_hit@5": 39.29,
+      "doc_first_occ_hit@5": 67.86,
+      "keyword_in_top5": 53.57,
+      "top5_unique_docs_mean": 2.79,
+      "top5_repeat_slot_rate_pct": 44.29,
+      "top5_gold_acceptable_slots_mean": 0.46
+    },
+    "bm25": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 39.29,
+      "gold_doc_keyword_chunk_hit@5": 67.86,
+      "doc_first_occ_hit@5": 92.86,
+      "keyword_in_top5": 71.43,
+      "top5_unique_docs_mean": 3.0,
+      "top5_repeat_slot_rate_pct": 40.0,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rrf": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 21.43,
+      "gold_doc_keyword_chunk_hit@5": 64.29,
+      "doc_first_occ_hit@5": 85.71,
+      "keyword_in_top5": 67.86,
+      "top5_unique_docs_mean": 2.71,
+      "top5_repeat_slot_rate_pct": 45.71,
+      "top5_gold_acceptable_slots_mean": 0.86
+    },
+    "hybrid_rerank": {
+      "n": 28,
+      "excluded": [],
+      "gold_doc_keyword_chunk_hit@1": 57.14,
+      "gold_doc_keyword_chunk_hit@5": 82.14,
+      "doc_first_occ_hit@5": 89.29,
+      "keyword_in_top5": 85.71,
+      "top5_unique_docs_mean": 2.71,
+      "top5_repeat_slot_rate_pct": 45.71,
+      "top5_gold_acceptable_slots_mean": 1.11
+    }
+  }
+}

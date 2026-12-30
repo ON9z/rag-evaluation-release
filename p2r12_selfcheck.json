@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "F1": {
+      "delta": 1,
+      "b": 2,
+      "c": 1,
+      "tie": 21
+    },
+    "F2a": {
+      "delta": -1,
+      "b": 1,
+      "c": 2,
+      "tie": 21
+    },
+    "F2b": {
+      "delta": 1,
+      "b": 2,
+      "c": 1,
+      "tie": 21
+    },
+    "arm_counts_all5": {
+      "ZH_RRF_B100": 5,
+      "EN_RRF_B100": 6,
+      "ZH_RRF_B50": 5,
+      "EN_RRF_B50": 6,
+      "ZH_dense_B50": 3,
+      "EN_dense_B50": 2,
+      "BM25_only_B100": 7
+    },
+    "BM25_only_all5": 7,
+    "B100prefix_ne_B50": 24
+  },
+  "bootstrap_same_seed_identical": true,
+  "bootstrap_seed_changes": true,
+  "report_scanner_selftest": true,
+  "protected_sha": {
+    "p2r10_bank.json": "310ee0b005dc0d9df785fdc00d30a09b5886d48c290d58a8de5d7a059e64dc87",
+    "p2r11_gold_units.json": "8d8889760936a169f5091b1c2fdc46825ea7570549339312a38804193d5ee57c",
+    "p2r11_queries_en.json": "899fee5bc859ab3f4ca4ac95ef7e3901928471b6a01aad684eb48fe60459149a",
+    "p2r11_audit_results.json": "bb210b55fc917068b8ed3035247e2096e9a148896a44916ae6aba80547ecd547",
+    "p2r11_retrieval_raw.json": "0189e5033ece601dd5e13439c6f4cfc94f28b267de88f07330db3481c243f3ad",
+    "p2r11_retrieval_results.json": "6eede2ee4fd831a9aef5c39338c3a914e8cb38ffcf6947203ed08d12553e6408",
+    "p2r5_retrieval_results.json": "1142d8447d6e7c4ca885bc5f90f8e5064ca4b04e3f66d47217a9fd6255cddac6",
+    "rag_p2_arxiv_ext_bge_b.db": "eb31ae65bff8952598db8b867ed666c8bc15bf2389d86562b153aca41f4b060f",
+    "rag_p2_arxiv_bge.db": "96d6a1158eb6d2ccfad268c7b67479acd136bcdca1e1430516a2f815996c000e",
+    "definitions_v3.py": "65d30ab1ef008120d49fe94e60402ba38b44f8155444d1a70dadb73ffc641c5d"
+  }
+}

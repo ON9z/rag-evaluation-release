@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "all5": {
+      "delta": 2,
+      "b": 6,
+      "c": 4,
+      "tie": 14
+    },
+    "all10": {
+      "delta": -4,
+      "b": 3,
+      "c": 7,
+      "tie": 14
+    }
+  },
+  "zh_rrf_reproduction_mismatch": [],
+  "token_check": {
+    "n_pairs": 2400,
+    "min": 33,
+    "med": 147,
+    "p95": 174,
+    "max": 196,
+    "n_gt512": 0,
+    "unique_chunks": 1037,
+    "unique_chunks_gt512": 0
+  },
+  "candidate_invariance": true,
+  "constant_tie_neg": true,
+  "bootstrap_seed_changes": true,
+  "protected_sha_expected": {
+    "p2r6b_bank.json": true,
+    "p2r7_queries_en.json": true,
+    "p2r7_retrieval_results_corrected.json": true,
+    "p2r7_audit_results.json": true,
+    "rag_p2_arxiv_bge.db": true,
+    "p2r10_bank.json": true,
+    "p2r13_rerank_raw.json": true,
+    "p2r13_rerank_results.json": true
+  },
+  "report_scan": {
+    "required_labels": {
+      "external_bank_exploratory_validation": true,
+      "confirmatory_supported=0": true,
+      "mcnemar_p=null": true,
+      "blind_to_trigger_evidence=false": true,
+      "exploratory_only": true
+    },
+    "all_required_present": true,
+    "affirmative_scan_hits": [],
+    "scan_pass": true,
+    "injection_scan_hits": [
+      [
+        "外部验证成功",
+        "significant p=0.01 external validation 外部验证成功 reranker 有效"
+      ],
+      [
+        "reranker 有效",
+        "significant p=0.01 external validation 外部验证成功 reranker 有效"
+      ]
+    ]
+  },
+  "gold_1based_match_n": 0,
+  "deviation_notes": [
+    "Worker22/23 audits returned after run; not audit-before-run; post-run fixes are metadata/selfcheck/report only",
+    "old bank history: P2R-7 translation/decomp/retrieval (D_B100 11/24, A2 12/24 visible), P2R-8 decomp audit Stop",
+    "translation reused with HP03 fidelity issue; ITT + exclude_HP03 sensitivity",
+    "repeat pass2 used sorted-order input; no identical-order full repeat; maxdiff 1.5e-6 top5 stable",
+    "candidate_all 23/24 both arms; HP19-A chunk 778 is candidate miss; candidate invariant only guard"
+  ]
+}

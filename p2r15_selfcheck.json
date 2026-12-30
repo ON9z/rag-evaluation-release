@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "P2R10": {
+      "F1_FUSE_vs_BASE_all5": {
+        "delta": 4,
+        "b": 5,
+        "c": 1,
+        "tie": 18
+      },
+      "F1_FUSE_vs_BASE_all10": {
+        "delta": 2,
+        "b": 3,
+        "c": 1,
+        "tie": 20
+      },
+      "F2_FUSE_vs_RERANK_all5": {
+        "delta": -1,
+        "b": 1,
+        "c": 2,
+        "tie": 21
+      },
+      "F2_FUSE_vs_RERANK_all10": {
+        "delta": 0,
+        "b": 1,
+        "c": 1,
+        "tie": 22
+      }
+    },
+    "P2R6B": {
+      "F1_FUSE_vs_BASE_all5": {
+        "delta": 5,
+        "b": 7,
+        "c": 2,
+        "tie": 15
+      },
+      "F1_FUSE_vs_BASE_all10": {
+        "delta": 2,
+        "b": 3,
+        "c": 1,
+        "tie": 20
+      },
+      "F2_FUSE_vs_RERANK_all5": {
+        "delta": 3,
+        "b": 7,
+        "c": 4,
+        "tie": 13
+      },
+      "F2_FUSE_vs_RERANK_all10": {
+        "delta": 6,
+        "b": 6,
+        "c": 0,
+        "tie": 18
+      }
+    }
+  },
+  "k61_fixture_ok": true,
+  "hand_fixture_ok": true,
+  "bootstrap_seed_changes": true,
+  "protected_sha_ok": {
+    "p2r13_rerank_raw.json": true,
+    "p2r13_rerank_results.json": true,
+    "p2r10_bank.json": true,
+    "p2r11_gold_units.json": true,
+    "p2r14_retrieval_raw.json": true,
+    "p2r14_rerank_results.json": true,
+    "p2r14_gold_units.json": true,
+    "p2r6b_bank.json": true
+  },
+  "report_scan_pass": true,
+  "notes": [
+    "FUSE is deterministic RRF(k=60) of frozen BASE/RERANK orders; no model/retrieval calls",
+    "both banks reused and results visible; post-hoc exploratory; no pooling/no p",
+    "confirmatory_supported=0"
+  ]
+}

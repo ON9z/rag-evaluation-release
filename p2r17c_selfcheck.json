@@ -1,0 +1,65 @@
+{
+  "arm_summary_recomputed": {
+    "NO_CONTEXT": {
+      "score_counts": {
+        "0": 13,
+        "1": 10,
+        "2": 1
+      },
+      "mean_score": 0.5,
+      "halluc": 13,
+      "refusal": 0
+    },
+    "BASE5": {
+      "score_counts": {
+        "0": 0,
+        "1": 15,
+        "2": 9
+      },
+      "mean_score": 1.375,
+      "halluc": 1,
+      "refusal": 2
+    },
+    "RERANK5": {
+      "score_counts": {
+        "0": 0,
+        "1": 11,
+        "2": 13
+      },
+      "mean_score": 1.5417,
+      "halluc": 0,
+      "refusal": 2
+    },
+    "FUSE5": {
+      "score_counts": {
+        "0": 1,
+        "1": 8,
+        "2": 15
+      },
+      "mean_score": 1.5833,
+      "halluc": 1,
+      "refusal": 2
+    },
+    "ORACLE2": {
+      "score_counts": {
+        "0": 1,
+        "1": 4,
+        "2": 19
+      },
+      "mean_score": 1.75,
+      "halluc": 1,
+      "refusal": 0
+    }
+  },
+  "transitions_recomputed": true,
+  "coverage_matrix_recomputed": true,
+  "exposure_flags_zero": true,
+  "judge_batches_valid": 10,
+  "unique_jids": 120,
+  "report_scan_pass": true,
+  "protected_inputs_unchanged": true,
+  "amendment": "judge batch order/jids randomized with seed 20261251 after manifest_pre but before any judge API call; see p2r17c_manifest_pre_amendment.json",
+  "notes": [
+    "LLM-judge rubric score; arm-label blind; single Hy4.1 judge; generator DeepSeek same model as bank author; gold_answer LLM author; n=24; no p/CI/bootstrap; confirmatory_supported=0"
+  ]
+}

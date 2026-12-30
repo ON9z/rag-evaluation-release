@@ -1,0 +1,44 @@
+{
+  "banks": 5,
+  "queries": 67,
+  "BASE_to_BASE_nf_all5": {
+    "per_bank": {
+      "P2R13": 2,
+      "P2R16": 1,
+      "P2R24": 1,
+      "P2R27": 0,
+      "P2R28": 1
+    },
+    "up": 4,
+    "tie": 1,
+    "down": 0
+  },
+  "RERANK_to_RERANK_nf_all5": {
+    "per_bank": {
+      "P2R13": 1,
+      "P2R16": 0,
+      "P2R24": 1,
+      "P2R27": 2,
+      "P2R28": 0
+    },
+    "up": 3,
+    "tie": 2,
+    "down": 0
+  },
+  "FUSE_to_FUSE_nf_all5": {
+    "per_bank": {
+      "P2R13": 1,
+      "P2R16": 0,
+      "P2R24": -1,
+      "P2R27": 0,
+      "P2R28": 1
+    },
+    "up": 2,
+    "tie": 2,
+    "down": 1
+  },
+  "controls_all_pass": true,
+  "title_top5_nf_zero": true,
+  "manifest_unchanged": true,
+  "report_scan_pass": true
+}

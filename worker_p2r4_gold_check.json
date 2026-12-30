@@ -1,0 +1,6897 @@
+{
+ "meta": {
+  "worker": "worker6_p2r4_gold_check",
+  "date": "2026-12-25",
+  "task": "Independent gold-unit verification of p2r3_final24.json against rag_p2_arxiv_bge.db and definitions_v3.py",
+  "normalization": "definitions_v3.N (NFKC -> casefold -> remove Unicode whitespace); used for full-abstract and chunk containment",
+  "cid_convention": "stored acc1/acc2 are 0-based chunk indices = DB chunks.id - 1 (verified on all 48 units)",
+  "files_read_only": [
+   "p2r3_final24.json",
+   "p2r3_pairs36.json",
+   "arxiv_public_docs.json",
+   "rag_p2_arxiv_bge.db",
+   "definitions_v3.py",
+   "p2r3_pilot_validation.json",
+   "p2r3_semantic_audit_results.json",
+   "p2r3_author_reply_1..5.md",
+   "p2r3_semantic_reply_1..8.md",
+   "p2r3_manifest.json",
+   "p2r3_pairs36_meta.json"
+  ],
+  "files_written": [
+   "worker_p2r4_gold_check.json",
+   "worker_p2r4_gold_check.md"
+  ],
+  "file_hashes_sha256": {
+   "p2r3_final24.json": "950302e8dace6048312ac2eebb53119239b72b08b1937589fd5075f03bea7b46",
+   "p2r3_pairs36.json": "7da49577643a062a1e87731a72c1ac39df8ad283044173691c13d0febc41ab5c",
+   "p2r3_pairs36_meta.json": "3ee3235de4c2a97f3a3c0c3fae282d2ddf42d11e52f1cf63b1cf01decc299467",
+   "p2r3_pilot_validation.json": "961be717d983619fb669f059893bd89c6ff24bbbd82a1cd465379c98c1973744",
+   "p2r3_semantic_audit_results.json": "1b41cb1da9ccd96cd987a10fb018f8b54f3c3d0628c4d628a261906f57ec3753",
+   "p2r3_prereg.md": "1a64f3335da4ad9e29d2bddc58e634ba62f8f7717165195df81631860cdf64d7",
+   "p2r3_manifest.json": "e103e0bd043356794492fa48f7bc58fe3a0055082ffefee2bd1e91f1ac826621",
+   "arxiv_public_docs.json": "5bf7d75366d9ac6c2419a20bcdb5c201a8790c41e3b594c285693e46dae1a2bb",
+   "rag_p2_arxiv_bge.db": "96d6a1158eb6d2ccfad268c7b67479acd136bcdca1e1430516a2f815996c000e"
+  },
+  "definitions": {
+   "module": "definitions_v3.py",
+   "DEFINITION_VERSION": "rag-def-v3-20261224",
+   "STATS_DEFINITION_VERSION": "rag-stats-v3.1-20261224",
+   "NORMALIZER_ID": "NFKC_casefold_remove_unicode_ws_v1",
+   "UNICODE_VERSION": "16.0.0",
+   "N_sanity": {
+    "strip_ws_casefold_nfkc": true,
+    "fullwidth_digit_nfkc": true
+   }
+  }
+ },
+ "verdict": {
+  "all_gold_unit_checks_pass": true,
+  "hard_fail_queries": [],
+  "query_flag_fails": {},
+  "unit_expected_pass_fails": {},
+  "unit_informational_nonuniform": {
+   "q1.multi_chunk_hit": {
+    "pass": 1,
+    "fail": 23,
+    "total": 24
+   },
+   "q2.multi_chunk_hit": {
+    "pass": 1,
+    "fail": 23,
+    "total": 24
+   }
+  },
+  "unit_expected_zero_flags_all_zero": {
+   "q1.title_only_in_abstract": true,
+   "q1.stored_eq_raw_db_ids": true,
+   "q1.any_hit_is_title_only_chunk": true,
+   "q1.own_title_hit": true,
+   "q1.partner_full_abstract_hit": true,
+   "q1.partner_chunk_hit_any": true,
+   "q2.title_only_in_abstract": true,
+   "q2.stored_eq_raw_db_ids": true,
+   "q2.any_hit_is_title_only_chunk": true,
+   "q2.own_title_hit": true,
+   "q2.partner_full_abstract_hit": true,
+   "q2.partner_chunk_hit_any": true
+  },
+  "n_anomalies": 5,
+  "blocking_anomalies": []
+ },
+ "query_flag_counts": {
+  "A_ne_B": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "usable_true_note_empty": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "pid_in_pairs36": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "docs_match_pairs36": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "texts_match_docs_json": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "matches_author_reply_7key": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "matches_validation_record": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "audit_matches_results_item": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "clean_definition_ok": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "in_gate_final_set_ids": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "validator_recomputed_pass": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "stored_derived_fields_match_recomputed": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_len_ok": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_in_A_full_abstract": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_appears_ge1_A_chunk": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_acc1_stored_eq_recomputed_cid0": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_acc1_sorted_unique_nonempty": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_no_title_only": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1_no_outside_occurrence": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_len_ok": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_in_B_full_abstract": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_appears_ge1_B_chunk": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_acc2_stored_eq_recomputed_cid0": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_acc2_sorted_unique_nonempty": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_no_title_only": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2_no_outside_occurrence": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  }
+ },
+ "unit_flag_counts": {
+  "q1.len_norm_20_80": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.len_raw_le_100": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.raw_verbatim_in_full_abstract": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.norm_in_full_abstract": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.norm_in_body": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.title_only_in_abstract": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q1.appears_in_ge1_gold_chunk": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.raw_hits_equal_norm_hits": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.stored_eq_recomputed_cid0": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.stored_eq_raw_db_ids": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q1.stored_sorted_unique_nonempty": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.multi_chunk_hit": {
+   "pass": 1,
+   "fail": 23,
+   "total": 24
+  },
+  "q1.any_hit_is_title_only_chunk": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q1.own_title_hit": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q1.no_outside_occurrence": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.no_title_only": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q1.partner_full_abstract_hit": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q1.partner_chunk_hit_any": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q2.len_norm_20_80": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.len_raw_le_100": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.raw_verbatim_in_full_abstract": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.norm_in_full_abstract": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.norm_in_body": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.title_only_in_abstract": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q2.appears_in_ge1_gold_chunk": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.raw_hits_equal_norm_hits": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.stored_eq_recomputed_cid0": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.stored_eq_raw_db_ids": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q2.stored_sorted_unique_nonempty": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.multi_chunk_hit": {
+   "pass": 1,
+   "fail": 23,
+   "total": 24
+  },
+  "q2.any_hit_is_title_only_chunk": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q2.own_title_hit": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q2.no_outside_occurrence": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.no_title_only": {
+   "pass": 24,
+   "fail": 0,
+   "total": 24
+  },
+  "q2.partner_full_abstract_hit": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  },
+  "q2.partner_chunk_hit_any": {
+   "pass": 0,
+   "fail": 24,
+   "total": 24
+  }
+ },
+ "per_query": [
+  {
+   "pid": "RP02",
+   "A_doc": "arxiv:2503.01141",
+   "B_doc": "arxiv:2511.22176",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     616
+    ],
+    "acc2": [
+     599
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      616
+     ],
+     "recomputed": [
+      616
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      599
+     ],
+     "recomputed": [
+      599
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2503.01141",
+     "partner_doc": "arxiv:2511.22176",
+     "quote": "a universal tradeoff between reasoning length and accuracy",
+     "len_norm": 51,
+     "len_raw": 58,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      617
+     ],
+     "gold_chunk_hits_cid0": [
+      616
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      617
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      616
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      616
+     ],
+     "recomputed_acc_cid0": [
+      616
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2511.22176",
+     "partner_doc": "arxiv:2503.01141",
+     "quote": "reduces generated tokens by 2-3x while maintaining accuracy",
+     "len_norm": 52,
+     "len_raw": 59,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      600
+     ],
+     "gold_chunk_hits_cid0": [
+      599
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      600
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      599
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      599
+     ],
+     "recomputed_acc_cid0": [
+      599
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP03",
+   "A_doc": "arxiv:2410.12609",
+   "B_doc": "arxiv:2510.01510",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     897
+    ],
+    "acc2": [
+     859
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      897
+     ],
+     "recomputed": [
+      897
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      859
+     ],
+     "recomputed": [
+      859
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2410.12609",
+     "partner_doc": "arxiv:2510.01510",
+     "quote": "a novel mechanism addressing the inherent semantic isolation",
+     "len_norm": 53,
+     "len_raw": 60,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      898
+     ],
+     "gold_chunk_hits_cid0": [
+      897
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      898
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      897
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      897
+     ],
+     "recomputed_acc_cid0": [
+      897
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2510.01510",
+     "partner_doc": "arxiv:2410.12609",
+     "quote": "To overcome this limitation, we introduce probabilistic node-relation equivariance",
+     "len_norm": 74,
+     "len_raw": 82,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      860
+     ],
+     "gold_chunk_hits_cid0": [
+      859
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      860
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      859
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      859
+     ],
+     "recomputed_acc_cid0": [
+      859
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP04",
+   "A_doc": "arxiv:2410.13116",
+   "B_doc": "arxiv:2502.19339",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     503
+    ],
+    "acc2": [
+     559
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      503
+     ],
+     "recomputed": [
+      503
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      559
+     ],
+     "recomputed": [
+      559
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 3,
+     "recomputed": 3,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 3,
+     "recomputed": 3,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2410.13116",
+     "partner_doc": "arxiv:2502.19339",
+     "quote": "fine-grained feedback significantly improves summary generation",
+     "len_norm": 58,
+     "len_raw": 63,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      504
+     ],
+     "gold_chunk_hits_cid0": [
+      503
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      504
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      503
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      503
+     ],
+     "recomputed_acc_cid0": [
+      503
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2502.19339",
+     "partner_doc": "arxiv:2410.13116",
+     "quote": "widely recognized automatic metrics, including ROUGE-1, ROUGE-2, ROUGE-L",
+     "len_norm": 65,
+     "len_raw": 72,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      560
+     ],
+     "gold_chunk_hits_cid0": [
+      559
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      560
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      559
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      559
+     ],
+     "recomputed_acc_cid0": [
+      559
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP05",
+   "A_doc": "arxiv:2306.02136",
+   "B_doc": "arxiv:2511.08616",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1346
+    ],
+    "acc2": [
+     1353
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1346
+     ],
+     "recomputed": [
+      1346
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1353
+     ],
+     "recomputed": [
+      1353
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [
+    "A_doc arxiv:2306.02136 has title-only chunk 1346 and chunk 1347 whose text is title+\"\\n\\n\"+abstract (503 chars); quote1 is in abstract body, matched chunk 1347, stored acc1=[1346]=db_id-1; not title-only"
+   ],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2306.02136",
+     "partner_doc": "arxiv:2511.08616",
+     "quote": "We find that sentiment is an effective factor in predicting market movement.",
+     "len_norm": 65,
+     "len_raw": 76,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1347
+     ],
+     "gold_chunk_hits_cid0": [
+      1346
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1347
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1346
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1346
+     ],
+     "recomputed_acc_cid0": [
+      1346
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2511.08616",
+     "partner_doc": "arxiv:2306.02136",
+     "quote": "convert stock price data into textual annotations",
+     "len_norm": 43,
+     "len_raw": 49,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1354
+     ],
+     "gold_chunk_hits_cid0": [
+      1353
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1354
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1353
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1353
+     ],
+     "recomputed_acc_cid0": [
+      1353
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP06",
+   "A_doc": "arxiv:2507.22729",
+   "B_doc": "arxiv:2607.00171",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1451
+    ],
+    "acc2": [
+     1505
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1451
+     ],
+     "recomputed": [
+      1451
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1505
+     ],
+     "recomputed": [
+      1505
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2507.22729",
+     "partner_doc": "arxiv:2607.00171",
+     "quote": "fine-tuning shifts focus from prompt tokens to semantically relevant words",
+     "len_norm": 65,
+     "len_raw": 74,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1452
+     ],
+     "gold_chunk_hits_cid0": [
+      1451
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1452
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1451
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1451
+     ],
+     "recomputed_acc_cid0": [
+      1451
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2607.00171",
+     "partner_doc": "arxiv:2507.22729",
+     "quote": "performance varies substantially across languages, text lengths, and linguistic phenomena",
+     "len_norm": 80,
+     "len_raw": 89,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1506
+     ],
+     "gold_chunk_hits_cid0": [
+      1505
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1506
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1505
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1505
+     ],
+     "recomputed_acc_cid0": [
+      1505
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP07",
+   "A_doc": "arxiv:2505.12831",
+   "B_doc": "arxiv:2510.09293",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1465
+    ],
+    "acc2": [
+     1440
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1465
+     ],
+     "recomputed": [
+      1465
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1440
+     ],
+     "recomputed": [
+      1440
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2505.12831",
+     "partner_doc": "arxiv:2510.09293",
+     "quote": "steer existing prompts to encode the core semantics of the sentence",
+     "len_norm": 57,
+     "len_raw": 67,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1466
+     ],
+     "gold_chunk_hits_cid0": [
+      1465
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1466
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1465
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1465
+     ],
+     "recomputed_acc_cid0": [
+      1465
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2510.09293",
+     "partner_doc": "arxiv:2505.12831",
+     "quote": "one representing the explicit semantics and the other representing the implicit semantics",
+     "len_norm": 78,
+     "len_raw": 89,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1441
+     ],
+     "gold_chunk_hits_cid0": [
+      1440
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1441
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1440
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1440
+     ],
+     "recomputed_acc_cid0": [
+      1440
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP08",
+   "A_doc": "arxiv:2506.06971",
+   "B_doc": "arxiv:2509.21284",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 1,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     587
+    ],
+    "acc2": [
+     667
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      587
+     ],
+     "recomputed": [
+      587
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      667
+     ],
+     "recomputed": [
+      667
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2506.06971",
+     "partner_doc": "arxiv:2509.21284",
+     "quote": "others surprisingly improve model accuracy by up to 35.3%",
+     "len_norm": 49,
+     "len_raw": 57,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      588
+     ],
+     "gold_chunk_hits_cid0": [
+      587
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      588
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      587
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      587
+     ],
+     "recomputed_acc_cid0": [
+      587
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2509.21284",
+     "partner_doc": "arxiv:2506.06971",
+     "quote": "This upper bound is positively correlated with the number of reasoning steps in the CoT",
+     "len_norm": 73,
+     "len_raw": 87,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      668
+     ],
+     "gold_chunk_hits_cid0": [
+      667
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      668
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      667
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      667
+     ],
+     "recomputed_acc_cid0": [
+      667
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP09",
+   "A_doc": "arxiv:2502.15543",
+   "B_doc": "arxiv:2506.08938",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 1,
+    "raw_lcs": 11,
+    "max_token_run": 0,
+    "masked_spans": [
+     "FaithfulRAG",
+     "ParamMute"
+    ],
+    "flags": [],
+    "acc1": [
+     30
+    ],
+    "acc2": [
+     3
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      30
+     ],
+     "recomputed": [
+      30
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      3
+     ],
+     "recomputed": [
+      3
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 11,
+     "recomputed": 11,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [
+      "FaithfulRAG",
+      "ParamMute"
+     ],
+     "recomputed": [
+      "FaithfulRAG",
+      "ParamMute"
+     ],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2502.15543",
+     "partner_doc": "arxiv:2506.08938",
+     "quote": "suppressing the activation of unfaithfulness-associated FFNs",
+     "len_norm": 55,
+     "len_raw": 60,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      31
+     ],
+     "gold_chunk_hits_cid0": [
+      30
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      31
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      30
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      30
+     ],
+     "recomputed_acc_cid0": [
+      30
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2506.08938",
+     "partner_doc": "arxiv:2502.15543",
+     "quote": "identifies conflicting knowledge at the fact level and designs a self-thinking process",
+     "len_norm": 75,
+     "len_raw": 86,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      4
+     ],
+     "gold_chunk_hits_cid0": [
+      3
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      4
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      3
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      3
+     ],
+     "recomputed_acc_cid0": [
+      3
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP13",
+   "A_doc": "arxiv:2410.23841",
+   "B_doc": "arxiv:2505.13950",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     117
+    ],
+    "acc2": [
+     107
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      117
+     ],
+     "recomputed": [
+      117
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      107
+     ],
+     "recomputed": [
+      107
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2410.23841",
+     "partner_doc": "arxiv:2505.13950",
+     "quote": "generally surpass retrieval models in instruction following, they still face challenges",
+     "len_norm": 77,
+     "len_raw": 87,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      118
+     ],
+     "gold_chunk_hits_cid0": [
+      117
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      118
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      117
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      117
+     ],
+     "recomputed_acc_cid0": [
+      117
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.13950",
+     "partner_doc": "arxiv:2410.23841",
+     "quote": "BM25 and reranker models demonstrate greater robustness to such positional variation",
+     "len_norm": 74,
+     "len_raw": 84,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      108
+     ],
+     "gold_chunk_hits_cid0": [
+      107
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      108
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      107
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      107
+     ],
+     "recomputed_acc_cid0": [
+      107
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP14",
+   "A_doc": "arxiv:2506.21597",
+   "B_doc": "arxiv:2510.18468",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 3,
+    "raw_lcs": 10,
+    "max_token_run": 1,
+    "masked_spans": [
+     "ClinIQLink"
+    ],
+    "flags": [],
+    "acc1": [
+     199
+    ],
+    "acc2": [
+     252
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      199
+     ],
+     "recomputed": [
+      199
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      252
+     ],
+     "recomputed": [
+      252
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 3,
+     "recomputed": 3,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 10,
+     "recomputed": 10,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [
+      "ClinIQLink"
+     ],
+     "recomputed": [
+      "ClinIQLink"
+     ],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2506.21597",
+     "partner_doc": "arxiv:2510.18468",
+     "quote": "supplies 4,978 expert-verified, medical source-grounded question-answer pairs",
+     "len_norm": 71,
+     "len_raw": 77,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      200
+     ],
+     "gold_chunk_hits_cid0": [
+      199
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      200
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      199
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      199
+     ],
+     "recomputed_acc_cid0": [
+      199
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2510.18468",
+     "partner_doc": "arxiv:2506.21597",
+     "quote": "on both open and multiple-choice question answering tasks",
+     "len_norm": 50,
+     "len_raw": 57,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      253
+     ],
+     "gold_chunk_hits_cid0": [
+      252
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      253
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      252
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      252
+     ],
+     "recomputed_acc_cid0": [
+      252
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP16",
+   "A_doc": "arxiv:2503.01468",
+   "B_doc": "arxiv:2507.08793",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 4,
+    "max_token_run": 0,
+    "masked_spans": [
+     "ORAC",
+     "EPPO"
+    ],
+    "flags": [],
+    "acc1": [
+     1189
+    ],
+    "acc2": [
+     1193
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1189
+     ],
+     "recomputed": [
+      1189
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1193
+     ],
+     "recomputed": [
+      1193
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 4,
+     "recomputed": 4,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [
+      "ORAC",
+      "EPPO"
+     ],
+     "recomputed": [
+      "ORAC",
+      "EPPO"
+     ],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [
+    "masked_spans stored order [ORAC,EPPO] vs fresh-process recompute [EPPO,ORAC]; set-equal; equal-length tie order is hash-seed dependent in validator"
+   ],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2503.01468",
+     "partner_doc": "arxiv:2507.08793",
+     "quote": "probabilistic interpretation of the advantage function enables optimistic exploration",
+     "len_norm": 77,
+     "len_raw": 85,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1190
+     ],
+     "gold_chunk_hits_cid0": [
+      1189
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1190
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1189
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1189
+     ],
+     "recomputed_acc_cid0": [
+      1189
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2507.08793",
+     "partner_doc": "arxiv:2503.01468",
+     "quote": "constructs an exploratory policy by maximising a local upper confidence bound",
+     "len_norm": 67,
+     "len_raw": 77,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1194
+     ],
+     "gold_chunk_hits_cid0": [
+      1193
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1194
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1193
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1193
+     ],
+     "recomputed_acc_cid0": [
+      1193
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP17",
+   "A_doc": "arxiv:2507.16572",
+   "B_doc": "arxiv:2509.14735",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1210
+    ],
+    "acc2": [
+     1243
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1210
+     ],
+     "recomputed": [
+      1210
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1243
+     ],
+     "recomputed": [
+      1243
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2507.16572",
+     "partner_doc": "arxiv:2509.14735",
+     "quote": "vision encoders successfully capture physical plausibility cues",
+     "len_norm": 57,
+     "len_raw": 63,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1211
+     ],
+     "gold_chunk_hits_cid0": [
+      1210
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1211
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1210
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1210
+     ],
+     "recomputed_acc_cid0": [
+      1210
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2509.14735",
+     "partner_doc": "arxiv:2507.16572",
+     "quote": "language prior conflict, a mismatch between the inherent language priors",
+     "len_norm": 63,
+     "len_raw": 72,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1244
+     ],
+     "gold_chunk_hits_cid0": [
+      1243
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1244
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1243
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1243
+     ],
+     "recomputed_acc_cid0": [
+      1243
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP18",
+   "A_doc": "arxiv:2504.03165",
+   "B_doc": "arxiv:2505.24388",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     86
+    ],
+    "acc2": [
+     25
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      86
+     ],
+     "recomputed": [
+      86
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      25
+     ],
+     "recomputed": [
+      25
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2504.03165",
+     "partner_doc": "arxiv:2505.24388",
+     "quote": "while simultaneously removing irrelevant information and redundant content",
+     "len_norm": 67,
+     "len_raw": 74,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      87
+     ],
+     "gold_chunk_hits_cid0": [
+      86
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      87
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      86
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      86
+     ],
+     "recomputed_acc_cid0": [
+      86
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.24388",
+     "partner_doc": "arxiv:2504.03165",
+     "quote": "extracts key clues from retrieved content and generates multiple reasoning paths",
+     "len_norm": 70,
+     "len_raw": 80,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      26
+     ],
+     "gold_chunk_hits_cid0": [
+      25
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      26
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      25
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      25
+     ],
+     "recomputed_acc_cid0": [
+      25
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP19",
+   "A_doc": "arxiv:2505.16838",
+   "B_doc": "arxiv:2505.22113",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     650
+    ],
+    "acc2": [
+     640,
+     641
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      650
+     ],
+     "recomputed": [
+      650
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      640,
+      641
+     ],
+     "recomputed": [
+      640,
+      641
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [
+    "quote2 multi-chunk hit in overlap zone cid0=[640, 641] (db ids [641, 642])"
+   ],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2505.16838",
+     "partner_doc": "arxiv:2505.22113",
+     "quote": "significantly reduces token usage while maintaining comparable reasoning accuracy",
+     "len_norm": 73,
+     "len_raw": 81,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      651
+     ],
+     "gold_chunk_hits_cid0": [
+      650
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      651
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      650
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      650
+     ],
+     "recomputed_acc_cid0": [
+      650
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.22113",
+     "partner_doc": "arxiv:2505.16838",
+     "quote": "most LRMs exhibit overthinking in handling easy questions",
+     "len_norm": 50,
+     "len_raw": 57,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      641,
+      642
+     ],
+     "gold_chunk_hits_cid0": [
+      640,
+      641
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      641,
+      642
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      640,
+      641
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 2,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      640,
+      641
+     ],
+     "recomputed_acc_cid0": [
+      640,
+      641
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": true,
+     "multi_chunk_detail": {
+      "hit_db_ids": [
+       641,
+       642
+      ],
+      "hit_cid0": [
+       640,
+       641
+      ],
+      "adjacent_db_ids": true,
+      "distinct_chunk_texts": true,
+      "quote_body_span": [
+       826,
+       883
+      ],
+      "windows": [
+       {
+        "db_id": 641,
+        "body_start": 401,
+        "body_end": 900
+       },
+       {
+        "db_id": 642,
+        "body_start": 800,
+        "body_end": 1109
+       }
+      ],
+      "span_inside_all_windows": true,
+      "window_intersection": [
+       800,
+       900
+      ],
+      "intersection_len": 100
+     },
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP20",
+   "A_doc": "arxiv:2504.15253",
+   "B_doc": "arxiv:2505.16003",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     332
+    ],
+    "acc2": [
+     264
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      332
+     ],
+     "recomputed": [
+      332
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      264
+     ],
+     "recomputed": [
+      264
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 3,
+     "recomputed": 3,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 3,
+     "recomputed": 3,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2504.15253",
+     "partner_doc": "arxiv:2505.16003",
+     "quote": "they are consistently worse than process reward models in beam search procedures",
+     "len_norm": 69,
+     "len_raw": 80,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      333
+     ],
+     "gold_chunk_hits_cid0": [
+      332
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      333
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      332
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      332
+     ],
+     "recomputed_acc_cid0": [
+      332
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.16003",
+     "partner_doc": "arxiv:2504.15253",
+     "quote": "exhibiting weak or even negative correlation with human judgments",
+     "len_norm": 57,
+     "len_raw": 65,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      265
+     ],
+     "gold_chunk_hits_cid0": [
+      264
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      265
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      264
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      264
+     ],
+     "recomputed_acc_cid0": [
+      264
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP25",
+   "A_doc": "arxiv:2503.05306",
+   "B_doc": "arxiv:2505.18447",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1136
+    ],
+    "acc2": [
+     1198
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1136
+     ],
+     "recomputed": [
+      1136
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1198
+     ],
+     "recomputed": [
+      1198
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2503.05306",
+     "partner_doc": "arxiv:2505.18447",
+     "quote": "framing PbRL as a two-player game between a policy and a model",
+     "len_norm": 51,
+     "len_raw": 62,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1137
+     ],
+     "gold_chunk_hits_cid0": [
+      1136
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1137
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1136
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1136
+     ],
+     "recomputed_acc_cid0": [
+      1136
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.18447",
+     "partner_doc": "arxiv:2503.05306",
+     "quote": "constructs and optimizes a conservative estimation of the target domain's performance",
+     "len_norm": 75,
+     "len_raw": 85,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1199
+     ],
+     "gold_chunk_hits_cid0": [
+      1198
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1199
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1198
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1198
+     ],
+     "recomputed_acc_cid0": [
+      1198
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP26",
+   "A_doc": "arxiv:2411.14517",
+   "B_doc": "arxiv:2509.01606",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 1,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [
+     "multi_interrogative_suspect"
+    ],
+    "acc1": [
+     1500
+    ],
+    "acc2": [
+     1438
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1500
+     ],
+     "recomputed": [
+      1500
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1438
+     ],
+     "recomputed": [
+      1438
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [
+      "multi_interrogative_suspect"
+     ],
+     "recomputed": [
+      "multi_interrogative_suspect"
+     ],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2411.14517",
+     "partner_doc": "arxiv:2509.01606",
+     "quote": "accurately estimated by simply computing the cosine similarity to the modality mean vector",
+     "len_norm": 78,
+     "len_raw": 90,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1501
+     ],
+     "gold_chunk_hits_cid0": [
+      1500
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1501
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1500
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1500
+     ],
+     "recomputed_acc_cid0": [
+      1500
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2509.01606",
+     "partner_doc": "arxiv:2411.14517",
+     "quote": "which are not predictive of their performance on specific tasks",
+     "len_norm": 54,
+     "len_raw": 63,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1439
+     ],
+     "gold_chunk_hits_cid0": [
+      1438
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1439
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1438
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1438
+     ],
+     "recomputed_acc_cid0": [
+      1438
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP27",
+   "A_doc": "arxiv:2502.16328",
+   "B_doc": "arxiv:2508.17448",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1143,
+     1144
+    ],
+    "acc2": [
+     1153
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1143,
+      1144
+     ],
+     "recomputed": [
+      1143,
+      1144
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1153
+     ],
+     "recomputed": [
+      1153
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [
+    "quote1 multi-chunk hit in overlap zone cid0=[1143, 1144] (db ids [1144, 1145])"
+   ],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2502.16328",
+     "partner_doc": "arxiv:2508.17448",
+     "quote": "uses optimal transport theory to quantify the uncertainty associated with actions",
+     "len_norm": 71,
+     "len_raw": 81,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1144,
+      1145
+     ],
+     "gold_chunk_hits_cid0": [
+      1143,
+      1144
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1144,
+      1145
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1143,
+      1144
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 2,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1143,
+      1144
+     ],
+     "recomputed_acc_cid0": [
+      1143,
+      1144
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": true,
+     "multi_chunk_detail": {
+      "hit_db_ids": [
+       1144,
+       1145
+      ],
+      "hit_cid0": [
+       1143,
+       1144
+      ],
+      "adjacent_db_ids": true,
+      "distinct_chunk_texts": true,
+      "quote_body_span": [
+       402,
+       483
+      ],
+      "windows": [
+       {
+        "db_id": 1144,
+        "body_start": 0,
+        "body_end": 499
+       },
+       {
+        "db_id": 1145,
+        "body_start": 400,
+        "body_end": 900
+       }
+      ],
+      "span_inside_all_windows": true,
+      "window_intersection": [
+       400,
+       499
+      ],
+      "intersection_len": 99
+     },
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2508.17448",
+     "partner_doc": "arxiv:2502.16328",
+     "quote": "operates directly on the primal problem without relying on dual formulations",
+     "len_norm": 66,
+     "len_raw": 76,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1154
+     ],
+     "gold_chunk_hits_cid0": [
+      1153
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1154
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1153
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1153
+     ],
+     "recomputed_acc_cid0": [
+      1153
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP28",
+   "A_doc": "arxiv:2411.06254",
+   "B_doc": "arxiv:2505.13757",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     121
+    ],
+    "acc2": [
+     151
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      121
+     ],
+     "recomputed": [
+      121
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      151
+     ],
+     "recomputed": [
+      151
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2411.06254",
+     "partner_doc": "arxiv:2505.13757",
+     "quote": "selects and aggregates the most relevant blocks together with each document's summarization",
+     "len_norm": 80,
+     "len_raw": 91,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      122
+     ],
+     "gold_chunk_hits_cid0": [
+      121
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      122
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      121
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      121
+     ],
+     "recomputed_acc_cid0": [
+      121
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.13757",
+     "partner_doc": "arxiv:2411.06254",
+     "quote": "explore compact document representations based on semantic features",
+     "len_norm": 60,
+     "len_raw": 67,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      152
+     ],
+     "gold_chunk_hits_cid0": [
+      151
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      152
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      151
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      151
+     ],
+     "recomputed_acc_cid0": [
+      151
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP29",
+   "A_doc": "arxiv:2412.00966",
+   "B_doc": "arxiv:2505.22293",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     457
+    ],
+    "acc2": [
+     431
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      457
+     ],
+     "recomputed": [
+      457
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      431
+     ],
+     "recomputed": [
+      431
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2412.00966",
+     "partner_doc": "arxiv:2505.22293",
+     "quote": "access to only: a) parallel Bible data, b) a bilingual dictionary",
+     "len_norm": 55,
+     "len_raw": 65,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      458
+     ],
+     "gold_chunk_hits_cid0": [
+      457
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      458
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      457
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      457
+     ],
+     "recomputed_acc_cid0": [
+      457
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2505.22293",
+     "partner_doc": "arxiv:2412.00966",
+     "quote": "segments input and retrieves translation examples based on syntactic coverage",
+     "len_norm": 68,
+     "len_raw": 77,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      432
+     ],
+     "gold_chunk_hits_cid0": [
+      431
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      432
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      431
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      431
+     ],
+     "recomputed_acc_cid0": [
+      431
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP31",
+   "A_doc": "arxiv:2505.18683",
+   "B_doc": "arxiv:2507.12672",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     437
+    ],
+    "acc2": [
+     445
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      437
+     ],
+     "recomputed": [
+      437
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      445
+     ],
+     "recomputed": [
+      445
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2505.18683",
+     "partner_doc": "arxiv:2507.12672",
+     "quote": "post-editing guided by existing glossaries and translation memories",
+     "len_norm": 60,
+     "len_raw": 67,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      438
+     ],
+     "gold_chunk_hits_cid0": [
+      437
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      438
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      437
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      437
+     ],
+     "recomputed_acc_cid0": [
+      437
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2507.12672",
+     "partner_doc": "arxiv:2505.18683",
+     "quote": "fine-tuning capabilities for including a new language into a large language model system",
+     "len_norm": 76,
+     "len_raw": 88,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      446
+     ],
+     "gold_chunk_hits_cid0": [
+      445
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      446
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      445
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      445
+     ],
+     "recomputed_acc_cid0": [
+      445
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP32",
+   "A_doc": "arxiv:2509.20804",
+   "B_doc": "arxiv:2510.19340",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "acc1": [
+     1417
+    ],
+    "acc2": [
+     1382
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      1417
+     ],
+     "recomputed": [
+      1417
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      1382
+     ],
+     "recomputed": [
+      1382
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [],
+     "recomputed": [],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2509.20804",
+     "partner_doc": "arxiv:2510.19340",
+     "quote": "the transformer models show huge variation as seeds are changed",
+     "len_norm": 54,
+     "len_raw": 63,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1418
+     ],
+     "gold_chunk_hits_cid0": [
+      1417
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1418
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1417
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1417
+     ],
+     "recomputed_acc_cid0": [
+      1417
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2510.19340",
+     "partner_doc": "arxiv:2509.20804",
+     "quote": "performance varies across models",
+     "len_norm": 29,
+     "len_raw": 32,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      1383
+     ],
+     "gold_chunk_hits_cid0": [
+      1382
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      1383
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      1382
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      1382
+     ],
+     "recomputed_acc_cid0": [
+      1382
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP34",
+   "A_doc": "arxiv:2501.13726",
+   "B_doc": "arxiv:2502.11811",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 3,
+    "raw_lcs": 10,
+    "max_token_run": 1,
+    "masked_spans": [
+     "CompSelect"
+    ],
+    "flags": [],
+    "acc1": [
+     48
+    ],
+    "acc2": [
+     72
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      48
+     ],
+     "recomputed": [
+      48
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      72
+     ],
+     "recomputed": [
+      72
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 3,
+     "recomputed": 3,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 10,
+     "recomputed": 10,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 1,
+     "recomputed": 1,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [
+      "CompSelect"
+     ],
+     "recomputed": [
+      "CompSelect"
+     ],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2501.13726",
+     "partner_doc": "arxiv:2502.11811",
+     "quote": "adaptively leverage multi-source knowledge based on retrieval relevance",
+     "len_norm": 64,
+     "len_raw": 71,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      49
+     ],
+     "gold_chunk_hits_cid0": [
+      48
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      49
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      48
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      48
+     ],
+     "recomputed_acc_cid0": [
+      48
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2502.11811",
+     "partner_doc": "arxiv:2501.13726",
+     "quote": "consisting of a clue extractor, a reranker, and a truncator.",
+     "len_norm": 51,
+     "len_raw": 60,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      73
+     ],
+     "gold_chunk_hits_cid0": [
+      72
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      73
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      72
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      72
+     ],
+     "recomputed_acc_cid0": [
+      72
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  },
+  {
+   "pid": "RP35",
+   "A_doc": "arxiv:2506.12538",
+   "B_doc": "arxiv:2510.07238",
+   "flags": {
+    "A_ne_B": true,
+    "usable_true_note_empty": true,
+    "pid_in_pairs36": true,
+    "docs_match_pairs36": true,
+    "texts_match_docs_json": true,
+    "matches_author_reply_7key": true,
+    "matches_validation_record": true,
+    "audit_matches_results_item": true,
+    "clean_definition_ok": true,
+    "in_gate_final_set_ids": true,
+    "validator_recomputed_pass": true,
+    "stored_derived_fields_match_recomputed": true,
+    "q1_len_ok": true,
+    "q1_in_A_full_abstract": true,
+    "q1_appears_ge1_A_chunk": true,
+    "q1_acc1_stored_eq_recomputed_cid0": true,
+    "q1_acc1_sorted_unique_nonempty": true,
+    "q1_no_title_only": true,
+    "q1_no_outside_occurrence": true,
+    "q2_len_ok": true,
+    "q2_in_B_full_abstract": true,
+    "q2_appears_ge1_B_chunk": true,
+    "q2_acc2_stored_eq_recomputed_cid0": true,
+    "q2_acc2_sorted_unique_nonempty": true,
+    "q2_no_title_only": true,
+    "q2_no_outside_occurrence": true
+   },
+   "hard_fail_reasons_recomputed": [],
+   "overall_ok": true,
+   "validator_recomputed": {
+    "max_lcs": 0,
+    "raw_lcs": 13,
+    "max_token_run": 0,
+    "masked_spans": [
+     "RealFactBench"
+    ],
+    "flags": [],
+    "acc1": [
+     345
+    ],
+    "acc2": [
+     298
+    ]
+   },
+   "stored_vs_recomputed": {
+    "acc1": {
+     "stored": [
+      345
+     ],
+     "recomputed": [
+      345
+     ],
+     "match": true
+    },
+    "acc2": {
+     "stored": [
+      298
+     ],
+     "recomputed": [
+      298
+     ],
+     "match": true
+    },
+    "max_lcs": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "raw_lcs": {
+     "stored": 13,
+     "recomputed": 13,
+     "match": true
+    },
+    "max_token_run": {
+     "stored": 0,
+     "recomputed": 0,
+     "match": true
+    },
+    "flags": {
+     "stored": [],
+     "recomputed": [],
+     "match": true
+    },
+    "masked_spans": {
+     "stored": [
+      "RealFactBench"
+     ],
+     "recomputed": [
+      "RealFactBench"
+     ],
+     "match_set": true,
+     "match_exact_order": true
+    }
+   },
+   "anomalies": [],
+   "units": {
+    "quote1": {
+     "gold_doc": "arxiv:2506.12538",
+     "partner_doc": "arxiv:2510.07238",
+     "quote": "6K high-quality claims drawn from authoritative sources, encompassing multimodal content",
+     "len_norm": 79,
+     "len_raw": 88,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      346
+     ],
+     "gold_chunk_hits_cid0": [
+      345
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      346
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      345
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      345
+     ],
+     "recomputed_acc_cid0": [
+      345
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    },
+    "quote2": {
+     "gold_doc": "arxiv:2510.07238",
+     "partner_doc": "arxiv:2506.12538",
+     "quote": "a considerable portion of samples in the widely used factuality benchmarks are outdated",
+     "len_norm": 75,
+     "len_raw": 87,
+     "len_norm_20_80": true,
+     "len_raw_le_100": true,
+     "raw_verbatim_in_full_abstract": true,
+     "norm_in_full_abstract": true,
+     "norm_in_body": true,
+     "norm_in_title": false,
+     "title_only_in_abstract": false,
+     "gold_chunk_hits_db_id": [
+      299
+     ],
+     "gold_chunk_hits_cid0": [
+      298
+     ],
+     "raw_exact_chunk_hits_db_id": [
+      299
+     ],
+     "raw_exact_chunk_hits_cid0": [
+      298
+     ],
+     "raw_hits_equal_norm_hits": true,
+     "gold_chunk_hit_count": 1,
+     "appears_in_ge1_gold_chunk": true,
+     "stored_acc": [
+      298
+     ],
+     "recomputed_acc_cid0": [
+      298
+     ],
+     "stored_eq_recomputed_cid0": true,
+     "stored_eq_raw_db_ids": false,
+     "stored_sorted_unique_nonempty": true,
+     "multi_chunk_hit": false,
+     "multi_chunk_detail": null,
+     "hit_chunk_db_ids_that_are_title_only": [],
+     "any_hit_is_title_only_chunk": false,
+     "all_hits_are_title_only_chunks": false,
+     "partner_chunk_hits_db_id": [],
+     "partner_full_abstract_hit": false,
+     "outside_chunk_hits": [],
+     "outside_full_abstract_docs": [],
+     "outside_title_docs": [],
+     "own_title_hit": false,
+     "no_outside_occurrence": true,
+     "no_title_only": true
+    }
+   }
+  }
+ ],
+ "outside_occurrences": {
+  "n_quotes_checked": 48,
+  "n_quotes_with_any_outside_hit": 0,
+  "hits": [],
+  "chunks_scanned": 1524,
+  "docs_scanned_fulltext": 330,
+  "note": "Checked N(quote) in N(chunk.text) for all 1524 chunks of other docs AND N(quote) in N(doc.text) for all 329 other full abstracts AND in other titles; 0 hits."
+ },
+ "title_only_and_duplicates": {
+  "own_title_hits": 0,
+  "hit_is_title_only_chunk_units": 0,
+  "duplicate_chunk_texts_within_doc": 0,
+  "duplicate_chunk_texts_across_docs": 0,
+  "duplicate_chunk_norm_texts": 0,
+  "title_only_chunks_corpus": 330,
+  "corpus_coverage_anomaly_docs": [
+   {
+    "doc_id": "arxiv:2612.35459",
+    "n_chunks": 5,
+    "body_len": 1438,
+    "body_covered": false,
+    "uncovered_normchars": 46,
+    "uncovered_intervals": [
+     [
+      0,
+      46
+     ]
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": false,
+    "in_pairs36_docs": false
+   },
+   {
+    "doc_id": "arxiv:2411.03888",
+    "n_chunks": 8,
+    "body_len": 1986,
+    "body_covered": false,
+    "uncovered_normchars": 2,
+    "uncovered_intervals": [
+     [
+      143,
+      144
+     ],
+     [
+      1932,
+      1933
+     ]
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": false,
+    "in_pairs36_docs": false
+   },
+   {
+    "doc_id": "arxiv:2306.02136",
+    "n_chunks": 2,
+    "body_len": 413,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_embedded_chunks": [
+     {
+      "db_id": 1347,
+      "len": 503,
+      "head": "Financial sentiment analysis using FinBERT with application "
+     }
+    ],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": true,
+    "in_pairs36_docs": true
+   },
+   {
+    "doc_id": "arxiv:2612.34377",
+    "n_chunks": 4,
+    "body_len": 1163,
+    "body_covered": false,
+    "uncovered_normchars": 46,
+    "uncovered_intervals": [
+     [
+      0,
+      46
+     ]
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": false,
+    "in_pairs36_docs": true
+   }
+  ]
+ },
+ "multi_chunk_hits": [
+  {
+   "pid": "RP19",
+   "unit": "quote2",
+   "quote": "most LRMs exhibit overthinking in handling easy questions",
+   "stored_acc": [
+    640,
+    641
+   ],
+   "hit_db_ids": [
+    641,
+    642
+   ],
+   "hit_cid0": [
+    640,
+    641
+   ],
+   "adjacent_db_ids": true,
+   "distinct_chunk_texts": true,
+   "quote_body_span": [
+    826,
+    883
+   ],
+   "windows": [
+    {
+     "db_id": 641,
+     "body_start": 401,
+     "body_end": 900
+    },
+    {
+     "db_id": 642,
+     "body_start": 800,
+     "body_end": 1109
+    }
+   ],
+   "span_inside_all_windows": true,
+   "window_intersection": [
+    800,
+    900
+   ],
+   "intersection_len": 100
+  },
+  {
+   "pid": "RP27",
+   "unit": "quote1",
+   "quote": "uses optimal transport theory to quantify the uncertainty associated with actions",
+   "stored_acc": [
+    1143,
+    1144
+   ],
+   "hit_db_ids": [
+    1144,
+    1145
+   ],
+   "hit_cid0": [
+    1143,
+    1144
+   ],
+   "adjacent_db_ids": true,
+   "distinct_chunk_texts": true,
+   "quote_body_span": [
+    402,
+    483
+   ],
+   "windows": [
+    {
+     "db_id": 1144,
+     "body_start": 0,
+     "body_end": 499
+    },
+    {
+     "db_id": 1145,
+     "body_start": 400,
+     "body_end": 900
+    }
+   ],
+   "span_inside_all_windows": true,
+   "window_intersection": [
+    400,
+    499
+   ],
+   "intersection_len": 99
+  }
+ ],
+ "doc_reuse": {
+  "slots": 48,
+  "distinct_docs": 48,
+  "reuse_count": 0,
+  "reused_docs": [],
+  "within_query_A_eq_B_count": 0,
+  "within_query_A_ne_B_count": 24,
+  "distinct_A_docs": 24,
+  "distinct_B_docs": 24,
+  "A_set_eq_B_set": false
+ },
+ "db_and_corpus_checks": {
+  "n_chunks": 1524,
+  "n_docs": 330,
+  "id_min": 1,
+  "id_max": 1524,
+  "ids_contiguous_1_to_n": true,
+  "row_order_equals_id_order": true,
+  "db_doc_set_equals_docs_json": true,
+  "docs_json_n": 330,
+  "docs_json_unique_ids": true,
+  "duplicate_chunk_texts_within_doc": 0,
+  "duplicate_chunk_texts_across_docs": 0,
+  "duplicate_chunk_norm_texts": 0,
+  "coverage_gap_or_anomaly_docs": [
+   {
+    "doc_id": "arxiv:2612.35459",
+    "n_chunks": 5,
+    "body_len": 1438,
+    "body_covered": false,
+    "uncovered_normchars": 46,
+    "uncovered_intervals": [
+     [
+      0,
+      46
+     ]
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": false,
+    "in_pairs36_docs": false
+   },
+   {
+    "doc_id": "arxiv:2411.03888",
+    "n_chunks": 8,
+    "body_len": 1986,
+    "body_covered": false,
+    "uncovered_normchars": 2,
+    "uncovered_intervals": [
+     [
+      143,
+      144
+     ],
+     [
+      1932,
+      1933
+     ]
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": false,
+    "in_pairs36_docs": false
+   },
+   {
+    "doc_id": "arxiv:2306.02136",
+    "n_chunks": 2,
+    "body_len": 413,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_embedded_chunks": [
+     {
+      "db_id": 1347,
+      "len": 503,
+      "head": "Financial sentiment analysis using FinBERT with application "
+     }
+    ],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": true,
+    "in_pairs36_docs": true
+   },
+   {
+    "doc_id": "arxiv:2612.34377",
+    "n_chunks": 4,
+    "body_len": 1163,
+    "body_covered": false,
+    "uncovered_normchars": 46,
+    "uncovered_intervals": [
+     [
+      0,
+      46
+     ]
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "in_final24_gold_docs": false,
+    "in_pairs36_docs": true
+   }
+  ],
+  "gold_docs_coverage_bad": {},
+  "gold_docs_title_embedded": {
+   "arxiv:2306.02136": [
+    {
+     "db_id": 1347,
+     "len": 503,
+     "head": "Financial sentiment analysis using FinBERT with application "
+    }
+   ]
+  },
+  "gold_doc_coverage": {
+   "arxiv:2306.02136": {
+    "n_chunks": 2,
+    "body_len": 413,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1346
+    ],
+    "title_embedded_chunks": [
+     {
+      "db_id": 1347,
+      "len": 503,
+      "head": "Financial sentiment analysis using FinBERT with application "
+     }
+    ],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP05:A"
+    ]
+   },
+   "arxiv:2410.12609": {
+    "n_chunks": 5,
+    "body_len": 1391,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     895
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP03:A"
+    ]
+   },
+   "arxiv:2410.13116": {
+    "n_chunks": 4,
+    "body_len": 1139,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     502
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP04:A"
+    ]
+   },
+   "arxiv:2410.23841": {
+    "n_chunks": 5,
+    "body_len": 1457,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     115
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP13:A"
+    ]
+   },
+   "arxiv:2411.06254": {
+    "n_chunks": 5,
+    "body_len": 1300,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     120
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP28:A"
+    ]
+   },
+   "arxiv:2411.14517": {
+    "n_chunks": 4,
+    "body_len": 1000,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1499
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP26:A"
+    ]
+   },
+   "arxiv:2412.00966": {
+    "n_chunks": 4,
+    "body_len": 997,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     456
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP29:A"
+    ]
+   },
+   "arxiv:2501.13726": {
+    "n_chunks": 4,
+    "body_len": 1204,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     47
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP34:A"
+    ]
+   },
+   "arxiv:2502.11811": {
+    "n_chunks": 6,
+    "body_len": 1780,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     70
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP34:B"
+    ]
+   },
+   "arxiv:2502.15543": {
+    "n_chunks": 5,
+    "body_len": 1569,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     28
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP09:A"
+    ]
+   },
+   "arxiv:2502.16328": {
+    "n_chunks": 4,
+    "body_len": 1065,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1143
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP27:A"
+    ]
+   },
+   "arxiv:2502.19339": {
+    "n_chunks": 4,
+    "body_len": 868,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     558
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP04:B"
+    ]
+   },
+   "arxiv:2503.01141": {
+    "n_chunks": 5,
+    "body_len": 1500,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     615
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP02:A"
+    ]
+   },
+   "arxiv:2503.01468": {
+    "n_chunks": 5,
+    "body_len": 1443,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1187
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP16:A"
+    ]
+   },
+   "arxiv:2503.05306": {
+    "n_chunks": 4,
+    "body_len": 1196,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1135
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP25:A"
+    ]
+   },
+   "arxiv:2504.03165": {
+    "n_chunks": 4,
+    "body_len": 1043,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     85
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP18:A"
+    ]
+   },
+   "arxiv:2504.15253": {
+    "n_chunks": 5,
+    "body_len": 1256,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     330
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP20:A"
+    ]
+   },
+   "arxiv:2505.12831": {
+    "n_chunks": 4,
+    "body_len": 1121,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1464
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP07:A"
+    ]
+   },
+   "arxiv:2505.13757": {
+    "n_chunks": 5,
+    "body_len": 1587,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     150
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP28:B"
+    ]
+   },
+   "arxiv:2505.13950": {
+    "n_chunks": 5,
+    "body_len": 1242,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     105
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP13:B"
+    ]
+   },
+   "arxiv:2505.16003": {
+    "n_chunks": 4,
+    "body_len": 1182,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     263
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP20:B"
+    ]
+   },
+   "arxiv:2505.16838": {
+    "n_chunks": 4,
+    "body_len": 1114,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     648
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP19:A"
+    ]
+   },
+   "arxiv:2505.18447": {
+    "n_chunks": 4,
+    "body_len": 1117,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1197
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP25:B"
+    ]
+   },
+   "arxiv:2505.18683": {
+    "n_chunks": 4,
+    "body_len": 1193,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     436
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP31:A"
+    ]
+   },
+   "arxiv:2505.22113": {
+    "n_chunks": 4,
+    "body_len": 1109,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     639
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP19:B"
+    ]
+   },
+   "arxiv:2505.22293": {
+    "n_chunks": 5,
+    "body_len": 1413,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     431
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP29:B"
+    ]
+   },
+   "arxiv:2505.24388": {
+    "n_chunks": 4,
+    "body_len": 1202,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     24
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP18:B"
+    ]
+   },
+   "arxiv:2506.06971": {
+    "n_chunks": 5,
+    "body_len": 1406,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     585
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP08:A"
+    ]
+   },
+   "arxiv:2506.08938": {
+    "n_chunks": 5,
+    "body_len": 1380,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP09:B"
+    ]
+   },
+   "arxiv:2506.12538": {
+    "n_chunks": 4,
+    "body_len": 1140,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     344
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP35:A"
+    ]
+   },
+   "arxiv:2506.21597": {
+    "n_chunks": 4,
+    "body_len": 835,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     199
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP14:A"
+    ]
+   },
+   "arxiv:2507.08793": {
+    "n_chunks": 5,
+    "body_len": 1369,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1192
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP16:B"
+    ]
+   },
+   "arxiv:2507.12672": {
+    "n_chunks": 3,
+    "body_len": 640,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     445
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP31:B"
+    ]
+   },
+   "arxiv:2507.16572": {
+    "n_chunks": 5,
+    "body_len": 1216,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1209
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP17:A"
+    ]
+   },
+   "arxiv:2507.22729": {
+    "n_chunks": 5,
+    "body_len": 1289,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1449
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP06:A"
+    ]
+   },
+   "arxiv:2508.17448": {
+    "n_chunks": 4,
+    "body_len": 1110,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1152
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP27:B"
+    ]
+   },
+   "arxiv:2509.01606": {
+    "n_chunks": 5,
+    "body_len": 1481,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1435
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP26:B"
+    ]
+   },
+   "arxiv:2509.14735": {
+    "n_chunks": 5,
+    "body_len": 1465,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1243
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP17:B"
+    ]
+   },
+   "arxiv:2509.20804": {
+    "n_chunks": 4,
+    "body_len": 1195,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1416
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP32:A"
+    ]
+   },
+   "arxiv:2509.21284": {
+    "n_chunks": 5,
+    "body_len": 1490,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     666
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP08:B"
+    ]
+   },
+   "arxiv:2510.01510": {
+    "n_chunks": 5,
+    "body_len": 1463,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     858
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP03:B"
+    ]
+   },
+   "arxiv:2510.07238": {
+    "n_chunks": 4,
+    "body_len": 1135,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     297
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP35:B"
+    ]
+   },
+   "arxiv:2510.09293": {
+    "n_chunks": 4,
+    "body_len": 816,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1440
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP07:B"
+    ]
+   },
+   "arxiv:2510.18468": {
+    "n_chunks": 5,
+    "body_len": 1450,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     250
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP14:B"
+    ]
+   },
+   "arxiv:2510.19340": {
+    "n_chunks": 5,
+    "body_len": 1252,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1380
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP32:B"
+    ]
+   },
+   "arxiv:2511.08616": {
+    "n_chunks": 4,
+    "body_len": 1111,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1352
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP05:B"
+    ]
+   },
+   "arxiv:2511.22176": {
+    "n_chunks": 4,
+    "body_len": 1056,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     597
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP02:B"
+    ]
+   },
+   "arxiv:2607.00171": {
+    "n_chunks": 4,
+    "body_len": 1132,
+    "body_covered": true,
+    "uncovered_normchars": 0,
+    "uncovered_intervals": [],
+    "title_only_chunks": [
+     1503
+    ],
+    "title_embedded_chunks": [],
+    "unaligned_chunks": [],
+    "chunks_not_substring_of_fulltext": [],
+    "roles": [
+     "RP06:B"
+    ]
+   }
+  }
+ },
+ "pairs36_checks": {
+  "n": 36,
+  "pids_expected_RP01_RP36": true,
+  "pair_ids_unique": true,
+  "all_A_ne_B": true,
+  "docs_distinct": 72,
+  "doc_disjoint_72": true,
+  "texts_match_docs_json": true,
+  "recomputed_pairs_sha256": "a4e58bf0855e52968b8da6bd3abf4fc5cb03b498dd0b63b4226f1c2ceab2f571",
+  "meta_pairs_sha256_match": true,
+  "meta_seed": 20261231,
+  "meta_n": 36,
+  "meta_docs": 72
+ },
+ "subset_and_clean_audit": {
+  "final24_pids": [
+   "RP02",
+   "RP03",
+   "RP04",
+   "RP05",
+   "RP06",
+   "RP07",
+   "RP08",
+   "RP09",
+   "RP13",
+   "RP14",
+   "RP16",
+   "RP17",
+   "RP18",
+   "RP19",
+   "RP20",
+   "RP25",
+   "RP26",
+   "RP27",
+   "RP28",
+   "RP29",
+   "RP31",
+   "RP32",
+   "RP34",
+   "RP35"
+  ],
+  "subset_checks": {
+   "final24_n": 24,
+   "pids_unique": true,
+   "subset_of_pairs36": true,
+   "order_follows_pairs36": true,
+   "equals_gate_final_set_ids": true,
+   "equals_recomputed_first24_clean": true,
+   "equals_clean_set_exact": true,
+   "extra_clean_not_in_final24": [],
+   "unclean_valid_not_in_final24": {
+    "RP22": [
+     "leakage_compression"
+    ],
+    "RP23": [
+     "mechanical"
+    ],
+    "RP24": [
+     "mechanical"
+    ],
+    "RP33": [
+     "text2_only",
+     "role_background",
+     "both_false"
+    ],
+    "RP36": [
+     "mechanical"
+    ]
+   },
+   "final24_all_in_val_valid": true,
+   "final24_covers_all_valid_minus_unclean": true,
+   "final24_records_match_validation": true,
+   "final24_records_match_author_reply": true,
+   "final24_audit_matches_results_items": true
+  },
+  "gate_stored": {
+   "attempt_n": 36,
+   "attempt_valid_det_n": 29,
+   "attempt_invalid_det_n": 0,
+   "attempt_invalid_rate_pct": 0.0,
+   "attempt_unusable_author_n": 7,
+   "audit_expected_n": 29,
+   "audit_completed_n": 29,
+   "audit_missing": [],
+   "audit_completion_100pct": true,
+   "clean_n": 24,
+   "clean_ids": [
+    "RP02",
+    "RP03",
+    "RP04",
+    "RP05",
+    "RP06",
+    "RP07",
+    "RP08",
+    "RP09",
+    "RP13",
+    "RP14",
+    "RP16",
+    "RP17",
+    "RP18",
+    "RP19",
+    "RP20",
+    "RP25",
+    "RP26",
+    "RP27",
+    "RP28",
+    "RP29",
+    "RP31",
+    "RP32",
+    "RP34",
+    "RP35"
+   ],
+   "final_set_n": 24,
+   "final_set_ids": [
+    "RP02",
+    "RP03",
+    "RP04",
+    "RP05",
+    "RP06",
+    "RP07",
+    "RP08",
+    "RP09",
+    "RP13",
+    "RP14",
+    "RP16",
+    "RP17",
+    "RP18",
+    "RP19",
+    "RP20",
+    "RP25",
+    "RP26",
+    "RP27",
+    "RP28",
+    "RP29",
+    "RP31",
+    "RP32",
+    "RP34",
+    "RP35"
+   ],
+   "final_set_complete": true,
+   "unclean_valid": {
+    "RP22": [
+     "leakage_compression"
+    ],
+    "RP23": [
+     "mechanical"
+    ],
+    "RP24": [
+     "mechanical"
+    ],
+    "RP33": [
+     "text2_only",
+     "role_background",
+     "both_false"
+    ],
+    "RP36": [
+     "mechanical"
+    ]
+   },
+   "final_natural_ok": true,
+   "final_one_question_ok": true,
+   "final_hard_clean": true,
+   "pilot_gate_pass": true
+  },
+  "gate_recompute": {
+   "clean_ids_match": true,
+   "final_set_ids_match": true,
+   "unclean_valid_match": true,
+   "missing_match": true,
+   "clean_n_match": true,
+   "audit_completed_match": true,
+   "audit_expected_match": true,
+   "pilot_gate_pass_stored": true
+  },
+  "validation_recheck": {
+   "n_candidates_36": true,
+   "parsed_n_36": true,
+   "parse_issues_empty": true,
+   "author_reply_parse_counts": {
+    "1": 8,
+    "2": 8,
+    "3": 8,
+    "4": 8,
+    "5": 4
+   },
+   "author_reply_pids_unique_36": true,
+   "valid_n_stored": 29,
+   "invalid_n_stored": 0,
+   "unusable_n_stored": 7,
+   "invalid_rate_pct": 0.0,
+   "recomputed_valid_pids": [
+    "RP02",
+    "RP03",
+    "RP04",
+    "RP05",
+    "RP06",
+    "RP07",
+    "RP08",
+    "RP09",
+    "RP13",
+    "RP14",
+    "RP16",
+    "RP17",
+    "RP18",
+    "RP19",
+    "RP20",
+    "RP22",
+    "RP23",
+    "RP24",
+    "RP25",
+    "RP26",
+    "RP27",
+    "RP28",
+    "RP29",
+    "RP31",
+    "RP32",
+    "RP33",
+    "RP34",
+    "RP35",
+    "RP36"
+   ],
+   "recomputed_unusable_pids": [
+    "RP01",
+    "RP10",
+    "RP11",
+    "RP12",
+    "RP15",
+    "RP21",
+    "RP30"
+   ],
+   "recomputed_invalid": [],
+   "valid_pids_match": true,
+   "unusable_pids_match": true,
+   "invalid_match_empty": true,
+   "valid_order_RP_ascending": true,
+   "validation_vs_author_reply_mismatches": [],
+   "validation_derived_field_mismatches": [],
+   "masked_spans_order_only_diffs": [],
+   "masked_spans_set_all_equal": true,
+   "masked_spans_order_note": "RP16 stored [\"ORAC\",\"EPPO\"]; equal-length tie order in validator sorted(set(...), key=len, reverse=True) is hash-seed dependent (PYTHONHASHSEED 2 -> [\"EPPO\",\"ORAC\"], seeds 0/1/3/4/5 -> [\"ORAC\",\"EPPO\"]); same set; no semantic effect",
+   "n_unusable_notes_nonempty": 7
+  },
+  "audit_recheck": {
+   "semantic_reply_parse_counts": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 1
+   },
+   "semantic_reply_pids_unique_29": true,
+   "sem_pid_set_equals_valid_set": true,
+   "audit_items_n": 29,
+   "audit_reply_mismatches": [],
+   "missing_audit": [],
+   "gate_recompute": {
+    "clean_ids_match": true,
+    "final_set_ids_match": true,
+    "unclean_valid_match": true,
+    "missing_match": true,
+    "clean_n_match": true,
+    "audit_completed_match": true,
+    "audit_expected_match": true,
+    "pilot_gate_pass_stored": true
+   },
+   "clean_n_recomputed": 24,
+   "clean_ids": [
+    "RP02",
+    "RP03",
+    "RP04",
+    "RP05",
+    "RP06",
+    "RP07",
+    "RP08",
+    "RP09",
+    "RP13",
+    "RP14",
+    "RP16",
+    "RP17",
+    "RP18",
+    "RP19",
+    "RP20",
+    "RP25",
+    "RP26",
+    "RP27",
+    "RP28",
+    "RP29",
+    "RP31",
+    "RP32",
+    "RP34",
+    "RP35"
+   ],
+   "unclean_valid": {
+    "RP22": [
+     "leakage_compression"
+    ],
+    "RP23": [
+     "mechanical"
+    ],
+    "RP24": [
+     "mechanical"
+    ],
+    "RP33": [
+     "text2_only",
+     "role_background",
+     "both_false"
+    ],
+    "RP36": [
+     "mechanical"
+    ]
+   },
+   "audit_contradictions_29": [],
+   "audit_completion_100pct": true
+  },
+  "manifest_checks": {
+   "n_entries": 44,
+   "missing": [],
+   "mismatch": [],
+   "covers_final24": true,
+   "covers_pairs36": true
+  },
+  "masked_span_fractions_final24": [
+   {
+    "pid": "RP02",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP03",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP04",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP05",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP06",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP07",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP08",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP09",
+    "spans": [
+     "FaithfulRAG",
+     "ParamMute"
+    ],
+    "masked_frac_of_Nq": 0.3704
+   },
+   {
+    "pid": "RP13",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP14",
+    "spans": [
+     "ClinIQLink"
+    ],
+    "masked_frac_of_Nq": 0.3125
+   },
+   {
+    "pid": "RP16",
+    "spans": [
+     "ORAC",
+     "EPPO"
+    ],
+    "masked_frac_of_Nq": 0.2857
+   },
+   {
+    "pid": "RP17",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP18",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP19",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP20",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP25",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP26",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP27",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP28",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP29",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP31",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP32",
+    "spans": [],
+    "masked_frac_of_Nq": 0.0
+   },
+   {
+    "pid": "RP34",
+    "spans": [
+     "CompSelect"
+    ],
+    "masked_frac_of_Nq": 0.2381
+   },
+   {
+    "pid": "RP35",
+    "spans": [
+     "RealFactBench"
+    ],
+    "masked_frac_of_Nq": 0.2653
+   }
+  ],
+  "masked_span_over_25pct": [
+   {
+    "pid": "RP09",
+    "spans": [
+     "FaithfulRAG",
+     "ParamMute"
+    ],
+    "masked_frac_of_Nq": 0.3704
+   },
+   {
+    "pid": "RP14",
+    "spans": [
+     "ClinIQLink"
+    ],
+    "masked_frac_of_Nq": 0.3125
+   },
+   {
+    "pid": "RP16",
+    "spans": [
+     "ORAC",
+     "EPPO"
+    ],
+    "masked_frac_of_Nq": 0.2857
+   },
+   {
+    "pid": "RP35",
+    "spans": [
+     "RealFactBench"
+    ],
+    "masked_frac_of_Nq": 0.2653
+   }
+  ]
+ },
+ "anomalies": [
+  {
+   "id": "A1",
+   "severity": "minor_nondeterministic_order",
+   "blocking": false,
+   "scope": "RP16 / masked_spans",
+   "detail": "p2r3_final24.json RP16 masked_spans stored [\"ORAC\",\"EPPO\"]; both spans are 4 chars and validator sorts a Python set by length only, so tie order is hash-seed dependent. Demonstrated: PYTHONHASHSEED=0..5 recompute gives [\"ORAC\",\"EPPO\"] for seeds 0,1,3,4,5 and [\"EPPO\",\"ORAC\"] for seed 2. Set is identical {EPPO, ORAC}; does not affect gold binding, quote checks, acc, clean status, masked LCS, or token_run."
+  },
+  {
+   "id": "A2",
+   "severity": "corpus_chunk_layout_special",
+   "blocking": false,
+   "scope": "RP05 A_doc arxiv:2306.02136",
+   "detail": "DB has title-only chunk 1346 (text == title, 88 chars) and chunk 1347 whose text equals the entire full abstract including title (title + \"\\n\\n\" + body, 503 chars). quote1 is in the abstract body (not title), occurs only in chunk 1347, appears in >=1 chunk, and stored acc1=[1346] equals 0-based cid (db_id 1347 - 1). No title-only issue; this is the only doc in the 330-doc corpus with a title-embedded chunk."
+  },
+  {
+   "id": "A3",
+   "severity": "overlap_zone_multi_chunk_hit",
+   "blocking": false,
+   "scope": "RP19 quote2; RP27 quote1",
+   "detail": "Two quotes fall inside the 100-char overlap of two adjacent body windows, so each is completely contained in 2 chunks of its gold doc; both chunk IDs are stored (RP19 acc2=[640,641] -> db ids 641,642; RP27 acc1=[1143,1144] -> db ids 1144,1145). Chunks are adjacent with distinct texts (0 duplicate chunks in DB); matched by validator rule \"all chunks containing the quote\"."
+  },
+  {
+   "id": "A4",
+   "severity": "corpus_level_not_in_final24",
+   "blocking": false,
+   "scope": "3 non-final24 docs: arxiv:2612.35459, arxiv:2411.03888, arxiv:2612.34377",
+   "detail": "These 3 docs contain arXiv fulltext/boilerplate headers in their abstract text and DB chunks leave small body-coverage gaps (46, 2, 46 normalized chars; lead-in text before the first body window). arxiv:2612.34377 is B_doc of RP12 (author-unusable, not deterministic-valid, not in final24); the other two are not in pairs36. None is a final24 gold doc; none contains any final24 quote in chunks or in full abstract text (outside-occurrence scan = 0). They are a corpus chunking limitation only; for the 48 final24 gold docs body coverage is complete (with arxiv:2306.02136 via title-embedded chunk)."
+  },
+  {
+   "id": "A5",
+   "severity": "comment_vs_code_minor",
+   "blocking": false,
+   "scope": "validator mask_query comment",
+   "detail": "validate_p2r3_pilot.py comment says total masked <=25% of N(q), but code implements only per-span len(N(s))<=40 with no total cap. 4/24 final24 items exceed 25% under the stated metric (RP09 37.0%, RP14 31.3%, RP16 28.6%, RP35 26.5% of N(query)); all still pass masked LCS<=15 and token_run<4, so no effect on validity (see masked_span_fractions_final24)."
+  }
+ ]
+}

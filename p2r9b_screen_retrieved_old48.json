@@ -1,0 +1,2786 @@
+[
+ {
+  "idx": 0,
+  "q": "结构化输入方法与基于压缩指令的压缩策略在缩短思维链的着力点上有何不同？",
+  "a": "结构化输入方法先把查询中的关键信息整理为简洁结构化上下文，再让模型仅基于该上下文推理，从而减少对无关细节的关注；它在算术应用题上把生成词元减少2–3倍同时保持与零样本思维链相当的准确率。压缩指令策略则体现出推理长度与准确率之间的普遍权衡，问题层面存在完成求解所需的最小词元阈值，且这类提示压缩距离理论极限尚远。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 599,
+    "doc_id": "arxiv:2511.22176",
+    "text": "reasoning paths. On arithmetic word problems, F-CoT reduces generated tokens by 2-3x while maintaining accuracy comparable to standard zero-shot CoT. These results highlight structured input as a simple yet effective lever for more efficient LLM reasoning."
+   },
+   {
+    "cid": 666,
+    "doc_id": "arxiv:2509.21284",
+    "text": "Existing research indicates that the output of Chain-of-Thought (CoT) is significantly affected by input perturbations. Although many methods aim to mitigate such impact by optimizing prompts, a theoretical explanation of how these perturbations influence CoT outputs remains an open area of research. This gap limits our in-depth understanding of how input perturbations propagate during the reasoni"
+   },
+   {
+    "cid": 617,
+    "doc_id": "arxiv:2503.01141",
+    "text": "estion level: each task has an intrinsic 'token complexity' - a minimal number of tokens required for successful problem-solving. We show how token complexity enables us to compute information-theoretic limits on the accuracy-compression tradeoff, and find that prompt-based compression strategies operate far from these theoretical limits. This suggests there may be significant room for improvement"
+   },
+   {
+    "cid": 597,
+    "doc_id": "arxiv:2511.22176",
+    "text": "Recent large language models achieve strong reasoning performance by generating detailed chain-of-thought traces, but this often leads to excessive token use and high inference latency. Existing efficiency approaches typically focus on model-centric interventions, such as reinforcement learning or supervised fine-tuning, to reduce verbosity. In contrast, we propose a training-free, input-centric a"
+   },
+   {
+    "cid": 615,
+    "doc_id": "arxiv:2503.01141",
+    "text": "Chain-of-thought prompting has emerged as a powerful technique for enabling large language models (LLMs) to solve complex reasoning tasks. However, these reasoning chains can be verbose, raising concerns about efficiency. In response, recent works have sought to decrease response lengths through simple prompting strategies (e.g. 'be concise'). In this work, we conduct the first systematic study of"
+   },
+   {
+    "cid": 596,
+    "doc_id": "arxiv:2511.22176",
+    "text": "Focused Chain-of-Thought: Efficient LLM Reasoning via Structured Input Information"
+   },
+   {
+    "cid": 620,
+    "doc_id": "arxiv:2502.09390",
+    "text": "In the rapidly evolving field of Natural Language Processing, Large Language Models (LLMs) are tasked with increasingly complex reasoning challenges. Traditional methods like chain-of-thought prompting have shown promise but often fall short in fully leveraging a model's reasoning capabilities. This paper introduces SQuARE (Sequential Question Answering Reasoning Engine), a novel prompting techniq"
+   },
+   {
+    "cid": 622,
+    "doc_id": "arxiv:2502.09390",
+    "text": "te that SQuARE significantly surpasses traditional CoT prompts and existing rephrase-and-respond methods. By systematically decomposing queries, SQuARE advances LLM capabilities in reasoning tasks. The code is publicly available at this https URL."
+   },
+   {
+    "cid": 619,
+    "doc_id": "arxiv:2502.09390",
+    "text": "SQuARE: Sequential Question Answering Reasoning Engine for Enhanced Chain-of-Thought in Large Language Models"
+   },
+   {
+    "cid": 624,
+    "doc_id": "arxiv:2505.04955",
+    "text": "Chain-of-thoughts (CoT) requires large language models (LLMs) to generate intermediate steps before reaching the final answer, and has been proven effective to help LLMs solve complex reasoning tasks. However, the inner mechanism of CoT still remains largely unclear. In this paper, we empirically study the role of CoT tokens in LLMs on two compositional tasks: multi-digit multiplication and dynami"
+   }
+  ]
+ },
+ {
+  "idx": 1,
+  "q": "语义条件消息传递与概率节点—关系等变在知识图谱基础模型跨图泛化中分别针对什么局限？",
+  "a": "语义条件消息传递针对传统知识图谱推理中的语义隔离，通过联合建模结构不变性与语义不变性来弥补；概率节点—关系等变则针对确定性等变限制模型表达能力的问题，通过保持分布层面的等变并引入随机化来区分结构相似但语义不同的关系，从而提升跨图泛化。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 862,
+    "doc_id": "arxiv:2502.13339",
+    "text": "How Expressive are Knowledge Graph Foundation Models?"
+   },
+   {
+    "cid": 894,
+    "doc_id": "arxiv:2410.12609",
+    "text": "Towards Graph Foundation Models: Training on Knowledge Graphs Enables Transferability to General Graphs"
+   },
+   {
+    "cid": 916,
+    "doc_id": "arxiv:2410.17194",
+    "text": "sk wherein a Transformer is trained from scratch to internalize a \"structured\" knowledge graph. The structure enforces relationships between entities of the graph, such that editing a factual association has \"trickling effects\" on other entities in the graph (e.g., altering X's parent is Y to Z affects who X's siblings' parent is). Through evaluations of edited models and analysis of extracted rep"
+   },
+   {
+    "cid": 1271,
+    "doc_id": "arxiv:2502.10886",
+    "text": "erformance, yet substantial limitations remain, especially in long-horizon multimodal scenarios. Our results highlight the need for improved multimodal representations and reasoning techniques to bridge the gap between textual and visual entity tracking."
+   },
+   {
+    "cid": 410,
+    "doc_id": "arxiv:2510.15511",
+    "text": "Transformer components such as non-linear activations and normalization are inherently non-injective, suggesting that different inputs could map to the same output and prevent exact recovery of the input from a model's representations. In this paper, we challenge this view. First, we prove mathematically that transformer language models mapping discrete input sequences to their corresponding seque"
+   },
+   {
+    "cid": 1219,
+    "doc_id": "arxiv:2503.03854",
+    "text": "Vision-Language Models Struggle to Align Entities across Modalities"
+   },
+   {
+    "cid": 874,
+    "doc_id": "arxiv:2503.20400",
+    "text": "Multi-dataset and Transfer Learning Using Gene Expression Knowledge Graphs"
+   },
+   {
+    "cid": 472,
+    "doc_id": "arxiv:2509.16914",
+    "text": "CUTE: A Multilingual Dataset for Enhancing Cross-Lingual Knowledge Transfer in Low-Resource Languages"
+   },
+   {
+    "cid": 913,
+    "doc_id": "arxiv:2410.17194",
+    "text": "Representation Shattering in Transformers: A Synthetic Study with Knowledge Editing"
+   },
+   {
+    "cid": 307,
+    "doc_id": "arxiv:2511.17561",
+    "text": "nical <Procedure, Relation, Value> triplet. This grammar enables the systematic generation of a diverse dataset through a multi-stage, human-in-the-loop pipeline and facilitates objective verification via a transparent, programmatic engine. We release our dataset and open-source evaluation tools to facilitate further research into the controllability and reliability of LLMs."
+   }
+  ]
+ },
+ {
+  "idx": 2,
+  "q": "多维度LLM反馈训练与基于自动指标的摘要评价在关注的质量维度上有何不同？",
+  "a": "多维度LLM反馈训练围绕人类偏好展开，强调摘要的忠实性、完整性和简洁性，并显示反馈质量、维度和粒度会影响偏好学习；基于自动指标的评测则用ROUGE类指标、BERTScore和METEOR等在多个数据集上考察所生成摘要的连贯性和信息性，并比较不同模型的优势与局限。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 503,
+    "doc_id": "arxiv:2410.13116",
+    "text": "nsional LLM feedback on summaries of varying quality across diverse domains. Our experiments show how feedback quality, dimensionality, and granularity influence preference learning, revealing that high-quality, multi-dimensional, fine-grained feedback significantly improves summary generation. We also compare two methods for using this feedback: supervised fine-tuning and direct preference optimi"
+   },
+   {
+    "cid": 502,
+    "doc_id": "arxiv:2410.13116",
+    "text": "Developing effective text summarizers remains a challenge due to issues like hallucinations, key information omissions, and verbosity in LLM-generated summaries. This work explores using LLM-generated feedback to improve summary quality by aligning the summaries with human preferences for faithfulness, completeness, and conciseness. We introduce FeedSum, a large-scale dataset containing multi-dime"
+   },
+   {
+    "cid": 1405,
+    "doc_id": "arxiv:2504.19076",
+    "text": "of LLMs in IR evaluation."
+   },
+   {
+    "cid": 1402,
+    "doc_id": "arxiv:2504.19076",
+    "text": "Large Language Models (LLMs) are increasingly used to evaluate information retrieval (IR) systems, generating relevance judgments traditionally made by human assessors. Recent empirical studies suggest that LLM-based evaluations often align with human judgments, leading some to suggest that human judges may no longer be necessary, while others highlight concerns about judgment reliability, validit"
+   },
+   {
+    "cid": 66,
+    "doc_id": "arxiv:2410.20833",
+    "text": "listic elements, remains unclear. Our study addresses this knowledge gap by simulating two critical phases of the RAG framework. In the first phase, LLMs evaluated human-authored and model-generated passages, emulating the \\textit{pointwise reranking phase}. The second phase involves conducting pairwise reading comprehension tests to simulate the \\textit{generation phase}. Contrary to previous fin"
+   },
+   {
+    "cid": 703,
+    "doc_id": "arxiv:2612.34193",
+    "text": "DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation"
+   },
+   {
+    "cid": 838,
+    "doc_id": "arxiv:2505.07610",
+    "text": "Concept-Level Explainability for Auditing & Steering LLM Responses"
+   },
+   {
+    "cid": 153,
+    "doc_id": "arxiv:2505.13757",
+    "text": "of document semantics, expands candidate coverage, and retains critical details required for precise ranking. Experiments on LitSearch and CSFCube show that CoRank significantly improves reranking performance across different LLM backbones, increasing nDCG@10 from 32.0 to 39.7. Overall, these results highlight the value of information extraction for reranking in scientific retrieval."
+   },
+   {
+    "cid": 843,
+    "doc_id": "arxiv:2505.07610",
+    "text": "onstrating the practical value of attribution-based explainability in guiding LLM behavior."
+   },
+   {
+    "cid": 501,
+    "doc_id": "arxiv:2410.13116",
+    "text": "Learning to Summarize from LLM-generated Feedback"
+   }
+  ]
+ },
+ {
+  "idx": 3,
+  "q": "用于股票走势预测的新闻情绪方法与价格时间序列技术分析方法在核心输入信息上有何不同？",
+  "a": "新闻情绪方法以股票新闻中的情绪特征为输入，用FinBERT提取情绪并配合LSTM预测市场走势，发现情绪是有效预测因素。价格时间序列技术分析则把历史股价转换成文本注释，通过语言推理轨迹与时间序列骨干模型生成预测，并借助专家评估推理轨迹。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1352,
+    "doc_id": "arxiv:2511.08616",
+    "text": "While Large Language Models have been used to produce interpretable stock forecasts, they mainly focus on analyzing textual reports but not historical price data, also known as Technical Analysis. This task is challenging as it switches between domains: the stock price inputs and outputs lie in the time-series domain, while the reasoning step should be in natural language. In this work, we introdu"
+   },
+   {
+    "cid": 1353,
+    "doc_id": "arxiv:2511.08616",
+    "text": "ce Verbal Technical Analysis (VTA), a novel framework that combine verbal and latent reasoning to produce stock time-series forecasts that are both accurate and interpretable. To reason over time-series, we convert stock price data into textual annotations and optimize the reasoning trace using an inverse Mean Squared Error (MSE) reward objective. To produce time-series outputs from textual reason"
+   },
+   {
+    "cid": 1346,
+    "doc_id": "arxiv:2306.02136",
+    "text": "Financial sentiment analysis using FinBERT with application in predicting stock movement\n\nWe apply sentiment analysis in financial context using FinBERT, and build a deep neural network model based on LSTM to predict the movement of financial market movement. We apply this model on stock news dataset, and compare its effectiveness to BERT, LSTM and classical ARIMA model. We find that sentiment is "
+   },
+   {
+    "cid": 1354,
+    "doc_id": "arxiv:2511.08616",
+    "text": "ing, we condition the outputs of a time-series backbone model on the reasoning-based attributes. Experiments on stock datasets across U.S., Chinese, and European markets show that VTA achieves state-of-the-art forecasting accuracy, while the reasoning traces also perform well on evaluation by industry experts."
+   },
+   {
+    "cid": 1294,
+    "doc_id": "arxiv:2503.16974",
+    "text": "tion. Using three OpenAI models (GPT-3.5-turbo, GPT-4o-mini, and GPT-4o), we generate over 3.4 million outputs from diverse financial source texts and data, covering MD&As, FOMC statements, finance news articles, earnings call transcripts, and financial statements. Our findings reveal substantial but task-dependent consistency, with binary classification and sentiment analysis achieving near-perfe"
+   },
+   {
+    "cid": 1290,
+    "doc_id": "arxiv:2509.24254",
+    "text": "ng models enhances explanatory strength and interpretability of the content of press releases. Stock prices fully reflect the content of press releases at market open. If press releases are leaked, it offers predictive advantage. Topic analysis reveals self-serving bias in managerial narratives. Our framework supports real-time return prediction through the integration of online learning, provides"
+   },
+   {
+    "cid": 1357,
+    "doc_id": "arxiv:2503.05185",
+    "text": "three significant advantages. 1) Multi-modal Corpus: It encompasses a hybrid of financial tables, news articles, daily stock prices, and visual technical charts as the corpus. 2) Temporal-aware Questions: Each question requires the retrieval and interpretation of its relevant data over a specific time period, including daily, weekly, monthly, quarterly, and annual periods. 3) Diverse Financial Ana"
+   },
+   {
+    "cid": 1351,
+    "doc_id": "arxiv:2511.08616",
+    "text": "Reasoning on Time-Series for Financial Technical Analysis"
+   },
+   {
+    "cid": 1289,
+    "doc_id": "arxiv:2509.24254",
+    "text": "We examine how textual features in earnings press releases predict stock returns on earnings announcement days. Using over 138,000 press releases from 2005 to 2023, we compare traditional bag-of-words and BERT-based embeddings. We find that press release content (soft information) is as informative as earnings surprise (hard information), with FinBERT yielding the highest predictive power. Combini"
+   },
+   {
+    "cid": 1301,
+    "doc_id": "arxiv:2512.06620",
+    "text": "g document sentiment to fund performance, transforming qualitative information traditionally requiring expert interpretation into systematic investment signals. In sentiment analysis, contrary to expectations, the general-purpose DistilBERT outperforms the finance-specific FinBERT in generating sentiment scores, demonstrating superior adaptability to diverse linguistic patterns found in hedge fund"
+   }
+  ]
+ },
+ {
+  "idx": 4,
+  "q": "提示工程结合对比微调的文本嵌入方案与跨语言最小对评测框架在语言覆盖范围上有何不同？",
+  "a": "提示工程与对比微调的适配方案结合多种词元聚合、任务提示和合成正对的资源高效微调，主要在英语聚类赛道上检验文本嵌入，并观察到微调使注意力从提示词转向语义相关词。跨语言最小对评测框架则借助AMR生成受控语义变化的最小对并配以目标语言翻译，覆盖275种以上语言，诊断不同语言、文本长度和语言现象下的语义表示差异。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1459,
+    "doc_id": "arxiv:2502.05395",
+    "text": "resentations across diverse linguistic tasks. The structured encoding framework ensures that hierarchical embeddings maintain coherence across varying abstraction levels, allowing for stable transitions between localized syntactic features and global semantic structures. Experimental evaluations indicate that hierarchical embeddings consistently outperform conventional token representations, impro"
+   },
+   {
+    "cid": 431,
+    "doc_id": "arxiv:2505.22293",
+    "text": "Large Language Models (LLMs) have demonstrated strong capabilities in multilingual machine translation, sometimes even outperforming traditional neural systems. However, previous research has highlighted the challenges of using LLMs, particularly with prompt engineering, for low-resource languages. In this work, we introduce Fragment-Shot Prompting, a novel in-context learning method that segments"
+   },
+   {
+    "cid": 1110,
+    "doc_id": "arxiv:2507.19904",
+    "text": "As large language models (LLMs) become increasingly embedded in software engineering workflows, a critical capability remains underexplored: generating correct code that enables cross-programming-language (CPL) interoperability. This skill is essential for building complex systems that integrate components written in multiple languages via mechanisms like inter-process communication (IPC). To brid"
+   },
+   {
+    "cid": 1261,
+    "doc_id": "arxiv:2411.10557",
+    "text": "f modalities. By incorporating diverse text-only data in the visual instruction tuning stage, we vary vision-language data in various controlled experiments to investigate the importance of modality in visual instruction tuning. Our comprehensive evaluation shows that the text-heavy instruction tuning approach is able to perform on-par with traditional vision-heavy mixtures on both modalities acro"
+   },
+   {
+    "cid": 248,
+    "doc_id": "arxiv:2508.16265",
+    "text": "eralization, demonstrating that synthetically generated, unannotated QA data can significantly boost performance, particularly for low-resource languages. M3T-Bench establishes a new standard for multilingual table understanding, providing both a challenging evaluation platform and a scalable methodology for future research."
+   },
+   {
+    "cid": 1263,
+    "doc_id": "arxiv:2507.11114",
+    "text": "MSA at ImageCLEF 2025 Multimodal Reasoning: Multilingual Multimodal Reasoning With Ensemble Vision Language Models"
+   },
+   {
+    "cid": 1287,
+    "doc_id": "arxiv:2503.06492",
+    "text": "els such as GPT-4o achieve merely 60%+ correctness in multimodal fact-seeking QA on VisualSimpleQA and 30%+ on VisualSimpleQA-hard. Furthermore, the decoupled evaluation across these models highlights substantial opportunities for improvement in both visual and linguistic modules. The dataset is available at this https URL."
+   },
+   {
+    "cid": 1230,
+    "doc_id": "arxiv:2502.01341",
+    "text": "Aligning visual features with language embeddings is a key challenge in vision-language models (VLMs). The performance of such models hinges on having a good connector that maps visual features generated by a vision encoder to a shared embedding space with the LLM while preserving semantic similarity. Existing connectors, such as multilayer perceptrons (MLPs), often produce out-of-distribution or "
+   },
+   {
+    "cid": 1499,
+    "doc_id": "arxiv:2411.14517",
+    "text": "Contrastive Language-Image Pre-Training (CLIP) is highly instrumental in machine learning applications within a large variety of domains. We investigate the geometry of this embedding, which is still not well understood. We examine the raw unnormalized embedding and show that text and image reside on linearly separable ellipsoid shells, not centered at the origin. We explain the benefits of having"
+   },
+   {
+    "cid": 1482,
+    "doc_id": "arxiv:2502.08026",
+    "text": "Contextual Subspace Manifold Projection for Structural Refinement of Large Language Model Representations"
+   }
+  ]
+ },
+ {
+  "idx": 5,
+  "q": "推理时对比提示与双向量句子嵌入在语义表示策略上有何不同？",
+  "a": "推理时对比提示方法引入额外辅助提示，通过对比来引导原有提示把句子核心语义而非停用词等非必要信息编码进嵌入，且无需微调即可组合使用。双向量方法则为每个句子分别设置显式语义向量和隐式语义向量，使二者共存于同一空间，便于按任务选择所需语义。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1465,
+    "doc_id": "arxiv:2505.12831",
+    "text": "n, such as stop words, limiting its encoding capacity. To this end, we propose a Contrastive Prompting (CP) method that introduces an extra auxiliary prompt to elicit better sentence embedding. By contrasting with the auxiliary prompt, CP can steer existing prompts to encode the core semantics of the sentence, rather than non-essential information. CP is a plug-and-play inference-time intervention"
+   },
+   {
+    "cid": 1500,
+    "doc_id": "arxiv:2411.14517",
+    "text": "this structure, allowing to better embed instances according to their uncertainty during contrastive training. Frequent concepts in the dataset yield more false negatives, inducing greater uncertainty. A new notion of conformity is introduced, which measures the average cosine similarity of an instance to any other instance within a representative data set. We show this measure can be accurately e"
+   },
+   {
+    "cid": 1271,
+    "doc_id": "arxiv:2502.10886",
+    "text": "erformance, yet substantial limitations remain, especially in long-horizon multimodal scenarios. Our results highlight the need for improved multimodal representations and reasoning techniques to bridge the gap between textual and visual entity tracking."
+   },
+   {
+    "cid": 763,
+    "doc_id": "arxiv:2606.27684",
+    "text": "rained reasoning points, where hidden representations are misaligned with target item embeddings, leading to suboptimal reasoning trajectories.\nInspired by cognitive neuroscience, which suggests that human multi-step reasoning is guided by intuition as a latent prior, we propose \\emph{IntuRec}, a two-stage framework that anchors latent reasoning with \\emph{recommendation intuition}. In the extract"
+   },
+   {
+    "cid": 727,
+    "doc_id": "arxiv:2609.11052",
+    "text": "red representations. Second, a dual-axis preference alignment objective coordinates the two stages: horizontally, a compact aggregation term reorganizes dozens of pairwise objectives over heterogeneous prior signals into bidirectional preference evidence; vertically, a cross-stage consistency term transfers downstream pairwise preferences to the upstream fusion score. Third, we introduce attribute"
+   },
+   {
+    "cid": 155,
+    "doc_id": "arxiv:2602.10321",
+    "text": "Retrieving known items from vague descriptions, Tip-of-the-Tongue (ToT) retrieval, remains a significant challenge. We propose using a single call to a generic 8B-parameter LLM for query reformulation, bridging the gap between ill-formed ToT queries and specific information needs. This method is particularly effective where standard Pseudo-Relevance Feedback fails due to poor initial recall. Cruci"
+   },
+   {
+    "cid": 69,
+    "doc_id": "arxiv:2502.11811",
+    "text": "Less is More: Compact Clue Selection for Efficient Retrieval-Augmented Generation Reasoning"
+   },
+   {
+    "cid": 389,
+    "doc_id": "arxiv:2506.12543",
+    "text": "e study SignSGD as the simplest algorithm that exhibits the relevant batch-size dependence. Combining intuition from stochastic differential equations with nonconvex bounds, we isolate a simple mechanism directly affecting convergence rates: signed methods have a batch-dependent mean update, whereas unclipped SGD's drift is unchanged by batch size."
+   },
+   {
+    "cid": 1499,
+    "doc_id": "arxiv:2411.14517",
+    "text": "Contrastive Language-Image Pre-Training (CLIP) is highly instrumental in machine learning applications within a large variety of domains. We investigate the geometry of this embedding, which is still not well understood. We examine the raw unnormalized embedding and show that text and image reside on linearly separable ellipsoid shells, not centered at the origin. We explain the benefits of having"
+   },
+   {
+    "cid": 622,
+    "doc_id": "arxiv:2502.09390",
+    "text": "te that SQuARE significantly surpasses traditional CoT prompts and existing rephrase-and-respond methods. By systematically decomposing queries, SQuARE advances LLM capabilities in reasoning tasks. The code is publicly available at this https URL."
+   }
+  ]
+ },
+ {
+  "idx": 6,
+  "q": "代码生成中的对抗结构化提示与思维链的理论扰动传播分析，分别揭示了哪些鲁棒性表现？",
+  "a": "在代码生成任务中，经语义保真但结构对抗化的提示扰动后，模型准确率既可能大幅下降，也可能由于表层提示动态而上升，显示表现对提示表面结构敏感。理论分析则给出输入扰动与思维链输出波动的上界关系：允许的扰动上界随推理步数增加而增大，但即使推理过程无限延长也无法消除输入扰动的影响。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 261,
+    "doc_id": "arxiv:2507.12039",
+    "text": "rt manual analysis of the dataset, which revealed that humans are more inclined towards E(extending)-creativity, while LLMs favor F(ixed)-creativity."
+   },
+   {
+    "cid": 513,
+    "doc_id": "arxiv:2505.14347",
+    "text": "al performance."
+   },
+   {
+    "cid": 801,
+    "doc_id": "arxiv:2512.03818",
+    "text": "tions most aligned with expert judgments resulted from a few-shot prompt combining codebook-guided empirical prompt selection with automatic prompt engineering. Based on our findings, we recommend that researchers generate and evaluate as many prompt variants as feasible, whether human-crafted, automatically generated, or ideally both, and select prompts and examples based on empirical performance"
+   },
+   {
+    "cid": 591,
+    "doc_id": "arxiv:2504.03234",
+    "text": "ctness with conciseness. Moreover, we further demonstrate our method to fuzzy tasks where ground truth is unavailable. Experiments across multiple reasoning benchmarks demonstrate that our method maintains accuracy while generating significantly more concise explanations, effectively teaching models to \"think when needed.\""
+   },
+   {
+    "cid": 800,
+    "doc_id": "arxiv:2512.03818",
+    "text": "and explanatory prompting - with zero-shot and few-shot classification. We find that persona, chain-of-thought, and explanations do not fully address performance loss accompanying a badly worded prompt. Instead, the most influential features of a prompt are the construct definition, task framing, and, to a lesser extent, the examples provided. Across three constructs and two models, the classifica"
+   },
+   {
+    "cid": 836,
+    "doc_id": "arxiv:2407.08441",
+    "text": "or bias elicitation. Extensive experiments are conducted using the most widespread LLMs at different scales, confirming that LLMs can still be manipulated to produce biased or inappropriate responses, despite their advanced capabilities and sophisticated alignment processes. Our findings underscore the importance of enhancing mitigation techniques to address these safety issues, toward a more sust"
+   },
+   {
+    "cid": 707,
+    "doc_id": "arxiv:2612.34193",
+    "text": "gory. The student alone (DualSpec-Lite) retains 84% to 91% of these gains. On Yelp, adding teacher scores improves discovery of unseen items but lowers the ranks of repeat targets. This explains why the student achieves the highest NDCG while the combined model achieves the highest recall. Code is available at this https URL."
+   },
+   {
+    "cid": 527,
+    "doc_id": "arxiv:2506.03704",
+    "text": "stency throughout the generation process. The code and demo are available at: this https URL."
+   },
+   {
+    "cid": 638,
+    "doc_id": "arxiv:2505.22113",
+    "text": "THINK-Bench: Evaluating Thinking Efficiency and Chain-of-Thought Quality of Large Reasoning Models"
+   },
+   {
+    "cid": 1138,
+    "doc_id": "arxiv:2511.09219",
+    "text": "Planning in Branch-and-Bound: Model-Based Reinforcement Learning for Exact Combinatorial Optimization"
+   }
+  ]
+ },
+ {
+  "idx": 7,
+  "q": "ParamMute与FaithfulRAG在应对参数知识与检索上下文冲突时，对参数知识分别采取何种处理策略？",
+  "a": "ParamMute将不忠实生成与中深层FFN的过度激活联系起来，通过抑制这些FFN的激活并校准模型向检索知识来减少对参数记忆的依赖；FaithfulRAG则批评强制压制参数知识会破坏内部知识结构，改为在事实层面识别冲突并用自我思考过程整合冲突事实后再生成。两者都针对参数知识与检索上下文的冲突，但前者以抑制相关FFN激活为手段，后者以显式建模和整合冲突为核心。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 31,
+    "doc_id": "arxiv:2502.15543",
+    "text": "mMute significantly enhances faithfulness across both CoFaithfulQA and the established ConFiQA benchmark, achieving substantial reductions in reliance on parametric memory. These findings underscore the importance of mitigating internal knowledge dominance and provide a new direction for improving LLM trustworthiness in RAG. All codes are available at this https URL."
+   },
+   {
+    "cid": 2,
+    "doc_id": "arxiv:2506.08938",
+    "text": "e the retrieved context conflicts with the model`s parametric knowledge. While existing faithful RAG approaches enforce strict context adherence through well-designed prompts or modified decoding strategies, our analysis reveals a critical limitation: they achieve faithfulness by forcibly suppressing the model`s parametric knowledge, which undermines the model`s internal knowledge structure and in"
+   },
+   {
+    "cid": 29,
+    "doc_id": "arxiv:2502.15543",
+    "text": "ext, but often overlook the persistent influence of internal parametric knowledge during generation. In this work, we investigate the internal mechanisms behind unfaithful generation and identify a subset of mid-to-deep feed-forward networks (FFNs) that are disproportionately activated in such cases. Building on this insight, we propose Parametric Knowledge Muting through FFN Suppression (ParamMut"
+   },
+   {
+    "cid": 3,
+    "doc_id": "arxiv:2506.08938",
+    "text": "creases the risk of misinterpreting the context. To this end, this paper proposes FaithfulRAG, a novel framework that resolves knowledge conflicts by explicitly modeling discrepancies between the model`s parametric knowledge and retrieved context. Specifically, FaithfulRAG identifies conflicting knowledge at the fact level and designs a self-thinking process, allowing LLMs to reason about and inte"
+   },
+   {
+    "cid": 1,
+    "doc_id": "arxiv:2506.08938",
+    "text": "Large language models (LLMs) augmented with retrieval systems have demonstrated significant potential in handling knowledge-intensive tasks. However, these models often struggle with unfaithfulness issues, generating outputs that either ignore the retrieved context or inconsistently blend it with the LLM`s parametric knowledge. This issue is particularly severe in cases of knowledge conflict, wher"
+   },
+   {
+    "cid": 27,
+    "doc_id": "arxiv:2502.15543",
+    "text": "ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation"
+   },
+   {
+    "cid": 28,
+    "doc_id": "arxiv:2502.15543",
+    "text": "Large language models (LLMs) integrated with retrieval-augmented generation (RAG) have improved factuality by grounding outputs in external evidence. However, they remain susceptible to unfaithful generation, where outputs contradict retrieved context despite its relevance and accuracy. Existing approaches aiming to improve faithfulness primarily focus on enhancing the utilization of external cont"
+   },
+   {
+    "cid": 30,
+    "doc_id": "arxiv:2502.15543",
+    "text": "e), a framework that improves contextual faithfulness by suppressing the activation of unfaithfulness-associated FFNs and calibrating the model toward retrieved knowledge. To evaluate our approach, we introduce CoFaithfulQA, a benchmark specifically designed to evaluate faithfulness in scenarios where internal knowledge conflicts with accurate external evidence. Experimental results show that Para"
+   },
+   {
+    "cid": 0,
+    "doc_id": "arxiv:2506.08938",
+    "text": "FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation"
+   },
+   {
+    "cid": 70,
+    "doc_id": "arxiv:2502.11811",
+    "text": "Current RAG retrievers are designed primarily for human readers, emphasizing complete, readable, and coherent paragraphs. However, LLMs benefit more from precise, compact, and well-structured input, which enhances reasoning quality and efficiency. Existing methods often rely on reranking or summarization to identify key sentences, but may suffer from semantic breaks and unfaithfulness. Thus, effic"
+   }
+  ]
+ },
+ {
+  "idx": 8,
+  "q": "重排序模型在指令遵循与位置变化上的表现是否一致？",
+  "a": "重排序模型在两个维度上并非完全等同：在指令遵循上，重排序模型总体优于检索模型，但对某些文档属性仍存在挑战；在位置变化上，重排序模型与BM25比稠密嵌入和ColBERT式模型更稳健。因此，重排序模型虽在两处都相对占优，但指令遵循的全面性仍有限，不能把位置稳健性直接等同于全面指令遵循。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 72,
+    "doc_id": "arxiv:2502.11811",
+    "text": ". In this paper, we propose CompSelect, a Compact clue Selection mechanism for LLM-centric RAG, consisting of a clue extractor, a reranker, and a truncator. (1) The clue extractor first uses answer-containing sentences as fine-tuning targets, aiming to extract sufficient potential clues; (2) The reranker is trained to prioritize effective clues based on real LLM feedback; (3) The truncator uses th"
+   },
+   {
+    "cid": 1228,
+    "doc_id": "arxiv:2510.05038",
+    "text": "odels to match the performance of models with significantly larger representations, while being up to 14x faster and requiring 54x less memory. Our findings show that GQR effectively pushes the Pareto frontier for performance and efficiency in multimodal retrieval. We release our code at this https URL"
+   },
+   {
+    "cid": 409,
+    "doc_id": "arxiv:2510.15511",
+    "text": "Language Models are Injective and Hence Invertible"
+   },
+   {
+    "cid": 126,
+    "doc_id": "arxiv:2509.07759",
+    "text": "We systematize the evolution from classical lexical and early neural models to modern pre-trained (PLM) and large language models (LLMs), covering key paradigms like passage aggregation, hierarchical encoding, efficient attention, and the latest LLM-driven re-ranking and retrieval techniques. Beyond the models, we review domain-specific applications, specialized evaluation resources, and outline c"
+   },
+   {
+    "cid": 1138,
+    "doc_id": "arxiv:2511.09219",
+    "text": "Planning in Branch-and-Bound: Model-Based Reinforcement Learning for Exact Combinatorial Optimization"
+   },
+   {
+    "cid": 716,
+    "doc_id": "arxiv:2612.31943",
+    "text": "against a small sample of negative items, i.e., other catalog items that the model learns to rank below the true next item. However, negatives drawn from a fixed distribution are usually too easy: the model already ranks them far below the target item, while informative hard negatives, which the model ranks near the top, are rarely sampled. In this paper, we present pool-and-resample training, whe"
+   },
+   {
+    "cid": 416,
+    "doc_id": "arxiv:2503.02152",
+    "text": "tured data, reaching parity with real data on a nested JSON dataset as well."
+   },
+   {
+    "cid": 368,
+    "doc_id": "arxiv:2507.07129",
+    "text": "rface reaches 28.92\\% MMLU after an interleaved LoRA stage. Reported final metrics are measured after merging the last-stage LoRA adapters into the 269.7M base model. Because the data mixture changes across stages in this long-horizon run, we interpret it as a viability demonstration rather than a clean causal comparison.\nOverall, the evidence supports a narrow claim: useful continued learning can"
+   },
+   {
+    "cid": 355,
+    "doc_id": "arxiv:2508.12837",
+    "text": "Learning In-context n-grams with Transformers: Sub-n-grams Are Near-stationary Points"
+   },
+   {
+    "cid": 788,
+    "doc_id": "arxiv:2411.17075",
+    "text": "Don't Command, Cultivate: An Exploratory Study of System-2 Alignment"
+   }
+  ]
+ },
+ {
+  "idx": 9,
+  "q": "ClinIQLink与IMB在数据构成和评估设计上有何关键差异？",
+  "a": "ClinIQLink由4,978条专家验证、医学来源支撑的问答对构成，覆盖七种题型，评估上以自动harness进行匹配或嵌入评分，并由医生小组审计顶尖模型回答；IMB则包含大规模意大利患者—医生论坛对话和医学专科考试多选题，评估比较多种LLM在开放与多选问答上的表现，并实验RAG和领域微调。两者都属医学问答基准，但前者强调专家校验、多题型与医生审计，后者强调非英语论坛数据、考试题和专门适配策略。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 199,
+    "doc_id": "arxiv:2506.21597",
+    "text": "In this paper, we present an overview of ClinIQLink, a shared task, collocated with the 24th BioNLP workshop at ACL 2025, designed to stress-test large language models (LLMs) on medically-oriented question answering aimed at the level of a General Practitioner. The challenge supplies 4,978 expert-verified, medical source-grounded question-answer pairs that cover seven formats: true/false, multiple"
+   },
+   {
+    "cid": 249,
+    "doc_id": "arxiv:2510.18468",
+    "text": "IMB: An Italian Medical Benchmark for Question Answering"
+   },
+   {
+    "cid": 198,
+    "doc_id": "arxiv:2506.21597",
+    "text": "Overview of the ClinIQLink 2025 Shared Task on Medical Question-Answering"
+   },
+   {
+    "cid": 250,
+    "doc_id": "arxiv:2510.18468",
+    "text": "Online medical forums have long served as vital platforms where patients seek professional healthcare advice, generating vast amounts of valuable knowledge. However, the informal nature and linguistic complexity of forum interactions pose significant challenges for automated question answering systems, especially when dealing with non-English languages. We present two comprehensive Italian medical"
+   },
+   {
+    "cid": 251,
+    "doc_id": "arxiv:2510.18468",
+    "text": "benchmarks: \\textbf{IMB-QA}, containing 782,644 patient-doctor conversations from 77 medical categories, and \\textbf{IMB-MCQA}, comprising 25,862 multiple-choice questions from medical specialty examinations. We demonstrate how Large Language Models (LLMs) can be leveraged to improve the clarity and consistency of medical forum data while retaining their original meaning and conversational style, "
+   },
+   {
+    "cid": 998,
+    "doc_id": "arxiv:2509.04104",
+    "text": "or personalising conversational agents and investigates the construction of stable, personalised lexical profiles as a basis for lexical alignment. Specifically, we varied the amounts of transcribed spoken data used for construction as well as the number of items included in the profiles per part-of-speech (POS) category and evaluated profile performance across time using recall, coverage, and cos"
+   },
+   {
+    "cid": 1021,
+    "doc_id": "arxiv:2505.19630",
+    "text": "ating practical value in assisting clinical consultations. this https URL"
+   },
+   {
+    "cid": 1089,
+    "doc_id": "arxiv:2612.36467",
+    "text": "framework for data curation designed as a downstream stage of from-scratch synthesis pipelines. BridgeSQL introduces two core mechanisms: (1) Code-Driven Database Population, which transforms empty schemas into realistic, large-scale databases via LLM-generated code, and (2) Execution-Grounded Peer Review, which uses multi-model agreement over execution results to screen candidates and construct t"
+   },
+   {
+    "cid": 797,
+    "doc_id": "arxiv:2512.03818",
+    "text": "Improving Alignment Between Human and Machine Codes: An Empirical Assessment of Prompt Engineering for Construct Identification in Psychology"
+   },
+   {
+    "cid": 587,
+    "doc_id": "arxiv:2506.06971",
+    "text": "and numeric perturbation. We observe that while certain modifications severely degrade performance (with accuracy drops up to -42.1%), others surprisingly improve model accuracy by up to 35.3%, suggesting sensitivity not only to semantics but also to surface-level prompt dynamics. These findings expose the fragility and unpredictability of current reasoning systems, underscoring the need for more "
+   }
+  ]
+ },
+ {
+  "idx": 10,
+  "q": "EPPO与ORAC在探索机制上分别如何利用不确定性信息？",
+  "a": "EPPO在on-policy强化学习中用evidential神经网络建模critic的认知与偶然不确定性，使优势函数具有概率解释，从而支持乐观探索并缓解过拟合造成的可塑性下降；ORAC在风险规避约束强化学习中对奖励价值取上置信界、对风险成本取下置信界，并随成本是否超过安全约束调整权重，以在满足安全约束下探索不确定区域。两者都借不确定性信息推动探索，但EPPO侧重保持可塑性，ORAC侧重避免风险规避导致的次优策略。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1193,
+    "doc_id": "arxiv:2507.08793",
+    "text": ", fail to achieve the goal. In this paper, we propose an exploration-based approach for RaCRL called Optimistic Risk-averse Actor Critic (ORAC), which constructs an exploratory policy by maximising a local upper confidence bound of the state-action reward value function whilst minimising a local lower confidence bound of the risk-averse state-action cost value function. Specifically, at each step,"
+   },
+   {
+    "cid": 1188,
+    "doc_id": "arxiv:2503.01468",
+    "text": "heir synaptic connections$\\unicode{x2013}$with overfitting identified as the primary cause. To address this, we present the first application of evidential learning in an on-policy reinforcement learning setting: $\\textit{Evidential Proximal Policy Optimization (EPPO)}$. EPPO incorporates all sources of error in the critic network's approximation$\\unicode{x2013}$i.e., the baseline function in adva"
+   },
+   {
+    "cid": 1194,
+    "doc_id": "arxiv:2507.08793",
+    "text": "the weighting assigned to the cost value is increased or decreased if it exceeds or falls below the safety constraint value. This way the policy is encouraged to explore uncertain regions of the environment to discover high reward states whilst still satisfying the safety constraints. Our experimental results demonstrate that the ORAC approach prevents convergence to sub-optimal policies and impro"
+   },
+   {
+    "cid": 1190,
+    "doc_id": "arxiv:2503.01468",
+    "text": "s on non-stationary continuous control tasks, where the environment dynamics change at regular intervals, we demonstrate that EPPO outperforms state-of-the-art on-policy reinforcement learning variants in both task-specific and overall return."
+   },
+   {
+    "cid": 693,
+    "doc_id": "arxiv:2510.25220",
+    "text": "generator is typically implemented as an autoregressive model. However, these two-stage methods face two main challenges. First, the separation of the generator and evaluator hinders end-to-end training. Second, autoregressive generators suffer from inference efficiency. In this work, we propose a Unified Generative Efficient Reranking Framework (GReF) to address the two primary challenges. Specif"
+   },
+   {
+    "cid": 1331,
+    "doc_id": "arxiv:2506.04290",
+    "text": "n 2020-2025 with the PRISMA research strategy. And we examined the data used for scenarios such as credit default prediction and risk analysis. Since the main focus of the paper is interpretability, we classify concepts such as explainability mechanisms, chain of thought prompts and natural language justifications for LLM-based credit models. The taxonomy organizes the literature under four main h"
+   },
+   {
+    "cid": 720,
+    "doc_id": "arxiv:2612.33328",
+    "text": "JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval"
+   },
+   {
+    "cid": 849,
+    "doc_id": "arxiv:2501.15446",
+    "text": "Token Democracy: The Architectural Limits of Alignment in Transformer-Based Language Models"
+   },
+   {
+    "cid": 1400,
+    "doc_id": "arxiv:2502.20937",
+    "text": "relevance judgments, and some have already reached the effectiveness of humans as rankers, providing evidence that test collections can expire."
+   },
+   {
+    "cid": 691,
+    "doc_id": "arxiv:2510.25220",
+    "text": "GReF: A Unified Generative Framework for Efficient Reranking via Ordered Multi-token Prediction"
+   }
+  ]
+ },
+ {
+  "idx": 11,
+  "q": "多模态大语言模型视觉与语言信息整合不佳的症结可分别归到哪些环节？",
+  "a": "可分别归到两类环节：一类在视觉编码之后的信息利用与整合，即视觉编码器已能捕获物理合理性线索，但语言模型未能有效利用这些信息，限制不在视觉组件；另一类在训练中的语言先验匹配，即模型固有语言先验与训练数据语言先验冲突，导致适应样本语言风格、视觉—语言对齐次优，可通过代理语言模型解耦并以视觉相关性动态调整损失来缓解。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1211,
+    "doc_id": "arxiv:2507.16572",
+    "text": "is information is not effectively utilized by the language model, leading to failures in reasoning. This misalignment suggests that the primary limitation of MLLMs in intuitive physics tasks is not the vision component but the ineffective integration of visual and linguistic information. Our findings highlight vision-language alignment as a key area for improvement, offering insights for future ML"
+   },
+   {
+    "cid": 1272,
+    "doc_id": "arxiv:2503.12149",
+    "text": "Seeing Sarcasm Through Different Eyes: Analyzing Multimodal Sarcasm Perception in Large Vision-Language Models"
+   },
+   {
+    "cid": 1248,
+    "doc_id": "arxiv:2509.09013",
+    "text": "Despite strong performance in visual understanding and language-based reasoning, Vision-Language Models (VLMs) struggle with tasks requiring integrated perception and symbolic computation. We study this limitation through visual equation solving, where mathematical equations are embedded in images, variables are represented by object icons, and coefficients must be inferred by counting. While VLMs"
+   },
+   {
+    "cid": 338,
+    "doc_id": "arxiv:2511.10688",
+    "text": "Modeling and Predicting Multi-Turn Answer Instability in Large Language Models"
+   },
+   {
+    "cid": 1219,
+    "doc_id": "arxiv:2503.03854",
+    "text": "Vision-Language Models Struggle to Align Entities across Modalities"
+   },
+   {
+    "cid": 1260,
+    "doc_id": "arxiv:2411.10557",
+    "text": "We present a novel visual instruction tuning strategy to improve the zero-shot task generalization of multimodal large language models by building a firm text-only knowledge base. Existing work lacks sufficient experimentation on the importance of each modality in the instruction tuning stage, often using a majority of vision-language data while keeping text-only data limited and fixing mixtures o"
+   },
+   {
+    "cid": 1247,
+    "doc_id": "arxiv:2509.09013",
+    "text": "Can Vision-Language Models Solve Visual Math Equations?"
+   },
+   {
+    "cid": 1233,
+    "doc_id": "arxiv:2503.06232",
+    "text": "Integrating Chain-of-Thought for Multimodal Alignment: A Study on 3D Vision-Language Learning"
+   },
+   {
+    "cid": 1251,
+    "doc_id": "arxiv:2411.03888",
+    "text": "Multi3Hate: Multimodal, Multilingual, and Multicultural Hate Speech Detection with Vision-Language Models"
+   },
+   {
+    "cid": 1218,
+    "doc_id": "arxiv:2407.17914",
+    "text": "ncoded in their unimodal modules. Altogether, our findings indicate an advantage of multimodal models in predicting human brain activations, which reveals that modelling language and vision integration has the potential to capture the multimodal nature of human concept representations."
+   }
+  ]
+ },
+ {
+  "idx": 12,
+  "q": "动态聚类文档压缩与线索锚定推理分别依靠什么机制处理含噪或冗余的检索内容？",
+  "a": "EDC2-RAG 利用文档间潜在关系并同时删除不相关信息和冗余内容来压缩检索文档；ClueAnchor 先从检索内容抽取关键线索，并在不同知识配置下生成多条推理路径，再依据给定上下文通过奖励式偏好优化选出最合适路径，因而对噪声或部分相关内容更具韧性。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 84,
+    "doc_id": "arxiv:2504.03165",
+    "text": "Efficient Dynamic Clustering-Based Document Compression for Retrieval-Augmented-Generation"
+   },
+   {
+    "cid": 86,
+    "doc_id": "arxiv:2504.03165",
+    "text": "neration results. To address these limitations, we propose an Efficient Dynamic Clustering-based document Compression framework (EDC2-RAG) that utilizes latent inter-document relationships while simultaneously removing irrelevant information and redundant content. We validate our approach, built upon GPT-3.5-Turbo and GPT-4o-mini, on widely used knowledge-QA and Hallucination-Detection datasets. E"
+   },
+   {
+    "cid": 1381,
+    "doc_id": "arxiv:2510.19340",
+    "text": "and document length strongly affect dense retrieval performance. In this paper, we introduce CoRECT (Controlled Retrieval Evaluation of Compression Techniques), a framework for large-scale evaluation of embedding compression methods, supported by a newly curated dataset collection. To demonstrate its utility, we benchmark eight representative types of compression methods. Notably, we show that non"
+   },
+   {
+    "cid": 149,
+    "doc_id": "arxiv:2505.13757",
+    "text": "LLM-Based Compact Reranking with Document Features for Scientific Retrieval"
+   },
+   {
+    "cid": 1380,
+    "doc_id": "arxiv:2510.19340",
+    "text": "Dense retrieval systems have proven to be effective across various benchmarks, but require substantial memory to store large search indices. Recent advances in embedding compression show that index sizes can be greatly reduced with minimal loss in ranking quality. However, existing studies often overlook the role of corpus complexity -- a critical factor, as recent work shows that both corpus size"
+   },
+   {
+    "cid": 429,
+    "doc_id": "arxiv:2504.12140",
+    "text": "results show that incorporating multiple translation paradigms improves document-level translation quality and inference speed compared to prompting and agent-based methods."
+   },
+   {
+    "cid": 596,
+    "doc_id": "arxiv:2511.22176",
+    "text": "Focused Chain-of-Thought: Efficient LLM Reasoning via Structured Input Information"
+   },
+   {
+    "cid": 598,
+    "doc_id": "arxiv:2511.22176",
+    "text": "pproach. Inspired by cognitive psychology, we introduce Focused Chain-of-Thought (F-CoT), which separates information extraction from the reasoning process. F-CoT first organizes the essential information from a query into a concise, structured context and then guides the model to reason exclusively over this context. By preventing attention to irrelevant details, F-CoT naturally produces shorter "
+   },
+   {
+    "cid": 110,
+    "doc_id": "arxiv:2501.17039",
+    "text": "Dense encoders and LLM-based rerankers struggle with long documents: single-vector representations dilute fine-grained relevance, while cross-encoders are often too expensive for practical reranking. We present an efficient long-document reranking framework based on block-level embeddings. Each document is segmented into short blocks and encoded into block embeddings that can be precomputed offlin"
+   },
+   {
+    "cid": 622,
+    "doc_id": "arxiv:2502.09390",
+    "text": "te that SQuARE significantly surpasses traditional CoT prompts and existing rephrase-and-respond methods. By systematically decomposing queries, SQuARE advances LLM capabilities in reasoning tasks. The code is publicly available at this https URL."
+   }
+  ]
+ },
+ {
+  "idx": 13,
+  "q": "长链思维的分块压缩与推理效率基准在评价目标上存在怎样的互补关系？",
+  "a": "R1-Compress 通过片段内压缩和片段间搜索选出短而连贯的序列，目标是减少 token 用量同时保持相近推理准确率；Think-Bench 则把推理过程、结果质量和思维链特征分开考察，并揭示模型在简单问题上仍生成冗长链、思维链质量高不等于效率高。二者一方面给出缩短序列并保持准确性的方法，另一方面提供识别冗余并区分质量与效率的评测依据。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 638,
+    "doc_id": "arxiv:2505.22113",
+    "text": "THINK-Bench: Evaluating Thinking Efficiency and Chain-of-Thought Quality of Large Reasoning Models"
+   },
+   {
+    "cid": 618,
+    "doc_id": "arxiv:2503.01141",
+    "text": "and our framework provides a benchmark to help researchers evaluate progress in reasoning efficiency. Our work also highlights the importance of adaptive compression -- giving shorter responses for easier questions -- and we show that token complexity is a useful tool for measuring this capability."
+   },
+   {
+    "cid": 641,
+    "doc_id": "arxiv:2505.22113",
+    "text": "Our analysis reveals that most LRMs exhibit overthinking in handling easy questions, generating unnecessarily lengthy reasoning chains. While many LRMs demonstrate high CoT quality, several suffer from low efficiency. We hope that Think-Bench can serve as a robust foundation for advancing research into LRMs."
+   },
+   {
+    "cid": 617,
+    "doc_id": "arxiv:2503.01141",
+    "text": "estion level: each task has an intrinsic 'token complexity' - a minimal number of tokens required for successful problem-solving. We show how token complexity enables us to compute information-theoretic limits on the accuracy-compression tradeoff, and find that prompt-based compression strategies operate far from these theoretical limits. This suggests there may be significant room for improvement"
+   },
+   {
+    "cid": 243,
+    "doc_id": "arxiv:2405.07765",
+    "text": "verall F1 score of 60.7, lagging behind human performance by 12.3 points. We analyse baselines' performance across different dataset attributes such as different skills required for this task, including multi-hop reasoning, math operations, and unit conversions. We further discuss common failures in model-generated answers, suggesting that TANQ is a complex task with many challenges ahead."
+   },
+   {
+    "cid": 961,
+    "doc_id": "arxiv:2503.07018",
+    "text": "e significantly improves the ability of LLMs to reason over long-term conversations with implicit contextual dependencies."
+   },
+   {
+    "cid": 70,
+    "doc_id": "arxiv:2502.11811",
+    "text": "Current RAG retrievers are designed primarily for human readers, emphasizing complete, readable, and coherent paragraphs. However, LLMs benefit more from precise, compact, and well-structured input, which enhances reasoning quality and efficiency. Existing methods often rely on reranking or summarization to identify key sentences, but may suffer from semantic breaks and unfaithfulness. Thus, effic"
+   },
+   {
+    "cid": 861,
+    "doc_id": "arxiv:2510.01510",
+    "text": "somorphism-invariant link-level functions over KGs. Empirically, Flock perfectly solves our new diagnostic dataset Petals where current KGFMs fail, and achieves state-of-the-art performances on entity- and relation prediction tasks on 54 KGs from diverse domains."
+   },
+   {
+    "cid": 1056,
+    "doc_id": "arxiv:2508.14614",
+    "text": "Close is Good Enough: Component-Based Synthesis Modulo Logical Similarity"
+   },
+   {
+    "cid": 824,
+    "doc_id": "arxiv:2504.20157",
+    "text": "Toward Evaluative Thinking: Meta Policy Optimization with Evolving Reward Models"
+   }
+  ]
+ },
+ {
+  "idx": 14,
+  "q": "LLM 评判者在测试时扩展流程与真实开放任务中分别暴露出的可靠性局限是什么？",
+  "a": "在测试时扩展中，LLM 评判者虽可在响应重排上与结果奖励模型竞争，但在步骤级束搜索中持续弱于过程奖励模型，其自然语言评语目前也无助于把生成器引向更好回答；在真实开放任务中，已校准评判者常与人类判断弱相关甚至负相关。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 327,
+    "doc_id": "arxiv:2408.13006",
+    "text": "more theoretically interpretable evaluation metrics and explicitly mitigating LLM internal inconsistency from reliability metrics. We develop an open-source framework to evaluate, compare, and visualize the reliability and alignment of LLM judges, which facilitates practitioners to choose LLM judges for alignment tasks. In the experiments, we examine effects of diverse prompt templates on LLM-judg"
+   },
+   {
+    "cid": 67,
+    "doc_id": "arxiv:2410.20833",
+    "text": "dings indicating a self-preference in rating tasks, our results reveal no significant self-preference effect in RAG frameworks. Instead, we observe that factual accuracy significantly influences LLMs' output, even in the absence of prior knowledge. These findings are consistent among three common QA datasets (NQ, MARCO, TriviaQA Datasets) and 5 widely adopted language models (GPT-3.5, GPT-4o-mini,"
+   },
+   {
+    "cid": 325,
+    "doc_id": "arxiv:2408.13006",
+    "text": "LLM-as-a-Judge has been widely applied to evaluate and compare different LLM alignmnet approaches (e.g., RLHF and DPO). However, concerns regarding its reliability have emerged, due to LLM judges' biases and inconsistent decision-making. Previous research has developed evaluation frameworks to assess reliability of LLM judges and their alignment with human preferences. However, the employed evalua"
+   },
+   {
+    "cid": 1405,
+    "doc_id": "arxiv:2504.19076",
+    "text": "of LLMs in IR evaluation."
+   },
+   {
+    "cid": 843,
+    "doc_id": "arxiv:2505.07610",
+    "text": "onstrating the practical value of attribution-based explainability in guiding LLM behavior."
+   },
+   {
+    "cid": 180,
+    "doc_id": "arxiv:2509.21732",
+    "text": "loyment in real-world applications."
+   },
+   {
+    "cid": 328,
+    "doc_id": "arxiv:2408.13006",
+    "text": "e reliability and also demonstrate our developed framework by comparing various LLM judges on two common alignment datasets (i.e., TL;DR Summarization and HH-RLHF-Helpfulness). Our results indicate a significant impact of prompt templates on LLM judge performance, as well as a mediocre alignment level between the tested LLM judges and human evaluators."
+   },
+   {
+    "cid": 698,
+    "doc_id": "arxiv:2605.27810",
+    "text": "Large language models (LLMs) offer strong semantic representations for ranking, but processing candidate texts within limited contexts and repeatedly invoking an LLM for candidate-level comparisons can be costly when candidate pools contain millions of items. We propose LRanker, a framework for scaling LLM ranking to millions of candidates with test-time scaling. The framework combines two complem"
+   },
+   {
+    "cid": 153,
+    "doc_id": "arxiv:2505.13757",
+    "text": "of document semantics, expands candidate coverage, and retains critical details required for precise ranking. Experiments on LitSearch and CSFCube show that CoRank significantly improves reranking performance across different LLM backbones, increasing nDCG@10 from 32.0 to 39.7. Overall, these results highlight the value of information extraction for reranking in scientific retrieval."
+   },
+   {
+    "cid": 379,
+    "doc_id": "arxiv:2505.08823",
+    "text": "orate knowledge-distillation pipelines on standard language-modeling benchmarks without adding model complexity. These results indicate that careful normalization alone can close much of the accuracy gap between ternary and full-precision LLMs, making ultra-low-bit inference practical."
+   }
+  ]
+ },
+ {
+  "idx": 15,
+  "q": "两种强化学习方法在不确定性下实现保守性所采用的可计算机制有何不同？",
+  "a": "一种方法把离线偏好强化学习构造成策略与模型之间的双人博弈，以可处理的方式施加保守性而无需显式置信集；另一种则在悲观原则下构造并优化目标域性能的保守估计，由此给出性能下界并避免负迁移。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1152,
+    "doc_id": "arxiv:2508.17448",
+    "text": "The goal of robust constrained reinforcement learning (RL) is to optimize an agent's performance under the worst-case model uncertainty while satisfying safety or resource constraints. In this paper, we demonstrate that strong duality does not generally hold in robust constrained RL, indicating that traditional primal-dual methods may fail to find optimal feasible policies. To overcome this limita"
+   },
+   {
+    "cid": 1018,
+    "doc_id": "arxiv:2505.19630",
+    "text": "ints are vague. Traditional multi-turn dialogue methods based on supervised learning are constrained by static data-driven paradigms, lacking generalizability and struggling to intelligently extract key clinical information. To address these limitations, we propose DoctorAgent-RL, a reinforcement learning (RL)-based multi-agent collaborative framework that models medical consultations as a dynamic"
+   },
+   {
+    "cid": 1143,
+    "doc_id": "arxiv:2502.16328",
+    "text": "The primary goal of reinforcement learning is to develop decision-making policies that prioritize optimal performance, frequently without considering safety. In contrast, safe reinforcement learning seeks to reduce or avoid unsafe behavior. This paper views safety as taking actions with more predictable consequences under environment stochasticity and introduces a temporal difference algorithm tha"
+   },
+   {
+    "cid": 1151,
+    "doc_id": "arxiv:2508.17448",
+    "text": "Rectified Robust Policy Optimization for Model-Uncertain Constrained Reinforcement Learning without Strong Duality"
+   },
+   {
+    "cid": 1154,
+    "doc_id": "arxiv:2508.17448",
+    "text": "ncertainty set diameter is controlled in a specific level. Empirical results in a grid-world environment validate the effectiveness of our approach, demonstrating that RRPO achieves robust and safe performance under model uncertainties while the non-robust method can violate the worst-case safety constraints."
+   },
+   {
+    "cid": 56,
+    "doc_id": "arxiv:2501.15228",
+    "text": "ed separately through supervised fine-tuning, which can lead to misalignments between the objectives of individual components and the overarching aim of generating accurate answers. Although recent efforts have explored using reinforcement learning (RL) to optimize specific RAG components, these approaches often focus on simple pipelines with only two components or do not adequately address the co"
+   },
+   {
+    "cid": 1199,
+    "doc_id": "arxiv:2505.18447",
+    "text": "g negative transfer. We construct two types of conservative estimations, rigorously characterize their effectiveness, and develop efficient distributed algorithms with convergence guarantees. Our framework provides a theoretically sound and practically robust solution for transfer learning in reinforcement learning."
+   },
+   {
+    "cid": 1196,
+    "doc_id": "arxiv:2505.18447",
+    "text": "Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer Reinforcement Learning"
+   },
+   {
+    "cid": 1182,
+    "doc_id": "arxiv:2501.07755",
+    "text": "Performance Optimization of Ratings-Based Reinforcement Learning"
+   },
+   {
+    "cid": 54,
+    "doc_id": "arxiv:2501.15228",
+    "text": "Improving Retrieval-Augmented Generation through Multi-Agent Reinforcement Learning"
+   }
+  ]
+ },
+ {
+  "idx": 16,
+  "q": "余弦相似度所刻画的嵌入空间几何关系，在图像文本表示与句子表示中分别能可靠揭示什么？",
+  "a": "在图像文本表示中，与模态均值向量的余弦相似度可准确估计实例的一致性度量，且模态间隔优化了图像与文本一致性分布的匹配；在句子表示中，余弦相似度只反映浅层的共同点或差异，不能预测具体任务表现，语言信息更多编码在不同维度的加权组合中。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1501,
+    "doc_id": "arxiv:2411.14517",
+    "text": "estimated by simply computing the cosine similarity to the modality mean vector. Furthermore, we find that CLIP's modality gap optimizes the matching of the conformity distributions of image and text."
+   },
+   {
+    "cid": 866,
+    "doc_id": "arxiv:2510.22897",
+    "text": "Charting the Design Space of Neural Graph Representations for Subgraph Matching"
+   },
+   {
+    "cid": 1230,
+    "doc_id": "arxiv:2502.01341",
+    "text": "Aligning visual features with language embeddings is a key challenge in vision-language models (VLMs). The performance of such models hinges on having a good connector that maps visual features generated by a vision encoder to a shared embedding space with the LLM while preserving semantic similarity. Existing connectors, such as multilayer perceptrons (MLPs), often produce out-of-distribution or "
+   },
+   {
+    "cid": 1231,
+    "doc_id": "arxiv:2502.01341",
+    "text": "noisy inputs, leading to misalignment between the modalities. In this work, we propose a novel vision-text alignment method, AlignVLM, that maps visual features to a weighted average of LLM text embeddings. Our approach leverages the linguistic priors encoded by the LLM to ensure that visual features are mapped to regions of the space that the LLM can effectively interpret. AlignVLM is particularl"
+   },
+   {
+    "cid": 868,
+    "doc_id": "arxiv:2510.22897",
+    "text": "charted. We undertake the first comprehensive exploration of this space, featuring such axes as attention-based vs. soft permutation-based interaction between query and corpus graphs, aligning nodes vs. edges, and the form of the final scoring network that integrates neural representations of the graphs. Our extensive experiments reveal that judicious and hitherto-unexplored combinations of choice"
+   },
+   {
+    "cid": 1229,
+    "doc_id": "arxiv:2502.01341",
+    "text": "AlignVLM: Bridging Vision and Language Latent Spaces for Multimodal Understanding"
+   },
+   {
+    "cid": 566,
+    "doc_id": "arxiv:2506.21170",
+    "text": "Cosmos: Compressed and Smooth Latent Space for Text Diffusion Modeling"
+   },
+   {
+    "cid": 568,
+    "doc_id": "arxiv:2506.21170",
+    "text": "representations. We introduce Cosmos, a novel approach to text generation that operates entirely in a compressed, smooth latent space tailored specifically for diffusion. This space is learned using an autoencoder trained simultaneously for token-level reconstruction and alignment with frozen activations from a pretrained language encoder, providing robust semantic grounding and enabling effective"
+   },
+   {
+    "cid": 867,
+    "doc_id": "arxiv:2510.22897",
+    "text": "Subgraph matching is vital in knowledge graph (KG) question answering, molecule design, scene graph, code and circuit search, etc. Neural methods have shown promising results for subgraph matching. Our study of recent systems suggests refactoring them into a unified design space for graph matching networks. Existing methods occupy only a few isolated patches in this space, which remains largely un"
+   },
+   {
+    "cid": 1056,
+    "doc_id": "arxiv:2508.14614",
+    "text": "Close is Good Enough: Component-Based Synthesis Modulo Logical Similarity"
+   }
+  ]
+ },
+ {
+  "idx": 17,
+  "q": "两种安全强化学习方法在不确定性下降低风险时所依赖的核心机制有何不同？",
+  "a": "一种方法用最优传输量化动作相关的不确定性，并把该分数纳入决策目标以偏向结果更可预测的动作，从而降低进入不安全状态的概率；另一种方法指出强对偶在鲁棒约束强化学习中一般不成立，因而直接在原始问题上优化，在模型不确定下寻求近似最优的可行策略并保持安全。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1143,
+    "doc_id": "arxiv:2502.16328",
+    "text": "The primary goal of reinforcement learning is to develop decision-making policies that prioritize optimal performance, frequently without considering safety. In contrast, safe reinforcement learning seeks to reduce or avoid unsafe behavior. This paper views safety as taking actions with more predictable consequences under environment stochasticity and introduces a temporal difference algorithm tha"
+   },
+   {
+    "cid": 1191,
+    "doc_id": "arxiv:2507.08793",
+    "text": "Optimistic Exploration for Risk-Averse Constrained Reinforcement Learning"
+   },
+   {
+    "cid": 1142,
+    "doc_id": "arxiv:2502.16328",
+    "text": "Optimal Transport-Guided Safety in Temporal Difference Reinforcement Learning"
+   },
+   {
+    "cid": 1192,
+    "doc_id": "arxiv:2507.08793",
+    "text": "Risk-averse Constrained Reinforcement Learning (RaCRL) aims to learn policies that minimise the likelihood of rare and catastrophic constraint violations caused by an environment's inherent randomness. In general, risk-aversion leads to conservative exploration of the environment which typically results in converging to sub-optimal policies that fail to adequately maximise reward or, in some cases"
+   },
+   {
+    "cid": 1154,
+    "doc_id": "arxiv:2508.17448",
+    "text": "ncertainty set diameter is controlled in a specific level. Empirical results in a grid-world environment validate the effectiveness of our approach, demonstrating that RRPO achieves robust and safe performance under model uncertainties while the non-robust method can violate the worst-case safety constraints."
+   },
+   {
+    "cid": 1197,
+    "doc_id": "arxiv:2505.18447",
+    "text": "Transfer reinforcement learning aims to derive a near-optimal policy for a target environment with limited data by leveraging abundant data from related source domains. However, it faces two key challenges: the lack of performance guarantees for the transferred policy, which can lead to undesired actions, and the risk of negative transfer when multiple source domains are involved. We propose a nov"
+   },
+   {
+    "cid": 1513,
+    "doc_id": "arxiv:2612.34377",
+    "text": "# Title:Beyond Averages: Learning with Annotator Disagreement in STS\nBy leveraging the disaggregated SemEval-2015 dataset (Soft-STS-15), this paper proposes and compares two disagreement-aware strategies that treat STS as an ordinal distribution prediction problem: a lightweight truncated Gaussian head for standard regression models, and a cross-encoder trained with a distance-aware objective, ref"
+   },
+   {
+    "cid": 1196,
+    "doc_id": "arxiv:2505.18447",
+    "text": "Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer Reinforcement Learning"
+   },
+   {
+    "cid": 1155,
+    "doc_id": "arxiv:2507.17786",
+    "text": "Reinforcement Learning for Accelerated Aerodynamic Shape Optimisation"
+   },
+   {
+    "cid": 1147,
+    "doc_id": "arxiv:2509.23976",
+    "text": "Smart contract-based automation of financial derivatives offers substantial efficiency gains, but its real-world adoption is constrained by the complexity of translating financial specifications into gas-efficient executable code. In particular, generating code that is both functionally correct and economically viable from high-level specifications, such as the Common Domain Model (CDM), remains a"
+   }
+  ]
+ },
+ {
+  "idx": 18,
+  "q": "两类基于大语言模型的文档重排方法在组织候选文档内容供模型评分时有何不同？",
+  "a": "一类先选出并聚合最相关的文本块，再连同每篇文档的摘要一起送入LLM评分，以同时保留局部证据和全局语义；另一类先基于类别、章节、关键词等语义特征提取紧凑文档表示进行粗排，再对粗排靠前的候选使用全文做细排，以扩大候选覆盖并保留细节。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 126,
+    "doc_id": "arxiv:2509.07759",
+    "text": "We systematize the evolution from classical lexical and early neural models to modern pre-trained (PLM) and large language models (LLMs), covering key paradigms like passage aggregation, hierarchical encoding, efficient attention, and the latest LLM-driven re-ranking and retrieval techniques. Beyond the models, we review domain-specific applications, specialized evaluation resources, and outline c"
+   },
+   {
+    "cid": 152,
+    "doc_id": "arxiv:2505.13757",
+    "text": "keywords, and propose a training-free, model-agnostic reranking framework for scientific retrieval called CoRank. The framework involves three stages: (i) offline extraction of document-level features, (ii) coarse reranking using these compact representations, and (iii) fine-grained reranking on full texts of the top candidates from stage (ii). This hybrid design provides a high-level abstraction "
+   },
+   {
+    "cid": 377,
+    "doc_id": "arxiv:2505.08823",
+    "text": "Large language models (LLMs) have transformed natural-language processing, yet their scale makes real-world deployment costly. Post-training quantization reduces memory and computation but often degrades accuracy, while quantization-aware training can recover performance at the cost of extra training. Pushing quantization to the ternary (2-bit) regime yields even larger savings but is notoriously "
+   },
+   {
+    "cid": 1473,
+    "doc_id": "arxiv:2402.09906",
+    "text": "All text-based language problems can be reduced to either generation or embedding. Current models only perform well at one or the other. We introduce generative representational instruction tuning (GRIT) whereby a large language model is trained to handle both generative and embedding tasks by distinguishing between them through instructions. Compared to other open models, our resulting GritLM 7B "
+   },
+   {
+    "cid": 1482,
+    "doc_id": "arxiv:2502.08026",
+    "text": "Contextual Subspace Manifold Projection for Structural Refinement of Large Language Model Representations"
+   },
+   {
+    "cid": 1462,
+    "doc_id": "arxiv:2502.05395",
+    "text": "of embeddings provides greater interpretability in lexical modeling, facilitating enhanced generalization capabilities across diverse text processing tasks."
+   },
+   {
+    "cid": 1486,
+    "doc_id": "arxiv:2502.08026",
+    "text": "refinements did not introduce significant trade-offs in model efficiency or inference speed. Comparisons with standard embedding refinement techniques highlighted that structured manifold constraints provided a direct mechanism for improving representation quality without requiring additional gradient-based optimization. Perplexity evaluations confirmed that the adjustments did not negatively impa"
+   },
+   {
+    "cid": 410,
+    "doc_id": "arxiv:2510.15511",
+    "text": "Transformer components such as non-linear activations and normalization are inherently non-injective, suggesting that different inputs could map to the same output and prevent exact recovery of the input from a model's representations. In this paper, we challenge this view. First, we prove mathematically that transformer language models mapping discrete input sequences to their corresponding seque"
+   },
+   {
+    "cid": 379,
+    "doc_id": "arxiv:2505.08823",
+    "text": "orate knowledge-distillation pipelines on standard language-modeling benchmarks without adding model complexity. These results indicate that careful normalization alone can close much of the accuracy gap between ternary and full-precision LLMs, making ultra-low-bit inference practical."
+   },
+   {
+    "cid": 147,
+    "doc_id": "arxiv:2510.22733",
+    "text": "rves the efficiency and representational quality of the base embedding model while significantly improving its reranking performance. Empirically, \\textrm{E}^2\\text{Rank} achieves state-of-the-art results on the BEIR reranking benchmark and demonstrates competitive performance on the reasoning-intensive BRIGHT benchmark, with very low reranking latency. We also show that the ranking training proce"
+   }
+  ]
+ },
+ {
+  "idx": 19,
+  "q": "两种低资源机器翻译方法在平行数据受限时分别依靠什么途径弥补数据不足？",
+  "a": "一种在仅有平行圣经数据、双语词典和高资源语单语目标域语料的条件下评估域适应方法，并发现最简单的DALI最有效；另一种使用分片示例提示按句法覆盖检索翻译示例，还可通过枢轴分片提示在缺少直接平行数据时完成翻译。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 452,
+    "doc_id": "arxiv:2504.14669",
+    "text": "The rise of Large Language Models (LLMs) has reshaped machine translation (MT), but multilingual MT still relies heavily on parallel data for supervised fine-tuning (SFT), facing challenges like data scarcity for low-resource languages and catastrophic forgetting. To address these issues, we propose TRANS-ZERO, a self-play framework that leverages only monolingual data and the intrinsic multilingu"
+   },
+   {
+    "cid": 430,
+    "doc_id": "arxiv:2505.22293",
+    "text": "Compensating for Data with Reasoning: Low-Resource Machine Translation with LLMs"
+   },
+   {
+    "cid": 456,
+    "doc_id": "arxiv:2412.00966",
+    "text": "Many of the world's languages have insufficient data to train high-performing general neural machine translation (NMT) models, let alone domain-specific models, and often the only available parallel data are small amounts of religious texts. Hence, domain adaptation (DA) is a crucial issue faced by contemporary NMT and has, so far, been underexplored for low-resource languages. In this paper, we e"
+   },
+   {
+    "cid": 432,
+    "doc_id": "arxiv:2505.22293",
+    "text": "input and retrieves translation examples based on syntactic coverage, along with Pivoted Fragment-Shot, an extension that enables translation without direct parallel data. We evaluate these methods using GPT-3.5, GPT-4o, o1-mini, LLaMA-3.3, and DeepSeek-R1 for translation between Italian and two Ladin variants, revealing three key findings: (1) Fragment-Shot Prompting is effective for translating "
+   },
+   {
+    "cid": 436,
+    "doc_id": "arxiv:2505.18683",
+    "text": "Machine translation (MT) systems that support low-resource languages often struggle on specialized domains. While researchers have proposed various techniques for domain adaptation, these approaches typically require model fine-tuning, making them impractical for non-technical users and small organizations. To address this gap, we propose Tulun, a versatile solution for terminology-aware translati"
+   },
+   {
+    "cid": 455,
+    "doc_id": "arxiv:2412.00966",
+    "text": "From Priest to Doctor: Domain Adaptation for Low-Resource Neural Machine Translation"
+   },
+   {
+    "cid": 465,
+    "doc_id": "arxiv:2511.17153",
+    "text": "Automatic post-editing (APE) aims to correct errors in machine-translated text, enhancing translation quality, while reducing the need for human intervention. Despite advances in neural machine translation (NMT), the development of effective APE systems has been hindered by the lack of large-scale multilingual datasets specifically tailored to NMT outputs. To address this gap, we present and relea"
+   },
+   {
+    "cid": 431,
+    "doc_id": "arxiv:2505.22293",
+    "text": "Large Language Models (LLMs) have demonstrated strong capabilities in multilingual machine translation, sometimes even outperforming traditional neural systems. However, previous research has highlighted the challenges of using LLMs, particularly with prompt engineering, for low-resource languages. In this work, we introduce Fragment-Shot Prompting, a novel in-context learning method that segments"
+   },
+   {
+    "cid": 142,
+    "doc_id": "arxiv:2505.22299",
+    "text": "achieves superior zero-shot retrieval performance on web search and low-resource retrieval tasks, but also performs better on negative-constraint queries. Our scource code and dataset are available at this https URL."
+   },
+   {
+    "cid": 433,
+    "doc_id": "arxiv:2505.22293",
+    "text": "into and between the studied low-resource languages, with syntactic coverage positively correlating with translation quality; (2) Models with stronger reasoning abilities make more effective use of retrieved knowledge, generally produce better translations, and enable Pivoted Fragment-Shot to significantly improve translation quality between the Ladin variants; and (3) prompt engineering offers li"
+   }
+  ]
+ },
+ {
+  "idx": 20,
+  "q": "两类面向低资源语言的机器翻译方案在构建翻译能力时分别依赖哪些资源和技术路径？",
+  "a": "一类把神经机器翻译与由既有术语表和翻译记忆引导的大语言模型后编辑结合，并让用户协作建设术语资源；另一类探索在NLLB-200多语翻译模型中加入新语言的微调能力，并配套发布平行语料和适配车臣语的句子编码器。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 456,
+    "doc_id": "arxiv:2412.00966",
+    "text": "Many of the world's languages have insufficient data to train high-performing general neural machine translation (NMT) models, let alone domain-specific models, and often the only available parallel data are small amounts of religious texts. Hence, domain adaptation (DA) is a crucial issue faced by contemporary NMT and has, so far, been underexplored for low-resource languages. In this paper, we e"
+   },
+   {
+    "cid": 436,
+    "doc_id": "arxiv:2505.18683",
+    "text": "Machine translation (MT) systems that support low-resource languages often struggle on specialized domains. While researchers have proposed various techniques for domain adaptation, these approaches typically require model fine-tuning, making them impractical for non-technical users and small organizations. To address this gap, we propose Tulun, a versatile solution for terminology-aware translati"
+   },
+   {
+    "cid": 433,
+    "doc_id": "arxiv:2505.22293",
+    "text": "into and between the studied low-resource languages, with syntactic coverage positively correlating with translation quality; (2) Models with stronger reasoning abilities make more effective use of retrieved knowledge, generally produce better translations, and enable Pivoted Fragment-Shot to significantly improve translation quality between the Ladin variants; and (3) prompt engineering offers li"
+   },
+   {
+    "cid": 431,
+    "doc_id": "arxiv:2505.22293",
+    "text": "Large Language Models (LLMs) have demonstrated strong capabilities in multilingual machine translation, sometimes even outperforming traditional neural systems. However, previous research has highlighted the challenges of using LLMs, particularly with prompt engineering, for low-resource languages. In this work, we introduce Fragment-Shot Prompting, a novel in-context learning method that segments"
+   },
+   {
+    "cid": 475,
+    "doc_id": "arxiv:2509.16914",
+    "text": "ese-Uyghur and Chinese-Tibetan approaches that of Chinese-English translation. CUTE represents the largest open-source corpus for Uyghur and Tibetan languages to date, and we demonstrate its effectiveness in enhancing LLMs' ability to process low-resource languages while investigating the role of corpus parallelism in cross-lingual transfer learning. The CUTE corpus and related models are made pub"
+   },
+   {
+    "cid": 455,
+    "doc_id": "arxiv:2412.00966",
+    "text": "From Priest to Doctor: Domain Adaptation for Low-Resource Neural Machine Translation"
+   },
+   {
+    "cid": 457,
+    "doc_id": "arxiv:2412.00966",
+    "text": "valuate a set of methods from both low-resource NMT and DA in a realistic setting, in which we aim to translate between a high-resource and a low-resource language with access to only: a) parallel Bible data, b) a bilingual dictionary, and c) a monolingual target-domain corpus in the high-resource language. Our results show that the effectiveness of the tested methods varies, with the simplest one"
+   },
+   {
+    "cid": 492,
+    "doc_id": "arxiv:2511.07003",
+    "text": "Beyond English: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs"
+   },
+   {
+    "cid": 434,
+    "doc_id": "arxiv:2505.22293",
+    "text": "imited, if any, improvements when translating from a low-resource to a high-resource language, where zero-shot prompting already yields satisfactory results. We publicly release our code and the retrieval corpora."
+   },
+   {
+    "cid": 483,
+    "doc_id": "arxiv:2411.01474",
+    "text": "Byte-based machine translation systems have shown significant potential in massively multilingual settings. Unicode encoding, which maps each character to specific byte(s), eliminates the emergence of unknown words, even in new languages. This avoids out-of-vocabulary risk in multilingual translation and enables broad language scalability. However, byte-level tokenization results in sequences that"
+   }
+  ]
+ },
+ {
+  "idx": 21,
+  "q": "两项信息检索评估研究分别指出了哪些会削弱性能结论可比性的变异来源？",
+  "a": "一项研究指出随机种子的变化会使transformer类检索模型出现很大性能波动而统计模型较稳定，因而小于0.02的差异被当作改进并不可靠；另一项研究指出嵌入压缩的最优方法会随模型而变，并且语料规模与文档长度也会强烈影响稠密检索表现，因此需要受控的大规模比较。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 1390,
+    "doc_id": "arxiv:2503.08046",
+    "text": "lly assess retrieval and reranking models on multi-condition robustness, monotonic relevance ranking, and query format sensitivity. Our findings reveal that existing retrieval and reranking models struggle with multi-condition retrieval, with rerankers suffering severe performance degradation as query complexity increases. We further investigate the performance gap between retrieval and reranking "
+   },
+   {
+    "cid": 1395,
+    "doc_id": "arxiv:2502.13506",
+    "text": "ueries with extensive negation, to assess the generalisability of negation understanding. Our findings suggest that fine-tuning on one dataset does not reliably improve performance on the other, indicating notable differences in their data distributions. Furthermore, we observe that only cross-encoders and listwise LLM re-rankers achieve reasonable performance across both negation tasks."
+   },
+   {
+    "cid": 914,
+    "doc_id": "arxiv:2410.17194",
+    "text": "Knowledge Editing (KE) algorithms alter models' weights to perform targeted updates to incorrect, outdated, or otherwise unwanted factual associations. To better identify the possibilities and limitations of these approaches, recent work has shown that applying KE can adversely affect models' factual recall accuracy and diminish their general reasoning abilities. While these studies give broad ins"
+   },
+   {
+    "cid": 721,
+    "doc_id": "arxiv:2612.33328",
+    "text": "Typed decision models predict probability distributions over a specified answer set given an input state and a question. This makes them a natural fit for reranking in information retrieval, where these probabilities can provide relevance scores and candidate preferences. However, suitable ranking formulations and their effectiveness remain underexplored. In this paper, we introduce JevRerank with"
+   },
+   {
+    "cid": 96,
+    "doc_id": "arxiv:2508.20408",
+    "text": "models. This degradation intensifies under a more demanding condition: when the candidate pool per question is expanded from four options to one thousand, the strongest retriever's top-1 accuracy falls from 33 % to 26 %, revealing acute sensitivity to distractor volume. Statistical tests further show that, for every embedding model, cosine-similarity scores between queries and correct completions "
+   },
+   {
+    "cid": 188,
+    "doc_id": "arxiv:2502.01523",
+    "text": "ers accordingly. Experiments demonstrate that models considering conditions before answering improve answer accuracy by 11.75%, with an additional 7.15% gain when conditions are explicitly provided. These results highlight that apparent hallucinations may stem from inherent query ambiguity rather than model failure, and demonstrate the effectiveness of condition reasoning in QA, providing research"
+   },
+   {
+    "cid": 299,
+    "doc_id": "arxiv:2510.07238",
+    "text": "ble portion of samples in the widely used factuality benchmarks are outdated, leading to unreliable assessments of LLM factuality. We hope our work can provide a testbed to assess the reliability of a benchmark for LLM factuality evaluation and inspire more research on the benchmark aging issue. Codes are available in this https URL."
+   },
+   {
+    "cid": 574,
+    "doc_id": "arxiv:2512.06938",
+    "text": "l to unseen target lengths. Experiments on two widely used news-summarization benchmarks validate these findings."
+   },
+   {
+    "cid": 248,
+    "doc_id": "arxiv:2508.16265",
+    "text": "eralization, demonstrating that synthetically generated, unannotated QA data can significantly boost performance, particularly for low-resource languages. M3T-Bench establishes a new standard for multilingual table understanding, providing both a challenging evaluation platform and a scalable methodology for future research."
+   },
+   {
+    "cid": 73,
+    "doc_id": "arxiv:2502.11811",
+    "text": "e truncated text containing the minimum sufficient clues for answering the question as fine-tuning targets, thereby enabling efficient RAG reasoning. Experiments on three QA datasets show that CompSelect improves QA performance by approximately 11\\% and reduces Total Latency and Online Latency by approximately 17\\% and 67\\% compared to various baseline methods on both LLaMA3 and Qwen3. Further ana"
+   }
+  ]
+ },
+ {
+  "idx": 22,
+  "q": "RPO与CompSelect在提升RAG对检索知识的利用上采取了怎样不同的技术路径？",
+  "a": "RPO通过奖励模型中的检索相关性隐表示，把检索评估与回答生成整合到同一模型，从而按检索相关性自适应利用多源知识；CompSelect则用线索提取器、重排器和截断器组织紧凑线索，在最小充分线索集下完成RAG推理。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 47,
+    "doc_id": "arxiv:2501.13726",
+    "text": "While Retrieval-Augmented Generation (RAG) has exhibited promise in utilizing external knowledge, its generation process heavily depends on the quality and accuracy of the retrieved context. Large language models (LLMs) struggle to evaluate the correctness of non-parametric knowledge retrieved externally when it differs from internal memorization, leading to knowledge conflicts during response gen"
+   },
+   {
+    "cid": 49,
+    "doc_id": "arxiv:2501.13726",
+    "text": "that previous methods necessitate the additional procedure to assess the retrieval quality. Notably, RPO is the only RAG-dedicated alignment approach that quantifies the awareness of retrieval relevance in training, overcoming mathematical obstacles. Experiments on four datasets demonstrate that RPO outperforms RAG by 4-10% in accuracy without any extra component, exhibiting its robust generalizat"
+   },
+   {
+    "cid": 48,
+    "doc_id": "arxiv:2501.13726",
+    "text": "eration. To this end, we introduce the Retrieval Preference Optimization (RPO), a lightweight and effective alignment method to adaptively leverage multi-source knowledge based on retrieval relevance. An implicit representation of retrieval relevance is derived and incorporated into the reward model to integrate retrieval evaluation and response generation into a single model, solving the problem "
+   },
+   {
+    "cid": 71,
+    "doc_id": "arxiv:2502.11811",
+    "text": "iently extracting and organizing answer-relevant clues from large-scale documents while reducing LLM reasoning costs remains a challenge for RAG. Inspired by Occam's razor, we frame LLM-centric retrieval as a MinMax optimization: maximizing the extraction of potential clues and reranking them for well-organization, while minimizing reasoning costs by truncating to the smallest sufficient clues set"
+   },
+   {
+    "cid": 72,
+    "doc_id": "arxiv:2502.11811",
+    "text": ". In this paper, we propose CompSelect, a Compact clue Selection mechanism for LLM-centric RAG, consisting of a clue extractor, a reranker, and a truncator. (1) The clue extractor first uses answer-containing sentences as fine-tuning targets, aiming to extract sufficient potential clues; (2) The reranker is trained to prioritize effective clues based on real LLM feedback; (3) The truncator uses th"
+   },
+   {
+    "cid": 73,
+    "doc_id": "arxiv:2502.11811",
+    "text": "e truncated text containing the minimum sufficient clues for answering the question as fine-tuning targets, thereby enabling efficient RAG reasoning. Experiments on three QA datasets show that CompSelect improves QA performance by approximately 11\\% and reduces Total Latency and Online Latency by approximately 17\\% and 67\\% compared to various baseline methods on both LLaMA3 and Qwen3. Further ana"
+   },
+   {
+    "cid": 46,
+    "doc_id": "arxiv:2501.13726",
+    "text": "RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation"
+   },
+   {
+    "cid": 159,
+    "doc_id": "arxiv:2601.19535",
+    "text": "Most conventional Retrieval-Augmented Generation (RAG) pipelines rely on relevance-based retrieval, which often misaligns with utility -- that is, whether the retrieved passages actually improve the quality of the generated text specific to a downstream task such as question answering or query-based summarization. The limitations of existing utility-driven retrieval approaches for RAG are that, fi"
+   },
+   {
+    "cid": 33,
+    "doc_id": "arxiv:2505.10792",
+    "text": "Retrieval-Augmented Generation (RAG) has emerged as a powerful framework to improve factuality in large language models (LLMs) by grounding their outputs in retrieved documents. However, ensuring perfect retrieval of relevant information remains challenging, and when irrelevant content is passed downstream to an LLM, it can lead to hallucinations. In this work, we propose Finetune-RAG, a simple an"
+   },
+   {
+    "cid": 984,
+    "doc_id": "arxiv:2505.17238",
+    "text": "Personalizing Student-Agent Interactions Using Log-Contextualized Retrieval Augmented Generation (RAG)"
+   }
+  ]
+ },
+ {
+  "idx": 23,
+  "q": "RealFactBench与考察事实性基准时效性的研究在提升事实性评测可信度上分别补充了什么能力？",
+  "a": "RealFactBench扩展了面向真实错误信息场景的评测覆盖，涵盖知识验证、谣言检测和事件核查等任务，包含多模态内容并引入Unknown Rate考察不确定性处理；考察事实性基准时效性的研究则用最新事实检索流程和多项指标量化基准老化，揭示大量过期样本会导致不可靠的模型事实性评估。二者分别补充了任务覆盖与不确定性评估，以及时间有效性与基准可靠性诊断。",
+  "source": "p2r3_final24.json",
+  "top10": [
+   {
+    "cid": 344,
+    "doc_id": "arxiv:2506.12538",
+    "text": "Large Language Models (LLMs) hold significant potential for advancing fact-checking by leveraging their capabilities in reasoning, evidence retrieval, and explanation generation. However, existing benchmarks fail to comprehensively evaluate LLMs and Multimodal Large Language Models (MLLMs) in realistic misinformation scenarios. To bridge this gap, we introduce RealFactBench, a comprehensive benchm"
+   },
+   {
+    "cid": 346,
+    "doc_id": "arxiv:2506.12538",
+    "text": "more nuanced assessment of models' ability to handle uncertainty and balance between over-conservatism and over-confidence. Extensive experiments on 7 representative LLMs and 4 MLLMs reveal their limitations in real-world fact-checking and offer valuable insights for further research. RealFactBench is publicly available at this https URL."
+   },
+   {
+    "cid": 345,
+    "doc_id": "arxiv:2506.12538",
+    "text": "ark designed to assess the fact-checking capabilities of LLMs and MLLMs across diverse real-world tasks, including Knowledge Validation, Rumor Detection, and Event Verification. RealFactBench consists of 6K high-quality claims drawn from authoritative sources, encompassing multimodal content and diverse domains. Our evaluation framework further introduces the Unknown Rate (UnR) metric, enabling a "
+   },
+   {
+    "cid": 343,
+    "doc_id": "arxiv:2506.12538",
+    "text": "RealFactBench: A Benchmark for Evaluating Large Language Models in Real-World Fact-Checking"
+   },
+   {
+    "cid": 1408,
+    "doc_id": "arxiv:2502.06006",
+    "text": "ean toward supporting them, but often struggle with more complex claims requiring indirect reasoning. While some existing benchmarks and methods target retrieval for fact-checking, a comprehensive real-world open-domain benchmark has been lacking. In this paper, we present a real-world retrieval benchmark FactIR, derived from Factiverse production logs, enhanced with human annotations. We rigorous"
+   },
+   {
+    "cid": 207,
+    "doc_id": "arxiv:2508.12355",
+    "text": "tensive, while existing benchmarks often rely on synthetic data, restrict the task to yes/no questions, or apply unverified automated annotation. To advance research in this area, we extend the conflict-aware MAQA setting to require models not only to identify all valid answers, but also to detect specific conflicting answer pairs, if any. To support this task, we introduce a novel cost-effective "
+   },
+   {
+    "cid": 95,
+    "doc_id": "arxiv:2508.20408",
+    "text": "leased embedding checkpoints with their original base LLMs and evaluate both sets on a factuality benchmark. Across every model evaluated, the embedding variants achieve markedly lower accuracy than their bases, with absolute drops ranging from 12 to 43 percentage points (median 28 pts) and typical retriever accuracies collapsing into the 25-35 % band versus the 60-70 % attained by the generative "
+   },
+   {
+    "cid": 914,
+    "doc_id": "arxiv:2410.17194",
+    "text": "Knowledge Editing (KE) algorithms alter models' weights to perform targeted updates to incorrect, outdated, or otherwise unwanted factual associations. To better identify the possibilities and limitations of these approaches, recent work has shown that applying KE can adversely affect models' factual recall accuracy and diminish their general reasoning abilities. While these studies give broad ins"
+   },
+   {
+    "cid": 97,
+    "doc_id": "arxiv:2508.20408",
+    "text": "are significantly higher than those for incorrect ones (p < 0.01), indicating decisions driven largely by surface-level semantic proximity rather than factual reasoning. To probe this weakness, we employed GPT-4.1 to paraphrase each correct completion, creating a rewritten test set that preserved factual truth while masking lexical cues, and observed that over two-thirds of previously correct pred"
+   },
+   {
+    "cid": 20,
+    "doc_id": "arxiv:2409.12941",
+    "text": "systems, comprehensive evaluation becomes crucial. To this end, we propose FRAMES (Factuality, Retrieval, And reasoning MEasurement Set), a high-quality evaluation dataset designed to test LLMs' ability to provide factual responses, assess retrieval capabilities, and evaluate the reasoning required to generate final answers. While previous work has provided datasets and benchmarks to evaluate thes"
+   }
+  ]
+ },
+ {
+  "idx": 24,
+  "q": "基因疾病关联预测中链接预测与节点对分类的比较，同知识图谱链接预测中GCAT与规则方法及神经嵌入模型的比较，在结论侧重点上有何不同？",
+  "a": "基因疾病关联预测框架比较发现，节点对分类能识别所有真阳性，但链接预测方法整体表现更优且更能利用知识图谱语义；GCAT在知识图谱链接预测中持续优于规则方法，并与现有神经嵌入模型相比具竞争力或更优。因此，前者的比较结论侧重任务形式化与语义利用的整体取舍，后者侧重注意力架构相对规则和神经嵌入模型的性能优势。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 884,
+    "doc_id": "arxiv:2504.08445",
+    "text": "ation of diseases slightly improves performance, while additional links generate a greater impact. Link prediction methods better explore the semantic richness encoded in knowledge graphs. Although node-pair classification methods identify all true positives, link prediction methods outperform overall."
+   },
+   {
+    "cid": 882,
+    "doc_id": "arxiv:2504.08445",
+    "text": "machine learning pipeline. However, the use of negative examples and the lack of validated gene-disease associations to train embedding models may constrain its effectiveness. This work introduces a novel framework for comparing the performance of link prediction versus node-pair classification tasks, analyses the performance of state of the art gene-disease association approaches, and compares th"
+   },
+   {
+    "cid": 881,
+    "doc_id": "arxiv:2504.08445",
+    "text": "s between them. The gene-disease association problem naturally frames itself as a link prediction task, where embedding algorithms directly predict associations by exploring the structure and properties of the knowledge graph. Some works frame it as a node-pair classification task, combining embedding algorithms with traditional machine learning algorithms. This strategy aligns with the logic of a"
+   },
+   {
+    "cid": 880,
+    "doc_id": "arxiv:2504.08445",
+    "text": "Discovery gene-disease links is important in biology and medicine areas, enabling disease identification and drug repurposing. Machine learning approaches accelerate this process by leveraging biological knowledge represented in ontologies and the structure of knowledge graphs. Still, many existing works overlook ontologies explicitly representing diseases, missing causal and semantic relationship"
+   },
+   {
+    "cid": 872,
+    "doc_id": "arxiv:2507.03947",
+    "text": "ti-head attention to jointly encode both entity and relation features within local neighborhood structures. To advance this line of research, we introduce \\textbf{GCAT} (Graph Collaborative Attention Network), a refined model that enhances context aggregation and interaction between heterogeneous nodes. Experimental results on four widely-used benchmark datasets demonstrate that GCAT not only cons"
+   },
+   {
+    "cid": 920,
+    "doc_id": "arxiv:2506.13196",
+    "text": "Accurate prediction of protein-ligand binding affinity is critical for drug discovery. While recent deep learning approaches have demonstrated promising results, they often rely solely on structural features, overlooking valuable biochemical knowledge associated with binding affinity. To address this limitation, we propose KEPLA, a novel deep learning framework that explicitly integrates prior kno"
+   },
+   {
+    "cid": 861,
+    "doc_id": "arxiv:2510.01510",
+    "text": "somorphism-invariant link-level functions over KGs. Empirically, Flock perfectly solves our new diagnostic dataset Petals where current KGFMs fail, and achieves state-of-the-art performances on entity- and relation prediction tasks on 54 KGs from diverse domains."
+   },
+   {
+    "cid": 878,
+    "doc_id": "arxiv:2503.20400",
+    "text": "w that combining gene expression datasets and domain-specific knowledge improves patient diagnosis in all three settings."
+   },
+   {
+    "cid": 905,
+    "doc_id": "arxiv:2502.21138",
+    "text": "Background: With the increasing availability of healthcare data, predictive modeling finds many applications in the biomedical domain, such as the evaluation of the level of risk for various conditions, which in turn can guide clinical decision making. However, it is unclear how knowledge graph data representations and their embedding, which are competitive in some settings, could be of interest i"
+   },
+   {
+    "cid": 906,
+    "doc_id": "arxiv:2502.21138",
+    "text": "n biomedical predictive modeling. Method: We simulated synthetic but realistic data of patients with intracranial aneurysm and experimented on the task of predicting their clinical outcome. We compared the performance of various classification approaches on tabular data versus a graph-based representation of the same data. Next, we investigated how the adopted schema for representing first individ"
+   }
+  ]
+ },
+ {
+  "idx": 25,
+  "q": "长链推理中的奖励塑形与可验证奖励信号，同 Think When You Need 方法，在平衡推理准确性与链长时采用的奖励设计有何不同？",
+  "a": "长链推理研究强调奖励塑形对稳定 CoT 长度增长很关键，并把缩放可验证奖励信号视为强化学习的关键；Think When You Need 则通过长度和质量比较构造奖励，在保持答案正确性的同时鼓励更简洁的解释。两者的奖励设计差异在于：前者关注长链推理能否出现并稳定增长，后者关注按问题需要抑制过度思考、兼顾简洁与质量。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 1128,
+    "doc_id": "arxiv:2510.00144",
+    "text": "licies with significantly fewer reward labels than full supervision, establishing reward selection as a powerful paradigm for scaling reinforcement learning in feedback-limited settings."
+   },
+   {
+    "cid": 590,
+    "doc_id": "arxiv:2504.03234",
+    "text": "Chain of Thought (CoT) reasoning enhances language models' performance but often leads to inefficient \"overthinking\" on simple problems. We identify that existing approaches directly penalizing reasoning length fail to account for varying problem complexity. Our approach constructs rewards through length and quality comparisons, guided by theoretical assumptions that jointly enhance solution corre"
+   },
+   {
+    "cid": 609,
+    "doc_id": "arxiv:2506.07142",
+    "text": "For models designed with explicit reasoning capabilities, CoT prompting often results in only marginal, if any, gains in answer accuracy. However, it significantly increases the time and tokens needed to generate a response."
+   },
+   {
+    "cid": 632,
+    "doc_id": "arxiv:2505.20101",
+    "text": "Adaptive Deep Reasoning: Triggering Deep Thinking When Needed"
+   },
+   {
+    "cid": 591,
+    "doc_id": "arxiv:2504.03234",
+    "text": "ctness with conciseness. Moreover, we further demonstrate our method to fuzzy tasks where ground truth is unavailable. Experiments across multiple reasoning benchmarks demonstrate that our method maintains accuracy while generating significantly more concise explanations, effectively teaching models to \"think when needed.\""
+   },
+   {
+    "cid": 589,
+    "doc_id": "arxiv:2504.03234",
+    "text": "Think When You Need: Self-Adaptive Chain-of-Thought Learning"
+   },
+   {
+    "cid": 641,
+    "doc_id": "arxiv:2505.22113",
+    "text": "Our analysis reveals that most LRMs exhibit overthinking in handling easy questions, generating unnecessarily lengthy reasoning chains. While many LRMs demonstrate high CoT quality, several suffer from low efficiency. We hope that Think-Bench can serve as a robust foundation for advancing research into LRMs."
+   },
+   {
+    "cid": 638,
+    "doc_id": "arxiv:2505.22113",
+    "text": "THINK-Bench: Evaluating Thinking Efficiency and Chain-of-Thought Quality of Large Reasoning Models"
+   },
+   {
+    "cid": 1125,
+    "doc_id": "arxiv:2510.00144",
+    "text": "The ability of reinforcement learning algorithms to learn effective policies is determined by the rewards available during training. However, for practical problems, obtaining large quantities of reward labels is often infeasible due to computational or financial constraints, particularly when relying on human feedback. When reinforcement learning must proceed with limited feedback -- only a fract"
+   },
+   {
+    "cid": 225,
+    "doc_id": "arxiv:2509.01324",
+    "text": "with human judgments. Experimental results show that ParSeR consistently outperforms strong baselines, achieving the best results across multiple LLMs. Notably, compared to standard retrieval with GPT-4o, ParSeR achieves +37.91 higher F1 and +30.81 higher LF-Eval. Further analyses reveal that ParSeR efficiently delivers consistent performance across reasoning depths, with ablations confirming the "
+   }
+  ]
+ },
+ {
+  "idx": 26,
+  "q": "XIFBench 与 MCBench 在指令跟随评估的可验证方式上有何不同？",
+  "a": "XIFBench 通过文化可访问性标注、约束级翻译验证以及以英文需求为语义锚点的需求式评估，支持跨语言一致评估；MCBench 提供客观、确定且代码可验证的评估，并用并行参考代码检查输出。差异在于前者侧重跨语言约束的语义锚定与翻译验证，后者侧重逐步执行结果的代码化客观核验。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 271,
+    "doc_id": "arxiv:2503.07539",
+    "text": "Large Language Models (LLMs) have demonstrated remarkable instruction-following capabilities across various applications. However, their performance in multilingual settings lacks systematic investigation, with existing evaluations lacking fine-grained constraint analysis across diverse linguistic contexts. We introduce XIFBench, a comprehensive constraint-based benchmark for evaluating multilingu"
+   },
+   {
+    "cid": 270,
+    "doc_id": "arxiv:2503.07539",
+    "text": "XIFBench: Evaluating Large Language Models on Multilingual Instruction Following"
+   },
+   {
+    "cid": 267,
+    "doc_id": "arxiv:2510.07892",
+    "text": "Recent frontier-level LLMs have saturated many previously difficult benchmarks, leaving little room for further differentiation. This progress highlights the need for challenging benchmarks that provide objective verification. In this paper, we introduce MCBench, a benchmark designed to evaluate whether LLMs can execute string-matching NLP metrics by strictly following step-by-step instructions. U"
+   },
+   {
+    "cid": 268,
+    "doc_id": "arxiv:2510.07892",
+    "text": "nlike prior benchmarks that depend on subjective judgments or general reasoning, MCBench offers an objective, deterministic and codeverifiable evaluation. This setup allows us to systematically test whether LLMs can maintain accurate step-by-step execution, including instruction adherence, numerical computation, and long-range consistency in handling intermediate results. To ensure objective evalu"
+   },
+   {
+    "cid": 269,
+    "doc_id": "arxiv:2510.07892",
+    "text": "ation of these abilities, we provide a parallel reference code that can evaluate the accuracy of LLM output. We provide three evaluative metrics and three benchmark variants designed to measure the detailed instruction understanding capability of LLMs. Our analyses show that MCBench serves as an effective and objective tool for evaluating the capabilities of cutting-edge LLMs."
+   },
+   {
+    "cid": 1359,
+    "doc_id": "arxiv:2503.05185",
+    "text": "g graphs and dense indexes. Its effectiveness has been validated in extensive experiments, but notable gaps remain, highlighting the challenges presented by our FinTMMBench."
+   },
+   {
+    "cid": 1030,
+    "doc_id": "arxiv:2503.08823",
+    "text": ", covering applications from finite state machines to financial computing. Our open-source evaluation framework automatically tests LLMs by generating Verilog code, verifying correctness, and measuring resource usage. The experiments, which primarily analyze Lookup Table (LUT) usage, reveal significant differences among LLMs, demonstrating ResBench's capability to identify models that generate mor"
+   },
+   {
+    "cid": 343,
+    "doc_id": "arxiv:2506.12538",
+    "text": "RealFactBench: A Benchmark for Evaluating Large Language Models in Real-World Fact-Checking"
+   },
+   {
+    "cid": 273,
+    "doc_id": "arxiv:2503.07539",
+    "text": "on validation, and requirement-based evaluation using English requirements as semantic anchors across languages. Extensive experiments with various LLMs not only quantify performance disparities across resource levels but also provide detailed insights into how language resources, constraint categories, instruction complexity, and cultural specificity influence multilingual instruction-following. "
+   },
+   {
+    "cid": 1356,
+    "doc_id": "arxiv:2503.05185",
+    "text": "Finance decision-making often relies on in-depth data analysis across various data sources, including financial tables, news articles, stock prices, etc. In this work, we introduce FinTMMBench, the first comprehensive benchmark for evaluating temporal-aware multi-modal Retrieval-Augmented Generation (RAG) systems in finance. Built from heterologous data of NASDAQ 100 companies, FinTMMBench offers "
+   }
+  ]
+ },
+ {
+  "idx": 27,
+  "q": "LMT 的 Strategic Downsampling 与 Parallel Multilingual Prompting 同 HY-MT1.5 的训练框架在多语言翻译能力提升策略上有何不同？",
+  "a": "LMT 用 Strategic Downsampling 缓解对称多向微调导致的方向退化，并用 Parallel Multilingual Prompting 借助类型学相关辅助语言增强跨语言迁移；HY-MT1.5 的训练框架整合通用与面向机器翻译的预训练、监督微调、on-policy 蒸馏和强化学习。差异在于 LMT 侧重数据采样与提示层面的多语言迁移策略，HY-MT1.5 侧重多阶段训练流程的组合。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 429,
+    "doc_id": "arxiv:2504.12140",
+    "text": "results show that incorporating multiple translation paradigms improves document-level translation quality and inference speed compared to prompting and agent-based methods."
+   },
+   {
+    "cid": 452,
+    "doc_id": "arxiv:2504.14669",
+    "text": "The rise of Large Language Models (LLMs) has reshaped machine translation (MT), but multilingual MT still relies heavily on parallel data for supervised fine-tuning (SFT), facing challenges like data scarcity for low-resource languages and catastrophic forgetting. To address these issues, we propose TRANS-ZERO, a self-play framework that leverages only monolingual data and the intrinsic multilingu"
+   },
+   {
+    "cid": 494,
+    "doc_id": "arxiv:2511.07003",
+    "text": "s and 234 translation directions. During development, we identify a previously overlooked phenomenon of \\textbf{directional degeneration}, where symmetric multi-way fine-tuning data overemphasize reverse directions (X $\\to$ En/Zh), leading to excessive many-to-one mappings and degraded translation quality. We propose \\textbf{Strategic Downsampling}, a simple yet effective method to mitigate this d"
+   },
+   {
+    "cid": 495,
+    "doc_id": "arxiv:2511.07003",
+    "text": "egeneration. In addition, we design \\textbf{Parallel Multilingual Prompting (PMP)}, which leverages typologically related auxiliary languages to enhance cross-lingual transfer. Through rigorous data curation and refined adaptation strategies, LMT achieves SOTA performance among models of comparable language coverage, with our 4B model (LMT-60-4B) surpassing the much larger Aya-101-13B and NLLB-54B"
+   },
+   {
+    "cid": 491,
+    "doc_id": "arxiv:2512.24092",
+    "text": "language test sets. Beyond standard translation, the HY-MT1.5 series supports advanced constraints, including terminology intervention, context-aware translation, and format preservation. Extensive empirical evaluations confirm that both models offer highly competitive, robust solutions for general and specialized translation tasks within their respective parameter scales."
+   },
+   {
+    "cid": 493,
+    "doc_id": "arxiv:2511.07003",
+    "text": "Large language models have significantly advanced Multilingual Machine Translation (MMT), yet the broad language coverage, consistent translation quality, and English-centric bias remain open challenges. To address these challenges, we introduce \\textbf{LMT}, a suite of \\textbf{L}arge-scale \\textbf{M}ultilingual \\textbf{T}ranslation models centered on both Chinese and English, covering 60 language"
+   },
+   {
+    "cid": 431,
+    "doc_id": "arxiv:2505.22293",
+    "text": "Large Language Models (LLMs) have demonstrated strong capabilities in multilingual machine translation, sometimes even outperforming traditional neural systems. However, previous research has highlighted the challenges of using LLMs, particularly with prompt engineering, for low-resource languages. In this work, we introduce Fragment-Shot Prompting, a novel in-context learning method that segments"
+   },
+   {
+    "cid": 488,
+    "doc_id": "arxiv:2512.24092",
+    "text": "In this report, we introduce our latest translation models, HY-MT1.5-1.8B and HY-MT1.5-7B, a new family of machine translation models developed through a holistic training framework tailored for high-performance translation. Our methodology orchestrates a multi-stage pipeline that integrates general and MT-oriented pre-training, supervised fine-tuning, on-policy distillation, and reinforcement lea"
+   },
+   {
+    "cid": 453,
+    "doc_id": "arxiv:2504.14669",
+    "text": "al knowledge of LLM. TRANS-ZERO combines Genetic Monte-Carlo Tree Search (G-MCTS) with preference optimization, achieving strong translation performance that rivals supervised methods. Experiments demonstrate that this approach not only matches the performance of models trained on large-scale parallel data but also excels in non-English translation directions. Further analysis reveals that G-MCTS "
+   },
+   {
+    "cid": 808,
+    "doc_id": "arxiv:2512.17639",
+    "text": "Large language models (LLMs) exhibit distinct and consistent personalities that greatly impact trust and engagement. While this means that personality frameworks would be highly valuable tools to characterize and control LLMs' behavior, current approaches remain either costly (post-training) or brittle (prompt engineering). Probing and steering via linear directions has recently emerged as a cheap"
+   }
+  ]
+ },
+ {
+  "idx": 28,
+  "q": "Multilingual Vision-Language Models, A Survey 与 MSTS 的发现相结合，对多语言视觉语言模型评估应关注的核心问题有何启示？",
+  "a": "MSTS 发现非英语提示会提高不安全模型响应率，并显示多模态组合可揭示纯文本不显现的安全风险；多语言视觉语言模型综述则指出跨语言能力差异、翻译式评估占主导以及语言中立与文化意识之间的张力。两者结合说明，多语言视觉语言模型评估不能只看英语或纯文本，也不能仅依赖翻译式基准，而需纳入非英语文化情境和多模态安全测试。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 1200,
+    "doc_id": "arxiv:2509.22123",
+    "text": "Multilingual Vision-Language Models, A Survey"
+   },
+   {
+    "cid": 1219,
+    "doc_id": "arxiv:2503.03854",
+    "text": "Vision-Language Models Struggle to Align Entities across Modalities"
+   },
+   {
+    "cid": 9,
+    "doc_id": "arxiv:2509.10697",
+    "text": "A Survey on Retrieval And Structuring Augmented Generation with Large Language Models"
+   },
+   {
+    "cid": 1201,
+    "doc_id": "arxiv:2509.22123",
+    "text": "This survey examines multilingual vision-language models that process text and images across languages. We review 33 models and 23 benchmarks, spanning encoder-only and generative architectures, and identify a key tension between language neutrality (consistent cross-lingual representations) and cultural awareness (adaptation to cultural contexts). Current training methods favor neutrality through"
+   },
+   {
+    "cid": 1280,
+    "doc_id": "arxiv:2501.10057",
+    "text": "MSTS: A Multimodal Safety Test Suite for Vision-Language Models"
+   },
+   {
+    "cid": 1213,
+    "doc_id": "arxiv:2407.17914",
+    "text": "Modelling Multimodal Integration in Human Concept Processing with Vision-Language Models"
+   },
+   {
+    "cid": 1281,
+    "doc_id": "arxiv:2501.10057",
+    "text": "Vision-language models (VLMs), which process image and text inputs, are increasingly integrated into chat assistants and other consumer AI applications. Without proper safeguards, however, VLMs may give harmful advice (e.g. how to self-harm) or encourage unsafe behaviours (e.g. to consume drugs). Despite these clear hazards, little work so far has evaluated VLM safety and the novel risks created b"
+   },
+   {
+    "cid": 1253,
+    "doc_id": "arxiv:2411.03888",
+    "text": "# Title:Multi3Hate: Multimodal, Multilingual, and Multicultural Hate Speech Detection with Vision-Language Models\nView a PDF of the paper titled Multi3Hate: Multimodal, Multilingual, and Multicultural Hate Speech Detection with Vision-Language Models, by Minh Duc Bui and 2 other authors\nHate speech moderation on global platforms poses unique challenges due to the multimodal and multilingual nature"
+   },
+   {
+    "cid": 1247,
+    "doc_id": "arxiv:2509.09013",
+    "text": "Can Vision-Language Models Solve Visual Math Equations?"
+   },
+   {
+    "cid": 1284,
+    "doc_id": "arxiv:2503.06492",
+    "text": "VisualSimpleQA: A Benchmark for Decoupled Evaluation of Large Vision-Language Models in Fact-Seeking Question Answering"
+   }
+  ]
+ },
+ {
+  "idx": 29,
+  "q": "面向短答案评分的自适应RAG框架与Zero-RAG，在处理外部检索知识与模型内部知识关系上有何不同？",
+  "a": "面向短答案评分的自适应RAG根据问题和学生答案动态检索并纳入领域知识，以弥补模型领域知识不足并提高评分准确性；Zero-RAG 则用 Mastery-Score 剪枝 RAG 语料中的冗余知识，并通过 Query Router 和 Noise-Tolerant Tuning 让已掌握问题主要依赖模型内部知识。前者侧重补充外部领域知识，后者侧重削减外部冗余并更好利用内部知识。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 51,
+    "doc_id": "arxiv:2504.01018",
+    "text": "Selective retrieval improves the accuracy and efficiency of retrieval-augmented generation (RAG) by reducing distractions from low-quality retrievals. However, existing approaches underutilize the inherent knowledge of large language models (LLMs), leading to suboptimal retrieval decisions and degraded generation performance. To bridge this gap, we propose Self-Routing RAG (SR-RAG), a novel framew"
+   },
+   {
+    "cid": 50,
+    "doc_id": "arxiv:2504.01018",
+    "text": "Self-Routing RAG: Binding Selective Retrieval with Knowledge Verbalization"
+   },
+   {
+    "cid": 38,
+    "doc_id": "arxiv:2511.00505",
+    "text": "st of dense retrieval is highly related to the corpus size and thus significant redundant knowledge intensifies the dense retrieval's workload. On the other hand, the redundant knowledge in the external corpus is not helpful to LLMs and our exploratory analysis shows that it instead hurts the RAG performance on those questions which the LLM can answer by itself. To address these issues, we propose"
+   },
+   {
+    "cid": 36,
+    "doc_id": "arxiv:2511.00505",
+    "text": "Zero-RAG: Towards Retrieval-Augmented Generation with Zero Redundant Knowledge"
+   },
+   {
+    "cid": 170,
+    "doc_id": "arxiv:2408.08444",
+    "text": "In knowledge-intensive tasks such as open-domain question answering (OpenQA), large language models (LLMs) often struggle to generate factual answers, relying solely on their internal (parametric) knowledge. To address this limitation, Retrieval-Augmented Generation (RAG) systems enhance LLMs by retrieving relevant information from external sources, thereby positioning the retriever as a pivotal c"
+   },
+   {
+    "cid": 15,
+    "doc_id": "arxiv:2507.06956",
+    "text": "Large language models (LLMs) are very costly and inefficient to update with new information. To address this limitation, retrieval-augmented generation (RAG) has been proposed as a solution that dynamically incorporates external knowledge during inference, improving factual consistency and reducing hallucinations. Despite its promise, RAG systems face practical challenges-most notably, a strong de"
+   },
+   {
+    "cid": 39,
+    "doc_id": "arxiv:2511.00505",
+    "text": "Zero-RAG to tackle these challenges. Specifically, we first propose the Mastery-Score metric to identify redundant knowledge in the RAG corpus to prune it. After pruning, answers to \"mastered\" questions rely primarily on internal knowledge of the LLM. To better harness the internal capacity, we propose Query Router and Noise-Tolerant Tuning to avoid the irrelevant documents' distraction and thus f"
+   },
+   {
+    "cid": 59,
+    "doc_id": "arxiv:2501.15228",
+    "text": "d to different RAG pipelines and benchmarks."
+   },
+   {
+    "cid": 984,
+    "doc_id": "arxiv:2505.17238",
+    "text": "Personalizing Student-Agent Interactions Using Log-Contextualized Retrieval Augmented Generation (RAG)"
+   },
+   {
+    "cid": 40,
+    "doc_id": "arxiv:2511.00505",
+    "text": "further improve the LLM's utilization of internal knowledge with pruned corpus. Experimental results show that Zero-RAG prunes the Wikipedia corpus by 30\\% and accelerates the retrieval stage by 22\\%, without compromising RAG's performance."
+   }
+  ]
+ },
+ {
+  "idx": 30,
+  "q": "MULTITAT与m3TQA在构建多语言表格问答数据时使用的原始数据来源有何不同？",
+  "a": "MULTITAT从3个主流TATQA数据集中采样数据；m3TQA则先整理50张中英文真实世界表格作为源数据。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 218,
+    "doc_id": "arxiv:2502.17253",
+    "text": "Question answering on the hybrid context of tables and text (TATQA) is a critical task, with broad applications in data-intensive domains. However, existing TATQA datasets are limited to English, leading to several drawbacks: (i) They overlook the challenges of multilingual TAT-QA and cannot assess model performance in the multilingual setting. (ii) They do not reflect real-world scenarios where t"
+   },
+   {
+    "cid": 219,
+    "doc_id": "arxiv:2502.17253",
+    "text": "ables and texts frequently appear in non-English languages. To address the limitations, we propose the first multilingual TATQA dataset (MULTITAT). Specifically, we sample data from 3 mainstream TATQA datasets and translate it into 10 diverse languages. To align the model TATQA capabilities in English with other languages, we develop a baseline, Ours. Experimental results reveal that the performan"
+   },
+   {
+    "cid": 246,
+    "doc_id": "arxiv:2508.16265",
+    "text": "ese limitations, we introduce a comprehensive framework for massively multilingual multitask table question answering, featuring m3TQA-Instruct, a large-scale benchmark spanning 97 languages across diverse language families, including underrepresented and low-resource languages. We construct m3TQA by curating 50 real-world tables in Chinese and English, then applying a robust six-step LLM-based tr"
+   },
+   {
+    "cid": 248,
+    "doc_id": "arxiv:2508.16265",
+    "text": "eralization, demonstrating that synthetically generated, unannotated QA data can significantly boost performance, particularly for low-resource languages. M3T-Bench establishes a new standard for multilingual table understanding, providing both a challenging evaluation platform and a scalable methodology for future research."
+   },
+   {
+    "cid": 244,
+    "doc_id": "arxiv:2508.16265",
+    "text": "M3TQA: Massively Multilingual Multitask Table Question Answering"
+   },
+   {
+    "cid": 217,
+    "doc_id": "arxiv:2502.17253",
+    "text": "MULTITAT: Benchmarking Multilingual Table-and-Text Question Answering"
+   },
+   {
+    "cid": 220,
+    "doc_id": "arxiv:2502.17253",
+    "text": "ce on non-English data in MULTITAT drops by an average of 19.4% compared to English, proving the necessity of MULTITAT. We further analyze the reasons for this performance gap. Furthermore, Ours outperforms other baselines by an average of 3.3, demonstrating its effectiveness."
+   },
+   {
+    "cid": 245,
+    "doc_id": "arxiv:2508.16265",
+    "text": "Tabular data is a fundamental component of real-world information systems, yet most research in table understanding remains confined to English, leaving multilingual comprehension significantly underexplored. Existing multilingual table benchmarks suffer from geolinguistic imbalance - overrepresenting certain languages and lacking sufficient scale for rigorous cross-lingual analysis. To address th"
+   },
+   {
+    "cid": 214,
+    "doc_id": "arxiv:2505.19163",
+    "text": "Large Language Models (LLMs) have demonstrated remarkable performance across various disciplines and tasks. However, benchmarking their capabilities with multilingual spoken queries remains largely unexplored. In this study, we introduce SpokenNativQA, the first multilingual and culturally aligned spoken question-answering (SQA) dataset designed to evaluate LLMs in real-world conversational settin"
+   },
+   {
+    "cid": 241,
+    "doc_id": "arxiv:2405.07765",
+    "text": "Language models, potentially augmented with tool usage such as retrieval are becoming the go-to means of answering questions. Understanding and answering questions in real-world settings often requires retrieving information from different sources, processing and aggregating data to extract insights, and presenting complex findings in form of structured artifacts such as novel tables, charts, or i"
+   }
+  ]
+ },
+ {
+  "idx": 31,
+  "q": "GRIT和面向BERT的表示塑造方法在获得句子嵌入时对预训练模型做了什么不同处理？",
+  "a": "GRIT训练一个大语言模型，通过指令区分并同时处理生成与嵌入任务；面向BERT的表示塑造方法则针对预训练模型测试token聚合和表示后处理等技术来提取句子嵌入。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 1480,
+    "doc_id": "arxiv:2408.08073",
+    "text": "representation extraction methods improve the performance on STS and clustering tasks for all models considered. Very high improvements for static token-based models, especially random embeddings for STS tasks, almost reach the performance of BERT-derived representations. Our work shows that the representation-shaping techniques significantly improve sentence embeddings extracted from BERT-based a"
+   },
+   {
+    "cid": 1479,
+    "doc_id": "arxiv:2408.08073",
+    "text": "resentation post-processing techniques. We also test multiple ways of using a general Wikitext dataset to complement BERT's sentence embeddings. All methods are tested on eight Semantic Textual Similarity (STS), six short text clustering, and twelve classification tasks. We also evaluate our representation-shaping techniques on other static models, including random token representations. Proposed "
+   },
+   {
+    "cid": 1478,
+    "doc_id": "arxiv:2408.08073",
+    "text": "nsive review of existing sentence embedding extraction and refinement methods, we thoroughly test different combinations and our original extensions of the most promising ones on pretrained models. Namely, given 110 M parameters, BERT's hidden representations from multiple layers, and many tokens, we try diverse ways to extract optimal sentence embeddings. We test various token aggregation and rep"
+   },
+   {
+    "cid": 393,
+    "doc_id": "arxiv:2410.05021",
+    "text": "DEPT: Decoupled Embeddings for Pre-training Language Models"
+   },
+   {
+    "cid": 1473,
+    "doc_id": "arxiv:2402.09906",
+    "text": "All text-based language problems can be reduced to either generation or embedding. Current models only perform well at one or the other. We introduce generative representational instruction tuning (GRIT) whereby a large language model is trained to handle both generative and embedding tasks by distinguishing between them through instructions. Compared to other open models, our resulting GritLM 7B "
+   },
+   {
+    "cid": 256,
+    "doc_id": "arxiv:2502.02047",
+    "text": "text. For this purpose, we used cosine similarity utilizing embeddings from a fine-tuned BERT-based model for Amharic and Longest Common Subsequence (LCS). Additionally, we fine-tune the XLM-R model on the AmaSQuAD synthetic dataset for Amharic Question-Answering. The results show an improvement in baseline performance, with the fine-tuned model achieving an increase in the F1 score from 36.55% to"
+   },
+   {
+    "cid": 1474,
+    "doc_id": "arxiv:2402.09906",
+    "text": "sets a new state of the art on the Massive Text Embedding Benchmark (MTEB) and outperforms all models up to its size on a range of generative tasks. By scaling up further, GritLM 8x7B outperforms all open generative language models that we tried while still being among the best embedding models. Notably, we find that GRIT matches training on only generative or embedding data, thus we can unify bot"
+   },
+   {
+    "cid": 1475,
+    "doc_id": "arxiv:2402.09906",
+    "text": "h at no performance loss. Among other benefits, the unification via GRIT speeds up Retrieval-Augmented Generation (RAG) by > 60% for long documents, by no longer requiring separate retrieval and generation models. Models, code, etc. are freely available at this https URL."
+   },
+   {
+    "cid": 1289,
+    "doc_id": "arxiv:2509.24254",
+    "text": "We examine how textual features in earnings press releases predict stock returns on earnings announcement days. Using over 138,000 press releases from 2005 to 2023, we compare traditional bag-of-words and BERT-based embeddings. We find that press release content (soft information) is as informative as earnings surprise (hard information), with FinBERT yielding the highest predictive power. Combini"
+   },
+   {
+    "cid": 396,
+    "doc_id": "arxiv:2410.05021",
+    "text": "ting communication costs in direct proportion to both the communication frequency and the reduction in parameters, (3) enhance transformer body plasticity and generalization, improving both average perplexity (up to 20%) and downstream task performance, and (4) enable training with custom optimized vocabularies per data source. We demonstrate DEPT's potential via the first vocabulary-agnostic fede"
+   }
+  ]
+ },
+ {
+  "idx": 32,
+  "q": "Think When You Need与多位乘法和动态规划任务上的CoT token作用分析在减少CoT冗余时分别依赖什么信号或结构？",
+  "a": "Think When You Need通过长度与质量比较构造奖励来约束推理链，使模型在保持正确性的同时生成更简洁解释；多位乘法和动态规划任务上的分析则发现只保留存储中间结果的token即可获得相当性能，且中间结果以潜在形式保存也不影响表现。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 624,
+    "doc_id": "arxiv:2505.04955",
+    "text": "Chain-of-thoughts (CoT) requires large language models (LLMs) to generate intermediate steps before reaching the final answer, and has been proven effective to help LLMs solve complex reasoning tasks. However, the inner mechanism of CoT still remains largely unclear. In this paper, we empirically study the role of CoT tokens in LLMs on two compositional tasks: multi-digit multiplication and dynami"
+   },
+   {
+    "cid": 1236,
+    "doc_id": "arxiv:2503.06232",
+    "text": "oT more effectively than LLMs. Furthermore, we highlight that annotation structure influences performance-explicit reasoning markers aid LLMs, while unmarked CoT better aligns with LRM inference patterns. Our analyses suggest that CoT is crucial for enhancing multimodal reasoning, with implications beyond 3D tasks. The dataset will be publicly available at this https URL"
+   },
+   {
+    "cid": 650,
+    "doc_id": "arxiv:2505.16838",
+    "text": "d demonstrate that R1-Compress significantly reduces token usage while maintaining comparable reasoning accuracy. On MATH500, R1-Compress achieves an accuracy of 92.4%, with only a 0.6% drop compared to the Long-CoT baseline, while reducing token usage by about 20%. Source code will be available at this https URL"
+   },
+   {
+    "cid": 641,
+    "doc_id": "arxiv:2505.22113",
+    "text": "Our analysis reveals that most LRMs exhibit overthinking in handling easy questions, generating unnecessarily lengthy reasoning chains. While many LRMs demonstrate high CoT quality, several suffer from low efficiency. We hope that Think-Bench can serve as a robust foundation for advancing research into LRMs."
+   },
+   {
+    "cid": 626,
+    "doc_id": "arxiv:2505.04955",
+    "text": "would change correspondingly. These findings suggest that CoT tokens may function like variables in computer programs but with potential drawbacks like unintended shortcuts and computational complexity limits between tokens. The code and data are available at this https URL."
+   },
+   {
+    "cid": 634,
+    "doc_id": "arxiv:2505.20101",
+    "text": "approaches, such as length-aware prompt engineering, supervised fine-tuning on CoT data with variable lengths, and reinforcement learning with length penalties. Although these methods effectively reduce reasoning length, they still necessitate an initial reasoning phase. More recent approaches have attempted to integrate long-chain and short-chain reasoning abilities into a single model, yet they "
+   },
+   {
+    "cid": 636,
+    "doc_id": "arxiv:2505.20101",
+    "text": "ong CoT generation while maintaining accuracy through two key strategies: first, integrating reinforcement learning with a long-short adaptive group-wise reward strategy to assess prompt complexity and provide corresponding rewards; second, implementing a logit-based reasoning mode switching loss to optimize the model's initial token choice, thereby guiding the selection of the reasoning type. Eva"
+   },
+   {
+    "cid": 648,
+    "doc_id": "arxiv:2505.16838",
+    "text": "Chain-of-Thought (CoT) reasoning enhances large language models (LLMs) by enabling step-by-step problem-solving, yet its extension to Long-CoT introduces substantial computational overhead due to increased token length. Existing compression approaches -- instance-level and token-level -- either sacrifice essential local reasoning signals like reflection or yield incoherent outputs. To address thes"
+   },
+   {
+    "cid": 591,
+    "doc_id": "arxiv:2504.03234",
+    "text": "ctness with conciseness. Moreover, we further demonstrate our method to fuzzy tasks where ground truth is unavailable. Experiments across multiple reasoning benchmarks demonstrate that our method maintains accuracy while generating significantly more concise explanations, effectively teaching models to \"think when needed.\""
+   },
+   {
+    "cid": 599,
+    "doc_id": "arxiv:2511.22176",
+    "text": "reasoning paths. On arithmetic word problems, F-CoT reduces generated tokens by 2-3x while maintaining accuracy comparable to standard zero-shot CoT. These results highlight structured input as a simple yet effective lever for more efficient LLM reasoning."
+   }
+  ]
+ },
+ {
+  "idx": 33,
+  "q": "Imit-MNMT与关于多语言翻译灾难性遗忘条件的实证研究在缓解灾难性遗忘时分别侧重哪些机制或条件？",
+  "a": "Imit-MNMT借助专家模型生成伪平行语料，并用语言特定加权和翻译行为模仿来扩展新语言且减轻遗忘；灾难性遗忘条件研究发现模型与数据规模的相对比例是主要决定因素，指令遵循能力比架构更关键，跨语言对齐也可缓解遗忘。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 481,
+    "doc_id": "arxiv:2311.08538",
+    "text": "ew and existing languages while mitigating catastrophic forgetting."
+   },
+   {
+    "cid": 479,
+    "doc_id": "arxiv:2311.08538",
+    "text": "etween the new language and English is available. Previous methods, such as continued training on parallel data including the new language, often suffer from catastrophic forgetting, which degrades performance on other languages. We propose a novel approach Imit-MNMT which treats this task as an imitation learning problem, a technique widely used in computer vision but less explored in natural lan"
+   },
+   {
+    "cid": 480,
+    "doc_id": "arxiv:2311.08538",
+    "text": "guage processing. Specifically, we leverage an expert model to generate pseudo-parallel corpora between the new language and the existing languages. We then introduce a data distribution imitation strategy using language-specific weighting, alongside a translation behavior imitation mechanism. Extensive experiments show that our approach significantly improves translation performance between the n"
+   },
+   {
+    "cid": 478,
+    "doc_id": "arxiv:2311.08538",
+    "text": "Despite the growing variety of languages supported by existing multilingual neural machine translation (MNMT) models, most of the world's languages are still being left behind. We aim to extend large-scale MNMT models to incorporate a new language, enabling translations between this new language and all previously supported languages, even in the challenging scenario where only a parallel corpus b"
+   },
+   {
+    "cid": 460,
+    "doc_id": "arxiv:2406.08092",
+    "text": "Understanding representation transfer in multilingual neural machine translation (MNMT) can reveal the reason for the zero-shot translation deficiency. In this work, we systematically analyze the representational issue of MNMT models. We first introduce the identity pair, translating a sentence to itself, to address the lack of the base measure in multilingual investigations, as the identity pair "
+   },
+   {
+    "cid": 450,
+    "doc_id": "arxiv:2507.08309",
+    "text": "strong monolingual OCR ability while learning to translate text across languages. Comprehensive experiments demonstrate the proposed SSR learning helps mitigate catastrophic forgetting, improving the generalization ability of MLLMs on both OCR and DIMT tasks."
+   },
+   {
+    "cid": 449,
+    "doc_id": "arxiv:2507.08309",
+    "text": "in the forgetting of the model's existing monolingual abilities, such as OCR. To address these challenges, we introduce a novel fine-tuning paradigm, named Synchronously Self-Reviewing (SSR) its OCR proficiency, inspired by the concept \"Bilingual Cognitive Advantage\". Specifically, SSR prompts the model to generate OCR text before producing translation text, which allows the model to leverage its "
+   },
+   {
+    "cid": 448,
+    "doc_id": "arxiv:2507.08309",
+    "text": "Multimodal Large Language Models (MLLMs) have shown strong performance in document image tasks, especially Optical Character Recognition (OCR). However, they struggle with Document Image Machine Translation (DIMT), which requires handling both cross-modal and cross-lingual challenges. Previous efforts to enhance DIMT capability through Supervised Fine-Tuning (SFT) on the DIMT dataset often result "
+   },
+   {
+    "cid": 550,
+    "doc_id": "arxiv:2505.15291",
+    "text": "Large Language Models (LLMs) have significantly advanced text generation capabilities, including tasks like summarization, often producing coherent and fluent outputs. However, faithfulness to source material remains a significant challenge due to the generation of hallucinations. While extensive research focuses on detecting and reducing these inaccuracies, less attention has been paid to the pos"
+   },
+   {
+    "cid": 446,
+    "doc_id": "arxiv:2507.12672",
+    "text": "ian to Chechen and reverse direction, respectively. The release of the translation models is accompanied by the distribution of parallel words, phrases and sentences corpora and multilingual sentence encoder adapted to the Chechen language."
+   }
+  ]
+ },
+ {
+  "idx": 34,
+  "q": "零样本长度可控摘要方法与Progress Ratio Embeddings在实现长度控制时分别采用什么途径？",
+  "a": "零样本长度可控摘要策略通过长度近似、目标调整、样本过滤和自动修订等推理期方法改善长度遵循，无需微调模型或改动架构；PRE则把与三角不耐烦信号相连的连续进度比例嵌入集成进标准Transformer架构来实现稳定的长度控制。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 571,
+    "doc_id": "arxiv:2512.06938",
+    "text": "Progress Ratio Embeddings: An Impatience Signal for Robust Length Control in Neural Text Generation"
+   },
+   {
+    "cid": 573,
+    "doc_id": "arxiv:2512.06938",
+    "text": "remaining token count leads to instability. To provide robust length control, we introduce Progress Ratio Embeddings (PRE), as continuous embeddings tied to a trigonometric impatience signal. PRE integrates seamlessly into standard Transformer architectures, providing stable length fidelity without degrading text accuracy under standard evaluation metrics. We further show that PRE generalizes well"
+   },
+   {
+    "cid": 572,
+    "doc_id": "arxiv:2512.06938",
+    "text": "Modern neural language models achieve high accuracy in text generation, yet precise control over generation length remains underdeveloped. In this paper, we first investigate a recent length control method based on Reverse Positional Embeddings (RPE) and show its limits when control is requested beyond the training distribution. In particular, using a discrete countdown signal tied to the absolute"
+   },
+   {
+    "cid": 109,
+    "doc_id": "arxiv:2501.17039",
+    "text": "Efficient Long-Document Reranking via Block-Level Embeddings and Top-k Interaction Refinement"
+   },
+   {
+    "cid": 1443,
+    "doc_id": "arxiv:2508.03453",
+    "text": "Cropping outperforms dropout as an augmentation strategy for self-supervised training of text embeddings"
+   },
+   {
+    "cid": 1463,
+    "doc_id": "arxiv:2505.12831",
+    "text": "Contrastive Prompting Enhances Sentence Embeddings in LLMs through Inference-Time Steering"
+   },
+   {
+    "cid": 1454,
+    "doc_id": "arxiv:2503.17279",
+    "text": "The meaning conveyed by a sentence often depends on the context in which it appears. Despite the progress of sentence embedding methods, it remains unclear how to best modify a sentence embedding conditioned on its context. To address this problem, we propose Condition-Aware Sentence Embeddings (CASE), an efficient and accurate method to create an embedding for a sentence under a given condition. "
+   },
+   {
+    "cid": 393,
+    "doc_id": "arxiv:2410.05021",
+    "text": "DEPT: Decoupled Embeddings for Pre-training Language Models"
+   },
+   {
+    "cid": 145,
+    "doc_id": "arxiv:2510.22733",
+    "text": "cument-document interactions. In this paper, we propose a simple yet effective unified framework \\text{E}^2\\text{Rank}, means Efficient Embedding-based Ranking (also means Embedding-to-Rank), which extends a single text embedding model to perform both high-quality retrieval and listwise reranking through continued training under a listwise ranking objective, thereby achieving strong effectiveness "
+   },
+   {
+    "cid": 1379,
+    "doc_id": "arxiv:2510.19340",
+    "text": "CoRECT: A Framework for Evaluating Embedding Compression Techniques at Scale"
+   }
+  ]
+ },
+ {
+  "idx": 35,
+  "q": "TREC Deep Learning 2019 的重标注结果与 NeuCLIRBench 的多语种集合设计在检索评测资源构建上如何互补？",
+  "a": "TREC Deep Learning 2019 的重标注显示，判断者分歧未改变系统排名，但新相关性判断会使部分模型明显退化，因此测试集需经受重复使用后的有效性检验；NeuCLIRBench 则以大规模判断、单语/跨语言/多语言场景和强神经检索融合基线来增强区分力并减少对 BM25 的依赖。二者分别从失效风险与覆盖和基线设计两方面互补。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 1399,
+    "doc_id": "arxiv:2502.20937",
+    "text": "needed if top-effectiveness requires overfitting to a single interpretation of relevance. We run a reproducibility study and re-annotate the relevance judgments of the 2019~TREC Deep Learning track. We can reproduce prior work in the neural retrieval setting, showing that assessor disagreement does not affect system rankings. However, we observe that some models substantially degrade with our new "
+   },
+   {
+    "cid": 1376,
+    "doc_id": "arxiv:2511.14758",
+    "text": "ion supports several retrieval scenarios including: monolingual retrieval in English, Chinese, Persian, or Russian; cross-language retrieval with English as the query language and one of the other three languages as the document language; and multilingual retrieval, again with English as the query language and relevant documents in all three languages. NeuCLIRBench combines the TREC NeuCLIR track "
+   },
+   {
+    "cid": 1374,
+    "doc_id": "arxiv:2511.14758",
+    "text": "NeuCLIRBench: A Modern Evaluation Collection for Monolingual, Cross-Language, and Multilingual Information Retrieval"
+   },
+   {
+    "cid": 1375,
+    "doc_id": "arxiv:2511.14758",
+    "text": "To measure advances in retrieval, test collections with relevance judgments that can faithfully distinguish systems are required. This paper presents NeuCLIRBench, an evaluation collection for cross-language and multilingual retrieval. The collection consists of documents written natively in Chinese, Persian, and Russian, as well as those same documents machine translated into English. The collect"
+   },
+   {
+    "cid": 122,
+    "doc_id": "arxiv:2411.06254",
+    "text": "rs: BM25, bi-encoder, and cross-encoder, and adapts decoder-only LLMs to compute fine-grained relevance scores on the selected content. Experiments demonstrate that abstract-augmented block selection consistently improves retrieval effectiveness over strong baselines while substantially lowering inference cost, achieving new SOTA result on TREC DL 2019 document track (0.738 for NDCG@10). This esta"
+   },
+   {
+    "cid": 1386,
+    "doc_id": "arxiv:2603.09891",
+    "text": "iven responses. Participants are tasked with designing pipelines that combine retrieval and generation while ensuring transparency and factual grounding. The track leverages the MS MARCO V2.1 corpus and employs a multi-layered evaluation framework encompassing relevance assessment, response completeness, attribution verification, and agreement analysis. By emphasizing multi-faceted narratives and "
+   },
+   {
+    "cid": 1377,
+    "doc_id": "arxiv:2511.14758",
+    "text": "topics of 2022, 2023, and 2024. The 250,128 judgments across approximately 150 queries for the monolingual and cross-language tasks and 100 queries for multilingual retrieval provide strong statistical discriminatory power to distinguish retrieval approaches. A fusion baseline of strong neural retrieval systems is included with the collection so that developers of reranking algorithms are no longe"
+   },
+   {
+    "cid": 1201,
+    "doc_id": "arxiv:2509.22123",
+    "text": "This survey examines multilingual vision-language models that process text and images across languages. We review 33 models and 23 benchmarks, spanning encoder-only and generative architectures, and identify a key tension between language neutrality (consistent cross-lingual representations) and cultural awareness (adaptation to cultural contexts). Current training methods favor neutrality through"
+   },
+   {
+    "cid": 150,
+    "doc_id": "arxiv:2505.13757",
+    "text": "Scientific retrieval is essential for advancing academic discovery. Within this process, document reranking plays a critical role by refining first-stage retrieval results. However, large language model (LLM) listwise reranking faces unique challenges in the scientific domain. First-stage retrieval is often suboptimal in the scientific domain, so relevant documents are ranked lower. Moreover, conv"
+   },
+   {
+    "cid": 1027,
+    "doc_id": "arxiv:2503.08823",
+    "text": "ResBench: A Resource-Aware Benchmark for LLM-Generated FPGA Designs"
+   }
+  ]
+ },
+ {
+  "idx": 36,
+  "q": "MMOA-RAG 与 Finetune-RAG 在提升检索增强生成表现时采用的训练机制有何不同？",
+  "a": "MMOA-RAG 把查询重写、文档检索、文档过滤和答案生成等模块视作多智能体，以多智能体强化学习围绕最终答案的 F1 等统一奖励协调各模块；Finetune-RAG 则微调语言模型，并用模拟真实检索缺陷的 RAG 训练数据增强其抗幻觉能力。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 57,
+    "doc_id": "arxiv:2501.15228",
+    "text": "mplex interdependencies and collaborative interactions among the modules. To overcome these limitations, we propose treating the complex RAG pipeline with multiple components as a multi-agent cooperative task, in which each component can be regarded as an RL agent. Specifically, we present MMOA-RAG, Multi-Module joint Optimization Algorithm for RAG, which employs multi-agent reinforcement learning"
+   },
+   {
+    "cid": 33,
+    "doc_id": "arxiv:2505.10792",
+    "text": "Retrieval-Augmented Generation (RAG) has emerged as a powerful framework to improve factuality in large language models (LLMs) by grounding their outputs in retrieved documents. However, ensuring perfect retrieval of relevant information remains challenging, and when irrelevant content is passed downstream to an LLM, it can lead to hallucinations. In this work, we propose Finetune-RAG, a simple an"
+   },
+   {
+    "cid": 32,
+    "doc_id": "arxiv:2505.10792",
+    "text": "Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation"
+   },
+   {
+    "cid": 58,
+    "doc_id": "arxiv:2501.15228",
+    "text": "to harmonize all agents' goals toward a unified reward, such as the F1 score of the final answer. Experiments conducted on various QA benchmarks demonstrate that MMOA-RAG effectively boost the overall performance of the pipeline and outperforms existing baselines. Furthermore, comprehensive ablation studies validate the contributions of individual components and demonstrate MMOA-RAG can be adapted"
+   },
+   {
+    "cid": 170,
+    "doc_id": "arxiv:2408.08444",
+    "text": "In knowledge-intensive tasks such as open-domain question answering (OpenQA), large language models (LLMs) often struggle to generate factual answers, relying solely on their internal (parametric) knowledge. To address this limitation, Retrieval-Augmented Generation (RAG) systems enhance LLMs by retrieving relevant information from external sources, thereby positioning the retriever as a pivotal c"
+   },
+   {
+    "cid": 34,
+    "doc_id": "arxiv:2505.10792",
+    "text": "d effective fine-tuning approach that features the first-of-its-kind RAG training dataset constructed to mimic real-world imperfections. Experimental results show that Finetune-RAG improves factual accuracy by 21.2% over the base model. We also propose Bench-RAG, an LLM-as-a-judge evaluation pipeline that stress tests models under realistic imperfect retrieval scenarios. Our codebase and dataset a"
+   },
+   {
+    "cid": 984,
+    "doc_id": "arxiv:2505.17238",
+    "text": "Personalizing Student-Agent Interactions Using Log-Contextualized Retrieval Augmented Generation (RAG)"
+   },
+   {
+    "cid": 55,
+    "doc_id": "arxiv:2501.15228",
+    "text": "Retrieval-augmented generation (RAG) is widely utilized to incorporate external knowledge into large language models, thereby enhancing factuality and reducing hallucinations in question-answering (QA) tasks. A standard RAG pipeline consists of several components, such as query rewriting, document retrieval, document filtering, and answer generation. However, these components are typically optimiz"
+   },
+   {
+    "cid": 77,
+    "doc_id": "arxiv:2504.05276",
+    "text": "ments and hinder their ability to achieve satisfactory performance. Retrieval-augmented generation (RAG) emerges as a promising solution by enabling LLMs to access relevant domain-specific knowledge during assessment. In this work, we propose an adaptive RAG framework for automated grading that dynamically retrieves and incorporates domain-specific knowledge based on the question and student answe"
+   },
+   {
+    "cid": 53,
+    "doc_id": "arxiv:2504.01018",
+    "text": "ch mechanism at inference time to improve the accuracy of knowledge source decisions under domain shifts. Fine-tuning three LLMs with SR-RAG significantly improves both their response accuracy and reduces the inference latency. Compared to the strongest selective retrieval baseline, SR-RAG reduces the number of retrievals by 29% while improving performance by 5.1%."
+   }
+  ]
+ },
+ {
+  "idx": 37,
+  "q": "ZIP 与心理学构念识别的五项提示策略评估，在提示成分如何影响模型表现上有何异同？",
+  "a": "ZIP 在词级零样本指令提示中发现任务相关词的重要性层级，名词常占显著词多数，且词重要性与模型表现反向；心理学构念识别的提示策略实验则发现构念定义、任务框架和示例比 persona、思维链等更能影响分类效果。两者都表明提示的具体构成会影响 LLM，但前者聚焦单个词跨任务规律，后者聚焦分类提示要素和策略选择。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 778,
+    "doc_id": "arxiv:2502.03418",
+    "text": "with human intuitions compared to open-source alternatives; (3) Nouns dominate importance rankings, consistently representing the majority of significant words; and (4) Word importance inversely correlates with model performance, indicating prompts have greatest impact where models struggle most. Beyond revealing these patterns, we establish the first ground-truth benchmark for prompt interpretabi"
+   },
+   {
+    "cid": 776,
+    "doc_id": "arxiv:2502.03418",
+    "text": "While zero-shot instructional prompts like \"Let's think step-by-step\" have revolutionized Large Language Model performance, a fundamental question remains unanswered: which specific words drive their remarkable effectiveness? We introduce the ZIP score (Zero-shot Importance of Perturbation), the first systematic method to quantify individual word importance in instructional prompts through control"
+   },
+   {
+    "cid": 779,
+    "doc_id": "arxiv:2502.03418",
+    "text": "ility through 20 validation prompts with predetermined key words, where ZIP achieves 90% accuracy versus LIME's 60%. Our findings advance prompt science, the study of how language shapes model behavior, providing both practical insights for prompt engineering and theoretical understanding of word-level effects in LLMs."
+   },
+   {
+    "cid": 918,
+    "doc_id": "arxiv:2410.17194",
+    "text": "tic setup, we perform preliminary experiments with pre-trained Llama and Mamba models, reproducing the representation shattering effect therein as well. Overall, our work yields a precise mechanistic hypothesis to explain why KE has adverse effects on model abilities."
+   },
+   {
+    "cid": 999,
+    "doc_id": "arxiv:2509.04104",
+    "text": "ine similarity metrics. It was shown that smaller and more compact profiles, created after 10 min of transcribed speech containing 5 items for adjectives, 5 items for conjunctions, and 10 items for adverbs, nouns, pronouns, and verbs each, offered the best balance in both performance and data efficiency. In conclusion, this study offers practical insights into constructing stable, personalised lex"
+   },
+   {
+    "cid": 811,
+    "doc_id": "arxiv:2512.17639",
+    "text": "ly depend on context, producing reliable effects in forced-choice tasks but limited influence in open-ended generation or when additional context is present in the prompt."
+   },
+   {
+    "cid": 1008,
+    "doc_id": "arxiv:2512.20092",
+    "text": "vidence grounding, and (iii) temporal consistency. In particular, the temporal consistency reward provides a dense signal by evaluating alignment with the query time scope at both the session-level (chronological proximity) and the utterance-level (chronological fidelity), enabling the agent to resolve subtle chronological ambiguities. On the Time-Dialog benchmark, Memory-T1 boosts a 7B model to a"
+   },
+   {
+    "cid": 796,
+    "doc_id": "arxiv:2502.15851",
+    "text": "int types regardless of their priority designation. Interestingly, we also find that societal hierarchy framings (e.g., authority, expertise, consensus) show stronger influence on model behavior than system/user roles, suggesting that pretraining-derived social structures function as latent behavioral priors with potentially greater impact than post-training guardrails."
+   },
+   {
+    "cid": 591,
+    "doc_id": "arxiv:2504.03234",
+    "text": "ctness with conciseness. Moreover, we further demonstrate our method to fuzzy tasks where ground truth is unavailable. Experiments across multiple reasoning benchmarks demonstrate that our method maintains accuracy while generating significantly more concise explanations, effectively teaching models to \"think when needed.\""
+   },
+   {
+    "cid": 1221,
+    "doc_id": "arxiv:2503.03854",
+    "text": "ddress this gap. Our benchmark, MATE, consists of 5.5k evaluation instances featuring visual scenes aligned with their textual representations. To evaluate cross-modal entity linking performance, we design a question-answering task that involves retrieving one attribute of an object in one modality based on a unique attribute of that object in another modality. We evaluate state-of-the-art Vision-"
+   }
+  ]
+ },
+ {
+  "idx": 38,
+  "q": "对 RAG 而言，查询级扰动实验与不同 LLM 能力条件下检索贡献的分析在判断系统适用性时如何互补？",
+  "a": "查询级扰动分析表明，常用检索器在轻微查询变化下也可能显著退化，需在通用和领域数据及端到端问答中检查各模块鲁棒性；关于检索作用的分析则指出，随着 LLM 规模与能力提升，传统 RAG 的相对优势会减弱，但在信息快速演化或领域特定而 LLM 单独不足时 RAG 仍能带来明显提升。因此判断适用性要同时权衡查询端可靠性与 LLM 自身能力缺口。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 78,
+    "doc_id": "arxiv:2504.05276",
+    "text": "r context. Our approach combines semantic search and curated educational sources to retrieve valuable reference materials. Experimental results in a science education dataset demonstrate that our system achieves an improvement in grading accuracy compared to baseline LLM approaches. The findings suggest that RAG-enhanced grading systems can serve as reliable support with efficient performance gain"
+   },
+   {
+    "cid": 52,
+    "doc_id": "arxiv:2504.01018",
+    "text": "ork that binds selective retrieval with knowledge verbalization. SR-RAG enables an LLM to dynamically decide whether to retrieve external knowledge or verbalize its own parametric knowledge. To this end, we design a multi-task objective that jointly optimizes an LLM for knowledge source selection, knowledge verbalization, and response generation. SR-RAG further incorporates a nearest neighbor sear"
+   },
+   {
+    "cid": 68,
+    "doc_id": "arxiv:2410.20833",
+    "text": "Gemini, LLaMA3, and Mistral). Our research contributes to the ongoing discourse on LLM biases and their implications for RAG-based system, offering insights that may inform the development of more robust and unbiased LLM systems."
+   },
+   {
+    "cid": 53,
+    "doc_id": "arxiv:2504.01018",
+    "text": "ch mechanism at inference time to improve the accuracy of knowledge source decisions under domain shifts. Fine-tuning three LLMs with SR-RAG significantly improves both their response accuracy and reduces the inference latency. Compared to the strongest selective retrieval baseline, SR-RAG reduces the number of retrievals by 29% while improving performance by 5.1%."
+   },
+   {
+    "cid": 77,
+    "doc_id": "arxiv:2504.05276",
+    "text": "ments and hinder their ability to achieve satisfactory performance. Retrieval-augmented generation (RAG) emerges as a promising solution by enabling LLMs to access relevant domain-specific knowledge during assessment. In this work, we propose an adaptive RAG framework for automated grading that dynamically retrieves and incorporates domain-specific knowledge based on the question and student answe"
+   },
+   {
+    "cid": 51,
+    "doc_id": "arxiv:2504.01018",
+    "text": "Selective retrieval improves the accuracy and efficiency of retrieval-augmented generation (RAG) by reducing distractions from low-quality retrievals. However, existing approaches underutilize the inherent knowledge of large language models (LLMs), leading to suboptimal retrieval decisions and degraded generation performance. To bridge this gap, we propose Self-Routing RAG (SR-RAG), a novel framew"
+   },
+   {
+    "cid": 843,
+    "doc_id": "arxiv:2505.07610",
+    "text": "onstrating the practical value of attribution-based explainability in guiding LLM behavior."
+   },
+   {
+    "cid": 66,
+    "doc_id": "arxiv:2410.20833",
+    "text": "listic elements, remains unclear. Our study addresses this knowledge gap by simulating two critical phases of the RAG framework. In the first phase, LLMs evaluated human-authored and model-generated passages, emulating the \\textit{pointwise reranking phase}. The second phase involves conducting pairwise reading comprehension tests to simulate the \\textit{generation phase}. Contrary to previous fin"
+   },
+   {
+    "cid": 985,
+    "doc_id": "arxiv:2505.17238",
+    "text": "Collaborative dialogue offers rich insights into students' learning and critical thinking. This is essential for adapting pedagogical agents to students' learning and problem-solving skills in STEM+C settings. While large language models (LLMs) facilitate dynamic pedagogical interactions, potential hallucinations can undermine confidence, trust, and instructional value. Retrieval-augmented generat"
+   },
+   {
+    "cid": 85,
+    "doc_id": "arxiv:2504.03165",
+    "text": "Retrieval-Augmented Generation (RAG) has emerged as a widely adopted approach for knowledge injection during large language model (LLM) inference in recent years. However, due to their limited ability to exploit fine-grained inter-document relationships, current RAG implementations face challenges in effectively addressing the retrieved noise and redundancy content, which may cause error in the ge"
+   }
+  ]
+ },
+ {
+  "idx": 39,
+  "q": "长上下文和 RAG 在长临床记录摘要与预测上的表现与长文档摘要中的幻觉位置分布共同揭示了哪些长回应忠实性改进方向？",
+  "a": "长上下文窗口能改善输入整合，却不稳定增强临床推理，RAG 只在部分情形改善幻觉且不能完全解决局限，模型在时间进展和罕见病预测上仍困难；长文档摘要则显示幻觉更集中于生成回应后段。改善长回应忠实性因此既要强化时间推理与检索使用，也要针对结尾段设计缓解和评估机制。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 552,
+    "doc_id": "arxiv:2505.15291",
+    "text": "entrate disproportionately in the latter parts of the generated long response. To understand this bias, we explore potential contributing factors related to the dynamics of attention and decoding over long sequences. Furthermore, we investigate methods to mitigate this positional hallucination, aiming to improve faithfulness specifically in the concluding segments of long outputs."
+   },
+   {
+    "cid": 33,
+    "doc_id": "arxiv:2505.10792",
+    "text": "Retrieval-Augmented Generation (RAG) has emerged as a powerful framework to improve factuality in large language models (LLMs) by grounding their outputs in retrieved documents. However, ensuring perfect retrieval of relevant information remains challenging, and when irrelevant content is passed downstream to an LLM, it can lead to hallucinations. In this work, we propose Finetune-RAG, a simple an"
+   },
+   {
+    "cid": 53,
+    "doc_id": "arxiv:2504.01018",
+    "text": "ch mechanism at inference time to improve the accuracy of knowledge source decisions under domain shifts. Fine-tuning three LLMs with SR-RAG significantly improves both their response accuracy and reduces the inference latency. Compared to the strongest selective retrieval baseline, SR-RAG reduces the number of retrievals by 29% while improving performance by 5.1%."
+   },
+   {
+    "cid": 714,
+    "doc_id": "arxiv:2612.31943",
+    "text": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives"
+   },
+   {
+    "cid": 170,
+    "doc_id": "arxiv:2408.08444",
+    "text": "In knowledge-intensive tasks such as open-domain question answering (OpenQA), large language models (LLMs) often struggle to generate factual answers, relying solely on their internal (parametric) knowledge. To address this limitation, Retrieval-Augmented Generation (RAG) systems enhance LLMs by retrieving relevant information from external sources, thereby positioning the retriever as a pivotal c"
+   },
+   {
+    "cid": 571,
+    "doc_id": "arxiv:2512.06938",
+    "text": "Progress Ratio Embeddings: An Impatience Signal for Robust Length Control in Neural Text Generation"
+   },
+   {
+    "cid": 1386,
+    "doc_id": "arxiv:2603.09891",
+    "text": "iven responses. Participants are tasked with designing pipelines that combine retrieval and generation while ensuring transparency and factual grounding. The track leverages the MS MARCO V2.1 corpus and employs a multi-layered evaluation framework encompassing relevance assessment, response completeness, attribution verification, and agreement analysis. By emphasizing multi-faceted narratives and "
+   },
+   {
+    "cid": 24,
+    "doc_id": "arxiv:2505.24388",
+    "text": "Retrieval-Augmented Generation (RAG) augments Large Language Models (LLMs) with external knowledge to improve factuality. However, existing RAG systems frequently underutilize the retrieved documents, failing to extract and integrate the key clues needed to support faithful and interpretable reasoning, especially in cases where relevant evidence is implicit, scattered, or obscured by noise. To add"
+   },
+   {
+    "cid": 653,
+    "doc_id": "arxiv:2504.13534",
+    "text": "wledge Graph-driven CoT Generation, featuring knowledge graphs to modulate reasoning chain generation of LLMs, thereby enhancing reasoning credibility; (ii) Learnable Knowledge Case-aware RAG, which incorporates retrieval-augmented generation (RAG) into knowledge graphs to retrieve relevant sub-cases and sub-descriptions, providing LLMs with learnable information; (iii) Pseudo Program Prompting Ex"
+   },
+   {
+    "cid": 51,
+    "doc_id": "arxiv:2504.01018",
+    "text": "Selective retrieval improves the accuracy and efficiency of retrieval-augmented generation (RAG) by reducing distractions from low-quality retrievals. However, existing approaches underutilize the inherent knowledge of large language models (LLMs), leading to suboptimal retrieval decisions and degraded generation performance. To bridge this gap, we propose Self-Routing RAG (SR-RAG), a novel framew"
+   }
+  ]
+ },
+ {
+  "idx": 40,
+  "q": "GLoSS 与 IntuRec 在利用用户历史改进 LLM 推荐时的核心机制有何不同？",
+  "a": "GLoSS 先用基于 4-bit 量化并采用 LoRA 微调的 LLaMA-3 生成查询，再以语义搜索检索超出词面匹配的相关物品；IntuRec 先从用户历史生成候选集合作为推荐直觉，再经自注意力和交叉注意力转化为偏好对齐的直觉嵌入，用作潜在推理起点。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 677,
+    "doc_id": "arxiv:2506.01910",
+    "text": "antized LlaMA-3 models fine-tuned with low-rank adaptation (LoRA), enabling efficient training and inference on modest hardware. We evaluate GLoSS on three real-world Amazon review datasets: Beauty, Toys, and Sports, and find that it achieves state-of-the-art performance. Compared to traditional ID-based baselines, GLoSS improves Recall@5 by 33.3%, 52.8%, and 15.2%, and NDCG@5 by 30.0%, 42.6%, and"
+   },
+   {
+    "cid": 764,
+    "doc_id": "arxiv:2606.27684",
+    "text": "ion stage, the LLM-based recommender generates a top- candidate set based on users' histories as the source of intuition. In the injection stage, the candidate set is transformed into a preference-aligned intuition embedding using self- and cross-attention mechanisms, which initializes the reasoning start point and guides subsequent latent reasoning. By providing a semantically grounded starting p"
+   },
+   {
+    "cid": 676,
+    "doc_id": "arxiv:2506.01910",
+    "text": "We propose Generative Low-rank language model with Semantic Search (GLoSS), a generative recommendation framework that combines large language models with dense retrieval for sequential recommendation. Unlike prior methods such as GPT4Rec, which rely on lexical matching via BM25, GLoSS uses semantic search to retrieve relevant items beyond lexical matching. For query generation, we employ 4-bit qu"
+   },
+   {
+    "cid": 678,
+    "doc_id": "arxiv:2506.01910",
+    "text": "16.1%, respectively. It also outperforms LLM-based recommenders such as P5, GPT4Rec, LlamaRec and E4SRec with Recall@5 gains of 4.3%, 22.8%, and 29.5%. Additionally, user segment evaluations show that GLoSS performs particularly well for cold-start users in the Amazon Toys and Sports datasets, and benefits from longer user histories in Amazon Beauty dataset, demonstrating robustness across differe"
+   },
+   {
+    "cid": 763,
+    "doc_id": "arxiv:2606.27684",
+    "text": "rained reasoning points, where hidden representations are misaligned with target item embeddings, leading to suboptimal reasoning trajectories.\nInspired by cognitive neuroscience, which suggests that human multi-step reasoning is guided by intuition as a latent prior, we propose \\emph{IntuRec}, a two-stage framework that anchors latent reasoning with \\emph{recommendation intuition}. In the extract"
+   },
+   {
+    "cid": 675,
+    "doc_id": "arxiv:2506.01910",
+    "text": "GLoSS: Generative Language Models with Semantic Search for Sequential Recommendation"
+   },
+   {
+    "cid": 72,
+    "doc_id": "arxiv:2502.11811",
+    "text": ". In this paper, we propose CompSelect, a Compact clue Selection mechanism for LLM-centric RAG, consisting of a clue extractor, a reranker, and a truncator. (1) The clue extractor first uses answer-containing sentences as fine-tuning targets, aiming to extract sufficient potential clues; (2) The reranker is trained to prioritize effective clues based on real LLM feedback; (3) The truncator uses th"
+   },
+   {
+    "cid": 71,
+    "doc_id": "arxiv:2502.11811",
+    "text": "iently extracting and organizing answer-relevant clues from large-scale documents while reducing LLM reasoning costs remains a challenge for RAG. Inspired by Occam's razor, we frame LLM-centric retrieval as a MinMax optimization: maximizing the extraction of potential clues and reranking them for well-organization, while minimizing reasoning costs by truncating to the smallest sufficient clues set"
+   },
+   {
+    "cid": 765,
+    "doc_id": "arxiv:2606.27684",
+    "text": "oint, IntuRec efficiently explores the preference space along more accurate reasoning trajectories. Extensive experiments on multiple real-world datasets demonstrate that IntuRec consistently outperforms state-of-the-art baselines. We release our code at this https URL."
+   },
+   {
+    "cid": 150,
+    "doc_id": "arxiv:2505.13757",
+    "text": "Scientific retrieval is essential for advancing academic discovery. Within this process, document reranking plays a critical role by refining first-stage retrieval results. However, large language model (LLM) listwise reranking faces unique challenges in the scientific domain. First-stage retrieval is often suboptimal in the scientific domain, so relevant documents are ranked lower. Moreover, conv"
+   }
+  ]
+ },
+ {
+  "idx": 41,
+  "q": "DualSpec与CVGR^2在弥补物品表示压缩造成的推荐信息缺失方面有何关键差异？",
+  "a": "DualSpec在压缩前学习有向物品关系，并用一个线性教师同时预测下一物品和重建原始语言嵌入，再把教师分数蒸馏给能依据上下文调整物品影响的神经学生。CVGR^2则保留多个独立构造的SID视图并加入稠密表示，以补回量化损失，同时用LBF先建立互补预测能力再引入更易利用的信号，避免联合训练偏向单一路径。因此关键差异是前者在压缩前建模关系并蒸馏，后者以多视图、稠密细化和分阶段融合来保留互补信息。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 710,
+    "doc_id": "arxiv:2612.35385",
+    "text": "ndently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR^2, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through inter"
+   },
+   {
+    "cid": 704,
+    "doc_id": "arxiv:2612.34193",
+    "text": "A detail that varies little across product descriptions can determine what a user chooses next. Sequential recommenders that compress text embeddings before learning from behavior risk losing such details, especially for rare items with few interactions. We introduce DualSpec, which learns directed item relations before compression. A linear teacher uses the same coefficients to predict the next i"
+   },
+   {
+    "cid": 703,
+    "doc_id": "arxiv:2612.34193",
+    "text": "DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation"
+   },
+   {
+    "cid": 712,
+    "doc_id": "arxiv:2612.35385",
+    "text": "thways. To mitigate this issue, we introduce Learn-Before-Fuse (LBF), a training strategy that first establishes complementary predictive capabilities before introducing more readily exploitable signals for refinement. Extensive controlled experiments demonstrate the benefits of multi-view modeling, dense refinement, history-aware re-ranking, and LBF. Across ten public datasets, CVGR^2 improves me"
+   },
+   {
+    "cid": 707,
+    "doc_id": "arxiv:2612.34193",
+    "text": "gory. The student alone (DualSpec-Lite) retains 84% to 91% of these gains. On Yelp, adding teacher scores improves discovery of unseen items but lowers the ranks of repeat targets. This explains why the student achieves the highest NDCG while the combined model achieves the highest recall. Code is available at this https URL."
+   },
+   {
+    "cid": 706,
+    "doc_id": "arxiv:2612.34193",
+    "text": "available to the teacher. Restricting the teacher to the leading 128 of 3,072 principal components reduces long-tail NDCG@10 by 11.3% on Beauty and 5.4% on Toys. On both datasets, the remaining components alone outperform the leading 128 on rare targets. Across three Amazon categories, combining student and teacher scores improves NDCG@10 by 71.6% to 89.5% over the strongest baseline in each categ"
+   },
+   {
+    "cid": 201,
+    "doc_id": "arxiv:2506.21597",
+    "text": "2) audits the top model responses."
+   },
+   {
+    "cid": 143,
+    "doc_id": "arxiv:2510.22733",
+    "text": "$\\text{E}^2\\text{Rank}$: Your Text Embedding can Also be an Effective and Efficient Listwise Reranker"
+   },
+   {
+    "cid": 69,
+    "doc_id": "arxiv:2502.11811",
+    "text": "Less is More: Compact Clue Selection for Efficient Retrieval-Augmented Generation Reasoning"
+   },
+   {
+    "cid": 717,
+    "doc_id": "arxiv:2612.31943",
+    "text": "re at each step, the model scores a large candidate pool without backpropagating through it, then samples the training negatives from that pool using importance resampling. The resulting loss is an importance-weighted approximation to the full softmax. We also propose rank-band, a resampling proposal that combines broad coverage of the pool with a small number of hard negatives. On two public e-co"
+   }
+  ]
+ },
+ {
+  "idx": 42,
+  "q": "Argument-Based Comparative Question Answering Evaluation Benchmark与CUS-QA在检验LLM自动评价与人工判断一致性方面有何异同？",
+  "a": "Argument-Based Comparative Question Answering Evaluation Benchmark围绕比较型问答答案建立15项评价标准，用人工标注与6个LLM标注并在多种设置下检验若干LLM和人工评价，报告两种评价具有一致性，还发现Llama-3 70B Instruct在摘要评价最好、GPT-4在回答比较问题最好。CUS-QA则用人工正确性判断检验自动指标，发现LLM-based评价指标与人工判断强相关，而传统字符串重叠指标因答案中命名实体多也表现意外地好。二者的共同点是都对照人工判断检验自动评价，差异在于前者聚焦比较型问答摘要及不同LLM的评价分工，后者覆盖文本和视觉开放问答并比较传统与LLM指标。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 193,
+    "doc_id": "arxiv:2507.22752",
+    "text": "on textual questions and below 30% on visual questions. LLM-based evaluation metrics show strong correlation with human judgment, while traditional string-overlap metrics perform surprisingly well due to the prevalence of named entities in answers."
+   },
+   {
+    "cid": 191,
+    "doc_id": "arxiv:2507.22752",
+    "text": "We introduce CUS-QA, a benchmark for open-ended regional question answering that encompasses both textual and visual modalities. We also provide strong baselines using state-of-the-art large language models (LLMs). Our dataset consists of manually curated questions and answers grounded in Wikipedia, created by native speakers from Czechia, Slovakia, and Ukraine, with accompanying English translati"
+   },
+   {
+    "cid": 181,
+    "doc_id": "arxiv:2502.14476",
+    "text": "Argument-Based Comparative Question Answering Evaluation Benchmark"
+   },
+   {
+    "cid": 1402,
+    "doc_id": "arxiv:2504.19076",
+    "text": "Large Language Models (LLMs) are increasingly used to evaluate information retrieval (IR) systems, generating relevance judgments traditionally made by human assessors. Recent empirical studies suggest that LLM-based evaluations often align with human judgments, leading some to suggest that human judges may no longer be necessary, while others highlight concerns about judgment reliability, validit"
+   },
+   {
+    "cid": 192,
+    "doc_id": "arxiv:2507.22752",
+    "text": "ons. It includes both purely textual questions and those requiring visual understanding. We evaluate state-of-the-art LLMs through prompting and complement this with human judgments of answer correctness. Using these human evaluations, we analyze the reliability of existing automatic evaluation metrics. Our baseline results show that even the best open-weight LLMs achieve only around 50% accuracy "
+   },
+   {
+    "cid": 182,
+    "doc_id": "arxiv:2502.14476",
+    "text": "In this paper, we aim to solve the problems standing in the way of automatic comparative question answering. To this end, we propose an evaluation framework to assess the quality of comparative question answering summaries. We formulate 15 criteria for assessing comparative answers created using manual annotation and annotation from 6 large language models and two comparative question asnwering da"
+   },
+   {
+    "cid": 325,
+    "doc_id": "arxiv:2408.13006",
+    "text": "LLM-as-a-Judge has been widely applied to evaluate and compare different LLM alignmnet approaches (e.g., RLHF and DPO). However, concerns regarding its reliability have emerged, due to LLM judges' biases and inconsistent decision-making. Previous research has developed evaluation frameworks to assess reliability of LLM judges and their alignment with human preferences. However, the employed evalua"
+   },
+   {
+    "cid": 186,
+    "doc_id": "arxiv:2502.01523",
+    "text": "Users often assume that large language models (LLMs) share their cognitive alignment of context and intent, leading them to omit critical information in question-answering (QA) and produce ambiguous queries. Responses based on misaligned assumptions may be perceived as hallucinations. Therefore, identifying possible implicit assumptions is crucial in QA. To address this fundamental challenge, we p"
+   },
+   {
+    "cid": 190,
+    "doc_id": "arxiv:2507.22752",
+    "text": "CUS-QA: Local-Knowledge-Oriented Open-Ended Question Answering Dataset"
+   },
+   {
+    "cid": 66,
+    "doc_id": "arxiv:2410.20833",
+    "text": "listic elements, remains unclear. Our study addresses this knowledge gap by simulating two critical phases of the RAG framework. In the first phase, LLMs evaluated human-authored and model-generated passages, emulating the \\textit{pointwise reranking phase}. The second phase involves conducting pairwise reading comprehension tests to simulate the \\textit{generation phase}. Contrary to previous fin"
+   }
+  ]
+ },
+ {
+  "idx": 43,
+  "q": "TaciTree与Memory-T1在多会话长对话中定位相关历史的机制有何关键差异？",
+  "a": "TaciTree把对话历史组织成多层级摘要树，不穷举全部数据，而是让模型逐层筛选相关细节来检索。Memory-T1先用时间和相关性过滤把长历史剪成候选集，再由强化学习代理选择精确证据会话，并以答案准确性、证据支撑和时间一致性多层奖励训练。两者都做由粗到细的历史筛选，差异在于TaciTree依赖层级摘要式检索，Memory-T1依赖过滤加RL证据选择并显式优化时间一致性。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 1006,
+    "doc_id": "arxiv:2512.20092",
+    "text": "Temporal reasoning over long, multi-session dialogues is a critical capability for conversational agents. However, existing works and our pilot study have shown that as dialogue histories grow in length and accumulate noise, current long-context models struggle to accurately identify temporally pertinent information, significantly impairing reasoning performance. To address this, we introduce Memo"
+   },
+   {
+    "cid": 960,
+    "doc_id": "arxiv:2503.07018",
+    "text": "ing in personalized dialogues. Additionally, we propose TaciTree, a novel hierarchical tree framework that structures conversation history into multiple levels of summarization. Instead of brute-force searching all data, TaciTree enables an efficient, level-based retrieval process where models refine their search by progressively selecting relevant details. Our experiments demonstrate that TaciTre"
+   },
+   {
+    "cid": 1009,
+    "doc_id": "arxiv:2512.20092",
+    "text": "n overall score of 67.0\\%, establishing a new state-of-the-art performance for open-source models and outperforming a 14B baseline by 10.2\\%. Ablation studies show temporal consistency and evidence grounding rewards jointly contribute to a 15.0\\% performance gain. Moreover, Memory-T1 maintains robustness up to 128k tokens, where baseline models collapse, proving effectiveness against noise in exte"
+   },
+   {
+    "cid": 959,
+    "doc_id": "arxiv:2503.07018",
+    "text": "r than explicit statements. In such cases, traditional retrieval methods fail to capture relevant context, and long-context modeling also becomes inefficient due to numerous complicated persona-related details. To address this gap, we introduce ImplexConv, a large-scale long-term dataset with 2,500 examples, each containing approximately 100 conversation sessions, designed to study implicit reason"
+   },
+   {
+    "cid": 1008,
+    "doc_id": "arxiv:2512.20092",
+    "text": "vidence grounding, and (iii) temporal consistency. In particular, the temporal consistency reward provides a dense signal by evaluating alignment with the query time scope at both the session-level (chronological proximity) and the utterance-level (chronological fidelity), enabling the agent to resolve subtle chronological ambiguities. On the Time-Dialog benchmark, Memory-T1 boosts a 7B model to a"
+   },
+   {
+    "cid": 1005,
+    "doc_id": "arxiv:2512.20092",
+    "text": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents"
+   },
+   {
+    "cid": 1007,
+    "doc_id": "arxiv:2512.20092",
+    "text": "ry-T1, a framework that learns a time-aware memory selection policy using reinforcement learning (RL). It employs a coarse-to-fine strategy, first pruning the dialogue history into a candidate set using temporal and relevance filters, followed by an RL agent that selects the precise evidence sessions. The RL training is guided by a multi-level reward function optimizing (i) answer accuracy, (ii) e"
+   },
+   {
+    "cid": 1011,
+    "doc_id": "arxiv:2505.19549",
+    "text": "Towards Multi-Granularity Memory Association and Selection for Long-Term Conversational Agents"
+   },
+   {
+    "cid": 238,
+    "doc_id": "arxiv:2510.23730",
+    "text": "ynthetic long-context dialogues annotated for question-answering tasks that require diverse reasoning strategies. We analyse full-context prompting, semantic memory through retrieval-augmented generation and agentic memory, episodic memory through in-context learning, and procedural memory through prompt optimization. Our findings show that memory-augmented approaches reduce token usage by over 90"
+   },
+   {
+    "cid": 973,
+    "doc_id": "arxiv:2503.05150",
+    "text": "pData). Furthermore, we introduce a joint framework based on Retrieval Augmented Generation (RAG), featuring three modules: Topic Summarization, Topic Retrieval, and Proactive Topic-shifting Detection and Generation, designed to steer dialogues towards relevant historical topics at the right time. The effectiveness of our dataset and models is validated through both automatic and human evaluations"
+   }
+  ]
+ },
+ {
+  "idx": 44,
+  "q": "DocBlocks与You Are What You Train在改善文档翻译上下文利用的训练路径上有何关键差异？",
+  "a": "DocBlocks侧重整理高质量文档级数据并对LLM做定向微调，还把带或不带周边上下文的指令用于直接文档到文档和分块翻译等多种范式，以抓住跨句依赖并保持句级翻译表现。You Are What You Train则用不同比例的上下文相关样本构造训练数据，验证上下文样本稀疏是瓶颈，并提出两种利用现有数据的训练策略来改善上下文利用。两者都从训练数据或训练范式入手，差异是前者提供文档级语料与多范式指令微调，后者通过数据构成控制和训练策略提升上下文利用。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 428,
+    "doc_id": "arxiv:2504.12140",
+    "text": "document-level data, which we curate and introduce as DocBlocks. Our approach supports multiple translation paradigms, including direct document-to-document and chunk-level translation, by integrating instructions both with and without surrounding context. This enables models to better capture cross-sentence dependencies while maintaining strong sentence-level translation performance. Experimental"
+   },
+   {
+    "cid": 427,
+    "doc_id": "arxiv:2504.12140",
+    "text": "Large language models (LLMs) have demonstrated strong performance in sentence-level machine translation, but scaling to document-level translation remains challenging, particularly in modeling long-range dependencies and discourse phenomena across sentences and paragraphs. In this work, we propose a method to improve LLM-based long-document translation through targeted fine-tuning on high-quality "
+   },
+   {
+    "cid": 422,
+    "doc_id": "arxiv:2509.14031",
+    "text": "You Are What You Train: Effects of Data Composition on Training Context-aware Machine Translation Models"
+   },
+   {
+    "cid": 365,
+    "doc_id": "arxiv:2507.07129",
+    "text": "We study a constrained training regime for decoder-only Transformers in which the token interface is fixed, previously trained dense blocks are not reopened, and the active trainable parameter set is kept approximately constant as depth grows. Starting from a shallow model, we stack new blocks and train only the newest blocks and the LM head; optional LoRA phases provide limited global readjustmen"
+   },
+   {
+    "cid": 440,
+    "doc_id": "arxiv:2510.27337",
+    "text": "In the absence of sizable training data for most world languages and NLP tasks, translation-based strategies such as translate-test -- evaluating on noisy source language data translated from the target language -- and translate-train -- training on noisy target language data translated from the source language -- have been established as competitive approaches for cross-lingual transfer (XLT). Fo"
+   },
+   {
+    "cid": 1447,
+    "doc_id": "arxiv:2508.03453",
+    "text": "at fine-tuning only those last layers is sufficient to reach similar embedding quality."
+   },
+   {
+    "cid": 439,
+    "doc_id": "arxiv:2510.27337",
+    "text": "TransAlign: Machine Translation Encoders are Strong Word Aligners, Too"
+   },
+   {
+    "cid": 423,
+    "doc_id": "arxiv:2509.14031",
+    "text": "Achieving human-level translations requires leveraging context to ensure coherence and handle complex phenomena like pronoun disambiguation. Sparsity of contextually rich examples in the standard training data has been hypothesized as the reason for the difficulty of context utilization. In this work, we systematically validate this claim in both single- and multilingual settings by constructing t"
+   },
+   {
+    "cid": 376,
+    "doc_id": "arxiv:2505.08823",
+    "text": "An Extra RMSNorm is All You Need for Fine Tuning to 1.58 Bits"
+   },
+   {
+    "cid": 1432,
+    "doc_id": "arxiv:2209.15373",
+    "text": "e. In this paper, we propose PART, a contrastively trained model fit to learn \\textbf{authorship embeddings} instead of semantics. We train our model on ~1.5M texts belonging to 1162 literature authors, 17287 blog posters and 135 corporate email accounts; a heterogeneous set with identifiable writing styles. We evaluate the model on current challenges, achieving competitive performance. We also ev"
+   }
+  ]
+ },
+ {
+  "idx": 45,
+  "q": "KEEP与基于基因表达知识图谱的多数据集迁移学习方法在融合患者数据的方式上有何关键差异？",
+  "a": "基于基因表达知识图谱的方法把多个基因表达数据集与领域知识通过知识图谱整合，再用知识图谱嵌入向量输入图神经网络和多层感知机，在三类设置下改善患者诊断。KEEP先从知识图谱生成嵌入，再用患者记录的带正则化训练自适应融入经验模式并保留本体关系，最终嵌入无需任务特定辅助训练或端到端训练，可服务多个下游应用。差异在于前者把跨数据集知识嵌入直接送入GNN或MLP完成患者诊断，后者在KG嵌入后用临床记录正则化适配并生成通用临床代码嵌入。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 891,
+    "doc_id": "arxiv:2510.05049",
+    "text": "efined Embedding Process), an efficient framework that bridges this gap by combining knowledge graph embeddings with adaptive learning from clinical data. KEEP first generates embeddings from knowledge graphs, then employs regularized training on patient records to adaptively integrate empirical patterns while preserving ontological relationships. Importantly, KEEP produces final embeddings withou"
+   },
+   {
+    "cid": 890,
+    "doc_id": "arxiv:2510.05049",
+    "text": "Machine learning in healthcare requires effective representation of structured medical codes, but current methods face a trade off: knowledge graph based approaches capture formal relationships but miss real world patterns, while data driven methods learn empirical associations but often overlook structured knowledge in medical terminologies. We present KEEP (Knowledge preserving and Empirically r"
+   },
+   {
+    "cid": 877,
+    "doc_id": "arxiv:2503.20400",
+    "text": "ing knowledge graphs, a unique tool for biomedical data integration. Then, vector representations are produced using knowledge graph embedding techniques, which are used as inputs for a graph neural network and a multi-layer perceptron. We evaluate the efficacy of our methodology in three settings: single-dataset learning, multi-dataset learning, and transfer learning. The experimental results sho"
+   },
+   {
+    "cid": 876,
+    "doc_id": "arxiv:2503.20400",
+    "text": "ns. Although gene expression data can provide valuable insights, challenges arise because the number of patients in expression datasets is usually limited, and the data from different datasets with different gene expressions cannot be easily combined. This work proposes a novel methodology to address these challenges by integrating multiple gene expression datasets and domain-specific knowledge us"
+   },
+   {
+    "cid": 874,
+    "doc_id": "arxiv:2503.20400",
+    "text": "Multi-dataset and Transfer Learning Using Gene Expression Knowledge Graphs"
+   },
+   {
+    "cid": 889,
+    "doc_id": "arxiv:2510.05049",
+    "text": "KEEP: Integrating Medical Ontologies with Clinical Data for Robust Code Embeddings"
+   },
+   {
+    "cid": 878,
+    "doc_id": "arxiv:2503.20400",
+    "text": "w that combining gene expression datasets and domain-specific knowledge improves patient diagnosis in all three settings."
+   },
+   {
+    "cid": 892,
+    "doc_id": "arxiv:2510.05049",
+    "text": "t task specific auxiliary or end to end training enabling KEEP to support multiple downstream applications and model architectures. Evaluations on structured EHR from UK Biobank and MIMIC IV demonstrate that KEEP outperforms both traditional and Language Model based approaches in capturing semantic relationships and predicting clinical outcomes. Moreover, KEEP's minimal computational requirements "
+   },
+   {
+    "cid": 875,
+    "doc_id": "arxiv:2503.20400",
+    "text": "Gene expression datasets offer insights into gene regulation mechanisms, biochemical pathways, and cellular functions. Additionally, comparing gene expression profiles between disease and control patients can deepen the understanding of disease pathology. Therefore, machine learning has been used to process gene expression data, with patient diagnosis emerging as one of the most popular applicatio"
+   },
+   {
+    "cid": 735,
+    "doc_id": "arxiv:2612.29876",
+    "text": "Generative recommenders decode items as semantic IDs (SIDs) from interaction history, yet users often express immediate preferences in natural language, including negations and mixed requests like \"something lighthearted, no politics.\" Fine-tuning the recommender on such requests causes request misreading: in diagnostic probes, polarity accuracy on held-out negation idioms falls from 67.6% to 40.0"
+   }
+  ]
+ },
+ {
+  "idx": 46,
+  "q": "UniRec与UniMixer-V2分别采用什么模型结构组织方式来实现联合优化？",
+  "a": "UniRec让预排序与排序两个融合代理共享部分输入嵌入并在同一计算图中传递梯度，再以双轴偏好对齐和属性组相对正则协调两阶段；UniMixer-V2通过nUniMixer-Seq在单一模块内共同缩放特征交互与序列建模，并以UI-nUniMixer-Seq共享用户侧计算。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 726,
+    "doc_id": "arxiv:2609.11052",
+    "text": "g stage alone, and cross-stage methods often align with a downstream-derived score, leaving joint optimization of fusion modules across cascaded stages largely unexplored.\nWe propose UniRec, a Unified Cross-stage Recommendation Fusion model. First, the two fusion agents partially share input embeddings in a single computation graph, allowing gradients from either stage to propagate through the sha"
+   },
+   {
+    "cid": 747,
+    "doc_id": "arxiv:2612.34300",
+    "text": "ing of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieve"
+   },
+   {
+    "cid": 744,
+    "doc_id": "arxiv:2612.34300",
+    "text": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders"
+   },
+   {
+    "cid": 746,
+    "doc_id": "arxiv:2612.34300",
+    "text": "the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scal"
+   },
+   {
+    "cid": 724,
+    "doc_id": "arxiv:2609.11052",
+    "text": "UniRec: Cross-stage Multi-Task Fusion with Preference Alignment for Cascaded Recommender Systems"
+   },
+   {
+    "cid": 728,
+    "doc_id": "arxiv:2609.11052",
+    "text": "group-relative regularization, which computes relative advantages and normalizes policy updates within each attribute group, ensuring that uniformly promoting all items in a high-reward group provides no additional optimization gain.\nOffline experiments demonstrate UniRec consistently outperforms single-stage fusion and cross-stage coordination baselines; online A/B experiments show a 0.616% gain "
+   },
+   {
+    "cid": 748,
+    "doc_id": "arxiv:2612.34300",
+    "text": "s 4-5x higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notificati"
+   },
+   {
+    "cid": 729,
+    "doc_id": "arxiv:2609.11052",
+    "text": "in app usage duration. UniRec has been fully deployed on the Kuaishou platform."
+   },
+   {
+    "cid": 745,
+    "doc_id": "arxiv:2612.34300",
+    "text": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with "
+   },
+   {
+    "cid": 749,
+    "doc_id": "arxiv:2612.34300",
+    "text": "on scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively."
+   }
+  ]
+ },
+ {
+  "idx": 47,
+  "q": "Demystifying Long Chain-of-Thought Reasoning in LLMs与CoT-Evo分别采用什么处理流程来获得可用于训练的长链思维推理轨迹？",
+  "a": "Demystifying Long Chain-of-Thought Reasoning in LLMs强调可验证奖励信号与奖励塑造，并显示对含噪网页抽取答案施加过滤机制在OOD STEM等任务上有潜力；CoT-Evo从多个LLM thinkers构建推理轨迹池，加入自动检索的领域知识，并用新颖性驱动选择、反思重组和变异迭代精炼，以答案正确性、连贯性和知识利用度作适应度筛选。",
+  "source": "p2r6b_bank.json",
+  "top10": [
+   {
+    "cid": 627,
+    "doc_id": "arxiv:2502.03373",
+    "text": "Demystifying Long Chain-of-Thought Reasoning in LLMs"
+   },
+   {
+    "cid": 633,
+    "doc_id": "arxiv:2505.20101",
+    "text": "Large language models (LLMs) have shown impressive capabilities in handling complex tasks through long-chain reasoning. However, the extensive reasoning steps involved can significantly increase computational costs, posing challenges for real-world deployment. Recent efforts have focused on optimizing reasoning efficiency by shortening the Chain-of-Thought (CoT) reasoning processes through various"
+   },
+   {
+    "cid": 601,
+    "doc_id": "arxiv:2510.13166",
+    "text": "While chain-of-thought (CoT) distillation from advanced large language models (LLMs) has proven effective in general reasoning tasks, it struggles in scientific domains where even advanced models often produce incorrect or superficial reasoning due to high complexity and specialized knowledge requirements. Directly distilling from such flawed outputs results in low-quality training data and limits"
+   },
+   {
+    "cid": 602,
+    "doc_id": "arxiv:2510.13166",
+    "text": "the performance of smaller student models. To overcome this, we propose CoT-Evo, an evolutionary CoT distillation framework. It begins by constructing a diverse pool of reasoning trajectories from multiple LLM thinkers, enriches them with automatically retrieved domain knowledge, and iteratively refines the trajectories using novelty-driven selection, reflective recombination and mutation. The ref"
+   },
+   {
+    "cid": 628,
+    "doc_id": "arxiv:2502.03373",
+    "text": "Scaling inference compute enhances reasoning in large language models (LLMs), with long chains-of-thought (CoTs) enabling strategies like backtracking and error correction. Reinforcement learning (RL) has emerged as a crucial method for developing these capabilities, yet the conditions under which long CoTs emerge remain unclear, and RL training requires careful design choices. In this study, we s"
+   },
+   {
+    "cid": 635,
+    "doc_id": "arxiv:2505.20101",
+    "text": "still rely on manual control to toggle between short and long CoT. In this work, we propose a novel approach that autonomously switches between short and long reasoning chains based on problem complexity. Our method begins with supervised fine-tuning of the base model to equip both long-chain and short-chain reasoning abilities. We then employ reinforcement learning to further balance short and lo"
+   },
+   {
+    "cid": 600,
+    "doc_id": "arxiv:2510.13166",
+    "text": "CoT-Evo: Evolutionary Distillation of Chain-of-Thought for Scientific Reasoning"
+   },
+   {
+    "cid": 631,
+    "doc_id": "arxiv:2502.03373",
+    "text": "herently present in base models, but incentivizing these skills effectively for complex tasks via RL demands significant compute, and measuring their emergence requires a nuanced approach. These insights provide practical guidance for optimizing training strategies to enhance long CoT reasoning in LLMs. Our code is available at: this https URL."
+   },
+   {
+    "cid": 662,
+    "doc_id": "arxiv:2509.00190",
+    "text": "Recent advances in chain-of-thought (CoT) prompting have enabled large language models (LLMs) to perform multi-step reasoning. However, the explainability of such reasoning remains limited, with prior work primarily focusing on local token-level attribution, such that the high-level semantic roles of reasoning steps and their transitions remain underexplored. In this paper, we introduce a state-aw"
+   },
+   {
+    "cid": 620,
+    "doc_id": "arxiv:2502.09390",
+    "text": "In the rapidly evolving field of Natural Language Processing, Large Language Models (LLMs) are tasked with increasingly complex reasoning challenges. Traditional methods like chain-of-thought prompting have shown promise but often fall short in fully leveraging a model's reasoning capabilities. This paper introduces SQuARE (Sequential Question Answering Reasoning Engine), a novel prompting techniq"
+   }
+  ]
+ }
+]

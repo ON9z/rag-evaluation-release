@@ -1,0 +1,548 @@
+{
+ "definition_version": "rag-def-v3-20261224",
+ "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+ "unicode_version": "16.0.0",
+ "source": "p2r28 new corpus Dec-2026 snapshot; DeepSeek author; DeepSeek clean audit same-family; deterministic pass",
+ "pids": [
+  "P2R28C001",
+  "P2R28C003",
+  "P2R28C006",
+  "P2R28C008",
+  "P2R28C009",
+  "P2R28C010",
+  "P2R28C011",
+  "P2R28C013",
+  "P2R28C014",
+  "P2R28C015",
+  "P2R28C016",
+  "P2R28C019",
+  "P2R28C020"
+ ],
+ "n_queries": 13,
+ "n_units": 26,
+ "multi_acceptable_units": [
+  "P2R28C006-B",
+  "P2R28C009-A",
+  "P2R28C013-A",
+  "P2R28C020-B"
+ ],
+ "units": [
+  {
+   "pid": "P2R28C001",
+   "label": "A",
+   "doc_id": "2612.45204",
+   "quote": "gives the largest improvements in generalisation when data or capacity are limited",
+   "acceptable": [
+    293
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 82,
+   "quote_len_nonwhite": 71
+  },
+  {
+   "pid": "P2R28C001",
+   "label": "B",
+   "doc_id": "2612.45329",
+   "quote": "reduce PEFT's advantage from as much as 8.6 points to at most 1.3 points in the other two",
+   "acceptable": [
+    39
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 89,
+   "quote_len_nonwhite": 72
+  },
+  {
+   "pid": "P2R28C003",
+   "label": "A",
+   "doc_id": "2612.41080",
+   "quote": "a search queries the corpus and not the user",
+   "acceptable": [
+    704
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 44,
+   "quote_len_nonwhite": 36
+  },
+  {
+   "pid": "P2R28C003",
+   "label": "B",
+   "doc_id": "2612.44877",
+   "quote": "predict whether, when, and in which correctness direction the verdict will first flip",
+   "acceptable": [
+    638
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 85,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R28C006",
+   "label": "A",
+   "doc_id": "2612.45199",
+   "quote": "runs a bounded, read-only investigation loop with no shell",
+   "acceptable": [
+    203
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 58,
+   "quote_len_nonwhite": 50
+  },
+  {
+   "pid": "P2R28C006",
+   "label": "B",
+   "doc_id": "2612.45306",
+   "quote": "independent evidence acquisition, task-conditioned authorization",
+   "acceptable": [
+    157,
+    158
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 64,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R28C008",
+   "label": "A",
+   "doc_id": "2612.44930",
+   "quote": "we directly model reduced-bias click-through rate (CTR) feedback from image-title pairs",
+   "acceptable": [
+    511
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 87,
+   "quote_len_nonwhite": 77
+  },
+  {
+   "pid": "P2R28C008",
+   "label": "B",
+   "doc_id": "2612.44931",
+   "quote": "predicting the click-through rate ranking of generated rollouts",
+   "acceptable": [
+    384
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 63,
+   "quote_len_nonwhite": 56
+  },
+  {
+   "pid": "P2R28C009",
+   "label": "A",
+   "doc_id": "2612.44984",
+   "quote": "encode an effect's timing, placement, and appearance in an executable program",
+   "acceptable": [
+    344,
+    345
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 77,
+   "quote_len_nonwhite": 67
+  },
+  {
+   "pid": "P2R28C009",
+   "label": "B",
+   "doc_id": "2612.45136",
+   "quote": "generates preference pairs through controlled edits of a program",
+   "acceptable": [
+    2
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 64,
+   "quote_len_nonwhite": 56
+  },
+  {
+   "pid": "P2R28C010",
+   "label": "A",
+   "doc_id": "2612.43880",
+   "quote": "We measured each diagnostic's error rates on cases with known answers.",
+   "acceptable": [
+    64
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 70,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R28C010",
+   "label": "B",
+   "doc_id": "2612.45103",
+   "quote": "a planted-marker calibration that estimates the false-flag rate and power",
+   "acceptable": [
+    457
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 73,
+   "quote_len_nonwhite": 64
+  },
+  {
+   "pid": "P2R28C011",
+   "label": "A",
+   "doc_id": "2612.44975",
+   "quote": "The energy score balances the fidelity to human responses with diversity of responses",
+   "acceptable": [
+    83
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 85,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R28C011",
+   "label": "B",
+   "doc_id": "2612.45238",
+   "quote": "DGA bypasses the explicit computation of sequence log-probabilities",
+   "acceptable": [
+    340
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 67,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R28C013",
+   "label": "A",
+   "doc_id": "2612.45209",
+   "quote": "enforcement blocked all 223 attempts.",
+   "acceptable": [
+    629,
+    630
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 37,
+   "quote_len_nonwhite": 33
+  },
+  {
+   "pid": "P2R28C013",
+   "label": "B",
+   "doc_id": "2612.45269",
+   "quote": "Decorum with rule evolution beats out performs using prompt-based evolution.",
+   "acceptable": [
+    753
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 76,
+   "quote_len_nonwhite": 67
+  },
+  {
+   "pid": "P2R28C014",
+   "label": "A",
+   "doc_id": "2612.45225",
+   "quote": "exposing increased latency and transient queue and memory pressure",
+   "acceptable": [
+    24
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 66,
+   "quote_len_nonwhite": 58
+  },
+  {
+   "pid": "P2R28C014",
+   "label": "B",
+   "doc_id": "2612.45229",
+   "quote": "20% better than frontier models at antisemitism classification at under 5% of the cost",
+   "acceptable": [
+    93
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 86,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R28C015",
+   "label": "A",
+   "doc_id": "2612.44940",
+   "quote": "good frames do not ensure controlled motion",
+   "acceptable": [
+    452
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 43,
+   "quote_len_nonwhite": 37
+  },
+  {
+   "pid": "P2R28C015",
+   "label": "B",
+   "doc_id": "2612.44956",
+   "quote": "Accuracy and pass@$k$ miss this loss.",
+   "acceptable": [
+    101
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 37,
+   "quote_len_nonwhite": 32
+  },
+  {
+   "pid": "P2R28C016",
+   "label": "A",
+   "doc_id": "2612.45079",
+   "quote": "borrow the far context through frozen copies of these heads",
+   "acceptable": [
+    488
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 59,
+   "quote_len_nonwhite": 50
+  },
+  {
+   "pid": "P2R28C016",
+   "label": "B",
+   "doc_id": "2612.45354",
+   "quote": "Four attention heads selected offline locate contiguous KV spans",
+   "acceptable": [
+    281
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 64,
+   "quote_len_nonwhite": 56
+  },
+  {
+   "pid": "P2R28C019",
+   "label": "A",
+   "doc_id": "2612.43458",
+   "quote": "rank links much better when the link address carries no code of the language",
+   "acceptable": [
+    183
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 76,
+   "quote_len_nonwhite": 63
+  },
+  {
+   "pid": "P2R28C019",
+   "label": "B",
+   "doc_id": "2612.44256",
+   "quote": "only half of linked pairs offer genuinely complementary context",
+   "acceptable": [
+    713
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 63,
+   "quote_len_nonwhite": 55
+  },
+  {
+   "pid": "P2R28C020",
+   "label": "A",
+   "doc_id": "2612.45391",
+   "quote": "the agent uses evidence from its own experiments to choose the granularity of its revisions",
+   "acceptable": [
+    447
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 91,
+   "quote_len_nonwhite": 77
+  },
+  {
+   "pid": "P2R28C020",
+   "label": "B",
+   "doc_id": "2612.45392",
+   "quote": "represents the world explicitly as an executable 4D scene program",
+   "acceptable": [
+    274,
+    275
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 65,
+   "quote_len_nonwhite": 56
+  }
+ ],
+ "queries": [
+  {
+   "pid": "P2R28C001",
+   "query": "在低数据视觉学习中，低阶 Hermite 预测器注入与修订后的强全参数微调基线对约束模型自由度的必要性给出了什么不同证据？",
+   "A_doc": "2612.45204",
+   "B_doc": "2612.45329",
+   "acc1": [
+    293
+   ],
+   "acc2": [
+    39
+   ],
+   "cos": 0.883,
+   "A_cat": "cs.LG",
+   "B_cat": "cs.CV"
+  },
+  {
+   "pid": "P2R28C003",
+   "query": "在固定搜索预算下，Onset 与 SIEVE-Guard 所处理的不确定性来源有何差异？",
+   "A_doc": "2612.41080",
+   "B_doc": "2612.44877",
+   "acc1": [
+    704
+   ],
+   "acc2": [
+    638
+   ],
+   "cos": 0.869,
+   "A_cat": "cs.IR",
+   "B_cat": "cs.IR"
+  },
+  {
+   "pid": "P2R28C006",
+   "query": "AgentBounds 与运行于 Elastic Stack 免费 Basic 许可的开源代理式 SOC 在限制代理行动范围的控制机制上有何关键差异？",
+   "A_doc": "2612.45199",
+   "B_doc": "2612.45306",
+   "acc1": [
+    203
+   ],
+   "acc2": [
+    157,
+    158
+   ],
+   "cos": 0.863,
+   "A_cat": "cs.AI",
+   "B_cat": "cs.AI"
+  },
+  {
+   "pid": "P2R28C008",
+   "query": "CoDiA与采用Context Comparative Strategist的搜索广告图像生成方法在利用点击表现信号上有何不同？",
+   "A_doc": "2612.44930",
+   "B_doc": "2612.44931",
+   "acc1": [
+    511
+   ],
+   "acc2": [
+    384
+   ],
+   "cos": 0.858,
+   "A_cat": "cs.CV",
+   "B_cat": "cs.CV"
+  },
+  {
+   "pid": "P2R28C009",
+   "query": "CodeVFX与Code2Pref在把可执行程序表示用于生成流程时所服务的目标上有何不同？",
+   "A_doc": "2612.44984",
+   "B_doc": "2612.45136",
+   "acc1": [
+    344,
+    345
+   ],
+   "acc2": [
+    2
+   ],
+   "cos": 0.857,
+   "A_cat": "cs.CV",
+   "B_cat": "cs.CV"
+  },
+  {
+   "pid": "P2R28C010",
+   "query": "ProvGauge与医学分类器的迭代证伪审计在建立审计结论可信度时分别依靠哪些机制？",
+   "A_doc": "2612.43880",
+   "B_doc": "2612.45103",
+   "acc1": [
+    64
+   ],
+   "acc2": [
+    457
+   ],
+   "cos": 0.851,
+   "A_cat": "cs.IR",
+   "B_cat": "cs.LG"
+  },
+  {
+   "pid": "P2R28C011",
+   "query": "ESPOT与DGA在训练优化策略上有何主要差异？",
+   "A_doc": "2612.44975",
+   "B_doc": "2612.45238",
+   "acc1": [
+    83
+   ],
+   "acc2": [
+    340
+   ],
+   "cos": 0.849,
+   "A_cat": "cs.CL",
+   "B_cat": "cs.LG"
+  },
+  {
+   "pid": "P2R28C013",
+   "query": "D/E/P工具调用分类架构与Decorum在相对仅靠指令或提示的控制方式上有何共同比较结论？",
+   "A_doc": "2612.45209",
+   "B_doc": "2612.45269",
+   "acc1": [
+    629,
+    630
+   ],
+   "acc2": [
+    753
+   ],
+   "cos": 0.847,
+   "A_cat": "cs.AI",
+   "B_cat": "cs.AI"
+  },
+  {
+   "pid": "P2R28C014",
+   "query": "GreenEdge与Hate Detection Suite在运行表现与计算资源代价的关系上有何不同？",
+   "A_doc": "2612.45225",
+   "B_doc": "2612.45229",
+   "acc1": [
+    24
+   ],
+   "acc2": [
+    93
+   ],
+   "cos": 0.847,
+   "A_cat": "cs.CV",
+   "B_cat": "cs.CL"
+  },
+  {
+   "pid": "P2R28C015",
+   "query": "GIFGen-Bench的评测结果与variety debt所刻画的情况，在图像生成评价指标与关键质量属性的关系上有何共同发现？",
+   "A_doc": "2612.44940",
+   "B_doc": "2612.44956",
+   "acc1": [
+    452
+   ],
+   "acc2": [
+    101
+   ],
+   "cos": 0.847,
+   "A_cat": "cs.CV",
+   "B_cat": "cs.CV"
+  },
+  {
+   "pid": "P2R28C016",
+   "query": "在长上下文并行投机解码中，LEND与DSparse利用目标模型KV缓存的机制有何差异？",
+   "A_doc": "2612.45079",
+   "B_doc": "2612.45354",
+   "acc1": [
+    488
+   ],
+   "acc2": [
+    281
+   ],
+   "cos": 0.843,
+   "A_cat": "cs.CL",
+   "B_cat": "cs.CL"
+  },
+  {
+   "pid": "P2R28C019",
+   "query": "聚焦爬虫中的通用决策模型与WebGraph中基于LLM的链接判别在筛选有价值网页链接时有何不同？",
+   "A_doc": "2612.43458",
+   "B_doc": "2612.44256",
+   "acc1": [
+    183
+   ],
+   "acc2": [
+    713
+   ],
+   "cos": 0.839,
+   "A_cat": "cs.IR",
+   "B_cat": "cs.IR"
+  },
+  {
+   "pid": "P2R28C020",
+   "query": "Reelvolve与Evo4D用程序或代码约束视频生成的核心机制有何不同？",
+   "A_doc": "2612.45391",
+   "B_doc": "2612.45392",
+   "acc1": [
+    447
+   ],
+   "acc2": [
+    274,
+    275
+   ],
+   "cos": 0.839,
+   "A_cat": "cs.AI",
+   "B_cat": "cs.CV"
+  }
+ ]
+}

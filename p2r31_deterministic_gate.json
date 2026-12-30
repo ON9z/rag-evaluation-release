@@ -1,0 +1,403 @@
+{
+  "summary": {
+    "pass": 9,
+    "excluded_unusable": 11,
+    "excluded_deterministic": 0
+  },
+  "pass_pids": [
+    "P2R31C001",
+    "P2R31C002",
+    "P2R31C004",
+    "P2R31C005",
+    "P2R31C006",
+    "P2R31C009",
+    "P2R31C012",
+    "P2R31C013",
+    "P2R31C016"
+  ],
+  "items": {
+    "P2R31C001": {
+      "pid": "P2R31C001",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 84,
+          "nonwhite": 75,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 92,
+          "nonwhite": 80,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 48,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 6,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C002": {
+      "pid": "P2R31C002",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 50,
+          "nonwhite": 42,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 74,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 54,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 0,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C003": {
+      "pid": "P2R31C003",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究内容来源视觉标识与3D人-物交互重建，缺少共同比较维度或互补关系"
+    },
+    "P2R31C004": {
+      "pid": "P2R31C004",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 74,
+          "nonwhite": 65,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 86,
+          "nonwhite": 76,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 37,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 9,
+        "lcs_q_q2": 8
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C005": {
+      "pid": "P2R31C005",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 79,
+          "nonwhite": 66,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 73,
+          "nonwhite": 63,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 35,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C006": {
+      "pid": "P2R31C006",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 88,
+          "nonwhite": 79,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 77,
+          "nonwhite": 65,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 42,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C007": {
+      "pid": "P2R31C007",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇研究科学问答中的证据使用与CI方法，一篇评估复杂度预测的词元归因，仅AI评估泛主题重合。"
+    },
+    "P2R31C008": {
+      "pid": "P2R31C008",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇研究在线测试时参数适应，一篇学习费米子到量子比特映射，主题无实质关联。"
+    },
+    "P2R31C009": {
+      "pid": "P2R31C009",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 75,
+          "nonwhite": 69,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 74,
+          "nonwhite": 66,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 56,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C010": {
+      "pid": "P2R31C010",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇为语言行间标注智能体，一篇为点云补全智能体，仅“智能体”主题泛重，缺少共同评价维度或互补事实。"
+    },
+    "P2R31C011": {
+      "pid": "P2R31C011",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅有检索与嵌入领域的宽泛重合，缺乏共同评价维度或可验证互补关系。"
+    },
+    "P2R31C012": {
+      "pid": "P2R31C012",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 58,
+          "nonwhite": 52,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 74,
+          "nonwhite": 66,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 51,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C013": {
+      "pid": "P2R31C013",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 82,
+          "nonwhite": 75,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 58,
+          "nonwhite": 52,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 29,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C014": {
+      "pid": "P2R31C014",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇压缩自回归视频扩散的KV缓存，一篇做双向神经视频编解码，任务与指标不同，仅视频泛主题重合。"
+    },
+    "P2R31C015": {
+      "pid": "P2R31C015",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究智能体长时记忆检索与人机复核分配，研究对象和评价维度均无交集"
+    },
+    "P2R31C016": {
+      "pid": "P2R31C016",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 68,
+          "nonwhite": 57,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 72,
+          "nonwhite": 62,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 45,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 1,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R31C017": {
+      "pid": "P2R31C017",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别涉及推荐标识符量化与自动驾驶几何表征，仅有宽泛表征主题，缺乏共同评价问题或可验证关系"
+    },
+    "P2R31C018": {
+      "pid": "P2R31C018",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇提出AI文本检测审计框架，一篇检验代理基准验证器接受率，仅共享宽泛审计主题。"
+    },
+    "P2R31C019": {
+      "pid": "P2R31C019",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇关注医学大模型遗忘与指令遵循评测，一篇研究高光谱与语义多对多关系，主题与任务无交集。"
+    },
+    "P2R31C020": {
+      "pid": "P2R31C020",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇评测计算问答工具效应，一篇评估软件开发环境成熟度，缺乏共同评价维度。"
+    }
+  }
+}

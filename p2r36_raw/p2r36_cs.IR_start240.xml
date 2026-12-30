@@ -1,0 +1,1078 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Mr7C5742VX0y/3AC1p27tdUf7Kg</id>
+  <title>arXiv Query: search_query=cat:cs.IR&amp;id_list=&amp;start=240&amp;max_results=40</title>
+  <updated>2026-12-29T18:34:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.IR&amp;start=240&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>28915</opensearch:totalResults>
+  <opensearch:startIndex>240</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.20088v1</id>
+    <title>Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval</title>
+    <updated>2026-12-12T16:11:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.20088v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.20088v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM assistants retrieve a few lines from a growing conversation history for each reply, but the memory a request needs is often relevant through an implication rather than through shared content, so retrievers that rank by similarity miss it. On the data side, current benchmarks insert LLM-written cues into human chat, so a cue can be found by its style without reading the request. On the method side, retrievers that encode the request and each memory apart miss links that appear only when both are read together, while rerankers run a full LLM pass per memory. We build ImpliMem, 9.4K synthetic requests whose memories share one style and whose hard negatives are facts of the same kind, so the needed memory can only be found through the request. We also propose ImpliRead, which writes each memory once as the per-layer KV states of a frozen LLM and lets the request read them twice: a list read screens many memories in one pass, and a joint read asks whether each surviving candidate should change the reply, so joint reading is paid only for screened candidates. On 927 implicit test cases from LoCoMo-Plus and InMind, the reader answers 70.66% correctly with ImpliRead, against 44.34% with the strongest off-the-shelf model and 68.39% with Qwen3-Reranker-8B fine-tuned on ImpliMem, at 0.36x that reranker's latency and 0.10x its FLOPs, and ImpliRead is slightly more accurate on LoCoMo QA (70.58% vs. 70.25%).</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T16:11:32Z</published>
+    <arxiv:comment>12 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zitong Shi</name>
+    </author>
+    <author>
+      <name>Yixuan Tang</name>
+    </author>
+    <author>
+      <name>Anthony Kum Hoe Tung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.20086v1</id>
+    <title>HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?</title>
+    <updated>2026-12-12T16:11:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.20086v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.20086v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, equations, diagrams, charts, maps, and tables; 30.0\% are open-ended and 26.7\% require images. A reusable pipeline combines optical character recognition, source-specific preprocessing, large language model-based information extraction, and human validation. We evaluate 22 instruction-tuned and reasoning language and vision-language models in zero- and few-shot settings. Reasoning models lead on multiple-choice questions, but open-ended, image-based, and worked-solution tasks remain difficult, with inconsistent few-shot gains.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T16:11:09Z</published>
+    <arxiv:comment>8 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Krishna Rani</name>
+    </author>
+    <author>
+      <name>Jennifer D'Souza</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.20045v1</id>
+    <title>Casual Queries, Formal Documents: Register Mismatch and Query-Centred Hubs in Dense Retrieval</title>
+    <updated>2026-12-12T15:28:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.20045v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.20045v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dense retrievers increasingly search formal text written by language models, while people search in their own casual words. Asked whether to keep a Parmesan rind, a person answers "Save it!" and an LLM-written index "It is recommended to save it": the same answer in two registers. We measure what this register mismatch does to retrieval. We rewrite four collections (SciFact, NFCorpus, FiQA, LoTTE) into an expository and a personal register with content held fixed, and retrieve with eleven embedding models. Casual queries against formal documents lower nDCG@10, the quality of the top ten results, in 40 of 44 collection-model pairs, and concentrate results on a few hub documents in 36; the reverse mismatch does neither. The hubs lie closest to the centre of the queries, not of the corpus as the standard account predicts, in all 44 pairs. Real queries pay too: on LoTTE, forum questions lose more than search queries on the same answers in all 11 models, up to 119k answers, and in 32 of 44 pairs in four other domains. Hubness reduction removes hubs but not the cost; rewriting the query into the documents' register removes both.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T15:28:38Z</published>
+    <arxiv:comment>28 pages, 6 figures, 20 tables. Code and data: https://github.com/fpachet/register-hubness-code</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>François Pachet</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.20014v1</id>
+    <title>HAB: Benchmarking Hardware-Grounded Arduino Code Generation from Natural Language</title>
+    <updated>2026-12-12T14:50:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.20014v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.20014v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models can produce plausible Arduino sketches, yet deployability also requires grounding natural-language intent in exact components, libraries, APIs, board capabilities, and pin constraints. We present HAB, a benchmark of 434 real-world Arduino projects with standardized intents and hardware annotations, and HAB-REF, a six-stage reference pipeline that exposes intermediate grounding decisions. We evaluate GPT-5.6, Claude Opus 4.6, Llama 4 Maverick, and Mistral Medium 3.5 on all 434 projects using five-fold out-of-fold retrieval. All projects are scored on the five upstream stages; compilation is reported on the 236 projects whose explicit board targets are supported by the frozen toolchain. Claude and GPT compile 80.1% and 76.7% of this supported set, respectively, while performance falls with project difficulty. A difficulty-stratified 100-project ablation shows that decomposition is model-dependent: it improves GPT over the single-agent retrieval condition, is statistically unresolved for Claude, and degrades Llama and Mistral. These results replace a blanket multi-agent-gain claim with a more informative conclusion: explicit hardware grounding provides useful diagnostics, but orchestration must be matched to the model. HAB therefore supports both executable end-to-end evaluation and stage-level analysis of hardware-grounded generation.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T14:50:43Z</published>
+    <arxiv:comment>21 pages, including appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Amrutha Kanakatte Ravishankar</name>
+    </author>
+    <author>
+      <name>Efe Ozkaya</name>
+    </author>
+    <author>
+      <name>Wenlong Zhang</name>
+    </author>
+    <author>
+      <name>Heriberto Andres Nieves-Vazquez</name>
+    </author>
+    <author>
+      <name>Jun Ueda</name>
+    </author>
+    <author>
+      <name>Ping Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.20006v1</id>
+    <title>CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes</title>
+    <updated>2026-12-12T14:38:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.20006v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.20006v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clinical questions often require evidence from structured tables and unstructured notes, yet existing natural-language interfaces usually treat SQL generation and text retrieval as separate tasks. We study query authoring, in which a large language model (LLM) authors executable queries while database services perform retrieval, filtering, joins, and aggregation. We introduce MIMIC-XQ, a six-route benchmark containing 7,883 questions over MIMIC-IV and MIMIC-IV-Note, with executable gold programs and verified answers. We present Cost-Efficient Hybrid Execution-in-the-loop Text-to-Query Framework (CHIEF), a router-assisted, execution-in-the-loop agent that integrates PostgreSQL, Elasticsearch, and a local join service. On an aligned 100-question evaluation, CHIEF answers all 48 count questions exactly, compared with 12 for BlendSQL; on 52 row-set questions, its macro precision, recall, and F1 are 0.987, 0.197, and 0.305, compared with 0.486, 0.017, and 0.032 for BlendSQL. CHIEF uses 75 times fewer LLM tokens than BlendSQL. On 5,004 scalar questions from the 5,505-instance Text-to-Query collection, CHIEF achieves 0.984 execution accuracy, compared with 0.954 for single-query generation. On 1,778 compositional questions, CHIEF reaches 0.781 accuracy, compared with 0.675 for program one-shot and 0.575 for single-query generation. Ablations show that the main gain comes from multi-step execution with backend feedback, whereas explicit operator hints have only a small effect. These results support execution-in-the-loop query authoring for accurate scalar cross-store questions and LLM-token efficiency, while complete row-set recovery remains challenging.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T14:38:25Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Wenlong Zhang</name>
+    </author>
+    <author>
+      <name>Denghui Zhang</name>
+    </author>
+    <author>
+      <name>Lixian Chen</name>
+    </author>
+    <author>
+      <name>Efe Ozkaya</name>
+    </author>
+    <author>
+      <name>Tian Shi</name>
+    </author>
+    <author>
+      <name>Ping Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19887v1</id>
+    <title>QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents</title>
+    <updated>2026-12-12T11:48:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.19887v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19887v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Completing complex tasks with large language model (LLM) agents requires turning reusable capabilities into reliable results with efficient resource use. Skills encapsulate specialized knowledge and workflows. Their delivery quality and resource consumption depend not only on functional relevance, but also on suitability for current requirements and how they are used during execution. Existing retrieval and autonomous execution methods enable agents to discover and use relevant Skills. However, pre-selection assessments of applicability and cost need to remain linked to subsequent actions to avoid incorrect deliverables and repeated work caused by overlooked usage guidance. We propose QoSkill, a quality-of-service (QoS)-aware agent architecture that connects Skill selection and execution through updatable use bindings. When selecting Skills, QoSkill jointly considers task requirements, usage conditions, and reading costs. During execution, it checks actions against previously read guidance and uses updated evidence to guide adjustments in Skill use and reuse of completed work. We compare QoSkill with retrieval methods, methods that optimize Skill selection and use, and full agent systems across 99 scenarios with a shared library of 111 Skills. All methods execute tasks autonomously, and we assess applicability across four execution models. In the main comparison using GPT-6-Luna, QoSkill ties for the highest number of qualified deliveries at 80, eight more than OpenHands. Including failed-run overheads, it reduces token consumption and time per qualified delivery by approximately 25% and 53%, respectively. These results show that consistently using selection and usage evidence in execution decisions enables more qualified deliveries at lower resource cost per qualified delivery.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T11:48:59Z</published>
+    <arxiv:comment>16 pages, 4 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jingyuan Zheng</name>
+    </author>
+    <author>
+      <name>Dongjing Wang</name>
+    </author>
+    <author>
+      <name>Xin Zhang</name>
+    </author>
+    <author>
+      <name>Haoxuan Li</name>
+    </author>
+    <author>
+      <name>Kai Wang</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Shuhong Shen</name>
+    </author>
+    <author>
+      <name>Yuxin Zhou</name>
+    </author>
+    <author>
+      <name>Yuxiang Wang</name>
+    </author>
+    <author>
+      <name>Xudong Shen</name>
+    </author>
+    <author>
+      <name>Haiping Zhang</name>
+    </author>
+    <author>
+      <name>Butian Huang</name>
+    </author>
+    <author>
+      <name>Dongjin Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19841v1</id>
+    <title>Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation</title>
+    <updated>2026-12-12T10:35:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.19841v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19841v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative recommendation has become an important direction in recommender systems. During reinforcement learning (RL) alignment of end-to-end generative recommenders, however, low signal-to-noise ratios and sparse rewards limit the gains from RL. The prevailing view is that these difficulties can be addressed by improving RL algorithms or by using a ranking model to provide additional supervision.
+  Our main theorem shows that, for a range of RL algorithms including GRPO, supervised fine-tuning can fully reproduce their effects in no-thinking generative recommenders at substantially lower cost. Its weights are given by a function that depends solely on the probabilities of trajectories with nonzero reward. We call this family of methods Lim-PO. Our experiments demonstrate significant gains in both training performance and efficiency. These results suggest a new approach to designing post-training algorithms for generative recommendation.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T10:35:35Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ziyun Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19826v1</id>
+    <title>Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval</title>
+    <updated>2026-12-12T10:16:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.19826v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19826v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High-stakes applications demand retrieving textual evidence for specific relational facts rather than broad topical similarity. However, standard retrieval benchmarks focus on general semantic relevance, masking dense models' inability to filter out superficially similar distractors. To address this gap, we introduce RELEVER, a benchmark formalizing RELation EVidence Retrieval at scale. Instead of relying on broad semantic matching, systems must identify passages that explicitly assert a targeted relational fact between entities. RELEVER spans 1,100 queries over 1.08M English Wikipedia paragraphs, producing over 2.24M query-passage pairs annotated by a human-validated LLM judge. Evaluating 18 competitive retrievers and 10 rerankers reveals a severe performance ceiling, where the top retriever, ColBERTv2, achieves a Precision@R of only 0.245, while general retrieval leaderboards fail to predict task performance. Ultimately, RELEVER exposes a critical blind spot in current neural search architectures and establishes a benchmark to drive the next generation of relation-aware retrieval engines. All code, data, and evaluation artifacts are publicly available.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T10:16:47Z</published>
+    <arxiv:comment>Accepted to EACL 2027 (main conference). 26 pages. Code: https://github.com/airbagdeer/Relever ; Data: https://huggingface.co/datasets/deer2222/RELEVER</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Eyal Stolov</name>
+    </author>
+    <author>
+      <name>Yoav Goldberg</name>
+    </author>
+    <author>
+      <name>Oren Glickman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19806v1</id>
+    <title>Near-Miss Context Contamination and Language-Asymmetric Evidence Arbitration in LLMs</title>
+    <updated>2026-12-12T09:47:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.19806v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19806v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation assumes that language models can use relevant context while rejecting semantically related but non-evidential context. Further, multilingual retrieval adds a second assumption that when evidence appears in different languages, models arbitrate by factual content instead of language cues. We test both these assumptions as generator-side failures to understand how models bind, compare, and trust evidence across languages. We first study near-miss contamination where we add true, relation-matched context about a nearby entity that does not answer the target question. Across Mintaka and PopQA, this context raises distractor adoption before any direct contradiction is introduced, and the effect persists across every tested model and language.
+  We then study language evidence arbitration where English and local-language evidence disagree. We find that language preference is model-family dependent. GPT-5.4-mini leans toward English across all four languages, while DeepSeek models lean toward local-language evidence for all tested languages. We also run a label-only control where both snippets are written in English, and only the source label varies, and find that evidence labeled as English is over-trusted, with 95\% bootstrap confidence intervals excluding zero across all 16 model-language pairs. Our results thus show that context use is shaped by entity proximity, language preference, and source-language metadata.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T09:47:25Z</published>
+    <arxiv:comment>Published in the Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 17 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), pages 54388-54404, 2026</arxiv:journal_ref>
+    <author>
+      <name>Jebish Purbey</name>
+    </author>
+    <author>
+      <name>Sanjeeb Prasad Panday</name>
+    </author>
+    <author>
+      <name>Barnnita Shrestha</name>
+    </author>
+    <author>
+      <name>Bikash Balami</name>
+    </author>
+    <author>
+      <name>Aakash Pandey</name>
+    </author>
+    <author>
+      <name>Bibek Khanal</name>
+    </author>
+    <arxiv:doi>10.18653/2026.emnlp-main.2392</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/2026.emnlp-main.2392" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19766v1</id>
+    <title>FacetRec: Composing Preference Facets for Sequential Recommendation</title>
+    <updated>2026-12-12T08:49:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.19766v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19766v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A user's history supports different next items through different combinations of observations. A single scoring vector ties every candidate to the same preference summary. We introduce FacetRec, which carries complementary preference facets from historical evidence to candidate ranking. Queries anchored in the latest contextual state and history mean allocate evidence competitively within the final encoder layer. Log-sum-exp composition lets each candidate draw support from the facets that match it. Next-item cross-entropy trains the entire model jointly. We characterize evidence allocation and show that composition induces a catalog mixture whose gradients distribute target support across facets. Experiments on Amazon Beauty, Toys, Sports, and Yelp achieve state-of-the-art performance, improving Hit@20 by up to 17.93% and NDCG@20 by up to 18.47% over the strongest baselines. The facet readout adds 132 stored parameters and reduces measured matrix and attention FLOPs by 15.18% on Beauty. These results establish complementary preference composition as a compact architecture for accurate sequential recommendation.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T08:49:38Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Zesheng Li</name>
+    </author>
+    <author>
+      <name>Chengchang Pan</name>
+    </author>
+    <author>
+      <name>Zhixuan Qi</name>
+    </author>
+    <author>
+      <name>Honggang Qi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.27570v1</id>
+    <title>Learning Shared Crystal-Language Representations through Progressive Alignment</title>
+    <updated>2026-12-12T06:21:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.27570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.27570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Text encoders are widely used for materials information retrieval, yet they have no explicit notion of periodic crystal structure. To a sentence encoder, a chemical formula, a space-group symbol, or a set of fractional coordinates is a sequence of ordinary tokens. Methods that connect crystal structures with language typically rely on separate structure and text encoders, leaving few options for embedding a crystal and its description with a single model. We introduce CheMatE-M, a single text-encoder architecture provided as two models: CheMatE-M-base for materials property prediction and CheMatE-M-contrastive for structure-language retrieval. Both models share one ModernBERT backbone trained in sequential stages: masked language modeling (MLM) on materials prose and Mat2Seq crystal serializations, contrastive alignment to a frozen Orb-v3 interatomic potential, and contrastive alignment between Mat2Seq structures and text descriptions. CheMatE-M-base uses the first two stages and CheMatE-M-contrastive uses all three. On Matbench linear probes, CheMatE-M-base ranks first among fifteen frozen text encoders (mean rank 1.86, compared with 13.71 before Orb-v3 alignment), also when baselines receive raw CIF inputs. CheMatE-M-contrastive ranks first on all six retrieval tasks when all encoders receive Mat2Seq inputs, significantly outperforming every evaluated model, while its mean property performance remains essentially unchanged (mean R^2 0.492 vs. 0.494). Along the main training sequence, adding Orb-v3 alignment after MLM improves linear-probe performance on all seven Matbench regression tasks. Retrieval ablations across all eight training configurations show that structure-text alignment yields the largest gains. MLM alone has little effect on retrieval, but including it before text alignment improves mean MRR@10 both with and without Orb-v3 alignment.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T06:21:40Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Xianrong Liu</name>
+    </author>
+    <author>
+      <name>David Ming Segura</name>
+    </author>
+    <author>
+      <name>Jeremy Goumaz</name>
+    </author>
+    <author>
+      <name>Philippe Schwaller</name>
+    </author>
+    <author>
+      <name>Tong Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19664v1</id>
+    <title>Do Neural Retrievers Struggle with Morphological Mismatch in Indonesian?</title>
+    <updated>2026-12-12T05:23:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.19664v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19664v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dedicated retrieval models are often built for morphologically rich, lower-resource languages, on the assumption that off-the-shelf multilingual models serve them poorly. Indonesian is a good test of that assumption. It builds words with many prefixes and suffixes, but it is written in Latin script and is well represented in pretraining, so it is morphologically rich without being low-resource. We evaluate fourteen off-the-shelf retrieval setups, from BM25 to commercial embedding APIs, on the Wikipedia-based MIRACL-id and mr-TyDi-id collections. We compare queries with high and low morphological mismatch, meaning the query and its relevant passages use different forms of the same root. No neural setup scores significantly lower on high-mismatch queries than on low-mismatch ones. BM25 without its Indonesian stemmer, which we use as a positive control, does score lower on MIRACL-id, by about 10 nDCG@10 points, and on both benchmarks the stemmer helps much more on high-mismatch queries. The test can therefore detect a penalty of that size, and no neural setup shows one. Most mismatch in these benchmarks is mild, so our result does not cover strong mismatch.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T05:23:29Z</published>
+    <arxiv:comment>10 pages, 2 tables, 1 figure. Code: https://github.com/andre44s/indo-ir-bench-release</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yohanes Andre Setiawan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19560v1</id>
+    <title>SAFIB: Spectral Adaptive Fusion with Information Bottleneck for Incomplete Multimodal Recommendation</title>
+    <updated>2026-12-12T02:09:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.19560v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19560v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal recommender systems enhance collaborative recommendation by exploiting visual and textual content signals, yet item modalities are frequently incomplete in real-world scenarios due to sensor failures, limited annotations and privacy constraints. Existing incomplete-modality methods mitigate performance degradation mainly via feature completion or invariant representation learning. However, they typically operate on holistic modality embeddings and fail to characterize the uneven reliability of fine-grained spectral components under missing conditions, leaving semantic misalignment and cross-modal noise largely underexplored. To address these limitations, we propose SAFIB, a spectral adaptive fusion framework regularized by a frequency-domain information bottleneck. SAFIB decomposes graph-enhanced multimodal representations into modality-wise spectral bands, where frequency components of different orders capture semantic signals at distinct granularities. To improve robustness, we introduce spectral band masking with consistency regularization to reduce the model's sensitivity to unstable frequency components. We further design an adaptive fusion module coupled with frequency-domain information bottleneck regularization, which adaptively emphasizes informative bands while suppressing excessive amplification of redundant and noisy signals. A cross-modal spectral alignment objective is also employed to enforce frequency-wise semantic consistency across modalities. Extensive experiments on three real-world datasets under both missing-modality and cold-start settings demonstrate that SAFIB consistently outperforms state-of-the-art multimodal and incomplete-modality baselines.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-12T02:09:16Z</published>
+    <arxiv:comment>9 pages, 4 figures. Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Lei Zhang</name>
+    </author>
+    <author>
+      <name>Sangqi Zhu</name>
+    </author>
+    <author>
+      <name>Jianxin Zhang</name>
+    </author>
+    <author>
+      <name>Yuanyuan Ge</name>
+    </author>
+    <author>
+      <name>Haipeng Yang</name>
+    </author>
+    <author>
+      <name>Fubo Sun</name>
+    </author>
+    <author>
+      <name>Hongke Zhao</name>
+    </author>
+    <author>
+      <name>Likang Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.19405v1</id>
+    <title>On the Similarity of Occupations</title>
+    <updated>2026-12-11T21:23:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.19405v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.19405v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How can we measure the similarity of two occupations? This question is relevant for a wide range of applications in vocational education and training (VET) and labor-market research. Methods for the automatic classification of job titles, the extraction of occupations from textual documents, or the analysis of vocational terminology all require a similarity metric in the background; they must be able to robustly determine whether two occupational expressions refer to closely related occupations or not.
+  In this paper, we propose an approach for measuring the similarity of occupations, taking into account two complementary types of similarity: lexical and semantic similarity. Lexical similarity captures how similar two occupational titles are with respect to their string representations. It is useful for handling spelling variants, typographical errors, and minor differences. For example, electrician and electricain (including a typo) have a high lexical similarity, as they differ only by one swapped letter. However, lexical similarity alone is insufficient for many occupational use cases, since different expressions may refer to the same or to highly similar occupations while being lexically different, for instance, software developer and programmer.
+  To address this limitation, we combine lexical and semantic similarity. While lexical similarity can be computed directly from the string representations of two occupations, semantic similarity is calculated on the basis of vector representations. Occupational titles are embedded into a numerical vector space such that semantic similarity is preserved.
+  To demonstrate the approach in practice, we also provide an online demo: https://uni-ko.de/similarity-occupations</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T21:23:05Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Alexander M. Esser</name>
+    </author>
+    <author>
+      <name>Thomas Reiser</name>
+    </author>
+    <author>
+      <name>Jan Jürjens</name>
+    </author>
+    <author>
+      <name>Jens Dörpinghaus</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18571v1</id>
+    <title>Design Patent Prior-Art Retrieval Grounded in Examiner Citations</title>
+    <updated>2026-12-11T14:23:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.18571v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18571v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In design patent practice, retrieving relevant prior art is critical yet labor-intensive, both for applicants assessing patentability before filing and for examiners searching for citable references. Existing retrieval paradigms are predominantly framed as re-identification (Re-ID), supervised by different views of the same patent and thus optimized for global visual similarity. Prior-art relevance, however, is a finer-grained relationship between distinct designs that share specific design features--one that global visual similarity alone cannot capture. To bridge this gap, we formally define the task of Design Patent Prior-Art Retrieval, which aims to rank prior patents by their likelihood of being cited as prior art in examiner assessments of patentability. To support this task, we introduce Rejected Design patent pairs in Office Action (ReD-OA), the first benchmark that pairs design patents using examiner citations in Office Actions issued by the United States Patent and Trademark Office (USPTO). Building on this benchmark, we evaluate a broad spectrum of retrieval approaches to characterize the difficulty of the task and establish strong reference points for future research. As the strongest approach, we design DALI (Design-Attribute Late Interaction), a training-free retriever that represents each design patent with token-level embeddings in both modalities: CLIP text-token embeddings of LLM-extracted design attributes and CLIP image-patch embeddings of its drawings. It scores candidates by fusing per-modality ColBERT-style MaxSim late interaction, enabling fine-grained, attribute-sensitive matching beyond global similarity. DALI ranks first in both the $§$102 and $§$103 rejection scenarios. Our analysis further shows that substantial headroom remains in examiner-citation prior-art retrieval, underscoring ReD-OA as a challenging and practically grounded benchmark.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T14:23:36Z</published>
+    <arxiv:comment>Accepted at AAAI 2027. 7 pages main text + 10 pages appendix, 11 figures. Dataset: https://huggingface.co/datasets/red-oa/red-oa</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Youjin Jung</name>
+    </author>
+    <author>
+      <name>Noah Lee</name>
+    </author>
+    <author>
+      <name>Hyun-seok Min</name>
+    </author>
+    <author>
+      <name>Sungchul Choi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18476v1</id>
+    <title>Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking</title>
+    <updated>2026-12-11T13:17:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.18476v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18476v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Candidate expansion is widely assumed to improve generative listwise reranking by exposing more evidence. However, deeper candidate pools are not always beneficial since they may lose evidence already discovered from a shallow pool, a phenomenon we term lost in the expansion. We study this effect via a gain-harm decomposition of candidate expansion, in which gain denotes newly found evidence and harm denotes loss of existing evidence. Based on this, we propose AGLET, a plug-and-play tuning objective for generative listwise rerankers. AGLET is trained against a frozen shallow-pool anchor. It rewards improvements on expanded lists while penalizing evidence displacement, yet its inference-time input and output formats remain unchanged. Across diverse generative listwise rerankers spanning 4B and 7B models, AGLET delivers consistent ranking improvements across all evaluated models, with its advantage persisting stably even on deeper candidate pools. The analysis further shows that AGLET improves evidence retention while reducing harm, thereby enhancing both ranking quality and robustness against evidence displacement. Code is available at https://github.com/BdLI-group/AGLET.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T13:17:20Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jiacheng Zhu</name>
+    </author>
+    <author>
+      <name>Bing Li</name>
+    </author>
+    <author>
+      <name>Chenfeifei Zhu</name>
+    </author>
+    <author>
+      <name>Junda Lu</name>
+    </author>
+    <author>
+      <name>Wei Cui</name>
+    </author>
+    <author>
+      <name>Jiawei Du</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18472v1</id>
+    <title>Recursive Dense Retrieval</title>
+    <updated>2026-12-11T13:14:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.18472v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18472v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recursive retrieval comes in several flavors: single-hop retrieval iteratively expands context around one concept, whereas multi-hop retrieval continues an evidence chain (depth) and/or searches for complementary evidence (width). Although every scenario requires, at each step, decisions on (i) what to search for next and (ii) how to organize the evidence gathered along the way, encoder training and inference remain largely scenario-specific. We introduce RDR, a recursive dense retrieval framework that unifies single- and multi-hop retrieval. At the core of RDR is an instruction-conditioned encoder trained to map a retrieval goal and observed artifacts into a dense next-step query. Repeated encoding and index lookups build a retrieval tree, and we produce readouts (i.e., evidence rankings) by aggregating evidence scores across the tree's nodes. Because the instruction is part of the embedded state, the same encoder can both refine single-hop queries and follow multi-hop evidence chains. We train RDR-8B on Recursive Retrieval Worlds (RRW), a 4.75M-sample dataset compiled from existing retrieval data, contextual transformations, constructed worlds, and recovery supervision. With a four-level retrieval tree of branching factor three, RDR reaches 80.14 and 25.28 Recall@5 on MuSiQue and BrowseComp+, outperforming state-of-the-art encoders and multi-hop retrievers on all four multi-hop benchmarks. In single-hop retrieval, RDR's tree-based readout improves the encoder's five-benchmark mean by 2.5 points, most on conversational retrieval (70.79 nDCG@10) and on multi-aspect reasoning queries, where it nearly closes the gap to the strongest reasoning retriever. On average, RDR outperforms the strongest evaluated baselines by 5.8 Recall@5 on multi-hop and 3.6 nDCG@10 on single-hop retrieval. We will publicly release RDR-8B, RRW data, and the evaluation code.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T13:14:43Z</published>
+    <arxiv:comment>34 pages, 5 figures, 37 tables. Project page: https://ukplab.github.io/RecursiveDenseRetrieval/ Code: https://github.com/UKPLab/RecursiveDenseRetrieval Model: https://huggingface.co/UKPLab/RDR-8B</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Justus-Jonas Erker</name>
+    </author>
+    <author>
+      <name>Indraneil Paul</name>
+    </author>
+    <author>
+      <name>Nishchay Yadav</name>
+    </author>
+    <author>
+      <name>Nils Reimers</name>
+    </author>
+    <author>
+      <name>Goran Glavaš</name>
+    </author>
+    <author>
+      <name>Iryna Gurevych</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18464v1</id>
+    <title>SnapIR: Capturing Web Search Over Time</title>
+    <updated>2026-12-11T13:03:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.18464v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18464v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Studying web search requires datasets that connect information needs, queries, search results, retrieved content, and relevance assessments. Longitudinal evaluations additionally require repeated observations to capture changes over time. Few datasets cover all these components, and redistribution is often constrained, which makes reuse difficult. We propose SnapIR, an open-source toolkit for collecting and assessing web search snapshots for single-snapshot and longitudinal studies. SnapIR covers the full pipeline from acquiring information needs, over topic and query generation, gathering search engine result pages and web page snapshots, up to relevance assessments through humans or Large Language Models (LLMs). We demonstrate its use through a longitudinal analysis covering 30 topics over three weeks, examining differences in search outputs between static topics and dynamic topics related to ongoing news events. The results indicate substantial differences in SERP components over time and across topic types. SnapIR substantially simplifies the creation of dynamic datasets and thereby supports empirical research on web search.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T13:03:35Z</published>
+    <arxiv:comment>12 pages, 5 figures, ECIR 2027 Resource Paper</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jüri Keller</name>
+    </author>
+    <author>
+      <name>Alisa Rieger</name>
+    </author>
+    <author>
+      <name>Timo Breuer</name>
+    </author>
+    <author>
+      <name>Philipp Schaer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18447v1</id>
+    <title>Temporal Dynamics of Topical Relevance</title>
+    <updated>2026-12-11T12:48:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.18447v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18447v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Information needs on dynamic topics, which require up-to-date answers, challenge information access systems. Static LLMs and search systems cannot keep pace with rapidly evolving information and relevance. Empirical evidence on temporal changes in relevance and how dynamic topics are handled by search engines is limited. We present a longitudinal study of human relevance assessments for web search results, retrieved for 20 dynamic and 10 stable topics at three points in time. We find that search engine result pages for dynamic topics change substantially more often than those for stable topics: after only one day, an average of 47.5\% of their results have been replaced. They also differ structurally, for example, only 27\% contain an AI Overview, compared with 73\% for stable topics. Human relevance assessments for dynamic topics are likewise less stable: 60\% of the assessed items change relevance grade at least once and show considerably lower inter-assessor agreement compared to static topics. Finally, synthetic relevance assessments from three LLMs do not reproduce the temporal label changes observed on human assessors, even when the underlying web pages change. Our findings show that relevance judgments for dynamic topics are often not temporally robust and that synthetic assessments do not capture this instability by default. Therefore, special care is required when assessing dynamic information needs.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T12:48:44Z</published>
+    <arxiv:comment>12 pages, 6 figures, ECIR 2027 Full Paper</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jüri Keller</name>
+    </author>
+    <author>
+      <name>Alisa Rieger</name>
+    </author>
+    <author>
+      <name>Timo Breuer</name>
+    </author>
+    <author>
+      <name>Ran Yu</name>
+    </author>
+    <author>
+      <name>Stefan Dietze</name>
+    </author>
+    <author>
+      <name>Philipp Schaer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18217v1</id>
+    <title>ADMIT: Support-Gated Memory-Write Admission for Document QA Agents</title>
+    <updated>2026-12-11T09:27:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.18217v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18217v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Document QA agents may reuse unverified intermediate answers in later retrieval and synthesis before checking the final answer. We formalize evidence-based storage decisions as Evidence-Constrained Memory Admission (ECMA) and propose ADMIT to separate answer delivery from automatic reuse. ADMIT checks whether each proposed value appears in reader-visible text and permits at most one reread per proposed write. Values failing this check after rereading are withheld from reusable memory, while original answers remain available as tentative outputs. Across three representative agent designs, ADMIT reduces lexical contamination from 13.67% to zero and scores 5.56 pp above an answer-refusal policy with the same zero contamination under a substring-based metric. In controlled downstream QA tests, evidence-based selection yields mean score gains of 3.50 pp over continued storage and 3.33 pp over randomly withholding the same number of writes. With admission unchanged, source excerpts and retries after initial refusals improve base ADMIT's score by 5.86 and 1.11 pp on average, respectively, in separate tests. The rule transfers across eighteen retrieval and document-processing pipelines and five dataset settings while maintaining zero lexical contamination. These results show ADMIT's potential as an agent memory admission system that preserves tentative answers, controls reuse, and supports downstream QA improvements and practical extensions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T09:27:28Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026 (Main Track) ; Conference page: https://neurips.cc/virtual/2026/poster/155533 ; OpenReview: https://openreview.net/forum?id=4sP52RCwde ; Code: https://github.com/ShinJM-maker/ADMIT</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Joongmin Shin</name>
+    </author>
+    <author>
+      <name>Gyuho Shim</name>
+    </author>
+    <author>
+      <name>Hyeonseok Moon</name>
+    </author>
+    <author>
+      <name>Jaehyung Seo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18101v1</id>
+    <title>CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP</title>
+    <updated>2026-12-11T07:42:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.18101v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18101v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On mobility and local-service platforms such as AMAP, user-generated photo-and-text notes, physical points of interest, or POIs, and in-store products reflect coupled facets of the same local-life intent. Yet existing retrieval routes separate multimodal content matching from geographic and collaborative signals, leaving these entities disconnected and failing to capture shared experiences across distinct venues or bridge note-to-note and POI-to-note queries. We present CEMA, short for Cross-Entity Multimodal Alignment, a two-stage framework that unifies notes, POIs, and auxiliary product semantics in a shared embedding space. Stage 1 adapts a vision-language backbone through six generative tasks linking note content, venue attributes, spatial cues, and product semantics. Stage 2 trains an independent shared encoder via weighted contrastive alignment over session note clicks, product clicks, and POI navigation paired with structured geographic and category negatives. Daily incremental offline encoding and precomputed neighbor lists enable millisecond identifier-based online retrieval over tens of millions of notes and POIs. Offline experiments across multiple model scales show that CEMA consistently outperforms lexical and pretrained multimodal baselines on both retrieval directions. In an AMAP production A/B test, CEMA delivers statistically significant lifts of 2.94% in card PV_CTR, 2.25% in card UV_CTR, and 2.51% in card clicks per user while improving feed novelty, and has served full production traffic across AMAP homepage discovery feeds for the past three months.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T07:42:42Z</published>
+    <arxiv:comment>7 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yi Zou</name>
+    </author>
+    <author>
+      <name>Siyuan Wang</name>
+    </author>
+    <author>
+      <name>Zhuang Yan</name>
+    </author>
+    <author>
+      <name>Pengjie Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18091v1</id>
+    <title>Code$\times$KT: A Unified Framework for Programming Knowledge Tracing by Bridging Code Semantics and Collaborative Signals</title>
+    <updated>2026-12-11T07:27:58Z</updated>
+    <link href="https://arxiv.org/abs/2612.18091v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18091v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Programming Knowledge Tracing (PKT) aims to predict students' performance for given programming questions based on their historical code submission trajectories. Recently, PKT studies have incorporated Large Language Models (LLMs) for extracting code's semantic information and understanding students' behavioral patterns. However, these methods often overlook the explicit refinement in iterative submissions and fail to effectively fuse implicit collaborative behavioral signals learned by ID embeddings. To bridge this gap, we propose Code$\times$KT, a unified framework that synergistically combines the strengths of LLMs in encoding Code semantic information and conventional KT methods in capturing collaborative signals. Specifically, we first propose a Dynamic Code Warping (DCW) metric to quantify semantic distance between adjacent code submissions. Next, building on this metric, a token reweighting module is developed to amplify meaningful "delta" information under the guidance of our designed DCW-based regularization loss. Then, to incorporate implicit collaborative signals encoded in ID embeddings, we propose a Question-Aware Rotary Position Embedding (QRoPE) mechanism that directly injects these signals into downstream attention computation. We theoretically reveal the desirable properties of DCW and QRoPE, and prove the effectiveness of the DCW-based regularization loss via gradient analysis. Experimental results on four real-world datasets show that Code$\times$KT enables four mainstream KT models to achieve new state-of-the-art performance.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T07:27:58Z</published>
+    <arxiv:comment>Accepted to WSDM 2027; 10 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Shuaishuai Zu</name>
+    </author>
+    <author>
+      <name>Jihao Zhao</name>
+    </author>
+    <author>
+      <name>Biao Qin</name>
+    </author>
+    <arxiv:doi>10.1145/3862322.3863413</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3862322.3863413" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.18066v1</id>
+    <title>Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind</title>
+    <updated>2026-12-11T07:06:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.18066v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.18066v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Artificial intelligence (AI) systems can now produce mathematical proofs millions of lines long, consuming substantial computational resources and energy. When the knowledge generated along the way remains inaccessible, future research risks wasting energy by repeating work that has already been done. The proof of the Riemann Hypothesis released in November 2026, written as code that the program Lean checks, illustrates this challenge: its first release contains 17.4 million lines and about 825,000 theorems, without source comments or a searchable index. We estimate that producing it used up to the annual electricity of about 160 US households. We introduce Gleaner, an open-source framework and release procedure that turns large AI-generated formal artifacts into searchable catalogues. Gleaner combines dependency analysis, the proof checker and language models to record what each theorem states, what its reuse requires, whether existing mathematical libraries already have it, and which applied fields rely on it. Releasers run it once; researchers and their AI assistants search the catalogue and reuse theorems with their proofs. Applied to the Riemann Hypothesis proof, Gleaner catalogues over 81,000 theorems, most of which can be taken out with their proofs. For the facts that 30 applied fields rely on, it reports whether the proof holds each one, and it finds some stated in full, such as Hadamard's inequality, used in post-quantum cryptography. With the catalogue, AI agents find most of the theorems they are asked for, more often than from the source with a search tool. By making knowledge recovery part of releasing AI-generated research, Gleaner aims to reduce redundant computation and turn individual scientific discoveries into cumulative knowledge for human researchers and future AI systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T07:06:28Z</published>
+    <arxiv:comment>Code: https://github.com/gleaner-project/gleaner. Data: https://huggingface.co/datasets/gleaner-project/riemann-hypothesis-cards</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Keyao Shen</name>
+    </author>
+    <author>
+      <name>Junzhe Shi</name>
+    </author>
+    <author>
+      <name>Yuan Gan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17887v1</id>
+    <title>FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence</title>
+    <updated>2026-12-11T02:39:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.17887v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17887v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated learning enables edge devices to collaboratively train models in edge-cloud environments without sharing raw sensor data. In practical edge deployments, however, devices often have access to different subsets of modalities due to hardware heterogeneity, varying sensing conditions, or temporary sensor failures. Such modality heterogeneity makes conventional federated aggregation unreliable, as parameters learned from different modality evidence may not be directly comparable. Meanwhile, this setting also raises privacy concerns, since image, depth, and signal data may reveal sensitive user or environmental information. To address these challenges, we propose FedHyperM, a privacy-preserving federated multimodal learning framework for edge devices. FedHyperM performs hypergraph-based multimodal prediction by treating modality-specific features as nodes and adaptively constructing hyperedges to capture high-order correlations among multimodal features. On the cloud server, FedHyperM further introduces modality-sensitive aggregation (MSA), which uses the minimum edit distance (MinED) between available modality names to weight uploaded hypergraph learning parameters during aggregation. Experiments on the UR-FALL dataset under different modality existence rate (MER) settings demonstrate that FedHyperM consistently outperforms representative federated multimodal baselines, including FedAvg, FedCor, FedProx, AutoFed, and FedInMM. Compared with the five baselines, FedHyperM improves average accuracy by 3.64% to 22.33% and average F1-score by 2.91% to 26.82%.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T02:39:51Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Qibin Zhou</name>
+    </author>
+    <author>
+      <name>Jianqi Shi</name>
+    </author>
+    <author>
+      <name>Boon Xian Chai</name>
+    </author>
+    <author>
+      <name>Rifai Chai</name>
+    </author>
+    <author>
+      <name>Xin Li</name>
+    </author>
+    <author>
+      <name>Di Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17787v1</id>
+    <title>Recovering Affective Signals in Baroque Opera: A Comparative Evaluation of Human and LLM Annotation</title>
+    <updated>2026-12-10T23:58:15Z</updated>
+    <link href="https://arxiv.org/abs/2612.17787v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17787v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate whether affective annotations of 18th-century opera aria texts can be predicted from symbolic musical features beyond chance-level. Leveraging the Metastasian repertoire, in which single libretti were set by dozens of composers, we analyse 1,668 distinct musical settings across 85 aria texts. Evaluating 19 conditions, we contrast human expert annotations against zero-shot LLM labelling (Gemma 3, Phi-4) over three label space types: human-defined, historically motivated (Descartes' taxonomy of passions), and LLM-proposed. Classification skill is assessed using symbolic music features under aria-grouped cross-validation, normalised against a stratified dummy baseline. While human schemes yield statistically significant but modest predictive signal (skill=0.024-0.045), Gemma 3 re-annotation more than doubles this performance. Notably, the best-performing conditions across historically motivated and LLM-proposed taxonomies achieve skill comparable to human schemes, suggesting that composers' choices reflect textual affect under multiple taxonomy designs with capable annotation. Negative silhouette coefficients across all conditions indicate that affective categories do not form geometrically coherent clusters, suggesting that Baroque composers realised the same affect through musically heterogeneous strategies. However, the significant recovery of text-derived labels indicates that affective distinctions encoded in Metastasio's aria texts remain detectable across diverse musical settings despite compositional variance.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T23:58:15Z</published>
+    <arxiv:comment>7 pages, 1 table</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 27th International Society for Music Information Retrieval Conference (ISMIR), 2026</arxiv:journal_ref>
+    <author>
+      <name>Carlos Vaquero Patricio</name>
+    </author>
+    <author>
+      <name>Álvaro Torrente</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17676v1</id>
+    <title>Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization</title>
+    <updated>2026-12-10T21:09:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.17676v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17676v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Gain-shape quantizers compress an embedding into a discrete code for its direction and a scalar gain for its magnitude. Existing methods fix the gain in advance, with arguments about the reconstruction: the projection gain minimizes the mean-squared reconstruction error, the stored norm preserves the vector's length, and the unbiased gain of DRIVE and RaBitQ removes the bias of inner-product estimates. None of these criteria targets recall, the quantity that matters in retrieval. We show that these gains are members of a single one-parameter family, obtained by minimizing an anisotropic loss whose weight $λ\in[0,1]$ trades the error parallel to the vector against the orthogonal error. For every $λ$, the best code is the same: the cosine-optimal code that RaBitQ already uses. RaBitQ's quantizer is therefore the $λ\to 0$ end of the family, the projection gain is the $λ= 1$ end, and the stored norm lies between them. Because the code does not depend on $λ$, it can be computed once and the gain moved along the family afterwards. The same family describes Lucene's Optimized Scalar Quantizer (OSQ), which minimizes the same loss but ties its rounding thresholds to its scale, so that changing $λ$ moves its code as well as its gain. On 16 embedding datasets of the VIBE benchmark, with up to 21 million vectors, fixing the code and tuning the gain matches OSQ at one bit and is ahead of it at two bits on all 16 datasets, by $1.6$ points of recall@10 on average (significantly on 14). Most datasets prefer gains near the unbiased gain, which RaBitQ uses, but at one bit several prefer a gain between the unbiased and the stored-norm gains, which beats RaBitQ's gain by up to $1.9$ points and every gain used in the literature by up to $1.5$.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T21:09:32Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Mariano Tepper</name>
+    </author>
+    <author>
+      <name>Tommaso Teofili</name>
+    </author>
+    <author>
+      <name>Thomas Veasey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17664v1</id>
+    <title>Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction</title>
+    <updated>2026-12-10T21:02:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.17664v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17664v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Embeddings for vector search are often compressed by projecting them onto a principal subspace, rotating, and quantizing each coordinate with a few bits. In deployments, the number of dimensions, the bits per dimension, the subspace, and the number of candidates to rerank are set by rules of thumb; in published evaluations, by sweeping configurations and measuring recall on each, which requires encoding the database once per configuration. We show that, averaged over a random rotation, the reconstruction error of every such encoder is exactly $2(1 - \barρ) + \barρ\,c$ for any data, where $\barρ$ is the average norm of the projected data and $c$ depends only on the codebook through its dimension and bitrate. For a principal subspace, the spectrum gives $\barρ$ up to a small remainder, so one eigendecomposition predicts the distortion of every configuration, with a median error of $0.3\%$ on sixteen embedding datasets and no fitted parameter, and orders the configurations by recall. For every bitrate and codebook, PCA minimizes the distortion among all subspaces up to a gap that is computable before quantizing ($0.3\%$ of the distortion in the median configuration). Finally, we step from distortion to retrieval: from the exact distribution of each candidate's score error, we derive a training-free recall estimator. Its estimates are within $0.6$ percentage points of the measured recall on average, in configurations with a recall of at least $80\%$. This accuracy makes it possible to find the smallest configuration, in code bits, that reaches a target recall from a small sample of queries and without quantizing the database.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T21:02:10Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Mariano Tepper</name>
+    </author>
+    <author>
+      <name>Tommaso Teofili</name>
+    </author>
+    <author>
+      <name>Thomas Veasey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17661v1</id>
+    <title>Label-Free Corrections for Embedding Routers and Decision Models</title>
+    <updated>2026-12-10T20:59:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.17661v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17661v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Embedding routers send each query to the closest option, and a few options win far more often than they should. Label-free corrections re-score the options from a bank of past queries and need no labels at serving time. We test them in a pre-registered study of four intent datasets and eight encoders, extended post hoc, on development splits, to 29 later models that include LLM decision models. Without a prior, kNN smoothing added about 6 points for open encoders, and test-time template adjustment (T3A) about 8 (both exploratory). Within a dataset, the gain grew with the number of options, as pre-registered, and roughly in step with the raw router's error (post hoc). Balancing corrections, which even out how often each option is picked, backfire on skewed traffic: in a controlled study, Sinkhorn lost about 19 points once the busiest intent drew 16-27 times the mean share. Given the traffic prior as its target, it kept gaining at every skew level (exploratory). Most pre-registered predictions about hubs themselves failed. When the prior is unknown, subtracting the mean query embedding is the conservative default, though it too loses under strong skew. Code and results: https://github.com/BjBodner/label-free-router-corrections</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T20:59:44Z</published>
+    <arxiv:comment>39 pages, 12 figures. Code and results: https://github.com/BjBodner/label-free-router-corrections . Supplementary material (full results tables) in the ancillary files</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Benjamin Jacob Bodner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17656v1</id>
+    <title>ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval</title>
+    <updated>2026-12-10T20:52:17Z</updated>
+    <link href="https://arxiv.org/abs/2612.17656v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17656v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe ObjBridge, a training-free framework designed to bridge object-level language-3D models to text-to-3D scene retrieval (T3SR). Although pretrained language-3D models provide strong text-object correspondence, directly applying them to scene retrieval is nontrivial because their object-centric representations operate at a different granularity from scene-level retrieval and cannot capture holistic scene relevance alone. Existing T3SR methods mainly rely on global text-scene matching, leaving fine-grained object evidence only implicitly represented. To bridge this gap, we introduce an object-to-scene evidence lifting mechanism that transforms the strongest language-object correspondences from complementary context-preserving and target-focused query views into scene-level relevance. The resulting localized evidence is then integrated with holistic global retrieval scores over the complete gallery, enabling object-centric foundation-model knowledge to refine scene retrieval without retraining. With seven global retrievers and two text encoders, ObjBridge improves Rsum in all 56 reported settings, raising the macro average from 66.37 to 84.56. Object-level foundation-model features provide complementary evidence across the evaluated retrievers.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T20:52:17Z</published>
+    <arxiv:comment>Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27). This extended version includes additional experimental results and reproducibility details. 27 pages, 3 figures, 39 tables. Code: https://github.com/tengjia-kang/ObjBridge</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Tengjia Kang</name>
+    </author>
+    <author>
+      <name>Fanghui Sun</name>
+    </author>
+    <author>
+      <name>Jilong Zhang</name>
+    </author>
+    <author>
+      <name>He Hao</name>
+    </author>
+    <author>
+      <name>Ying Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17639v1</id>
+    <title>Luxical 2.0: Upgraded Lexical-Dense Embeddings</title>
+    <updated>2026-12-10T20:36:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.17639v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17639v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The release of Luxical introduced general-purpose lexical-dense text embedding models lightweight enough to run on commodity CPUs. Luxical showed that the flexibility of pretrained embeddings can be paired with the speed of lexical bag-of-ngrams models, and that distillation can transfer the semantic priors from large transformer embedding models to students operating on dramatically different featurizations of text. With Luxical 2.0 we upgrade the Luxical approach along three distinct axes -- software, architecture, and training -- and release a new open-weights model, Luxical-Two, generalized beyond the English-only domain of Luxical-One. On the software side, the luxical 2.0 release moves the stack onto a single PyTorch runtime for simpler checkpointing and native GPU support, while faster subword tokenization increases end-to-end CPU throughput by over 60%. On the architecture side, we introduce frequency-aware block-sparse n-gram embedding tables that more effectively allocate a fixed parameter budget -- assigning wider vectors to frequent n-grams while keeping co-occurring features separated before the dense network -- and tune the model's core shape parameters to substantially improve downstream quality. On the training side, we broaden the training data distribution across multilingual prose, source code, and technical text while ensembling four complementary teacher models for a higher-quality distillation signal. All code and model weights -- including luxical 2.0, Luxical-Two, and a fine-tuned programming language identification classifier -- are released under the Apache-2.0 license.
+  Embedding Model: https://huggingface.co/DatologyAI/luxical-two
+  Code LangID Classifier: https://huggingface.co/DatologyAI/luxical-two-code-langid
+  Code: https://github.com/datologyai/luxical</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T20:36:06Z</published>
+    <arxiv:comment>31 pages, 10 figures. DatologyAI Technical Report</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name> DatologyAI Team</name>
+    </author>
+    <author>
+      <name>Luke Merrick</name>
+    </author>
+    <author>
+      <name>Troy Dutton</name>
+    </author>
+    <author>
+      <name>Anshuman Suri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17611v1</id>
+    <title>Factorizing Sequences for Generative Recommendation</title>
+    <updated>2026-12-10T20:00:08Z</updated>
+    <link href="https://arxiv.org/abs/2612.17611v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17611v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T20:00:08Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ahmad Bin Rabiah</name>
+    </author>
+    <author>
+      <name>Xiangyi Chen</name>
+    </author>
+    <author>
+      <name>Julian McAuley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.17347v1</id>
+    <title>MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</title>
+    <updated>2026-12-10T18:59:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.17347v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.17347v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T18:59:59Z</published>
+    <arxiv:comment>Dataset will be released soon</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Kartik Narayan</name>
+    </author>
+    <author>
+      <name>Tian Cao</name>
+    </author>
+    <author>
+      <name>Zhen Yang</name>
+    </author>
+    <author>
+      <name>Peng Zhou</name>
+    </author>
+    <author>
+      <name>Vishal M. Patel</name>
+    </author>
+    <author>
+      <name>Lunbo Xu</name>
+    </author>
+    <author>
+      <name>Xiaohui Tao</name>
+    </author>
+    <author>
+      <name>Zhe Gan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16984v1</id>
+    <title>Can Coding Agents Build Search Engines?</title>
+    <updated>2026-12-10T15:59:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.16984v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16984v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T15:59:56Z</published>
+    <arxiv:comment>43 pages, 7 figures, 14 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jianlyu Chen</name>
+    </author>
+    <author>
+      <name>Bingyu Yan</name>
+    </author>
+    <author>
+      <name>Haoran Jin</name>
+    </author>
+    <author>
+      <name>Niklas Muennighoff</name>
+    </author>
+    <author>
+      <name>Jianjin Zhang</name>
+    </author>
+    <author>
+      <name>Nan Wang</name>
+    </author>
+    <author>
+      <name>Jiahao Wang</name>
+    </author>
+    <author>
+      <name>Lei Xiong</name>
+    </author>
+    <author>
+      <name>Siqi Bao</name>
+    </author>
+    <author>
+      <name>Chaozhuo Li</name>
+    </author>
+    <author>
+      <name>Qiwei Ye</name>
+    </author>
+    <author>
+      <name>Defu Lian</name>
+    </author>
+    <author>
+      <name>Zheng Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16907v2</id>
+    <title>MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature</title>
+    <updated>2026-12-11T14:22:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.16907v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16907v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregation, validation, and targeted repair, enabling retrieval and extraction performance to be evaluated independently. We evaluate property extraction on 22 manually curated bulk and two-dimensional materials using 14-property schemas, and separately evaluate Search Agent ranking on a manually judged literature-retrieval benchmark using X2DB-selected materials. The retrieval benchmark comprises 12 material-property queries and 120 judged candidate documents, achieving Hit@1 of 0.917, Hit@5 of 1.000, MRR of 0.958, and nDCG@10 of 0.915. A repair ablation increases property coverage from 50.0% to 61.9%. In the full extraction benchmark, Manual + Repair achieves 88.3% coverage and 56.8% numerical accuracy, compared with 67.2% and 49.8% for GPT-5.6. Method-specific computational-reference comparisons further show that numerical agreement depends on scientific context. Overall, the results show that strong retrieval and increased schema completeness do not necessarily guarantee numerically reliable extraction, motivating separate evaluation of retrieval, extraction, and repair.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T15:15:16Z</published>
+    <arxiv:comment>12 pages, 3 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ehsan Qader</name>
+    </author>
+    <author>
+      <name>Mikhail Lazarev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16666v1</id>
+    <title>Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance</title>
+    <updated>2026-12-10T12:41:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.16666v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16666v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Outcome-only reinforcement learning can improve final-label accuracy without making discriminative multimodal reasoning evidence-grounded. In tasks with a small label space, GRPO can exploit lexical shortcuts and fabricate forced associations: rhetorically plausible links that reach a target label without a supporting cross-modal evidence chain. Process reward models (PRMs) address this problem in principle, but usually require costly step-level annotations and can mis-score policy traces outside their training distribution. We propose WISE-GRPO, an annotation-free process reward based on evidence recoverability. At each intermediate step, we mask the policy's upfront answer and ask an independent weak-model committee to continue from the reasoning prefix. The prefix is rewarded only when the evidence it contains lets the committee recover the ground-truth label. An answer-first policy and a think-first evaluator prevent answer leakage, while progressive weights emphasize the integrative decisions near the end of the task template. Across four e-commerce benchmarks and two multimodal backbones, WISE-GRPO achieves the best accuracy among the evaluated methods in all eight settings, improving over outcome-only GRPO by +1.5 to +4.8 accuracy points. Analyses show that the reward tracks evidence rather than surface form and reduces forced-association behavior, without step-level human annotation.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T12:41:09Z</published>
+    <arxiv:comment>19 pages, 7 figures, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Hongjie Zheng</name>
+    </author>
+    <author>
+      <name>Jiahao Chao</name>
+    </author>
+    <author>
+      <name>Zhiqiang Liu</name>
+    </author>
+    <author>
+      <name>Yan Shao</name>
+    </author>
+    <author>
+      <name>Jilong Wang</name>
+    </author>
+    <author>
+      <name>Shi Qiu</name>
+    </author>
+    <author>
+      <name>Yang Luo</name>
+    </author>
+    <author>
+      <name>Ping Yi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16568v1</id>
+    <title>Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation</title>
+    <updated>2026-12-10T11:29:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.16568v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16568v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T11:29:01Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ji-Yuan Lo</name>
+    </author>
+    <author>
+      <name>Chung-Chi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16518v2</id>
+    <title>One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music</title>
+    <updated>2026-12-14T09:02:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.16518v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16518v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>NetEase Cloud Music serves short keyword queries via a BERT-based Main Search pipeline with limited rewriting, and natural-language requests via MusicMind using high-latency external LLMs weak on long-tail music entities. Unifying both faces three challenges: (1) asymmetric signals, as Main Search lacks expansion labels while MusicMind has sparse query-level consumption logs; (2) cross-source disparities in volume, difficulty, and annotation noise; and (3) misalignment between semantic plausibility and retrieval utility, where end-to-end RL risks degrading core parsing. We introduce OneModel, a self-hosted 4B generative model unifying core query parsing (intent, structured constraints, core keywords) and multi-path semantic expansion in one schema. It bridges both interfaces via verified broad-query expansion synthesis and gated consumption-prior retrieval, and injects catalog knowledge through music-domain continual pretraining (CPT) with a probe-guided curriculum that prioritizes hard examples while downweighting suspected noise. Finally, field-isolated Group Relative Policy Optimization (GRPO) restricts policy updates to expansion tokens while penalizing core-parsing drift, optimizing expansions with live retrieval and post-search consumption feedback. Offline, CPT and curriculum fine-tuning lift Main Search intent accuracy from 87.63% to 93.20% and MusicMind entity F1 by 2.30% relative; field-isolated GRPO raises expansion consumption coverage from 13.68% to 19.65% while keeping Main Search core parsing stable. Online, OneModel boosts Main Search CTR by 0.32% overall (+3.30% on broad queries) within a ~ 200ms latency budget, and raises MusicMind Effective Consumption Rate by 19.18% relative (28.37% to 33.81%) while cutting latency from 1--2s to ~ 500ms.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T10:43:07Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Huiyun Liu</name>
+    </author>
+    <author>
+      <name>Zhongtian Hua</name>
+    </author>
+    <author>
+      <name>Cuirong Sun</name>
+    </author>
+    <author>
+      <name>Hanrui Wang</name>
+    </author>
+    <author>
+      <name>Zhongqian Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16498v1</id>
+    <title>Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation</title>
+    <updated>2026-12-10T10:23:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.16498v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16498v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Utilizing LLMs to profile users has emerged as a promising paradigm for accurate recommendations. However, most existing methods rely on free-form profiling, which incurs massive computational cost and latency in both the training and inference phases. Specifically, exploring user profiles with reinforcement learning (RL) increases computational overhead across repeated rollouts, while the token-level autoregression of LLMs over millions of users further compounds these costs. Notably, we observe that user profiles summarized by LLMs are essentially \emph{form-free} rather than semantic-free, they can be covered by a finite set of templates with cloze blanks. Motivated by this, we propose ClozeRec, a cloze-based personalized user profiling framework that enhances both effectiveness and efficiency across training and inference for recommendation. Specifically, our framework operates in two stages. First, we design an iterative process to distill a domain-aware template base from effective free-form profiles, comprehensively covering available profile attributes. Second, we use reinforcement learning to train a lightweight policy that selects a personalized subset of templates for downstream recommendation tasks. By exploiting the shared structure of template filling, we introduce a tree-attention rollout mechanism to accelerate training, as cloze-based templates share common prefixes across parallel profile generation while requiring shorter inputs. At inference, profiles are efficiently instantiated by populating the selected templates, avoiding costly autoregressive generation and its excessive high-bandwidth memory communication overhead. Extensive experiments on standard benchmarks demonstrate that ClozeRec not only drastically reduces computational cost but also outperforms state-of-the-art recommendation methods.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T10:23:44Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Hongren Wang</name>
+    </author>
+    <author>
+      <name>Tianjun Wei</name>
+    </author>
+    <author>
+      <name>Yingpeng Du</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16320v1</id>
+    <title>What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions</title>
+    <updated>2026-12-10T08:14:39Z</updated>
+    <link href="https://arxiv.org/abs/2612.16320v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16320v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Model agents increasingly collaborate on complex tasks by passing information through handoffs. To manage strict context limits, agents typically condense accumulated evidence into summaries before passing them downstream. However, this creates a fundamental tension: tailoring a summary to optimise for an immediate task may inadvertently discard broader context required for future, unanticipated tasks. We empirically investigate this reuse penalty by comparing query-aware and generic summaries on a dataset of full research papers paired with multiple information-seeking questions. Downstream agents are evaluated on their ability to answer both the immediate question and held-out questions using only the compressed handoffs. Our results reveal a persistent "held-out gap": while query-aware summaries outperform generic summaries on the immediate question, they consistently underperform them on held-out questions. Crucially, simply increasing word budgets fails to close this gap, as tailored summaries inherently strip away evidence outside the current query's scope. Extractive sentence selection narrows the gap but yields lower absolute performance. These findings expose a critical vulnerability in multi-agent architectures: optimising context for the present fundamentally degrades the robustness of the shared knowledge base for the future. Consequently, evaluating agent handoffs must move beyond measuring immediate utility to explicitly assessing the preservation of reusable information.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T08:14:39Z</published>
+    <arxiv:comment>8 pages, 2 figures. Accepted as a short paper at ECIR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Fabio Zheng</name>
+    </author>
+    <author>
+      <name>Hang Li</name>
+    </author>
+    <author>
+      <name>Guido Zuccon</name>
+    </author>
+    <author>
+      <name>Bevan Koopman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.16177v1</id>
+    <title>Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance</title>
+    <updated>2026-12-10T05:58:17Z</updated>
+    <link href="https://arxiv.org/abs/2612.16177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.16177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Video-to-video retrieval in robotic surgery is a challenging yet potentially valuable capability for surgical education, preoperative preparation, and intraoperative decision support. By retrieving relevant segments from previously recorded procedures, surgeons can access reference cases exhibiting similar operative phases, steps, or anatomical situations. However, retrieval from large-scale surgical video archives remains difficult. Existing medical retrieval systems have primarily focused on text-based queries over clinical reports or image-based queries over preoperative imaging, while video-based retrieval remains comparatively underexplored despite video being the primary source of visual information during minimally invasive and robotic procedures. In this work, we present a training-free framework for efficient robotic surgical video retrieval. Our approach leverages foundation video encoders to extract semantic representations of surgical clips and uses FAISS-based similarity search for efficient nearest-neighbor retrieval, enabling real-time querying without task-specific model training. The framework is integrated into \textbf{SurgiMatch}, a web-based platform that manages surgical videos and their associated feature representations and supports both offline video queries and live-stream-based retrieval. We evaluate the proposed approach on three datasets: two public surgical video datasets, Cholec80 and MultiByPass140, and a private dataset of robotic urological procedures acquired with the daVinci Single-Port system, including prostatectomy and nephrectomy cases. The results demonstrate that foundation video representations enable meaningful retrieval across different surgical procedures and datasets without task-specific training, highlighting the potential of the proposed framework as a generalizable and real-time solution for surgical video retrieval.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-10T05:58:17Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Edoardo Fazzari</name>
+    </author>
+    <author>
+      <name>Nicola Messina</name>
+    </author>
+    <author>
+      <name>Alberto Vignola</name>
+    </author>
+    <author>
+      <name>Luca Morgantini</name>
+    </author>
+    <author>
+      <name>Fabrizio Falchi</name>
+    </author>
+    <author>
+      <name>Simone Crivellaro</name>
+    </author>
+    <author>
+      <name>Cesare Stefanini</name>
+    </author>
+  </entry>
+</feed>

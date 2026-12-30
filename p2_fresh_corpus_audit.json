@@ -1,0 +1,75 @@
+{
+  "n_docs": 152,
+  "n_chunks": 3817,
+  "chunks_per_doc": {
+    "min": 3,
+    "p25": 10,
+    "median": 15.5,
+    "p75": 35,
+    "max": 108
+  },
+  "token_len": {
+    "min": 7,
+    "p25": 157,
+    "median": 241,
+    "p75": 311,
+    "max": 496,
+    "gt512": 0
+  },
+  "heading_only_chunks_in_db": 0,
+  "table_line_ratio_mean": 0.219,
+  "code_line_ratio_mean": 0.021,
+  "embedding_cross_old_db": {
+    "max_cosine_overall": 0.891,
+    "chunks_gt0.95": 0,
+    "chunks_gt0.90": 0
+  },
+  "embedding_within_fresh_cross_doc": {
+    "max_cosine_overall": 0.9395,
+    "chunks_gt0.95": 0,
+    "chunks_gt0.90": 18
+  },
+  "doc_family_heading_prefix_top": [
+    [
+      "# 分片报告：?",
+      3
+    ],
+    [
+      "# 因子生死簿（Factor Graveyard）",
+      1
+    ],
+    [
+      "# 把 LLM 从「决策后」移到「决策前」——业界做法、反例、与本项目的可判定拆",
+      1
+    ],
+    [
+      "# 证据核验 + 红队：v 第④层（架构性防泄露／FinCAD 式「推理层抑制记",
+      1
+    ],
+    [
+      "# 核验：oracle Sharpe  通过 DSR/PBO 这条主张",
+      1
+    ],
+    [
+      "# 外部学习：LLM / 因子 / Agent ——",
+      1
+    ],
+    [
+      "# 「LLM × 因子」组合空间 —— 系统枚举（⛔ 不是推荐，是清点）",
+      1
+    ],
+    [
+      "# 因子层侦察报告：`只能挖一侧` + 整套层结构现状",
+      1
+    ],
+    [
+      "round:  : 抓到 S「留出名」子集 % 的名其实被语料教过 · 并把「s",
+      1
+    ],
+    [
+      "round:  ::  采样第一格：v@T=. 两口径同向净 +/+，c= ⇒ ",
+      1
+    ]
+  ],
+  "n_unique_heading_prefixes": 150
+}

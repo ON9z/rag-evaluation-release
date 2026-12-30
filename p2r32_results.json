@@ -1,0 +1,1102 @@
+{
+  "meta": {
+    "design_label": "cross_study_definition_necessity_sufficiency_audit",
+    "post_hoc": true,
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "no_new_calls": true,
+    "notes": "six retrieval banks (not pooled) and three answer-layer datasets mapped to same banks; exact counts; no p/CI/bootstrap"
+  },
+  "retrieval": {
+    "P2R13": {
+      "n": 24,
+      "arms": {
+        "BASE": {
+          "all5": 6,
+          "all10": 16,
+          "micro5_pct": 54.17,
+          "any5": 20,
+          "docrep5": 18,
+          "cand_all": 24
+        },
+        "RERANK": {
+          "all5": 11,
+          "all10": 18,
+          "micro5_pct": 68.75,
+          "any5": 22,
+          "docrep5": 23,
+          "cand_all": 24
+        },
+        "FUSE": {
+          "all5": 10,
+          "all10": 18,
+          "micro5_pct": 68.75,
+          "any5": 23,
+          "docrep5": 22,
+          "cand_all": 24
+        }
+      },
+      "implications": {
+        "all5_implies_docrep": [
+          27,
+          0
+        ],
+        "all5_implies_cand_all": [
+          27,
+          0
+        ],
+        "any0_implies_all0": [
+          7,
+          0
+        ]
+      },
+      "violations": [],
+      "title_docrep": {
+        "BASE": {
+          "title_only_chunks_top5": 20,
+          "docrep5_frozen": 18,
+          "docrep5_notitle": 18,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        },
+        "RERANK": {
+          "title_only_chunks_top5": 13,
+          "docrep5_frozen": 23,
+          "docrep5_notitle": 21,
+          "docrep5_title_only_only": 2,
+          "pids_title_only_only": [
+            "HQ07",
+            "HQ15"
+          ]
+        },
+        "FUSE": {
+          "title_only_chunks_top5": 17,
+          "docrep5_frozen": 22,
+          "docrep5_notitle": 20,
+          "docrep5_title_only_only": 2,
+          "pids_title_only_only": [
+            "HQ07",
+            "HQ15"
+          ]
+        }
+      }
+    },
+    "P2R16": {
+      "n": 8,
+      "arms": {
+        "BASE": {
+          "all5": 3,
+          "all10": 6,
+          "micro5_pct": 50.0,
+          "any5": 5,
+          "docrep5": 6,
+          "cand_all": 8
+        },
+        "RERANK": {
+          "all5": 5,
+          "all10": 7,
+          "micro5_pct": 81.25,
+          "any5": 8,
+          "docrep5": 8,
+          "cand_all": 8
+        },
+        "FUSE": {
+          "all5": 4,
+          "all10": 8,
+          "micro5_pct": 75.0,
+          "any5": 8,
+          "docrep5": 8,
+          "cand_all": 8
+        }
+      },
+      "implications": {
+        "all5_implies_docrep": [
+          12,
+          0
+        ],
+        "all5_implies_cand_all": [
+          12,
+          0
+        ],
+        "any0_implies_all0": [
+          3,
+          0
+        ]
+      },
+      "violations": [],
+      "title_docrep": {
+        "BASE": {
+          "title_only_chunks_top5": 2,
+          "docrep5_frozen": 6,
+          "docrep5_notitle": 6,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        },
+        "RERANK": {
+          "title_only_chunks_top5": 3,
+          "docrep5_frozen": 8,
+          "docrep5_notitle": 7,
+          "docrep5_title_only_only": 1,
+          "pids_title_only_only": [
+            "HQ40"
+          ]
+        },
+        "FUSE": {
+          "title_only_chunks_top5": 3,
+          "docrep5_frozen": 8,
+          "docrep5_notitle": 8,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        }
+      }
+    },
+    "P2R24": {
+      "n": 10,
+      "arms": {
+        "BASE": {
+          "all5": 1,
+          "all10": 5,
+          "micro5_pct": 45.0,
+          "any5": 8,
+          "docrep5": 5,
+          "cand_all": 9
+        },
+        "RERANK": {
+          "all5": 3,
+          "all10": 5,
+          "micro5_pct": 60.0,
+          "any5": 9,
+          "docrep5": 8,
+          "cand_all": 9
+        },
+        "FUSE": {
+          "all5": 4,
+          "all10": 6,
+          "micro5_pct": 60.0,
+          "any5": 8,
+          "docrep5": 9,
+          "cand_all": 9
+        }
+      },
+      "implications": {
+        "all5_implies_docrep": [
+          8,
+          0
+        ],
+        "all5_implies_cand_all": [
+          8,
+          0
+        ],
+        "any0_implies_all0": [
+          5,
+          0
+        ]
+      },
+      "violations": [],
+      "title_docrep": {
+        "BASE": {
+          "title_only_chunks_top5": 5,
+          "docrep5_frozen": 5,
+          "docrep5_notitle": 4,
+          "docrep5_title_only_only": 1,
+          "pids_title_only_only": [
+            "P2R24C015"
+          ]
+        },
+        "RERANK": {
+          "title_only_chunks_top5": 5,
+          "docrep5_frozen": 8,
+          "docrep5_notitle": 8,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        },
+        "FUSE": {
+          "title_only_chunks_top5": 4,
+          "docrep5_frozen": 9,
+          "docrep5_notitle": 9,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        }
+      }
+    },
+    "P2R27": {
+      "n": 12,
+      "arms": {
+        "BASE": {
+          "all5": 3,
+          "all10": 7,
+          "micro5_pct": 58.33,
+          "any5": 11,
+          "docrep5": 9,
+          "cand_all": 11
+        },
+        "RERANK": {
+          "all5": 4,
+          "all10": 8,
+          "micro5_pct": 58.33,
+          "any5": 10,
+          "docrep5": 11,
+          "cand_all": 11
+        },
+        "FUSE": {
+          "all5": 3,
+          "all10": 7,
+          "micro5_pct": 58.33,
+          "any5": 11,
+          "docrep5": 11,
+          "cand_all": 11
+        }
+      },
+      "implications": {
+        "all5_implies_docrep": [
+          10,
+          0
+        ],
+        "all5_implies_cand_all": [
+          10,
+          0
+        ],
+        "any0_implies_all0": [
+          4,
+          0
+        ]
+      },
+      "violations": [],
+      "title_docrep": {
+        "BASE": {
+          "title_only_chunks_top5": 6,
+          "docrep5_frozen": 9,
+          "docrep5_notitle": 8,
+          "docrep5_title_only_only": 1,
+          "pids_title_only_only": [
+            "P2R27C009"
+          ]
+        },
+        "RERANK": {
+          "title_only_chunks_top5": 7,
+          "docrep5_frozen": 11,
+          "docrep5_notitle": 11,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        },
+        "FUSE": {
+          "title_only_chunks_top5": 7,
+          "docrep5_frozen": 11,
+          "docrep5_notitle": 10,
+          "docrep5_title_only_only": 1,
+          "pids_title_only_only": [
+            "P2R27C009"
+          ]
+        }
+      }
+    },
+    "P2R28": {
+      "n": 13,
+      "arms": {
+        "BASE": {
+          "all5": 3,
+          "all10": 11,
+          "micro5_pct": 53.85,
+          "any5": 11,
+          "docrep5": 11,
+          "cand_all": 13
+        },
+        "RERANK": {
+          "all5": 2,
+          "all10": 6,
+          "micro5_pct": 50.0,
+          "any5": 11,
+          "docrep5": 13,
+          "cand_all": 13
+        },
+        "FUSE": {
+          "all5": 3,
+          "all10": 10,
+          "micro5_pct": 53.85,
+          "any5": 11,
+          "docrep5": 13,
+          "cand_all": 13
+        }
+      },
+      "implications": {
+        "all5_implies_docrep": [
+          8,
+          0
+        ],
+        "all5_implies_cand_all": [
+          8,
+          0
+        ],
+        "any0_implies_all0": [
+          6,
+          0
+        ]
+      },
+      "violations": [],
+      "title_docrep": {
+        "BASE": {
+          "title_only_chunks_top5": 7,
+          "docrep5_frozen": 11,
+          "docrep5_notitle": 11,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        },
+        "RERANK": {
+          "title_only_chunks_top5": 11,
+          "docrep5_frozen": 13,
+          "docrep5_notitle": 12,
+          "docrep5_title_only_only": 1,
+          "pids_title_only_only": [
+            "P2R28C001"
+          ]
+        },
+        "FUSE": {
+          "title_only_chunks_top5": 10,
+          "docrep5_frozen": 13,
+          "docrep5_notitle": 13,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        }
+      }
+    },
+    "P2R31": {
+      "n": 9,
+      "arms": {
+        "BASE": {
+          "all5": 5,
+          "all10": 7,
+          "micro5_pct": 77.78,
+          "any5": 9,
+          "docrep5": 6,
+          "cand_all": 9
+        },
+        "RERANK": {
+          "all5": 5,
+          "all10": 9,
+          "micro5_pct": 66.67,
+          "any5": 7,
+          "docrep5": 9,
+          "cand_all": 9
+        },
+        "FUSE": {
+          "all5": 5,
+          "all10": 8,
+          "micro5_pct": 77.78,
+          "any5": 9,
+          "docrep5": 8,
+          "cand_all": 9
+        }
+      },
+      "implications": {
+        "all5_implies_docrep": [
+          15,
+          0
+        ],
+        "all5_implies_cand_all": [
+          15,
+          0
+        ],
+        "any0_implies_all0": [
+          2,
+          0
+        ]
+      },
+      "violations": [],
+      "title_docrep": {
+        "BASE": {
+          "title_only_chunks_top5": 3,
+          "docrep5_frozen": 6,
+          "docrep5_notitle": 6,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        },
+        "RERANK": {
+          "title_only_chunks_top5": 9,
+          "docrep5_frozen": 9,
+          "docrep5_notitle": 8,
+          "docrep5_title_only_only": 1,
+          "pids_title_only_only": [
+            "P2R31C002"
+          ]
+        },
+        "FUSE": {
+          "title_only_chunks_top5": 6,
+          "docrep5_frozen": 8,
+          "docrep5_notitle": 8,
+          "docrep5_title_only_only": 0,
+          "pids_title_only_only": []
+        }
+      }
+    }
+  },
+  "answer_layer": {
+    "P2R21_to_P2R13_bank24": {
+      "n_items": 120,
+      "judges": {
+        "H1": {
+          "BASE5": {
+            "n": 24,
+            "cov1_score2": 6,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 7,
+            "cov0_score_lt2": 11,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ01",
+              "HQ04",
+              "HQ26",
+              "HQ20",
+              "HQ19",
+              "HQ24",
+              "HQ18"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "RERANK5": {
+            "n": 24,
+            "cov1_score2": 11,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 5,
+            "cov0_score_lt2": 8,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ03",
+              "HQ01",
+              "HQ04",
+              "HQ20",
+              "HQ26"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "FUSE5": {
+            "n": 24,
+            "cov1_score2": 10,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 8,
+            "cov0_score_lt2": 6,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ04",
+              "HQ03",
+              "HQ10",
+              "HQ01",
+              "HQ24",
+              "HQ18",
+              "HQ20",
+              "HQ26"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "ORACLE2": {
+            "n": 24,
+            "cov1_score2": 21,
+            "cov1_score_lt2": 3,
+            "cov0_score2": 0,
+            "cov0_score_lt2": 0,
+            "counterexample_cov1_score_lt2": [
+              "HQ04",
+              "HQ14",
+              "HQ24"
+            ],
+            "counterexample_cov0_score2": [],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "no_counterexample"
+          },
+          "NO_CONTEXT": {
+            "n": 24,
+            "coverage": "NA",
+            "score_counts": {
+              "0": 13,
+              "1": 11,
+              "2": 0
+            },
+            "score2_n": 0
+          },
+          "BASE_RERANK_FUSE_combined": {
+            "cov1_score2": 27,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 20,
+            "cov0_score_lt2": 25,
+            "cov1_lt2_pids": [],
+            "cov0_s2_pids": [
+              "HQ01",
+              "HQ04",
+              "HQ26",
+              "HQ20",
+              "HQ19",
+              "HQ24",
+              "HQ18",
+              "HQ03",
+              "HQ01",
+              "HQ04",
+              "HQ20",
+              "HQ26",
+              "HQ04",
+              "HQ03",
+              "HQ10",
+              "HQ01",
+              "HQ24",
+              "HQ18",
+              "HQ20",
+              "HQ26"
+            ]
+          }
+        },
+        "D1": {
+          "BASE5": {
+            "n": 24,
+            "cov1_score2": 6,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 8,
+            "cov0_score_lt2": 10,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ01",
+              "HQ07",
+              "HQ04",
+              "HQ26",
+              "HQ20",
+              "HQ19",
+              "HQ24",
+              "HQ18"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "RERANK5": {
+            "n": 24,
+            "cov1_score2": 11,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 6,
+            "cov0_score_lt2": 7,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ03",
+              "HQ01",
+              "HQ04",
+              "HQ20",
+              "HQ26",
+              "HQ24"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "FUSE5": {
+            "n": 24,
+            "cov1_score2": 10,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 8,
+            "cov0_score_lt2": 6,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ04",
+              "HQ03",
+              "HQ10",
+              "HQ01",
+              "HQ24",
+              "HQ18",
+              "HQ20",
+              "HQ26"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "ORACLE2": {
+            "n": 24,
+            "cov1_score2": 20,
+            "cov1_score_lt2": 4,
+            "cov0_score2": 0,
+            "cov0_score_lt2": 0,
+            "counterexample_cov1_score_lt2": [
+              "HQ04",
+              "HQ13",
+              "HQ24",
+              "HQ20"
+            ],
+            "counterexample_cov0_score2": [],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "no_counterexample"
+          },
+          "NO_CONTEXT": {
+            "n": 24,
+            "coverage": "NA",
+            "score_counts": {
+              "0": 11,
+              "1": 10,
+              "2": 3
+            },
+            "score2_n": 3
+          },
+          "BASE_RERANK_FUSE_combined": {
+            "cov1_score2": 27,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 22,
+            "cov0_score_lt2": 23,
+            "cov1_lt2_pids": [],
+            "cov0_s2_pids": [
+              "HQ01",
+              "HQ07",
+              "HQ04",
+              "HQ26",
+              "HQ20",
+              "HQ19",
+              "HQ24",
+              "HQ18",
+              "HQ03",
+              "HQ01",
+              "HQ04",
+              "HQ20",
+              "HQ26",
+              "HQ24",
+              "HQ04",
+              "HQ03",
+              "HQ10",
+              "HQ01",
+              "HQ24",
+              "HQ18",
+              "HQ20",
+              "HQ26"
+            ]
+          }
+        }
+      }
+    },
+    "P2R23C_to_P2R16": {
+      "n_items": 40,
+      "judges": {
+        "H1": {
+          "BASE5": {
+            "n": 8,
+            "cov1_score2": 2,
+            "cov1_score_lt2": 1,
+            "cov0_score2": 2,
+            "cov0_score_lt2": 3,
+            "counterexample_cov1_score_lt2": [
+              "HQ36"
+            ],
+            "counterexample_cov0_score2": [
+              "HQ33",
+              "HQ34"
+            ],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "RERANK5": {
+            "n": 8,
+            "cov1_score2": 4,
+            "cov1_score_lt2": 1,
+            "cov0_score2": 1,
+            "cov0_score_lt2": 2,
+            "counterexample_cov1_score_lt2": [
+              "HQ36"
+            ],
+            "counterexample_cov0_score2": [
+              "HQ33"
+            ],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "FUSE5": {
+            "n": 8,
+            "cov1_score2": 3,
+            "cov1_score_lt2": 1,
+            "cov0_score2": 2,
+            "cov0_score_lt2": 2,
+            "counterexample_cov1_score_lt2": [
+              "HQ36"
+            ],
+            "counterexample_cov0_score2": [
+              "HQ34",
+              "HQ33"
+            ],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "ORACLE2": {
+            "n": 8,
+            "cov1_score2": 7,
+            "cov1_score_lt2": 1,
+            "cov0_score2": 0,
+            "cov0_score_lt2": 0,
+            "counterexample_cov1_score_lt2": [
+              "HQ38"
+            ],
+            "counterexample_cov0_score2": [],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "no_counterexample"
+          },
+          "NO_CONTEXT": {
+            "n": 8,
+            "coverage": "NA",
+            "score_counts": {
+              "0": 5,
+              "1": 3,
+              "2": 0
+            },
+            "score2_n": 0
+          },
+          "BASE_RERANK_FUSE_combined": {
+            "cov1_score2": 9,
+            "cov1_score_lt2": 3,
+            "cov0_score2": 5,
+            "cov0_score_lt2": 7,
+            "cov1_lt2_pids": [
+              "HQ36",
+              "HQ36",
+              "HQ36"
+            ],
+            "cov0_s2_pids": [
+              "HQ33",
+              "HQ34",
+              "HQ33",
+              "HQ34",
+              "HQ33"
+            ]
+          }
+        },
+        "D1": {
+          "BASE5": {
+            "n": 8,
+            "cov1_score2": 3,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 2,
+            "cov0_score_lt2": 3,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ33",
+              "HQ34"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "RERANK5": {
+            "n": 8,
+            "cov1_score2": 5,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 1,
+            "cov0_score_lt2": 2,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ33"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "FUSE5": {
+            "n": 8,
+            "cov1_score2": 4,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 2,
+            "cov0_score_lt2": 2,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "HQ34",
+              "HQ33"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "ORACLE2": {
+            "n": 8,
+            "cov1_score2": 7,
+            "cov1_score_lt2": 1,
+            "cov0_score2": 0,
+            "cov0_score_lt2": 0,
+            "counterexample_cov1_score_lt2": [
+              "HQ38"
+            ],
+            "counterexample_cov0_score2": [],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "no_counterexample"
+          },
+          "NO_CONTEXT": {
+            "n": 8,
+            "coverage": "NA",
+            "score_counts": {
+              "0": 4,
+              "1": 4,
+              "2": 0
+            },
+            "score2_n": 0
+          },
+          "BASE_RERANK_FUSE_combined": {
+            "cov1_score2": 12,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 5,
+            "cov0_score_lt2": 7,
+            "cov1_lt2_pids": [],
+            "cov0_s2_pids": [
+              "HQ33",
+              "HQ34",
+              "HQ33",
+              "HQ34",
+              "HQ33"
+            ]
+          }
+        }
+      }
+    },
+    "P2R25_to_P2R24": {
+      "n_items": 50,
+      "judges": {
+        "H1": {
+          "BASE5": {
+            "n": 10,
+            "cov1_score2": 1,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 1,
+            "cov0_score_lt2": 8,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "P2R24C013"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "RERANK5": {
+            "n": 10,
+            "cov1_score2": 3,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 2,
+            "cov0_score_lt2": 5,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "P2R24C013",
+              "P2R24C012"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "FUSE5": {
+            "n": 10,
+            "cov1_score2": 4,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 3,
+            "cov0_score_lt2": 3,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "P2R24C015",
+              "P2R24C013",
+              "P2R24C012"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "ORACLE2": {
+            "n": 10,
+            "cov1_score2": 8,
+            "cov1_score_lt2": 2,
+            "cov0_score2": 0,
+            "cov0_score_lt2": 0,
+            "counterexample_cov1_score_lt2": [
+              "P2R24C011",
+              "P2R24C010"
+            ],
+            "counterexample_cov0_score2": [],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "no_counterexample"
+          },
+          "NO_CONTEXT": {
+            "n": 10,
+            "coverage": "NA",
+            "score_counts": {
+              "0": 5,
+              "1": 4,
+              "2": 1
+            },
+            "score2_n": 1
+          },
+          "BASE_RERANK_FUSE_combined": {
+            "cov1_score2": 8,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 6,
+            "cov0_score_lt2": 16,
+            "cov1_lt2_pids": [],
+            "cov0_s2_pids": [
+              "P2R24C013",
+              "P2R24C013",
+              "P2R24C012",
+              "P2R24C015",
+              "P2R24C013",
+              "P2R24C012"
+            ]
+          }
+        },
+        "D1": {
+          "BASE5": {
+            "n": 10,
+            "cov1_score2": 1,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 1,
+            "cov0_score_lt2": 8,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "P2R24C013"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "RERANK5": {
+            "n": 10,
+            "cov1_score2": 3,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 4,
+            "cov0_score_lt2": 3,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "P2R24C009",
+              "P2R24C011",
+              "P2R24C013",
+              "P2R24C012"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "FUSE5": {
+            "n": 10,
+            "cov1_score2": 4,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 5,
+            "cov0_score_lt2": 1,
+            "counterexample_cov1_score_lt2": [],
+            "counterexample_cov0_score2": [
+              "P2R24C009",
+              "P2R24C011",
+              "P2R24C015",
+              "P2R24C013",
+              "P2R24C012"
+            ],
+            "cov1_implies_score2": "no_counterexample",
+            "cov0_implies_lt2": "has_counterexample"
+          },
+          "ORACLE2": {
+            "n": 10,
+            "cov1_score2": 8,
+            "cov1_score_lt2": 2,
+            "cov0_score2": 0,
+            "cov0_score_lt2": 0,
+            "counterexample_cov1_score_lt2": [
+              "P2R24C011",
+              "P2R24C010"
+            ],
+            "counterexample_cov0_score2": [],
+            "cov1_implies_score2": "has_counterexample",
+            "cov0_implies_lt2": "no_counterexample"
+          },
+          "NO_CONTEXT": {
+            "n": 10,
+            "coverage": "NA",
+            "score_counts": {
+              "0": 5,
+              "1": 5,
+              "2": 0
+            },
+            "score2_n": 0
+          },
+          "BASE_RERANK_FUSE_combined": {
+            "cov1_score2": 8,
+            "cov1_score_lt2": 0,
+            "cov0_score2": 10,
+            "cov0_score_lt2": 12,
+            "cov1_lt2_pids": [],
+            "cov0_s2_pids": [
+              "P2R24C013",
+              "P2R24C009",
+              "P2R24C011",
+              "P2R24C013",
+              "P2R24C012",
+              "P2R24C009",
+              "P2R24C011",
+              "P2R24C015",
+              "P2R24C013",
+              "P2R24C012"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "six_bank_directions": {
+    "all5|RERANK_minus_BASE": {
+      "per_bank": {
+        "P2R13": 5,
+        "P2R16": 2,
+        "P2R24": 2,
+        "P2R27": 1,
+        "P2R28": -1,
+        "P2R31": 0
+      },
+      "improved_banks": 4,
+      "tie_banks": 1,
+      "worse_banks": 1
+    },
+    "all5|FUSE_minus_BASE": {
+      "per_bank": {
+        "P2R13": 4,
+        "P2R16": 1,
+        "P2R24": 3,
+        "P2R27": 0,
+        "P2R28": 0,
+        "P2R31": 0
+      },
+      "improved_banks": 3,
+      "tie_banks": 3,
+      "worse_banks": 0
+    },
+    "all5|FUSE_minus_RERANK": {
+      "per_bank": {
+        "P2R13": -1,
+        "P2R16": -1,
+        "P2R24": 1,
+        "P2R27": -1,
+        "P2R28": 1,
+        "P2R31": 0
+      },
+      "improved_banks": 2,
+      "tie_banks": 1,
+      "worse_banks": 3
+    },
+    "all10|RERANK_minus_BASE": {
+      "per_bank": {
+        "P2R13": 2,
+        "P2R16": 1,
+        "P2R24": 0,
+        "P2R27": 1,
+        "P2R28": -5,
+        "P2R31": 2
+      },
+      "improved_banks": 4,
+      "tie_banks": 1,
+      "worse_banks": 1
+    },
+    "all10|FUSE_minus_BASE": {
+      "per_bank": {
+        "P2R13": 2,
+        "P2R16": 2,
+        "P2R24": 1,
+        "P2R27": 0,
+        "P2R28": -1,
+        "P2R31": 1
+      },
+      "improved_banks": 4,
+      "tie_banks": 1,
+      "worse_banks": 1
+    },
+    "all10|FUSE_minus_RERANK": {
+      "per_bank": {
+        "P2R13": 0,
+        "P2R16": 1,
+        "P2R24": 1,
+        "P2R27": -1,
+        "P2R28": 4,
+        "P2R31": -1
+      },
+      "improved_banks": 3,
+      "tie_banks": 1,
+      "worse_banks": 2
+    }
+  }
+}

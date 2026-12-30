@@ -1,0 +1,818 @@
+[
+  {
+    "pid": "RP37",
+    "usable": true,
+    "query": "事实核查开放域检索评测与检索器自身事实能力诊断在覆盖的检索难点上有何互补？",
+    "answer": "FactIR把来自生产日志并经人工标注的数据建成真实开放域零样本检索评测，要求为需要支持或反驳的复杂主张寻找证据，并针对需要间接推理的主张；另一项工作则直接诊断检索器的事实能力，发现嵌入版本明显低于其基座语言模型，且候选池扩大时最强检索器的top-1准确率也会下降。前者提供面向复杂事实核查的任务级基准，后者揭示检索器自身能力和抗干扰方面的薄弱点，二者在评测难点上互补。",
+    "quote1": "present a real-world retrieval benchmark FactIR",
+    "quote2": "the embedding variants achieve markedly lower accuracy than their bases",
+    "note": "",
+    "A_doc": "arxiv:2502.06006",
+    "B_doc": "arxiv:2508.20408",
+    "acc1": [
+      1408
+    ],
+    "acc2": [
+      95
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两文分别提供真实评测基准与检索器事实能力诊断事实，互补性须合并作答；单一问句，未给出准确率下降等结论或数字。",
+      "source": "p2r6_semantic_reply_1.md"
+    }
+  },
+  {
+    "pid": "RP38",
+    "usable": true,
+    "query": "面向可迁移图推理的两类知识图谱基础模型在统一表示机制上有何不同？",
+    "answer": "SCR先在知识图谱上设计任务特定结构以统一不同任务拓扑，再用语义条件消息传递联合建模结构不变性与语义不变性；GraphOracle则把知识图谱转换为关系依赖图，以更少边显式编码组合模式，并用查询相关注意力学习关系与实体的归纳表示。两者都服务于向新图或新任务迁移，但前者侧重统一拓扑与结构—语义不变性建模，后者侧重关系依赖图与查询相关注意力。",
+    "quote1": "jointly modeling structural and semantic invariance patterns in graph representations",
+    "quote2": "explicitly encoding compositional patterns with fewer edges than prior methods",
+    "note": "",
+    "A_doc": "arxiv:2410.12609",
+    "B_doc": "arxiv:2505.11125",
+    "acc1": [
+      897
+    ],
+    "acc2": [
+      855
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别给出SCR与GraphOracle的表示机制，缺一无法比较差异；问句仅点比较维度，未泄露机制结论或数字。",
+      "source": "p2r6_semantic_reply_6.md"
+    }
+  },
+  {
+    "pid": "RP39",
+    "usable": true,
+    "query": "不同提示设计会怎样影响LLM评判与人类评估的一致性？",
+    "answer": "一项系统评估发现提示模板会显著影响LLM评判表现，且受测评判者与人类评价者只有中等一致性；另一项针对重要性权衡缺口的提示设计通过显式权重机制让评判者优先关注相关信息，使Human Alignment Rate平均提高6%。因此，提示设计既可改变评判总体稳定性与人机一致性，也能通过定向加权带来可测提升。",
+    "quote1": "Our results indicate a significant impact of prompt templates on LLM judge performance",
+    "quote2": "an average improvement of 6% in the Human Alignment Rate (HAR) metric",
+    "note": "",
+    "A_doc": "arxiv:2408.13006",
+    "B_doc": "arxiv:2502.13396",
+    "acc1": [
+      328
+    ],
+    "acc2": [
+      818
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "text1给模板显著影响与中等一致性，text2给加权提示提升HAR，均承重；问句未泄露结论或6%数值。",
+      "source": "p2r6_semantic_reply_6.md"
+    }
+  },
+  {
+    "pid": "RP40",
+    "usable": true,
+    "query": "常规表示重塑与文本嵌入中的异常词元对下游嵌入任务表现有何不同影响？",
+    "answer": "表示重塑类提取方法在所考虑的所有模型上都提升了STS和聚类表现，说明聚合与后处理可改善句子嵌入；而对粘性词元的检测与评估显示，它们会扰乱嵌入距离分布，并在聚类和检索等下游任务中造成最高50%的性能下降，且过度支配模型内部表示。两类现象分别体现嵌入构建的可优化性和词元级异常造成的可靠性风险。",
+    "quote1": "improve the performance on STS and clustering tasks for all models considered",
+    "quote2": "observing significant performance drops of up to 50%",
+    "note": "",
+    "A_doc": "arxiv:2408.08073",
+    "B_doc": "arxiv:2507.18171",
+    "acc1": [
+      1480
+    ],
+    "acc2": [
+      1491
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "text1讲表示重塑提升STS/聚类，text2讲异常词元致下游下降，两篇共同支撑对比；未泄漏提升/下降方向及50%数字。",
+      "source": "p2r6_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "RP44",
+    "usable": true,
+    "query": "显式CoT词元与激活空间干预在语言模型推理中的作用有何差异？",
+    "answer": "显式CoT词元的实验显示，仅保留存储中间结果的词元即可获得相近表现，且把中间结果改为潜变量形式不影响性能，随机改动其值还会改变后续词元和最终答案，表明其像程序变量；激活空间干预则通过注入引导向量，无需自然语言提示就能诱导CoT式推理，并在多个推理基准上达到与常规CoT提示相当或更好的表现。前者以显式词元承载中间状态，后者直接在激活空间诱导推理模式。",
+    "quote1": "activation-space interventions achieve competitive, if not superior, performance",
+    "quote2": "tokens that store intermediate results would achieve comparable performance",
+    "note": "",
+    "A_doc": "arxiv:2409.14026",
+    "B_doc": "arxiv:2505.04955",
+    "acc1": [
+      594
+    ],
+    "acc2": [
+      625
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单问句比较两篇各自作用，两篇均为承重事实；仅点方法名与比较维度，未泄漏结论。",
+      "source": "p2r6_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "RP46",
+    "usable": true,
+    "query": "应如何为LLM评判选择提示模板以兼顾其可靠性和与人类评价的对齐？",
+    "answer": "测试显示提示模板会显著影响LLM评判者的表现，且评判者与人类评价的对齐仅为中等；鉴于不同规模模型之间存在提示偏好一致性，可用较小模型为较大模型筛选有效模板，从而降低提示工程成本并达到候选最优模板的表现。",
+    "quote1": "a significant impact of prompt templates on LLM judge performance",
+    "quote2": "a method to use a smaller model to select effective prompt templates for a larger model",
+    "note": "",
+    "A_doc": "arxiv:2408.13006",
+    "B_doc": "arxiv:2505.20097",
+    "acc1": [
+      328
+    ],
+    "acc2": [
+      805
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "text1给出模板影响与人类对齐现状，text2给出小模型筛选模板方法，答案并需二者；未预先泄露方法与结论。",
+      "source": "p2r6_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "RP47",
+    "usable": true,
+    "query": "RPO与EDC2-RAG在处理检索到的外部内容时分别依赖什么信号来改进生成？",
+    "answer": "RPO从检索相关性构造隐式表示并纳入奖励模型，使检索评估与回答生成合为一体，且在四个数据集上比普通RAG准确率高4-10%；EDC2-RAG则利用文档间潜在关系进行动态文档压缩，去除无关和冗余内容，并在知识问答与幻觉检测场景中取得一致提升。",
+    "quote1": "retrieval relevance is derived and incorporated into the reward model",
+    "quote2": "utilizes latent inter-document relationships",
+    "note": "",
+    "A_doc": "arxiv:2501.13726",
+    "B_doc": "arxiv:2504.03165",
+    "acc1": [
+      48
+    ],
+    "acc2": [
+      86
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 8,
+    "max_token_run": 1,
+    "masked_spans": [
+      "EDC2-RAG"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "text1给检索相关性入奖励模型，text2给文档间潜在关系压缩，均需；问句以'依赖什么信号'发问，未点出具体信号。",
+      "source": "p2r6_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "RP49",
+    "usable": true,
+    "query": "SR-RAG与Zero-RAG在减少不必要的外部检索时分别依赖什么机制？",
+    "answer": "SR-RAG让LLM在检索外部知识与表达自身参数知识之间动态选择，并用多任务目标联合优化知识来源选择、知识表达和回答生成，还以最近邻搜索提高来源决策准确性；Zero-RAG先用Mastery-Score识别并剪除语料中的冗余知识，再通过Query Router和噪声容忍调优减少无关文档干扰。",
+    "quote1": "retrieve external knowledge or verbalize its own parametric knowledge",
+    "quote2": "Mastery-Score metric to identify redundant knowledge in the RAG corpus to prune it",
+    "note": "",
+    "A_doc": "arxiv:2504.01018",
+    "B_doc": "arxiv:2511.00505",
+    "acc1": [
+      52
+    ],
+    "acc2": [
+      39
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 8,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Zero-RAG",
+      "SR-RAG"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别给出SR-RAG自路由与Zero-RAG剪枝/路由机制，缺一不可；问句仅点方法名与比较维度，未泄露具体机制或数字。",
+      "source": "p2r6_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "RP52",
+    "usable": true,
+    "query": "GLoSS与CVGR²在生成推荐中利用稠密语义信息的方式有何不同？",
+    "answer": "GLoSS以LLM生成查询并用语义搜索检索超出词面匹配的相关物品；CVGR²则构建多个独立SID视图，并以稠密表示补充量化时丢失的细粒度信息，还在生成与重排中融合多维预测。",
+    "quote1": "uses semantic search to retrieve relevant items beyond lexical matching",
+    "quote2": "dense representations to supplement information lost during quantization",
+    "note": "",
+    "A_doc": "arxiv:2506.01910",
+    "B_doc": "arxiv:2612.35385",
+    "acc1": [
+      676
+    ],
+    "acc2": [
+      710
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 5,
+    "max_token_run": 0,
+    "masked_spans": [
+      "GLoSS",
+      "CVGR"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单点比较稠密语义利用方式，需两篇各自事实；仅点主题与维度，未泄漏语义搜索或量化补充机制及数字。",
+      "source": "p2r6_semantic_reply_7.md"
+    }
+  },
+  {
+    "pid": "RP61",
+    "usable": true,
+    "query": "概念级提示修改与线性人格方向干预在引导大模型行为时的适用边界有何不同？",
+    "answer": "ConceptX通过修改提示中的概念且无需重训练，在三个大模型上实现情感偏移和降低有害性；线性大五人格方向虽能有效探测特质，但引导效果依赖情境，仅在强制选择任务中稳定，在开放式生成或提示含额外上下文时影响有限。因此，前者通过概念级提示修改进行行为引导，后者的人格方向干预则明显受任务形式与上下文约束。",
+    "quote1": "Steering tasks boost sentiment shift by 0.252 versus 0.131 for random edits",
+    "quote2": "reliable effects in forced-choice tasks but limited influence in open-ended generation",
+    "note": "",
+    "A_doc": "arxiv:2505.07610",
+    "B_doc": "arxiv:2512.17639",
+    "acc1": [
+      842
+    ],
+    "acc2": [
+      811
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "ConceptX概念级引导与人格方向情境依赖分别来自两篇，缺一不可比较；问句仅点适用边界维度，无结论或数值泄漏。",
+      "source": "p2r6_semantic_reply_6.md"
+    }
+  },
+  {
+    "pid": "RP62",
+    "usable": true,
+    "query": "ClueAnchor与查询级扰动分析在定位RAG失效来源时各自覆盖什么环节？",
+    "answer": "ClueAnchor针对检索内容未被充分利用以及证据隐式、分散或被噪声遮蔽的问题，抽取关键线索并生成、优选多条推理路径，对含噪或部分相关检索内容表现稳健；查询级扰动研究则覆盖输入查询质量这一环节，发现常用检索器在轻微查询变化下也会显著退化，并据此评估整个RAG流程。两者分别覆盖检索内容侧与查询侧的失效来源。",
+    "quote1": "strong resilience to noisy or partially relevant retrieved content",
+    "quote2": "retrievers can degrade significantly even under minor query variations",
+    "note": "",
+    "A_doc": "arxiv:2505.24388",
+    "B_doc": "arxiv:2507.06956",
+    "acc1": [
+      26
+    ],
+    "acc2": [
+      16
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 10,
+    "max_token_run": 1,
+    "masked_spans": [
+      "ClueAnchor"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一比较问句询问两文各自覆盖的失效环节；单篇均无法回答对方，需两篇承重事实；仅点比较维度，无结论或数字泄漏。",
+      "source": "p2r6_semantic_reply_1.md"
+    }
+  },
+  {
+    "pid": "RP63",
+    "usable": true,
+    "query": "扩充疾病本体及额外关联与结合临床记录训练，在改善医学知识图谱嵌入表现上的收益侧重点有何不同？",
+    "answer": "在医学知识图谱嵌入中，丰富疾病本体语义仅带来小幅提升，而增加跨本体关联影响更大，且链接预测方法更能利用图谱语义并总体优于节点对分类；KEEP则先由知识图谱生成嵌入，再用患者记录做正则化训练，在保留本体关系的同时吸收真实世界经验模式，并兼顾多任务应用和较低计算需求。两者分别侧重图谱结构语义的扩充与临床实证数据的融合。",
+    "quote1": "enriching the semantic representation of diseases slightly improves performance",
+    "quote2": "adaptively integrate empirical patterns while preserving ontological relationships",
+    "note": "",
+    "A_doc": "arxiv:2504.08445",
+    "B_doc": "arxiv:2510.05049",
+    "acc1": [
+      883
+    ],
+    "acc2": [
+      891
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "须同时用本体扩充收益与KEEP临床融合事实作答；问句只列方案与比较维度，未泄漏小幅提升、额外关联影响更大等结论。",
+      "source": "p2r6_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "RP65",
+    "usable": true,
+    "query": "主动话题转移框架与多粒度记忆系统在利用历史对话信息上的侧重点有何不同？",
+    "answer": "主动话题转移框架以检索增强方式先总结并检索历史主题，再检测并生成话题转移，使对话在合适时机转向相关历史主题；多粒度记忆系统则针对单一粒度切分检索的不足，用高斯混合模型关联新旧记忆，并通过熵路由器选择合适粒度、再由大模型过滤检索结果，以兼顾信息完整性与噪声控制。前者侧重于主动对话的话题引导，后者侧重于长期记忆的关联与自适应选取。",
+    "quote1": "designed to steer dialogues towards relevant historical topics at the right time",
+    "quote2": "employs Gaussian Mixture Models to cluster and associate new memories with historical ones",
+    "note": "",
+    "A_doc": "arxiv:2503.05150",
+    "B_doc": "arxiv:2505.19549",
+    "acc1": [
+      973
+    ],
+    "acc2": [
+      1014
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "需结合text1的话题转移RAG框架与text2的GMM/熵路由记忆机制作对比；问句仅含方法名与维度，未说出机制或结论。",
+      "source": "p2r6_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "RP66",
+    "usable": true,
+    "query": "低资源机器翻译中，DALI与Tulun在领域适配策略上有何不同？",
+    "answer": "在仅有宗教平行语料、双语词典和高资源目标领域单语语料的设定下，所测领域适配方法效果不一，其中最简单的DALI最有效，但人工评价仍提示需要更细致研究；Tulun则将神经机器翻译与大模型后编辑结合，由术语表和翻译记忆引导，无需模型微调，并在医疗、救灾等任务上较基线提高16.90至22.41个ChrF++点。两者分别体现资源受限设定下的简单适配方法选择与可协作的术语感知后编辑路线。",
+    "quote1": "the simplest one, DALI, being most effective",
+    "quote2": "combining neural MT with large language model (LLM)-based post-editing",
+    "note": "",
+    "A_doc": "arxiv:2412.00966",
+    "B_doc": "arxiv:2505.18683",
+    "acc1": [
+      457
+    ],
+    "acc2": [
+      436,
+      437
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 5,
+    "max_token_run": 0,
+    "masked_spans": [
+      "TULUN",
+      "DALI"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一维度对比两方法适配策略，缺任一篇均无法完整回答；未说出DALI最有效或LLM后编辑等结论。",
+      "source": "p2r6_semantic_reply_7.md"
+    }
+  },
+  {
+    "pid": "RP67",
+    "usable": true,
+    "query": "多智能体联合优化与紧凑线索选择在改进检索增强生成流程时的优化取向有何不同？",
+    "answer": "多智能体联合优化把查询改写、检索、过滤和答案生成等模块视为协同智能体，以最终答案质量等统一奖励协调其目标；紧凑线索选择则采用最大提取与最小充分线索的取向，通过线索抽取、重排和截断为模型提供最少但充分的证据。前者侧重模块目标对齐与整体准确率，后者在保持问答提升的同时侧重降低推理成本与延迟。",
+    "quote1": "harmonize all agents' goals toward a unified reward",
+    "quote2": "minimizing reasoning costs by truncating to the smallest sufficient clues set",
+    "note": "",
+    "A_doc": "arxiv:2501.15228",
+    "B_doc": "arxiv:2502.11811",
+    "acc1": [
+      57,
+      58
+    ],
+    "acc2": [
+      71
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别支撑统一奖励对齐与最小充分线索，缺一不可；问句未给出优化结论或数字。",
+      "source": "p2r6_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "RP70",
+    "usable": true,
+    "query": "显式推理模型使用链式思维提示的准确率收益和计算开销，与LRMs的推理效率与结果质量相比有何共同问题？",
+    "answer": "大型推理模型在简单问题上会生成不必要地冗长的推理链，许多模型虽有较高链式思维质量却效率偏低；显式推理模型接受链式思维提示时准确率往往只有边际收益甚至没有提升，却显著增加生成时间和词元消耗，两者都呈现推理质量或形式上更长的思考与成本效率不匹配的问题。",
+    "quote1": "While many LRMs demonstrate high CoT quality, several suffer from low efficiency.",
+    "quote2": "CoT prompting often results in only marginal, if any, gains in answer accuracy.",
+    "note": "",
+    "A_doc": "arxiv:2505.22113",
+    "B_doc": "arxiv:2506.07142",
+    "acc1": [
+      641
+    ],
+    "acc2": [
+      609
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 4,
+    "max_token_run": 0,
+    "masked_spans": [
+      "LRMs"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一共同问题比较，需合并LRMs过度思考与CoT提示边际收益两文事实；问句仅列比较维度，未断言结论或数字。",
+      "source": "p2r6_semantic_reply_1.md"
+    }
+  },
+  {
+    "pid": "RP71",
+    "usable": true,
+    "query": "对比提示干预与嵌入空间几何分析在判断句子嵌入质量上的侧重点有何不同？",
+    "answer": "前者通过对比辅助提示引导现有提示编码句子核心语义、减少非必要信息，从而提升现有基于提示的方法在STS任务和下游分类上的表现；后者考察不同方式得到的句子嵌入，发现其嵌入空间的余弦几何不能预测多项任务上的相对表现，语言信息更多体现在不同维度的加权组合中。",
+    "quote1": "CP can steer existing prompts to encode the core semantics of the sentence",
+    "quote2": "geometry of their embedding space is not predictive of their relative performances",
+    "note": "",
+    "A_doc": "arxiv:2505.12831",
+    "B_doc": "arxiv:2509.01606",
+    "acc1": [
+      1465
+    ],
+    "acc2": [
+      1436
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别对应对比提示与几何分析，须合读才能比较侧重点；问句仅点方法及比较维度，未泄漏编码核心语义或几何不可预测等结论。",
+      "source": "p2r6_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "RP72",
+    "usable": true,
+    "query": "在RAG流程中，参数知识与检索知识的协调和输入查询的变化分别作用于哪个环节？",
+    "answer": "参数知识与检索知识的协调问题出现在生成前，模型在两类知识冲突或不可靠时难以平衡，可用BRIDGE选择信任内部知识、外部知识或拒答；输入查询变化则作用于查询和检索层面，轻微变化就可能使常用检索器明显退化，并影响端到端问答。",
+    "quote1": "models often fail to balance parametric (internal) and retrieved (external) knowledge",
+    "quote2": "commonly used retrievers can degrade significantly even under minor query variations.",
+    "note": "",
+    "A_doc": "arxiv:2505.17118",
+    "B_doc": "arxiv:2507.06956",
+    "acc1": [
+      80
+    ],
+    "acc2": [
+      16
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "一篇答生成前的知识协调、一篇答查询与检索层变化，须合答；问句未断言失衡或检索退化等引文结论。",
+      "source": "p2r6_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "RP73",
+    "usable": true,
+    "query": "Finetune-RAG与Zero-RAG在缓解检索知识干扰时，对模型适配和外部语料处理的侧重点有何不同？",
+    "answer": "Finetune-RAG通过模仿真实不完美检索的RAG训练数据微调模型，以抵制无关检索内容引发的幻觉，并使事实准确率比基座模型提高21.2%；Zero-RAG则用Mastery-Score裁剪外部语料中的冗余知识，再以查询路由器和噪声容忍调优减少无关文档干扰、更多利用模型内部知识，实现约30%的语料裁剪和22%的检索加速。",
+    "quote1": "Finetune-RAG improves factual accuracy by 21.2% over the base model.",
+    "quote2": "Zero-RAG prunes the Wikipedia corpus by 30\\% and accelerates the retrieval stage by 22\\%",
+    "note": "",
+    "A_doc": "arxiv:2505.10792",
+    "B_doc": "arxiv:2511.00505",
+    "acc1": [
+      34
+    ],
+    "acc2": [
+      40
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 12,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Finetune-RAG",
+      "Zero-RAG"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "Finetune-RAG微调与Zero-RAG语料裁剪分载于两篇，均必需；未泄露21.2%、30%、22%等结果数字或结论。",
+      "source": "p2r6_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "RP74",
+    "usable": true,
+    "query": "在文本嵌入适配中，结合提示工程与对比微调的方案和采用自监督增强的方案在数据条件与适用表现上有何不同？",
+    "answer": "结合提示工程并基于合成正例做对比微调的方案，通过适配解码器LLM的聚合方式、任务提示和文本级增强来形成竞争性的聚类嵌入；采用自监督增强的方案则比较数据增强策略，发现裁剪明显优于随机失活，且域内短时微调即可得到高质量嵌入，但域外数据上仍明显低于监督先进模型。",
+    "quote1": "resource-efficient contrastive fine-tuning on synthetically generated positive pairs",
+    "quote2": "cropping augmentation strongly outperforms the dropout-based approach.",
+    "note": "",
+    "A_doc": "arxiv:2507.22729",
+    "B_doc": "arxiv:2508.03453",
+    "acc1": [
+      1451,
+      1452
+    ],
+    "acc2": [
+      1445
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 1,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "合成正例对比微调与自监督增强分属两篇，缺一不可；问句仅指方案及数据/表现维度，未泄漏裁剪优于失活等结论。",
+      "source": "p2r6_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "RP75",
+    "usable": true,
+    "query": "长文档分块重排与科学检索紧凑特征重排方案在候选覆盖和细粒度相关性上的取舍有何不同？",
+    "answer": "分块重排把文档切成短块离线编码，以查询—块相似度聚合和Top-k交互精化降低长文档交叉编码开销并提升排序，同时暴露贡献块；紧凑特征重排则离线提取类别、章节、关键词等特征先扩大候选覆盖，再对入选候选全文精排，从而提升科学检索表现。",
+    "quote1": "block representations substantially improve over single-vector encoders",
+    "quote2": "CoRank significantly improves reranking performance across different LLM backbones",
+    "note": "",
+    "A_doc": "arxiv:2501.17039",
+    "B_doc": "arxiv:2505.13757",
+    "acc1": [
+      112
+    ],
+    "acc2": [
+      153
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 0,
+    "max_token_run": 0,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单问句比较两种重排取舍，两篇事实均承重；仅提主题与维度，未给出结论或数字。",
+      "source": "p2r6_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "RP76",
+    "usable": true,
+    "query": "TaciTree的层级摘要检索与MemGAS的多粒度记忆选择在长期对话历史的信息组织与检索方式上有何不同？",
+    "answer": "TaciTree把长期对话历史组织成多级摘要树，并通过逐层选择相关细节的检索方式处理隐式上下文依赖；MemGAS则构造多粒度记忆单元，用高斯混合模型关联新旧记忆，并由熵路由器按查询自适应选择粒度后再经LLM过滤，在多个长期记忆基准的问答和检索上优于现有方法。",
+    "quote1": "models refine their search by progressively selecting relevant details",
+    "quote2": "MemGAS outperforms state-of-the-art methods on both question answer and retrieval tasks",
+    "note": "",
+    "A_doc": "arxiv:2503.07018",
+    "B_doc": "arxiv:2505.19549",
+    "acc1": [
+      960
+    ],
+    "acc2": [
+      1015
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 8,
+    "max_token_run": 0,
+    "masked_spans": [
+      "TaciTree",
+      "MemGAS"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别给出TaciTree层级逐层检索与MemGAS多粒度选择，缺一不可；仅点方法名与比较维度，未泄露引文机制或性能结论。",
+      "source": "p2r6_semantic_reply_3.md"
+    }
+  }
+]

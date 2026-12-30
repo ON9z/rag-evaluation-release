@@ -1,0 +1,1281 @@
+{
+  "meta": {
+    "definition_version": "rag-def-v3-20261224",
+    "prereg": "p2r16_prereg.md",
+    "design_label": "heldout_query_checkpoint_n8",
+    "blind_to_trigger_evidence": false,
+    "p2r13_result_visible": true,
+    "p2r15_result_visible": true,
+    "design_origin": "post_hoc_after_p2r15_result",
+    "researcher_df": "unaccounted_post_hoc_design_selection",
+    "inference_status": "exploratory_only",
+    "mcnemar_p": null,
+    "confirmatory_supported": 0,
+    "raw_sha256": "e54f405556eb6159b19917968a8aed5051e6657bf8c73cc816a3ed889885718f",
+    "notes": "exact counts only; no p/bootstrap/CI/topic inference; n=8; same corpus/author; 1 bank doc overlap; blind=false"
+  },
+  "arm_summaries": {
+    "BASE": {
+      "arm": "BASE",
+      "n": 8,
+      "units": 16,
+      "all5": 3,
+      "all10": 6,
+      "unit_recall_micro@5_pct": 50.0,
+      "any5": 5,
+      "doc_represented@5": 6,
+      "candidate_all@100": 8
+    },
+    "RERANK": {
+      "arm": "RERANK",
+      "n": 8,
+      "units": 16,
+      "all5": 5,
+      "all10": 7,
+      "unit_recall_micro@5_pct": 81.25,
+      "any5": 8,
+      "doc_represented@5": 8,
+      "candidate_all@100": 8
+    },
+    "FUSE": {
+      "arm": "FUSE",
+      "n": 8,
+      "units": 16,
+      "all5": 4,
+      "all10": 8,
+      "unit_recall_micro@5_pct": 75.0,
+      "any5": 8,
+      "doc_represented@5": 8,
+      "candidate_all@100": 8
+    }
+  },
+  "rows": {
+    "BASE": {
+      "HQ32": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 0,
+        "any5": 0,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": false
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 7,
+          "B": 6
+        },
+        "first_rank_top100": {
+          "A": 7,
+          "B": 6
+        },
+        "top5_ids": [
+          1224,
+          1225,
+          1195,
+          1158,
+          1185
+        ],
+        "top10_ids": [
+          1224,
+          1225,
+          1195,
+          1158,
+          1185,
+          1194,
+          1223,
+          1159,
+          1157,
+          1181
+        ]
+      },
+      "HQ33": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": false
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 6
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 6
+        },
+        "top5_ids": [
+          615,
+          614,
+          613,
+          599,
+          616
+        ],
+        "top10_ids": [
+          615,
+          614,
+          613,
+          599,
+          616,
+          598,
+          597,
+          623,
+          605,
+          612
+        ]
+      },
+      "HQ34": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 0,
+        "any5": 0,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": false
+        },
+        "cov10_dict": {
+          "A": false,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 18,
+          "B": 7
+        },
+        "first_rank_top100": {
+          "A": 18,
+          "B": 7
+        },
+        "top5_ids": [
+          634,
+          633,
+          678,
+          673,
+          665
+        ],
+        "top10_ids": [
+          634,
+          633,
+          678,
+          673,
+          665,
+          646,
+          632,
+          647,
+          642,
+          664
+        ]
+      },
+      "HQ35": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 2
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 2
+        },
+        "top5_ids": [
+          1026,
+          1023,
+          1028,
+          1221,
+          1027
+        ],
+        "top10_ids": [
+          1026,
+          1023,
+          1028,
+          1221,
+          1027,
+          1222,
+          1021,
+          1025,
+          1022,
+          1020
+        ]
+      },
+      "HQ36": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 5
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 5
+        },
+        "top5_ids": [
+          908,
+          907,
+          159,
+          905,
+          997
+        ],
+        "top10_ids": [
+          908,
+          907,
+          159,
+          905,
+          997,
+          158,
+          160,
+          906,
+          909,
+          161
+        ]
+      },
+      "HQ38": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 0,
+        "any5": 0,
+        "docrep5": 0,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": false
+        },
+        "cov10_dict": {
+          "A": false,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 21,
+          "B": 6
+        },
+        "first_rank_top100": {
+          "A": 21,
+          "B": 6
+        },
+        "top5_ids": [
+          1032,
+          536,
+          537,
+          538,
+          70
+        ],
+        "top10_ids": [
+          1032,
+          536,
+          537,
+          538,
+          70,
+          1045,
+          1046,
+          539,
+          71,
+          1047
+        ]
+      },
+      "HQ39": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 6,
+          "B": 2
+        },
+        "first_rank_top100": {
+          "A": 6,
+          "B": 2
+        },
+        "top5_ids": [
+          641,
+          642,
+          126,
+          634,
+          643
+        ],
+        "top10_ids": [
+          641,
+          642,
+          126,
+          634,
+          643,
+          668,
+          640,
+          651,
+          660,
+          211
+        ]
+      },
+      "HQ40": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 2,
+          "B": 1
+        },
+        "first_rank_top100": {
+          "A": 2,
+          "B": 1
+        },
+        "top5_ids": [
+          760,
+          785,
+          784,
+          786,
+          761
+        ],
+        "top10_ids": [
+          760,
+          785,
+          784,
+          786,
+          761,
+          783,
+          802,
+          759,
+          758,
+          757
+        ]
+      }
+    },
+    "RERANK": {
+      "HQ32": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 4
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 4
+        },
+        "top5_ids": [
+          1223,
+          1225,
+          1222,
+          1194,
+          1224
+        ],
+        "top10_ids": [
+          1223,
+          1225,
+          1222,
+          1194,
+          1224,
+          1195,
+          1207,
+          1233,
+          1157,
+          1167
+        ]
+      },
+      "HQ33": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": false
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 8
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 8
+        },
+        "top5_ids": [
+          615,
+          613,
+          597,
+          623,
+          608
+        ],
+        "top10_ids": [
+          615,
+          613,
+          597,
+          623,
+          608,
+          599,
+          612,
+          598,
+          620,
+          707
+        ]
+      },
+      "HQ34": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 2,
+          "B": 3
+        },
+        "first_rank_top100": {
+          "A": 2,
+          "B": 3
+        },
+        "top5_ids": [
+          678,
+          679,
+          632,
+          633,
+          634
+        ],
+        "top10_ids": [
+          678,
+          679,
+          632,
+          633,
+          634,
+          667,
+          680,
+          646,
+          591,
+          647
+        ]
+      },
+      "HQ35": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 4
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 4
+        },
+        "top5_ids": [
+          1026,
+          1027,
+          1028,
+          1023,
+          1021
+        ],
+        "top10_ids": [
+          1026,
+          1027,
+          1028,
+          1023,
+          1021,
+          1227,
+          1222,
+          1025,
+          728,
+          1231
+        ]
+      },
+      "HQ36": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 2,
+          "B": 3
+        },
+        "first_rank_top100": {
+          "A": 2,
+          "B": 3
+        },
+        "top5_ids": [
+          907,
+          908,
+          997,
+          998,
+          905
+        ],
+        "top10_ids": [
+          907,
+          908,
+          997,
+          998,
+          905,
+          909,
+          995,
+          159,
+          906,
+          365
+        ]
+      },
+      "HQ38": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 8,
+          "B": 3
+        },
+        "first_rank_top100": {
+          "A": 8,
+          "B": 3
+        },
+        "top5_ids": [
+          1047,
+          1032,
+          1045,
+          1043,
+          673
+        ],
+        "top10_ids": [
+          1047,
+          1032,
+          1045,
+          1043,
+          673,
+          937,
+          964,
+          1031,
+          1046,
+          1027
+        ]
+      },
+      "HQ39": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 3,
+          "B": 2
+        },
+        "first_rank_top100": {
+          "A": 3,
+          "B": 2
+        },
+        "top5_ids": [
+          641,
+          642,
+          668,
+          670,
+          690
+        ],
+        "top10_ids": [
+          641,
+          642,
+          668,
+          670,
+          690,
+          634,
+          640,
+          1061,
+          659,
+          689
+        ]
+      },
+      "HQ40": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": false,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 18,
+          "B": 1
+        },
+        "first_rank_top100": {
+          "A": 18,
+          "B": 1
+        },
+        "top5_ids": [
+          760,
+          761,
+          759,
+          757,
+          783
+        ],
+        "top10_ids": [
+          760,
+          761,
+          759,
+          757,
+          783,
+          780,
+          802,
+          758,
+          700,
+          807
+        ]
+      }
+    },
+    "FUSE": {
+      "HQ32": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 3,
+          "B": 5
+        },
+        "first_rank_top100": {
+          "A": 3,
+          "B": 5
+        },
+        "top5_ids": [
+          1225,
+          1224,
+          1223,
+          1195,
+          1194
+        ],
+        "top10_ids": [
+          1225,
+          1224,
+          1223,
+          1195,
+          1194,
+          1222,
+          1157,
+          1158,
+          1228,
+          1207
+        ]
+      },
+      "HQ33": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": false
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 7
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 7
+        },
+        "top5_ids": [
+          615,
+          613,
+          597,
+          599,
+          623
+        ],
+        "top10_ids": [
+          615,
+          613,
+          597,
+          599,
+          623,
+          614,
+          598,
+          608,
+          612,
+          620
+        ]
+      },
+      "HQ34": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 8,
+          "B": 4
+        },
+        "first_rank_top100": {
+          "A": 8,
+          "B": 4
+        },
+        "top5_ids": [
+          678,
+          634,
+          633,
+          632,
+          646
+        ],
+        "top10_ids": [
+          678,
+          634,
+          633,
+          632,
+          646,
+          665,
+          647,
+          679,
+          667,
+          673
+        ]
+      },
+      "HQ35": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 1,
+          "B": 2
+        },
+        "first_rank_top100": {
+          "A": 1,
+          "B": 2
+        },
+        "top5_ids": [
+          1026,
+          1023,
+          1028,
+          1027,
+          1021
+        ],
+        "top10_ids": [
+          1026,
+          1023,
+          1028,
+          1027,
+          1021,
+          1222,
+          1025,
+          1022,
+          730,
+          728
+        ]
+      },
+      "HQ36": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 2,
+          "B": 3
+        },
+        "first_rank_top100": {
+          "A": 2,
+          "B": 3
+        },
+        "top5_ids": [
+          907,
+          908,
+          997,
+          905,
+          159
+        ],
+        "top10_ids": [
+          907,
+          908,
+          997,
+          905,
+          159,
+          909,
+          906,
+          998,
+          158,
+          937
+        ]
+      },
+      "HQ38": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 9,
+          "B": 2
+        },
+        "first_rank_top100": {
+          "A": 9,
+          "B": 2
+        },
+        "top5_ids": [
+          1032,
+          1045,
+          1047,
+          1046,
+          1043
+        ],
+        "top10_ids": [
+          1032,
+          1045,
+          1047,
+          1046,
+          1043,
+          536,
+          1035,
+          1040,
+          1031,
+          365
+        ]
+      },
+      "HQ39": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": true,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 3,
+          "B": 2
+        },
+        "first_rank_top100": {
+          "A": 3,
+          "B": 2
+        },
+        "top5_ids": [
+          641,
+          642,
+          668,
+          634,
+          640
+        ],
+        "top10_ids": [
+          641,
+          642,
+          668,
+          634,
+          640,
+          670,
+          659,
+          660,
+          1061,
+          134
+        ]
+      },
+      "HQ40": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "cov5_dict": {
+          "A": false,
+          "B": true
+        },
+        "cov10_dict": {
+          "A": true,
+          "B": true
+        },
+        "first_rank_top50": {
+          "A": 9,
+          "B": 1
+        },
+        "first_rank_top100": {
+          "A": 9,
+          "B": 1
+        },
+        "top5_ids": [
+          760,
+          761,
+          759,
+          783,
+          784
+        ],
+        "top10_ids": [
+          760,
+          761,
+          759,
+          783,
+          784,
+          757,
+          802,
+          758,
+          785,
+          791
+        ]
+      }
+    }
+  },
+  "contrasts": {
+    "F1_FUSE_vs_BASE_all5": {
+      "arm": "FUSE",
+      "ref": "BASE",
+      "metric": "all5",
+      "n": 8,
+      "a": 2,
+      "b": 2,
+      "c": 1,
+      "d": 3,
+      "tie": 5,
+      "delta_sum": 1,
+      "b_queries": [
+        "HQ32",
+        "HQ39"
+      ],
+      "c_queries": [
+        "HQ40"
+      ],
+      "per_query": {
+        "HQ32": 1,
+        "HQ33": 0,
+        "HQ34": 0,
+        "HQ35": 0,
+        "HQ36": 0,
+        "HQ38": 0,
+        "HQ39": 1,
+        "HQ40": -1
+      },
+      "mcnemar_p": null,
+      "mcnemar_reason": "not_computed_by_design",
+      "bootstrap": "not_computed_by_design_n8"
+    },
+    "F1_FUSE_vs_BASE_all10": {
+      "arm": "FUSE",
+      "ref": "BASE",
+      "metric": "all10",
+      "n": 8,
+      "a": 6,
+      "b": 2,
+      "c": 0,
+      "d": 0,
+      "tie": 6,
+      "delta_sum": 2,
+      "b_queries": [
+        "HQ34",
+        "HQ38"
+      ],
+      "c_queries": [],
+      "per_query": {
+        "HQ32": 0,
+        "HQ33": 0,
+        "HQ34": 1,
+        "HQ35": 0,
+        "HQ36": 0,
+        "HQ38": 1,
+        "HQ39": 0,
+        "HQ40": 0
+      },
+      "mcnemar_p": null,
+      "mcnemar_reason": "not_computed_by_design",
+      "bootstrap": "not_computed_by_design_n8"
+    },
+    "F2_FUSE_vs_RERANK_all5": {
+      "arm": "FUSE",
+      "ref": "RERANK",
+      "metric": "all5",
+      "n": 8,
+      "a": 4,
+      "b": 0,
+      "c": 1,
+      "d": 3,
+      "tie": 7,
+      "delta_sum": -1,
+      "b_queries": [],
+      "c_queries": [
+        "HQ34"
+      ],
+      "per_query": {
+        "HQ32": 0,
+        "HQ33": 0,
+        "HQ34": -1,
+        "HQ35": 0,
+        "HQ36": 0,
+        "HQ38": 0,
+        "HQ39": 0,
+        "HQ40": 0
+      },
+      "mcnemar_p": null,
+      "mcnemar_reason": "not_computed_by_design",
+      "bootstrap": "not_computed_by_design_n8"
+    },
+    "F2_FUSE_vs_RERANK_all10": {
+      "arm": "FUSE",
+      "ref": "RERANK",
+      "metric": "all10",
+      "n": 8,
+      "a": 7,
+      "b": 1,
+      "c": 0,
+      "d": 0,
+      "tie": 7,
+      "delta_sum": 1,
+      "b_queries": [
+        "HQ40"
+      ],
+      "c_queries": [],
+      "per_query": {
+        "HQ32": 0,
+        "HQ33": 0,
+        "HQ34": 0,
+        "HQ35": 0,
+        "HQ36": 0,
+        "HQ38": 0,
+        "HQ39": 0,
+        "HQ40": 1
+      },
+      "mcnemar_p": null,
+      "mcnemar_reason": "not_computed_by_design",
+      "bootstrap": "not_computed_by_design_n8"
+    },
+    "F3_FUSE_vs_BASE_all10": {
+      "arm": "FUSE",
+      "ref": "BASE",
+      "metric": "all10",
+      "n": 8,
+      "a": 6,
+      "b": 2,
+      "c": 0,
+      "d": 0,
+      "tie": 6,
+      "delta_sum": 2,
+      "b_queries": [
+        "HQ34",
+        "HQ38"
+      ],
+      "c_queries": [],
+      "per_query": {
+        "HQ32": 0,
+        "HQ33": 0,
+        "HQ34": 1,
+        "HQ35": 0,
+        "HQ36": 0,
+        "HQ38": 1,
+        "HQ39": 0,
+        "HQ40": 0
+      },
+      "mcnemar_p": null,
+      "mcnemar_reason": "not_computed_by_design",
+      "bootstrap": "not_computed_by_design_n8"
+    }
+  },
+  "gold": {
+    "n_queries": 8,
+    "n_units": 16,
+    "unique_docs": 16,
+    "multi_acceptable_units": [
+      "HQ35-A",
+      "HQ40-A"
+    ],
+    "bank_doc_overlap": [
+      "arxiv:2509.14297"
+    ],
+    "topics": {
+      "11": 1,
+      "12": 2,
+      "14": 1,
+      "16": 1,
+      "17": 2,
+      "20": 1
+    }
+  },
+  "preflight": {
+    "token_stats": {
+      "n_pairs": 800,
+      "min": 34,
+      "med": 138,
+      "p95": 161,
+      "max": 196,
+      "n_gt512": 0,
+      "unique_chunks": 532,
+      "unique_chunks_gt512": 0
+    },
+    "synthetic_long_pair_tokens": 928,
+    "all_max_abs_score_diff_repeat_shuffled": 1.996755599975586e-06,
+    "top5_mismatch_repeat": [],
+    "rrf_tie_groups": 5,
+    "hand_fixture_ok": true
+  }
+}

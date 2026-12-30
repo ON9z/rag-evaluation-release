@@ -1,0 +1,332 @@
+{
+  "definition_version": "rag-def-v3-20261224",
+  "unicode_version": "16.0.0",
+  "source": "p2r10_pilot_validation.json valid clean32 minus p2r10_bank.json",
+  "pids": [
+    "HQ32",
+    "HQ33",
+    "HQ34",
+    "HQ35",
+    "HQ36",
+    "HQ38",
+    "HQ39",
+    "HQ40"
+  ],
+  "gold_verify": "16/16 sets equal; 0 empty; 1-based negative 0/16",
+  "n_queries": 8,
+  "n_units": 16,
+  "unique_docs": 16,
+  "shared_docs": {},
+  "shared_acceptable_chunks": {},
+  "multi_acceptable_units": [
+    "HQ35-A",
+    "HQ40-A"
+  ],
+  "bank_doc_overlap": [
+    "arxiv:2509.14297"
+  ],
+  "topics": {
+    "11": 1,
+    "12": 2,
+    "14": 1,
+    "16": 1,
+    "17": 2,
+    "20": 1
+  },
+  "units": [
+    {
+      "pid": "HQ32",
+      "label": "A",
+      "doc_id": "arxiv:2605.25166",
+      "quote": "series-level prior guides token-level routing during training",
+      "acceptable": [
+        1223
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 20,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ32",
+      "label": "B",
+      "doc_id": "arxiv:2606.04284",
+      "quote": "encourages sparse routing and expert diversity during training on binary preference data",
+      "acceptable": [
+        1194
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 20,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ33",
+      "label": "A",
+      "doc_id": "arxiv:2509.13148",
+      "quote": "decomposing complex tasks into simpler reasoning steps",
+      "acceptable": [
+        615
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 11,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ33",
+      "label": "B",
+      "doc_id": "arxiv:2604.15383",
+      "quote": "contrasts next-token logits from the original and slow-path views",
+      "acceptable": [
+        598
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 11,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ34",
+      "label": "A",
+      "doc_id": "arxiv:2508.10404",
+      "quote": "utilizes sparse autoencoders to identify and manipulate critical features in text",
+      "acceptable": [
+        679
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 12,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ34",
+      "label": "B",
+      "doc_id": "arxiv:2509.14297",
+      "quote": "deterministic, model-agnostic reframing framework is composed of 4 conceptual components",
+      "acceptable": [
+        632
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 12,
+      "bank_doc_overlap": true
+    },
+    {
+      "pid": "HQ35",
+      "label": "A",
+      "doc_id": "arxiv:2603.15802",
+      "quote": "natively incorporates exogenous covariates",
+      "acceptable": [
+        1026,
+        1027
+      ],
+      "n_acceptable": 2,
+      "topic_batch": 17,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ35",
+      "label": "B",
+      "doc_id": "arxiv:2604.08400",
+      "quote": "multivariate time series forecasting problem as a series of scalar regression problems",
+      "acceptable": [
+        1023
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 17,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ36",
+      "label": "A",
+      "doc_id": "arxiv:2509.03800",
+      "quote": "language model rewrites and introduce a Radiology Semantic Matching Bank",
+      "acceptable": [
+        908
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 16,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ36",
+      "label": "B",
+      "doc_id": "arxiv:2510.15042",
+      "quote": "addresses the domain shift between long reports and short textual prompts",
+      "acceptable": [
+        997
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 16,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ38",
+      "label": "A",
+      "doc_id": "arxiv:2502.03264",
+      "quote": "learning time granularity-aware representations",
+      "acceptable": [
+        1031
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 17,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ38",
+      "label": "B",
+      "doc_id": "arxiv:2506.07584",
+      "quote": "enables fine-grained modeling of variable time intervals",
+      "acceptable": [
+        1045
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 17,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ39",
+      "label": "A",
+      "doc_id": "arxiv:2502.09638",
+      "quote": "a human jailbreaks a refusal-trained LLM to make it willing to jailbreak itself or other LLMs",
+      "acceptable": [
+        668
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 12,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ39",
+      "label": "B",
+      "doc_id": "arxiv:2505.13527",
+      "quote": "converting harmful natural language prompts into formal logical expressions",
+      "acceptable": [
+        642
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 12,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ40",
+      "label": "A",
+      "doc_id": "arxiv:2605.29727",
+      "quote": "selects the verification budget that maximizes an online speedup estimate",
+      "acceptable": [
+        785,
+        786
+      ],
+      "n_acceptable": 2,
+      "topic_batch": 14,
+      "bank_doc_overlap": false
+    },
+    {
+      "pid": "HQ40",
+      "label": "B",
+      "doc_id": "arxiv:2612.38485",
+      "quote": "optimizes the two key verification operations, attention and gated delta net",
+      "acceptable": [
+        760
+      ],
+      "n_acceptable": 1,
+      "topic_batch": 14,
+      "bank_doc_overlap": false
+    }
+  ],
+  "queries": [
+    {
+      "pid": "HQ32",
+      "query": "AME-TS与稀疏MoE奖励模型在专家路由的训练引导方式上有何不同？",
+      "A_doc": "arxiv:2605.25166",
+      "B_doc": "arxiv:2606.04284",
+      "acc1": [
+        1223
+      ],
+      "acc2": [
+        1194
+      ]
+    },
+    {
+      "pid": "HQ33",
+      "query": "SSEU-Bench提出的Chain-of-Thought与TCD在提升LALMs音频理解的作用环节上有何不同？",
+      "A_doc": "arxiv:2509.13148",
+      "B_doc": "arxiv:2604.15383",
+      "acc1": [
+        615
+      ],
+      "acc2": [
+        598
+      ]
+    },
+    {
+      "pid": "HQ34",
+      "query": "SFPF与HILL在生成越狱输入时所利用的信息有何不同？",
+      "A_doc": "arxiv:2508.10404",
+      "B_doc": "arxiv:2509.14297",
+      "acc1": [
+        679
+      ],
+      "acc2": [
+        632
+      ]
+    },
+    {
+      "pid": "HQ35",
+      "query": "ApolloPFN与TabPFN-TS在把时间序列预测适配为PFN方面有何不同？",
+      "A_doc": "arxiv:2603.15802",
+      "B_doc": "arxiv:2604.08400",
+      "acc1": [
+        1026,
+        1027
+      ],
+      "acc2": [
+        1023
+      ]
+    },
+    {
+      "pid": "HQ36",
+      "query": "MedVista3D与COLIPRI在处理放射学报告文本差异方面采用何种不同机制？",
+      "A_doc": "arxiv:2509.03800",
+      "B_doc": "arxiv:2510.15042",
+      "acc1": [
+        908
+      ],
+      "acc2": [
+        997
+      ]
+    },
+    {
+      "pid": "HQ38",
+      "query": "GTM与MIRA在应对时间分辨率差异方面采用了何种不同机制？",
+      "A_doc": "arxiv:2502.03264",
+      "B_doc": "arxiv:2506.07584",
+      "acc1": [
+        1031
+      ],
+      "acc2": [
+        1045
+      ]
+    },
+    {
+      "pid": "HQ39",
+      "query": "J2攻击者与LogiBreak在突破LLM安全限制的策略上有何不同？",
+      "A_doc": "arxiv:2502.09638",
+      "B_doc": "arxiv:2505.13527",
+      "acc1": [
+        668
+      ],
+      "acc2": [
+        642
+      ]
+    },
+    {
+      "pid": "HQ40",
+      "query": "Bastion与PASTree在控制树状候选验证成本方面采用了何种不同机制？",
+      "A_doc": "arxiv:2605.29727",
+      "B_doc": "arxiv:2612.38485",
+      "acc1": [
+        785,
+        786
+      ],
+      "acc2": [
+        760
+      ]
+    }
+  ]
+}

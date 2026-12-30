@@ -1,0 +1,56 @@
+[
+  {
+    "batch": 1,
+    "expected": [
+      "P2R36C005",
+      "P2R36C004",
+      "P2R36C008",
+      "P2R36C001"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r36_author_reply_1.md",
+        "stderr_tail": ""
+      }
+    ]
+  },
+  {
+    "batch": 2,
+    "expected": [
+      "P2R36C002",
+      "P2R36C003",
+      "P2R36C006",
+      "P2R36C007"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r36_author_reply_2.md",
+        "stderr_tail": ""
+      }
+    ]
+  },
+  {
+    "batch": 3,
+    "expected": [
+      "P2R36C009"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r36_author_reply_3.md",
+        "stderr_tail": ""
+      }
+    ]
+  }
+]

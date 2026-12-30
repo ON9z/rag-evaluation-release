@@ -1,0 +1,515 @@
+{
+  "summary": {
+    "pass": 13,
+    "excluded_unusable": 7,
+    "excluded_deterministic": 0
+  },
+  "pass_pids": [
+    "P2R28C001",
+    "P2R28C003",
+    "P2R28C006",
+    "P2R28C008",
+    "P2R28C009",
+    "P2R28C010",
+    "P2R28C011",
+    "P2R28C013",
+    "P2R28C014",
+    "P2R28C015",
+    "P2R28C016",
+    "P2R28C019",
+    "P2R28C020"
+  ],
+  "items": {
+    "P2R28C001": {
+      "pid": "P2R28C001",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 82,
+          "nonwhite": 71,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 89,
+          "nonwhite": 72,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 61,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C002": {
+      "pid": "P2R28C002",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别涉及驾驶世界动作模型与LLM自适应级联，只有宽泛AI主题重合，无可验证共同维度。"
+    },
+    "P2R28C003": {
+      "pid": "P2R28C003",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 44,
+          "nonwhite": 36,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 85,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 44,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C004": {
+      "pid": "P2R28C004",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别讨论推荐语义ID分词与自我改进调用预算分配，缺少共同可比较维度"
+    },
+    "P2R28C005": {
+      "pid": "P2R28C005",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别涉及长期记忆保留和混合文档-表格RAG时延，仅有宽泛RAG主题重合，无共同评价维度或可验证互补关系。"
+    },
+    "P2R28C006": {
+      "pid": "P2R28C006",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 58,
+          "nonwhite": 50,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 64,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 75,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 5,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C007": {
+      "pid": "P2R28C007",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅同属语言模型，分别讨论扩散模型隐状态提示恢复与重试时是否展示推理，无共同维度。"
+    },
+    "P2R28C008": {
+      "pid": "P2R28C008",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 87,
+          "nonwhite": 77,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 63,
+          "nonwhite": 56,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 64,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C009": {
+      "pid": "P2R28C009",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 77,
+          "nonwhite": 67,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 64,
+          "nonwhite": 56,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 45,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C010": {
+      "pid": "P2R28C010",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 70,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 73,
+          "nonwhite": 64,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 42,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C011": {
+      "pid": "P2R28C011",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 85,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 67,
+          "nonwhite": 60,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 24,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 4,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C012": {
+      "pid": "P2R28C012",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇考察廉价分类器与大模型分流是否划算，另一篇考察推理对多语言事实准确率的影响，无直接关系。"
+    },
+    "P2R28C013": {
+      "pid": "P2R28C013",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 37,
+          "nonwhite": 33,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 76,
+          "nonwhite": 67,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 46,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 7
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C014": {
+      "pid": "P2R28C014",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 66,
+          "nonwhite": 58,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 86,
+          "nonwhite": 73,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 51,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 3,
+        "lcs_q_q2": 4
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C015": {
+      "pid": "P2R28C015",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 43,
+          "nonwhite": 37,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 37,
+          "nonwhite": 32,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 64,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C016": {
+      "pid": "P2R28C016",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 59,
+          "nonwhite": 50,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 64,
+          "nonwhite": 56,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 43,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 3
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C017": {
+      "pid": "P2R28C017",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅同属智能体，一篇讲持久触发运行时，一篇讲企业红队评测，缺少共同维度。"
+    },
+    "P2R28C018": {
+      "pid": "P2R28C018",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "一篇构建立体几何多模态数据与基准，另一篇提出几何感知优化器，仅共享“几何”字面主题。"
+    },
+    "P2R28C019": {
+      "pid": "P2R28C019",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 76,
+          "nonwhite": 63,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 63,
+          "nonwhite": 55,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 48,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 1
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R28C020": {
+      "pid": "P2R28C020",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 91,
+          "nonwhite": 77,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 65,
+          "nonwhite": 56,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 37,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    }
+  }
+}

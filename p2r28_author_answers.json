@@ -1,0 +1,185 @@
+{
+  "n": 20,
+  "answers": {
+    "P2R28C020": {
+      "pid": "P2R28C020",
+      "usable": true,
+      "query": "Reelvolve与Evo4D用程序或代码约束视频生成的核心机制有何不同？",
+      "answer": "Reelvolve依靠分层程序进化，用自身实验证据决定修订粒度，并通过程序与知识的双重继承保留有效能力，使代码与视频模型之间的控制分工随经验演化；Evo4D把世界显式表示为可执行的4D场景程序，由编码智能体补全未见区域与动态、独立评论智能体审计并回送修正，再渲染代理视频供视频模型生成。",
+      "quote1": "the agent uses evidence from its own experiments to choose the granularity of its revisions",
+      "quote2": "represents the world explicitly as an executable 4D scene program",
+      "note": ""
+    },
+    "P2R28C017": {
+      "pid": "P2R28C017",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅同属智能体，一篇讲持久触发运行时，一篇讲企业红队评测，缺少共同维度。"
+    },
+    "P2R28C008": {
+      "pid": "P2R28C008",
+      "usable": true,
+      "query": "CoDiA与采用Context Comparative Strategist的搜索广告图像生成方法在利用点击表现信号上有何不同？",
+      "answer": "CoDiA直接从图文配对中建模降偏点击率反馈，并用MGRPO联合优化AR规划器和扩散渲染器以贴近用户偏好；采用Context Comparative Strategist的搜索广告方法则先预测生成候选项的点击率排序，再把排序转为相对奖励供GRPO生成更高预期点击率的图像。",
+      "quote1": "we directly model reduced-bias click-through rate (CTR) feedback from image-title pairs",
+      "quote2": "predicting the click-through rate ranking of generated rollouts",
+      "note": ""
+    },
+    "P2R28C007": {
+      "pid": "P2R28C007",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅同属语言模型，分别讨论扩散模型隐状态提示恢复与重试时是否展示推理，无共同维度。"
+    },
+    "P2R28C013": {
+      "pid": "P2R28C013",
+      "usable": true,
+      "query": "D/E/P工具调用分类架构与Decorum在相对仅靠指令或提示的控制方式上有何共同比较结论？",
+      "answer": "两者都表明代码级强制或可执行规则比仅靠指令或提示更可靠：D/E/P工具调用分类架构的强制执行拦截了全部223次尝试，而仅靠指令时遵从情况随模型而不一致；Decorum的规则演化也优于基于提示的演化。",
+      "quote1": "enforcement blocked all 223 attempts.",
+      "quote2": "Decorum with rule evolution beats out performs using prompt-based evolution.",
+      "note": ""
+    },
+    "P2R28C014": {
+      "pid": "P2R28C014",
+      "usable": true,
+      "query": "GreenEdge与Hate Detection Suite在运行表现与计算资源代价的关系上有何不同？",
+      "answer": "GreenEdge追求多摄与NPU加速带来的吞吐，NPU双摄达到最高9.79 FPS，但最高负载下延迟、队列和内存压力上升，呈现运行表现与资源代价的取舍；Hate Detection Suite的最佳分类器在反犹主义分类上比前沿模型高20%，同时成本低于其5%、延迟为其10%，表现为运行表现提升并伴随更低资源代价。",
+      "quote1": "exposing increased latency and transient queue and memory pressure",
+      "quote2": "20% better than frontier models at antisemitism classification at under 5% of the cost",
+      "note": ""
+    },
+    "P2R28C015": {
+      "pid": "P2R28C015",
+      "usable": true,
+      "query": "GIFGen-Bench的评测结果与variety debt所刻画的情况，在图像生成评价指标与关键质量属性的关系上有何共同发现？",
+      "answer": "GIFGen-Bench发现跨帧一致性和帧质量好并不保证受控运动，长序列对运动的损害大于一致性；variety debt则显示准确率和pass@k会漏掉正确图像多样性的流失。二者共同说明常规或单一指标不能覆盖生成质量的其他关键维度。",
+      "quote1": "good frames do not ensure controlled motion",
+      "quote2": "Accuracy and pass@$k$ miss this loss.",
+      "note": ""
+    },
+    "P2R28C009": {
+      "pid": "P2R28C009",
+      "usable": true,
+      "query": "CodeVFX与Code2Pref在把可执行程序表示用于生成流程时所服务的目标上有何不同？",
+      "answer": "CodeVFX把特效时序、位置和外观编码为可执行Three.js程序，以渲染代理指导扩散生成并在多轮编辑中保留既有创作决定，目标是可控且可编辑的视觉特效生成；Code2Pref则利用可编辑的SVG程序从提示推导约束，通过受控编辑或约束排序生成并筛选偏好对，为奖励模型提供训练信号，目标是构造多模态偏好数据。",
+      "quote1": "encode an effect's timing, placement, and appearance in an executable program",
+      "quote2": "generates preference pairs through controlled edits of a program",
+      "note": ""
+    },
+    "P2R28C019": {
+      "pid": "P2R28C019",
+      "usable": true,
+      "query": "聚焦爬虫中的通用决策模型与WebGraph中基于LLM的链接判别在筛选有价值网页链接时有何不同？",
+      "answer": "通用决策模型在链接地址不含语言代码且链接文本不是目标语言时，对链接的排序提升最明显，弥补了廉价评分器没有直接信号的情形；WebGraph的LLM判别发现多数超链接具有语义相关性，却只有约一半提供真正互补的语境，并通过边评分器压低检索邻居中的高重叠。前者依靠在语言线索缺失时仍能判断链接指向目标语言页面，后者重在区分语义相关与额外信息价值。",
+      "quote1": "rank links much better when the link address carries no code of the language",
+      "quote2": "only half of linked pairs offer genuinely complementary context",
+      "note": ""
+    },
+    "P2R28C005": {
+      "pid": "P2R28C005",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别涉及长期记忆保留和混合文档-表格RAG时延，仅有宽泛RAG主题重合，无共同评价维度或可验证互补关系。"
+    },
+    "P2R28C016": {
+      "pid": "P2R28C016",
+      "usable": true,
+      "query": "在长上下文并行投机解码中，LEND与DSparse利用目标模型KV缓存的机制有何差异？",
+      "answer": "LEND让草稿层关注最近词元，并通过目标模型注意力头的冻结副本读取其KV缓存中的远距离上下文；DSparse则用离线选择的四个目标模型注意力头定位连续的KV片段，并将检索到的键的旋转位置与即将生成的草稿位置对齐，使草稿层同时关注局部上下文和有限检索项。两者都借用目标模型注意力头补足局部草稿器，但LEND以冻结副本充当远端读者，DSparse采用按轮稀疏检索并显式对齐位置。",
+      "quote1": "borrow the far context through frozen copies of these heads",
+      "quote2": "Four attention heads selected offline locate contiguous KV spans",
+      "note": ""
+    },
+    "P2R28C010": {
+      "pid": "P2R28C010",
+      "usable": true,
+      "query": "ProvGauge与医学分类器的迭代证伪审计在建立审计结论可信度时分别依靠哪些机制？",
+      "answer": "ProvGauge在已知答案的案例上测量各诊断的错误率，包括Lift在植入差异下判断系统优劣及误判等价的情况，以及答案键审计对植入错误和真实键的标记；医学分类器的迭代证伪审计则组合混淆分层消融、随机方向与重训头控制、按判定结果选择下一测试的规则，并以植入标记校准来估计误报率和检出能力。前者以已知答案和植入差异直接考核多项诊断，后者把校准标记嵌入逐轮证伪流程并控制捷径与残差方向。",
+      "quote1": "We measured each diagnostic's error rates on cases with known answers.",
+      "quote2": "a planted-marker calibration that estimates the false-flag rate and power",
+      "note": ""
+    },
+    "P2R28C004": {
+      "pid": "P2R28C004",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别讨论推荐语义ID分词与自我改进调用预算分配，缺少共同可比较维度"
+    },
+    "P2R28C006": {
+      "pid": "P2R28C006",
+      "usable": true,
+      "query": "AgentBounds 与运行于 Elastic Stack 免费 Basic 许可的开源代理式 SOC 在限制代理行动范围的控制机制上有何关键差异？",
+      "answer": "AgentBounds 不让代理自行选择授权证据，而是通过独立证据采集、任务条件授权和不确定性感知执行来约束越权行为；运行于 Elastic Basic 的开源代理式 SOC 则依靠固定类型化只读工具、无 shell 的受限调查循环，以及模型无法触及且只接受单次审批的隔离服务来控制代理行动。",
+      "quote1": "runs a bounded, read-only investigation loop with no shell",
+      "quote2": "independent evidence acquisition, task-conditioned authorization",
+      "note": ""
+    },
+    "P2R28C001": {
+      "pid": "P2R28C001",
+      "usable": true,
+      "query": "在低数据视觉学习中，低阶 Hermite 预测器注入与修订后的强全参数微调基线对约束模型自由度的必要性给出了什么不同证据？",
+      "answer": "低阶 Hermite 预测器作为冻结贡献加入 logits，其泛化增益在数据或容量受限时最大，并在有限数据下优于权重衰减和 dropout，支持提供外部低复杂度结构；修订后的强 FFT 基线则推翻两条流水线的方法排序，把 PEFT 优势从最高 8.6 点缩至至多 1.3 点，削弱了把限制可训练参数视为低数据适配必要条件的依据，并使强 FFT 与小型从头训练网络的集成具有高准确率和低额外推理成本。",
+      "quote1": "gives the largest improvements in generalisation when data or capacity are limited",
+      "quote2": "reduce PEFT's advantage from as much as 8.6 points to at most 1.3 points in the other two",
+      "note": ""
+    },
+    "P2R28C003": {
+      "pid": "P2R28C003",
+      "usable": true,
+      "query": "在固定搜索预算下，Onset 与 SIEVE-Guard 所处理的不确定性来源有何差异？",
+      "answer": "Onset 针对用户意图的多重解读，指出搜索查询的是语料而不是用户，因此在固定预算内先澄清可避免后续探索挤占证据检索；SIEVE-Guard 针对当前答案在继续搜索后发生判定翻转的证据脆弱性，把未来翻转预测与置信度融合用于资源分配。",
+      "quote1": "a search queries the corpus and not the user",
+      "quote2": "predict whether, when, and in which correctness direction the verdict will first flip",
+      "note": ""
+    },
+    "P2R28C002": {
+      "pid": "P2R28C002",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别涉及驾驶世界动作模型与LLM自适应级联，只有宽泛AI主题重合，无可验证共同维度。"
+    },
+    "P2R28C018": {
+      "pid": "P2R28C018",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇构建立体几何多模态数据与基准，另一篇提出几何感知优化器，仅共享“几何”字面主题。"
+    },
+    "P2R28C012": {
+      "pid": "P2R28C012",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇考察廉价分类器与大模型分流是否划算，另一篇考察推理对多语言事实准确率的影响，无直接关系。"
+    },
+    "P2R28C011": {
+      "pid": "P2R28C011",
+      "usable": true,
+      "query": "ESPOT与DGA在训练优化策略上有何主要差异？",
+      "answer": "ESPOT用能量分数在训练中平衡对人类回答的保真度与回答多样性，且只需人类评论和LLM生成样本，不需密度估计或独立奖励模型；DGA则用学习到的能量函数绕过序列对数概率计算，并把优化拆成对比性能量排序和加权扩散对齐两个阶段。",
+      "quote1": "The energy score balances the fidelity to human responses with diversity of responses",
+      "quote2": "DGA bypasses the explicit computation of sequence log-probabilities",
+      "note": ""
+    }
+  }
+}

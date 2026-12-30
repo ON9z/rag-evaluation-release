@@ -1,0 +1,329 @@
+{
+ "definition_version": "rag-def-v3-20261224",
+ "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+ "unicode_version": "16.0.0",
+ "source": "p2r36 fresh snapshot Dec-2026 pages200/240; relation-prefiltered pairs; DeepSeek author; DeepSeek clean audit same-family",
+ "pids": [
+  "P2R36C001",
+  "P2R36C002",
+  "P2R36C003",
+  "P2R36C004",
+  "P2R36C005",
+  "P2R36C006",
+  "P2R36C007",
+  "P2R36C009"
+ ],
+ "n_queries": 8,
+ "n_units": 16,
+ "multi_acceptable_units": [
+  "P2R36C003-B",
+  "P2R36C007-A",
+  "P2R36C009-A"
+ ],
+ "units": [
+  {
+   "pid": "P2R36C001",
+   "label": "A",
+   "doc_id": "2612.27569",
+   "quote": "an RQ-VAE training objective that pushes apart the encodings of items sharing an SID",
+   "acceptable": [
+    536
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 84,
+   "quote_len_nonwhite": 71
+  },
+  {
+   "pid": "P2R36C001",
+   "label": "B",
+   "doc_id": "2612.27573",
+   "quote": "increase the aggregate probability assigned to relevant in-pool items",
+   "acceptable": [
+    697
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 69,
+   "quote_len_nonwhite": 61
+  },
+  {
+   "pid": "P2R36C002",
+   "label": "A",
+   "doc_id": "2612.16177",
+   "quote": "enabling real-time querying without task-specific model training",
+   "acceptable": [
+    120
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 64,
+   "quote_len_nonwhite": 58
+  },
+  {
+   "pid": "P2R36C002",
+   "label": "B",
+   "doc_id": "2612.22728",
+   "quote": "supports CPU and GPU configurations with optional vision-language reranking",
+   "acceptable": [
+    569
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 75,
+   "quote_len_nonwhite": 67
+  },
+  {
+   "pid": "P2R36C003",
+   "label": "A",
+   "doc_id": "2612.17787",
+   "quote": "we contrast human expert annotations against zero-shot LLM labelling (Gemma 3, Phi-4)",
+   "acceptable": [
+    469
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 85,
+   "quote_len_nonwhite": 74
+  },
+  {
+   "pid": "P2R36C003",
+   "label": "B",
+   "doc_id": "2612.22527",
+   "quote": "We first align an LLM annotator to expert relevance judgments",
+   "acceptable": [
+    494,
+    495
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 61,
+   "quote_len_nonwhite": 52
+  },
+  {
+   "pid": "P2R36C004",
+   "label": "A",
+   "doc_id": "2612.40707",
+   "quote": "a four-role pipeline where independent agents review the plan before construction",
+   "acceptable": [
+    305
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 81,
+   "quote_len_nonwhite": 71
+  },
+  {
+   "pid": "P2R36C004",
+   "label": "B",
+   "doc_id": "2612.41016",
+   "quote": "a multi-turn benchmark that supports fair, turn-by-turn comparisons",
+   "acceptable": [
+    748
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 67,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R36C005",
+   "label": "A",
+   "doc_id": "2612.41054",
+   "quote": "a learned, read-only probe that queries the KV cache of full-attention layers",
+   "acceptable": [
+    608
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 77,
+   "quote_len_nonwhite": 66
+  },
+  {
+   "pid": "P2R36C005",
+   "label": "B",
+   "doc_id": "2612.41824",
+   "quote": "each KV head can reuse token indices from one of a few source KV heads",
+   "acceptable": [
+    237
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 70,
+   "quote_len_nonwhite": 56
+  },
+  {
+   "pid": "P2R36C006",
+   "label": "A",
+   "doc_id": "2612.23342",
+   "quote": "storing more centroids at 1-2 bits per dimension beats storing fewer centroids in bf16",
+   "acceptable": [
+    526
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 86,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R36C006",
+   "label": "B",
+   "doc_id": "2612.43177",
+   "quote": "3-bit quantization is 3% erasure, 1-bit is 36%, and dropping a dimension is 100%",
+   "acceptable": [
+    392
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 80,
+   "quote_len_nonwhite": 67
+  },
+  {
+   "pid": "P2R36C007",
+   "label": "A",
+   "doc_id": "2612.23898",
+   "quote": "improves over the strongest single model on all four benchmarks by 1.6 to 2.7 mAP points",
+   "acceptable": [
+    291,
+    292
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 88,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R36C007",
+   "label": "B",
+   "doc_id": "2612.42353",
+   "quote": "MetaCAM++ did not consistently improve explanation faithfulness across classifiers",
+   "acceptable": [
+    250
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 82,
+   "quote_len_nonwhite": 74
+  },
+  {
+   "pid": "P2R36C009",
+   "label": "A",
+   "doc_id": "2612.21129",
+   "quote": "Model choice matters more: even without the two smallest models",
+   "acceptable": [
+    202,
+    203
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 63,
+   "quote_len_nonwhite": 54
+  },
+  {
+   "pid": "P2R36C009",
+   "label": "B",
+   "doc_id": "2612.42760",
+   "quote": "performs no representation pretraining and relies on lightweight models",
+   "acceptable": [
+    511
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 71,
+   "quote_len_nonwhite": 63
+  }
+ ],
+ "queries": [
+  {
+   "pid": "P2R36C001",
+   "query": "DSCS+SAQR与NBV在SID生成检索中干预的环节有何不同？",
+   "A_doc": "2612.27569",
+   "B_doc": "2612.27573",
+   "acc1": [
+    536
+   ],
+   "acc2": [
+    697
+   ],
+   "cos": 0.873
+  },
+  {
+   "pid": "P2R36C002",
+   "query": "SurgiMatch 与 HAMR 在控制检索计算开销上分别依赖什么策略？",
+   "A_doc": "2612.16177",
+   "B_doc": "2612.22728",
+   "acc1": [
+    120
+   ],
+   "acc2": [
+    569
+   ],
+   "cos": 0.873
+  },
+  {
+   "pid": "P2R36C003",
+   "query": "Gemma 3 零样本情感标注与 Etsy 搜索相关性多模态 LLM 标注器在人工监督环节上有何差异？",
+   "A_doc": "2612.17787",
+   "B_doc": "2612.22527",
+   "acc1": [
+    469
+   ],
+   "acc2": [
+    494,
+    495
+   ],
+   "cos": 0.865
+  },
+  {
+   "pid": "P2R36C004",
+   "query": "BenchSage与EvolvingResearch在揭示智能体失败所依托的评测设置上有何不同？",
+   "A_doc": "2612.40707",
+   "B_doc": "2612.41016",
+   "acc1": [
+    305
+   ],
+   "acc2": [
+    748
+   ],
+   "cos": 0.85
+  },
+  {
+   "pid": "P2R36C005",
+   "query": "DualGate与SourceKV在利用KV cache降低推理开销的机制上有何不同？",
+   "A_doc": "2612.41054",
+   "B_doc": "2612.41824",
+   "acc1": [
+    608
+   ],
+   "acc2": [
+    237
+   ],
+   "cos": 0.845
+  },
+  {
+   "pid": "P2R36C006",
+   "query": "ColPali 的 k-means 质心压缩与语言模型的 Lloyd-Max 量化、主成分降维在比特精度和向量数量或维度的权衡上有何不同？",
+   "A_doc": "2612.23342",
+   "B_doc": "2612.43177",
+   "acc1": [
+    526
+   ],
+   "acc2": [
+    392
+   ],
+   "cos": 0.84
+  },
+  {
+   "pid": "P2R36C007",
+   "query": "历史照片地点检索中的倒数排名融合与 MetaCAM++ 的类激活图聚合在跨模型或跨数据集的增益稳定性上有何不同？",
+   "A_doc": "2612.23898",
+   "B_doc": "2612.42353",
+   "acc1": [
+    291,
+    292
+   ],
+   "acc2": [
+    250
+   ],
+   "cos": 0.83
+  },
+  {
+   "pid": "P2R36C009",
+   "query": "Archi与EEG-Council在兼顾准确性与成本的核心设计上有何不同？",
+   "A_doc": "2612.21129",
+   "B_doc": "2612.42760",
+   "acc1": [
+    202,
+    203
+   ],
+   "acc2": [
+    511
+   ],
+   "cos": 0.815
+  }
+ ]
+}

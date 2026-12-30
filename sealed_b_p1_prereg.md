@@ -1,0 +1,12 @@
+# P1 新 item 检索层预注册（2026-12-24；探索性，非确认性）
+
+> 目的：在**未用于任何旧 query/调参**的新源片段上，预注册检验 `C`（score_minmax_forced_top1 合并）相对冻结 `primary RR` 与 baseline 的泛化方向。依 `advisor_reply_rag_p1_newitem.md`：唯一 primary = A3 vs A2（同子查询/同预算，仅 merge 规则不同）；A3/A2 vs A0 为关键 secondary；不做 A1 B=100 与 rewrite arm（P1 范围）。
+
+## 冻结资产（检索/分解前）
+- 源：`sealed_sources_b.json`（seed=20261226；140 对 fresh chunks；来自 v2_77；排除旧 annotated acceptable/quotes 与旧 heldout 源文本；doc cap7；60 docs；未生成过 query）。manifest `sealed_sources_b_manifest.json`。
+- 作者：DeepSeek API `deepseek-v4-flash`（domain=other；**同 multi39 author family，非独立 author，服务级**）；固定中性模板 `sealed_b_author_prompt_template.md`（sha256 `0752b1...`）；10 批 ×14 对（`sealed_b_author_prompts/` + manifest）；每条 query/quote 逐字 N_v3 校验、quote 20–120 Unicode 字符、无标签、query 不含完整 quote、LCS≤30、两 doc 不同、acceptable nonempty；valid 后 seed=20261224 随机选 120；结果 `sealed_b_queries.jsonl`（120 条，exact valid 120/140；10 无效见 `sealed_b_author_validation.json`），hash 记录在 `sealed_b_author_validation.json`。
+- 分解：WorkBuddy **Hy4.1 flash**（用户指定；输出文件均核验 Hy4.1 flash 标签；batch10 retry 成功），冻结 `sealed_b_decomp_prompt_template.md`（sha256 `65732e...`）；只给 query（不提供 gold/corpus）；每条一次分解；8 query/批 ×15；`sealed_b_decomp_validation.json`：120/120、missing 0、invalid 0、**k 分布 {1:18, 2:102}**；`sealed_b_subq_queries.jsonl` 222 子查询。k=1 按定义回退 baseline top5；无 invalid/fallback。
+- 检索：同一 `rag_expanded_bge_v2.db`（77 docs/7317 chunks）；BGE-small-zh-v1.5 + query instruction `为这个句子生成表示以用于检索相关文章：`；BM25(jieba,k1=1.5,b=0.75)；RRF k=60；BGE-reranker-base；**GPU device=cuda**（四臂同一脚本/设备；`run_eval.py` 新增 RAG_DEVICE 参数，默认仍 CPU；历史结果不改）；B=50；top5。baseline `results_sealed_b_baseline.json`；子查询 `results_sealed_b_subq.json`。
+- 合并规则（预注册）：A2 decomp+RR：k=2 按 S1r1,S2r1,S1r2,S2r2,S1r3 去重，不足用原 query baseline top5 补；k=1 回退 baseline top5。A3 decomp+score_minmax_forced_top1：对每个子查询 top5 重算同一 BGE reranker 分数（核对顺序；GPU 分数；若顺序不一致记录），top5 内 min-max 归一 z；必选 S1r1/S2r1，余 slot 按 next z 最大贪心（并列按 chunk id 小、再 S1），不足 baseline 补；k=1 回退 baseline。
+- 评估（v3 canonical）：`all_required_units@5;B=50`（主）；`unit_recall_micro/macro@5`、`any_unit@5`、`distinct_acceptable_source_all@5`、`doc_represented@5`；union top50/top5 oracle 诊断。A3 vs A2 唯一 primary contrast；A3/A2 vs A0 secondary；报告 b/c、exact McNemar descriptive_unclustered、query bootstrap CI unclustered_display、pigeonhole + node single-weight doc-cluster bootstrap、LODO、doc reuse、slot audit。
+- 停止/收尾：固定 N=120，不做 interim look/不加样；不做 A1/rewrite；不改 merge/prompt/评分；invalid 0、missing0 已确认；不写确认性/独立 author/人类/answer accuracy/显著/趋势/跨 corpus；LLM audit 可选仅 limitation。

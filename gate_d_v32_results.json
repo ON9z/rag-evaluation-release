@@ -1,0 +1,244 @@
+{
+  "rubric_old": "v2 human scoring conventions (current)",
+  "rubric_new": "v3.2 operational human-perspective rubric",
+  "summaries": {
+    "old_deepseek": {
+      "oracle": {
+        "n": 16,
+        "correctness_mean": 2.562,
+        "faithfulness_mean": 2.0,
+        "citation_mean": 2.0,
+        "context_sufficiency_true_rate": 100.0,
+        "abstain_appropriate_true_rate": 100.0
+      },
+      "retrieved": {
+        "n": 16,
+        "correctness_mean": 2.125,
+        "faithfulness_mean": 1.938,
+        "citation_mean": 1.938,
+        "context_sufficiency_true_rate": 68.75,
+        "abstain_appropriate_true_rate": 87.5
+      },
+      "parametric": {
+        "n": 16,
+        "correctness_mean": 0.25,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 81.25
+      },
+      "strict": {
+        "n": 16,
+        "correctness_mean": 0.0,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 100.0
+      }
+    },
+    "old_minimax": {
+      "oracle": {
+        "n": 16,
+        "correctness_mean": 2.688,
+        "faithfulness_mean": 2.0,
+        "citation_mean": 2.0,
+        "context_sufficiency_true_rate": 100.0,
+        "abstain_appropriate_true_rate": 100.0
+      },
+      "retrieved": {
+        "n": 16,
+        "correctness_mean": 2.188,
+        "faithfulness_mean": 1.875,
+        "citation_mean": 1.875,
+        "context_sufficiency_true_rate": 68.75,
+        "abstain_appropriate_true_rate": 87.5
+      },
+      "parametric": {
+        "n": 16,
+        "correctness_mean": 0.25,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 93.75
+      },
+      "strict": {
+        "n": 16,
+        "correctness_mean": 0.0,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 100.0
+      }
+    },
+    "old_hy41": {
+      "oracle": {
+        "n": 16,
+        "correctness_mean": 2.562,
+        "faithfulness_mean": 1.938,
+        "citation_mean": 2.0,
+        "context_sufficiency_true_rate": 100.0,
+        "abstain_appropriate_true_rate": 100.0
+      },
+      "retrieved": {
+        "n": 16,
+        "correctness_mean": 2.0,
+        "faithfulness_mean": 1.938,
+        "citation_mean": 1.875,
+        "context_sufficiency_true_rate": 75.0,
+        "abstain_appropriate_true_rate": 93.75
+      },
+      "parametric": {
+        "n": 16,
+        "correctness_mean": 0.25,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 87.5
+      },
+      "strict": {
+        "n": 16,
+        "correctness_mean": 0.0,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 100.0
+      }
+    },
+    "v32_hy41": {
+      "oracle": {
+        "n": 16,
+        "correctness_mean": 2.5,
+        "faithfulness_mean": 2.0,
+        "citation_mean": 2.0,
+        "context_sufficiency_true_rate": 100.0,
+        "abstain_appropriate_true_rate": 100.0
+      },
+      "retrieved": {
+        "n": 16,
+        "correctness_mean": 2.062,
+        "faithfulness_mean": 1.875,
+        "citation_mean": 1.938,
+        "context_sufficiency_true_rate": 68.75,
+        "abstain_appropriate_true_rate": 87.5
+      },
+      "parametric": {
+        "n": 16,
+        "correctness_mean": 0.25,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 81.25
+      },
+      "strict": {
+        "n": 16,
+        "correctness_mean": 0.0,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 100.0
+      }
+    },
+    "v32_deepseek": {
+      "oracle": {
+        "n": 16,
+        "correctness_mean": 2.688,
+        "faithfulness_mean": 2.0,
+        "citation_mean": 2.0,
+        "context_sufficiency_true_rate": 100.0,
+        "abstain_appropriate_true_rate": 100.0
+      },
+      "retrieved": {
+        "n": 16,
+        "correctness_mean": 2.188,
+        "faithfulness_mean": 1.938,
+        "citation_mean": 1.938,
+        "context_sufficiency_true_rate": 68.75,
+        "abstain_appropriate_true_rate": 87.5
+      },
+      "parametric": {
+        "n": 16,
+        "correctness_mean": 0.25,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 81.25
+      },
+      "strict": {
+        "n": 16,
+        "correctness_mean": 0.0,
+        "faithfulness_mean": null,
+        "citation_mean": null,
+        "context_sufficiency_true_rate": 0.0,
+        "abstain_appropriate_true_rate": 100.0
+      }
+    }
+  },
+  "rank_orders": {
+    "old_deepseek": [
+      "oracle",
+      "retrieved",
+      "parametric",
+      "strict"
+    ],
+    "old_minimax": [
+      "oracle",
+      "retrieved",
+      "parametric",
+      "strict"
+    ],
+    "old_hy41": [
+      "oracle",
+      "retrieved",
+      "parametric",
+      "strict"
+    ],
+    "v32_hy41": [
+      "oracle",
+      "retrieved",
+      "parametric",
+      "strict"
+    ],
+    "v32_deepseek": [
+      "oracle",
+      "retrieved",
+      "parametric",
+      "strict"
+    ]
+  },
+  "paired_old_vs_v32_hy41": {
+    "n": 64,
+    "old_mean": 1.203,
+    "new_mean": 1.203,
+    "mean_diff_new_minus_old": 0.0,
+    "better": 1,
+    "worse": 1,
+    "tie": 62,
+    "exact": 62,
+    "within1": 64,
+    "qwk": 0.9898
+  },
+  "paired_old_vs_v32_deepseek": {
+    "n": 64,
+    "old_mean": 1.234,
+    "new_mean": 1.281,
+    "mean_diff_new_minus_old": 0.047,
+    "better": 3,
+    "worse": 0,
+    "tie": 61,
+    "exact": 61,
+    "within1": 64,
+    "qwk": 0.986
+  },
+  "panel_old_3judge": {
+    "DeepSeek": "same family as generator (secondary)",
+    "MiniMax-M4": "independent family",
+    "Hy4.1 flash": "independent family",
+    "n_independent_families": 2
+  },
+  "panel_v32": {
+    "Hy4.1 flash": "independent family primary (1 family)",
+    "DeepSeek": "same family secondary",
+    "n_independent_families": 1
+  },
+  "gate_d_status": "limited_two_family_on_old_rubric / single_independent_family_on_v32; not full Gate D pass; LLM-only no human kappa"
+}

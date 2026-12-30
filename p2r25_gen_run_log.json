@@ -1,0 +1,239 @@
+[
+  {
+    "arm": "NO_CONTEXT",
+    "batch": 1,
+    "expected": [
+      "P2R24C003",
+      "P2R24C004",
+      "P2R24C009",
+      "P2R24C010",
+      "P2R24C011"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_NO_CONTEXT_1.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_NO_CONTEXT_1.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "NO_CONTEXT",
+    "batch": 2,
+    "expected": [
+      "P2R24C012",
+      "P2R24C013",
+      "P2R24C014",
+      "P2R24C015",
+      "P2R24C016"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_NO_CONTEXT_2.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_NO_CONTEXT_2.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "BASE5",
+    "batch": 1,
+    "expected": [
+      "P2R24C003",
+      "P2R24C004",
+      "P2R24C009",
+      "P2R24C010",
+      "P2R24C011"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_BASE5_1.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_BASE5_1.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "BASE5",
+    "batch": 2,
+    "expected": [
+      "P2R24C012",
+      "P2R24C013",
+      "P2R24C014",
+      "P2R24C015",
+      "P2R24C016"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_BASE5_2.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_BASE5_2.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "RERANK5",
+    "batch": 1,
+    "expected": [
+      "P2R24C003",
+      "P2R24C004",
+      "P2R24C009",
+      "P2R24C010",
+      "P2R24C011"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_RERANK5_1.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_RERANK5_1.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "RERANK5",
+    "batch": 2,
+    "expected": [
+      "P2R24C012",
+      "P2R24C013",
+      "P2R24C015",
+      "P2R24C016"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_RERANK5_2.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_RERANK5_2.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "RERANK5",
+    "batch": 3,
+    "expected": [
+      "P2R24C014"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_RERANK5_3.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_RERANK5_3.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "FUSE5",
+    "batch": 1,
+    "expected": [
+      "P2R24C003",
+      "P2R24C004",
+      "P2R24C009",
+      "P2R24C010",
+      "P2R24C011"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_FUSE5_1.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_FUSE5_1.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "FUSE5",
+    "batch": 2,
+    "expected": [
+      "P2R24C012",
+      "P2R24C013",
+      "P2R24C014",
+      "P2R24C015",
+      "P2R24C016"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_FUSE5_2.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_FUSE5_2.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "ORACLE2",
+    "batch": 1,
+    "expected": [
+      "P2R24C003",
+      "P2R24C004",
+      "P2R24C009",
+      "P2R24C010",
+      "P2R24C011"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_ORACLE2_1.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_ORACLE2_1.md\n"
+      }
+    ]
+  },
+  {
+    "arm": "ORACLE2",
+    "batch": 2,
+    "expected": [
+      "P2R24C012",
+      "P2R24C013",
+      "P2R24C014",
+      "P2R24C015",
+      "P2R24C016"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "rc": 0,
+        "valid": true,
+        "why": "ok",
+        "out": "p2r25_gen_reply_ORACLE2_2.md",
+        "stderr_tail": "",
+        "stdout_tail": "domain=other provider=deepseek model=deepseek-v4-flash key_env=DEEPSEEK_API_KEY key_len=35\nwrote p2r25_gen_reply_ORACLE2_2.md\n"
+      }
+    ]
+  }
+]

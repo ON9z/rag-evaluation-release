@@ -1,0 +1,906 @@
+{
+  "n_candidates": 40,
+  "parsed_n": 40,
+  "parse_issues": [],
+  "valid_n": 34,
+  "invalid_n": 5,
+  "unusable_n": 1,
+  "invalid_rate_pct": 12.5,
+  "valid": [
+    {
+      "pid": "HQ01",
+      "usable": true,
+      "query": "DSVD 与 HaluNet 在处理大语言模型生成幻觉时所依赖的核心机制有何不同？",
+      "answer": "DSVD 通过并行自验证架构持续评估生成质量，并以动态回滚机制定向纠错；HaluNet 则联合建模单次生成中的 token 似然、预测熵和隐藏状态信息，输出答案级幻觉风险分数，属于轻量风险估计而非解码期纠错。",
+      "quote1": "parallel self-verification architecture for continuous quality assessment",
+      "quote2": "HaluNet jointly models token likelihood, predictive entropy, and hidden-state information",
+      "note": "",
+      "A_doc": "arxiv:2503.03149",
+      "B_doc": "arxiv:2512.24562",
+      "acc1": [
+        178
+      ],
+      "acc2": [
+        188
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 7,
+      "max_token_run": 0,
+      "masked_spans": [
+        "HaluNet",
+        "DSVD"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ02",
+      "usable": true,
+      "query": "Seed-Prover 与 EconProver 在自动定理证明的测试时推理策略设计上有何不同？",
+      "answer": "Seed-Prover 设计三种测试时推理策略以同时支持深度和广度推理，并基于 Lean 反馈、已证引理和自总结迭代精化证明；EconProver 则以动态 Chain-of-Thought 切换机制和带可训练前缀的多样并行扩展强化学习减少 token 与采样遍数，在保持可比性能的同时降低计算成本。",
+      "quote1": "we design three test-time inference strategies that enable both deep and broad reasoning",
+      "quote2": "a dynamic Chain-of-Thought (CoT) switching mechanism",
+      "note": "",
+      "A_doc": "arxiv:2507.23726",
+      "B_doc": "arxiv:2509.12603",
+      "acc1": [
+        708
+      ],
+      "acc2": [
+        700
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 11,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Seed-Prover",
+        "EconProver"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ03",
+      "usable": true,
+      "query": "GeoGraph 与 Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时有何不同侧重？",
+      "answer": "GeoGraph 将粗粒化分子动力学模拟特征化为残基层级和序列层级图描述符，训练一个从序列直接预测残基接触图拓扑集合平均统计量的模拟启发替代模型；Hierarchical geometric deep learning 则聚合局部原子信息，在不牺牲原子细节的前提下降低内存和运行时间，以分析含数千残基体系的分子动力学轨迹。",
+      "quote1": "residue- and sequence-level graph descriptors",
+      "quote2": "local information can be aggregated to reduce memory and runtime requirements",
+      "note": "",
+      "A_doc": "arxiv:2510.00774",
+      "B_doc": "arxiv:2512.06520",
+      "acc1": [
+        399
+      ],
+      "acc2": [
+        380
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 33,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Hierarchical geometric deep",
+        "Hierarchical",
+        "GeoGraph",
+        "learning"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ04",
+      "usable": true,
+      "query": "R2F 与 VKCR 在实现参数高效遗忘时的核心机制有何不同？",
+      "answer": "R2F 通过多个改写提示计算 LoRA 参数梯度，再训练梯度解码器近似对应的全模型梯度方向，并把在代理模型上训练的解码器迁移到目标模型；VKCR 先将编辑定位到紧凑的关联条件参数子空间，再通过反事实重绑定抑制目标行为、偏向有效的非敏感替代。",
+      "quote1": "reconstructing full-model gradient directions from low-rank LoRA adapter updates",
+      "quote2": "localizes the edit to a compact association-conditioned parameter subspace",
+      "note": "",
+      "A_doc": "arxiv:2512.07374",
+      "B_doc": "arxiv:2611.06168",
+      "acc1": [
+        245
+      ],
+      "acc2": [
+        193
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 4,
+      "max_token_run": 1,
+      "masked_spans": [
+        "VKCR"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ06",
+      "usable": true,
+      "query": "SGTM 与 RLCP 在通过梯度操作实现知识移除时有何不同？",
+      "answer": "SGTM 零掩蔽选定梯度，使目标领域样本只更新专用参数，从而在存在标签噪声时改善保留与遗忘的权衡并增强对对抗微调的稳健性；RLCP 采用双流训练框架，通过深层梯度反转使特定事实依赖线性不可解码，在移除目标事实关联的同时产生推理行为变化。",
+      "quote1": "SGTM zero-masks selected gradients",
+      "quote2": "specific factual dependencies linearly undecodable via deep-layer gradient reversal",
+      "note": "",
+      "A_doc": "arxiv:2512.05648",
+      "B_doc": "arxiv:2601.10810",
+      "acc1": [
+        208
+      ],
+      "acc2": [
+        224
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 4,
+      "max_token_run": 0,
+      "masked_spans": [
+        "SGTM",
+        "RLCP"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ07",
+      "usable": true,
+      "query": "AttentionGS 与 Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制有何不同？",
+      "answer": "AttentionGS 从随机初始化直接重建，早期用几何注意力恢复全局场景结构，后期用纹理注意力细化细节，并以不透明度加权梯度引导高斯致密化；Sparse-View 3D Gaussian Splatting in the Wild 针对含干扰物的稀疏无约束图像，用扩散模型结合瞬态掩膜和参考图像细化视图，并通过伪视图生成和稀疏感知高斯复制增强稀疏区域。",
+      "quote1": "geometric attention to rapidly recover the global scene structure",
+      "quote2": "reference-guided view refinement with a diffusion model",
+      "note": "",
+      "A_doc": "arxiv:2506.23611",
+      "B_doc": "arxiv:2604.27422",
+      "acc1": [
+        23
+      ],
+      "acc2": [
+        18
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 39,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Sparse-View 3D Gaussian Splatting in the Wild",
+        "D Gaussian Splatting",
+        "Sparse-View",
+        "AttentionGS",
+        "in the Wild",
+        "Splatting",
+        "Gaussian",
+        "Wild"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ09",
+      "usable": true,
+      "query": "Recurrent-KIF与RegCL在持续学习中的知识融合依据上有何不同？",
+      "answer": "Recurrent-KIF通过动态估计参数重要性分布来调整知识融合，并以冗余知识剪枝和关键知识合并反复融合新旧知识；RegCL则合并训练于不同领域的SAM适配模块，其合并过程由最小化合并模型与各领域模型预测差异的权重优化引导。",
+      "quote1": "dynamic estimation of parameter importance distributions",
+      "quote2": "guided by weight optimization, which minimizes prediction discrepancies",
+      "note": "",
+      "A_doc": "arxiv:2502.17510",
+      "B_doc": "arxiv:2507.12297",
+      "acc1": [
+        877
+      ],
+      "acc2": [
+        902
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 13,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Recurrent-KIF",
+        "RegCL"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ10",
+      "usable": true,
+      "query": "Response Attack与HILL在构造越狱攻击输入时的核心组织方式有何不同？",
+      "answer": "Response Attack利用辅助LLM针对改写后的恶意查询生成轻度有害回答，将其置入对话并结合简短触发提示来启动上下文引导；HILL则把恶意查询重构为学习风格问题，通过关键概念、探索性转换、细节询问及可选假设性等组件隐藏意图。",
+      "quote1": "uses an auxiliary LLM to generate a mildly harmful response",
+      "quote2": "learning-style queries are constructed by a novel reframing paradigm: HILL",
+      "note": "",
+      "A_doc": "arxiv:2507.05248",
+      "B_doc": "arxiv:2509.14297",
+      "acc1": [
+        664
+      ],
+      "acc2": [
+        632
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 14,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Response Attack",
+        "Response",
+        "Attack",
+        "HILL"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ11",
+      "usable": true,
+      "query": "SMoE-VAE的无监督路由与RoMA的路由训练分别依赖什么信息来确定专家分配？",
+      "answer": "SMoE-VAE的无监督路由不依赖真值标签，使专家识别常超越人工类别边界的子类别结构；RoMA通过流形正则让每个样本的路由权重接近任务嵌入空间中会给出正确回答的邻近样本，使相似任务共享专家选择。",
+      "quote1": "sub-categorical structures that often transcend human-defined class boundaries",
+      "quote2": "routing weights of each sample to be close to those of its successful neighbors",
+      "note": "",
+      "A_doc": "arxiv:2509.10025",
+      "B_doc": "arxiv:2511.07419",
+      "acc1": [
+        1185
+      ],
+      "acc2": [
+        1149
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 8,
+      "max_token_run": 0,
+      "masked_spans": [
+        "SMoE-VAE",
+        "RoMA"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ12",
+      "usable": true,
+      "query": "PS-LoRA与CoPre-MoE在持续学习中整合历史参数的方式有何不同？",
+      "answer": "PS-LoRA先在优化子空间中对更新做双重正则以惩罚冲突方向并约束幅度偏差，再用基于幅度的合并策略合并顺序适配器；CoPre-MoE评估跨任务功能重叠，将重叠专家选择性地整合进固定容量通用专家池，并把剩余任务专家分解为共享投影基与私有核心。",
+      "quote1": "magnitude-based merging strategy to consolidate sequential adapters",
+      "quote2": "consolidate overlapping experts across tasks into a fixed-capacity generic expert pool",
+      "note": "",
+      "A_doc": "arxiv:2512.08960",
+      "B_doc": "arxiv:2611.18417",
+      "acc1": [
+        873
+      ],
+      "acc2": [
+        819
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 9,
+      "max_token_run": 0,
+      "masked_spans": [
+        "CoPre-MoE",
+        "PS-LoRA"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ13",
+      "usable": true,
+      "query": "SEMPO的energy-aware spectral decomposition模块与spectral predictability Ω在时间序列预测中的用途有何不同？",
+      "answer": "SEMPO的energy-aware spectral decomposition模块通过建模高能与低能但有信息的频率信号来提高预训练数据利用效率，以支持轻量预测模型；spectral predictability Ω则用于分层刻画模型族表现，作为快速选择大模型或更简单模型的初筛指标。",
+      "quote1": "high-energy frequency signals but also the low-energy yet informative frequency signals",
+      "quote2": "systematically stratifies model family performance, enabling fast model selection",
+      "note": "",
+      "A_doc": "arxiv:2510.19710",
+      "B_doc": "arxiv:2511.08884",
+      "acc1": [
+        1013
+      ],
+      "acc2": [
+        1017
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 33,
+      "max_token_run": 0,
+      "masked_spans": [
+        "energy-aware spectral decomposition",
+        "spectral predictability",
+        "energy-aware",
+        "SEMPO"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ14",
+      "usable": true,
+      "query": "HAM与采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式有何不同？",
+      "answer": "HAM为每个任务训练低秩适配器和重要性标量，并按适配器相似度动态分组，在固定组内剪枝、缩放和合并以促进相关任务迁移；采用closed-form drift compensation和特征蒸馏的单适配器方案认为大量遗忘来自分类器过时，修正后可凭单适配器超过多适配器方法，且隔离适配器只在任务明显不同时有帮助。",
+      "quote1": "dynamically groups tasks based on adapter similarity",
+      "quote2": "a single adapter outperforms multi-adapter methods on all three benchmarks",
+      "note": "",
+      "A_doc": "arxiv:2509.13211",
+      "B_doc": "arxiv:2611.36251",
+      "acc1": [
+        859
+      ],
+      "acc2": [
+        869
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 28,
+      "max_token_run": 1,
+      "masked_spans": [
+        "closed-form drift compensation",
+        "closed-form"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ15",
+      "usable": true,
+      "query": "PointGS与AttentionGS在3DGS初始化中对点云的使用方式有何不同？",
+      "answer": "PointGS先用立体基础模型估计准确相机位姿并重建稠密点云来初始化高斯；AttentionGS则消除对高质量初始点云或SfM的依赖，以结构注意力和随机初始化直接重建场景。",
+      "quote1": "reconstruct a dense point cloud for Gaussian initialization",
+      "quote2": "eliminates the dependency on high-quality initial point clouds",
+      "note": "",
+      "A_doc": "arxiv:2506.10335",
+      "B_doc": "arxiv:2506.23611",
+      "acc1": [
+        55
+      ],
+      "acc2": [
+        23
+      ],
+      "max_lcs": 4,
+      "raw_lcs": 11,
+      "max_token_run": 1,
+      "masked_spans": [
+        "AttentionGS",
+        "PointGS"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ16",
+      "usable": true,
+      "query": "PerMU与UUE在大语言模型知识遗忘中修改的目标对象有何不同？",
+      "answer": "PerMU采用概率扰动式遗忘，模拟对抗性遗忘样本以从logit分布中消除与事实相关的token，并共同降低所有答案相关token的概率；UUE把遗忘更新存入冻结骨干上的可拆卸适配器，并将更新限制在保留数据表示的近零子空间，同时把遗忘集表示引向反面参考表示。",
+      "quote1": "eliminate fact-related tokens from the logit distribution",
+      "quote2": "stores unlearning updates in detachable adapters on a frozen backbone",
+      "note": "",
+      "A_doc": "arxiv:2502.19982",
+      "B_doc": "arxiv:2611.17864",
+      "acc1": [
+        241
+      ],
+      "acc2": [
+        280
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 5,
+      "max_token_run": 1,
+      "masked_spans": [
+        "PerMU"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ17",
+      "usable": true,
+      "query": "训练无关的不确定性引导与视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节有何关键差异？",
+      "answer": "训练无关的不确定性引导在推理阶段按响应不确定性给候选视觉输入评分，使现成MLLM自主聚焦更具信息量的视觉数据，无需任务特定微调；视觉编码器中的堆叠时间注意力则在视觉token送入LLM前建模动作进程与帧间关系。前者改变输入选择与引导方式，后者改变视觉编码器的时序表征，因此处于不同作用环节，可形成互补而非同层替代。",
+      "quote1": "a model's uncertainty decreases when provided with relevant visual information.",
+      "quote2": "introduces stacked temporal attention modules directly within the vision encoder.",
+      "note": "",
+      "A_doc": "arxiv:2510.00705",
+      "B_doc": "arxiv:2510.26027",
+      "acc1": [
+        562
+      ],
+      "acc2": [
+        538
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 4,
+      "max_token_run": 0,
+      "masked_spans": [
+        "MLLM"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ18",
+      "usable": true,
+      "query": "DyDiT与PrediT在降低扩散Transformer生成开销时针对的计算环节有何关键差异？",
+      "answer": "DyDiT沿时间步和空间维度动态调整计算，分别用时间步动态宽度改变模型宽度、用空间动态token避免不必要空间位置上的冗余计算；PrediT是训练无关的加速框架，把特征预测表述为线性多步问题，从历史信息预测未来模型输出，并用校正器和动态步调制抑制误差累积。前者改造DiT自身的动态计算分配，后者预测后续输出以减少迭代去噪开销。",
+      "quote1": "adapts model width conditioned on the generation timesteps",
+      "quote2": "formulates feature prediction as a linear multistep problem",
+      "note": "",
+      "A_doc": "arxiv:2504.06803",
+      "B_doc": "arxiv:2602.18093",
+      "acc1": [
+        348
+      ],
+      "acc2": [
+        369
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 11,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Transformer",
+        "PrediT",
+        "DyDiT"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ19",
+      "usable": true,
+      "query": "FAEA与R&B-EnCoRe在降低具身控制监督需求上的实现路径有何关键差异？",
+      "answer": "FAEA直接不加修改地复用LLM agent框架，以迭代推理和特权环境状态完成具身操作，不依赖任务示范或微调；R&B-EnCoRe把推理视为隐变量，在重要性加权变分推断下自监督生成并蒸馏具身策略的推理训练数据，不需要外部奖励、验证器或人工标注。前者走通用agent的任务级规划路径，后者走VLA中推理的隐变量自监督细化路径。",
+      "quote1": "applies an LLM agent framework directly to embodied manipulation without modification.",
+      "quote2": "treating reasoning as a latent variable within importance-weighted variational inference",
+      "note": "",
+      "A_doc": "arxiv:2601.20334",
+      "B_doc": "arxiv:2602.08167",
+      "acc1": [
+        1056
+      ],
+      "acc2": [
+        1082
+      ],
+      "max_lcs": 2,
+      "raw_lcs": 10,
+      "max_token_run": 0,
+      "masked_spans": [
+        "B-EnCoRe",
+        "FAEA"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ20",
+      "usable": true,
+      "query": "PerMU与基于损失曲率分解的权重编辑在移除模型知识或记忆的范围上有何关键差异？",
+      "answer": "PerMU针对更广的遗忘范围，覆盖目标数据及改写、替换主体、单跳推理、关系反转等逻辑关联样本，并通过概率扰动降低所有答案关联token的概率；基于损失曲率分解的权重编辑则主要抑制对未目标化已记忆数据的复述，效果强于BalancedSubnet，同时会持续负面影响事实检索和算术任务。前者聚焦目标及其隐式关联知识，后者聚焦未被定向指定的记忆内容。",
+      "quote1": "a broader unlearning scope that includes both target data and logically associated samples",
+      "quote2": "suppresses far more recitation of untargeted memorized data",
+      "note": "",
+      "A_doc": "arxiv:2502.19982",
+      "B_doc": "arxiv:2510.24256",
+      "acc1": [
+        239
+      ],
+      "acc2": [
+        229
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 5,
+      "max_token_run": 0,
+      "masked_spans": [
+        "PerMU"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ21",
+      "usable": true,
+      "query": "VisCo与Response Attack在诱导模型产生有害响应时利用的上下文信号有何关键差异？",
+      "answer": "VisCo把视觉信息作为构造完整真实越狱语境的必要成分，用四种以视觉为中心的策略编造上下文对话并按需生成辅助图像，再用毒性混淆和语义精炼形成攻击提示；Response Attack利用对话中的前一条回复进行上下文启动，由辅助LLM针对改写后的恶意查询生成轻度有害回复，再接简短触发提示诱导目标模型。前者的关键上下文信号来自视觉内容及辅助图像，后者来自历史回复。",
+      "quote1": "fabricates contextual dialogue using four distinct vision-focused strategies",
+      "quote2": "generate a mildly harmful response to a paraphrased version of the original malicious query",
+      "note": "",
+      "A_doc": "arxiv:2507.02844",
+      "B_doc": "arxiv:2507.05248",
+      "acc1": [
+        647
+      ],
+      "acc2": [
+        664
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 14,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Response Attack",
+        "Response",
+        "Attack",
+        "VisCo"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ22",
+      "usable": true,
+      "query": "SFA与HAM在持续学习中通过合并参数缓解遗忘的实现路径有何关键差异？",
+      "answer": "SFA在训练过程中把当前训练的模型与更早检查点合并，不需要存储旧任务数据或为每次梯度步保存多份参数；HAM则训练低秩适配器及重要性标量，依据适配器相似度动态分组任务，并在固定组内剪枝、缩放和合并适配器。前者合并模型与历史检查点，后者围绕任务适配器进行分层动态归并。",
+      "quote1": "merges currently training models with earlier checkpoints during the course of training.",
+      "quote2": "trains a low-rank adapter along with an importance scalar",
+      "note": "",
+      "A_doc": "arxiv:2501.05559",
+      "B_doc": "arxiv:2509.13211",
+      "acc1": [
+        832
+      ],
+      "acc2": [
+        859
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 3,
+      "max_token_run": 1,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "HQ23",
+      "usable": true,
+      "query": "Task-conditioned ensemble of expert models与Task-Agnostic Experts Composition在持续学习中的任务适应机制有何关键差异？",
+      "answer": "基于任务条件化的专家模型集成依靠运行时的任务成员信息选择或组合专家，这些信息由基于局部离群概念的域内模型动态提供给每个探测样本；Task-Agnostic Experts Composition则零样本组合一组专家模型，以任务无关方式利用专家。前者显式依赖任务成员判断，后者采用任务无关的专家组合。",
+      "quote1": "ensemble of expert models based on task membership information.",
+      "quote2": "ensembling zero-shot a set of expert models",
+      "note": "",
+      "A_doc": "arxiv:2504.08626",
+      "B_doc": "arxiv:2506.15566",
+      "acc1": [
+        897
+      ],
+      "acc2": [
+        823
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 38,
+      "max_token_run": 0,
+      "masked_spans": [
+        "Task-Agnostic Experts Composition",
+        "Task-conditioned ensemble of",
+        "Task-conditioned",
+        "Task-Agnostic",
+        "expert models",
+        "Composition",
+        "Experts"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ24",
+      "usable": true,
+      "query": "LoRA/QLoRA与Super/Supra在参数高效微调中的适配策略有何关键差异？",
+      "answer": "LoRA和QLoRA属于低秩微调路径，在网络安全问答中能以显著更低计算成本达到与SFT相当的性能；Super先用校准得到的Wanda式激活加权幅度分数固定一个小的可训练支持集，Supra再把这种稀疏更新与LoRA结合并在匹配的可训练参数预算下使用。前者减少并组织低秩适配参数，后者先由剪枝显著性选择稀疏参数支持，还可与低秩适配混合。",
+      "quote1": "LoRA and QLoRA achieve comparable performance to SFT",
+      "quote2": "fixes a small trainable support using a Wanda-style activation-weighted magnitude score",
+      "note": "",
+      "A_doc": "arxiv:2509.25241",
+      "B_doc": "arxiv:2607.09287",
+      "acc1": [
+        321
+      ],
+      "acc2": [
+        300
+      ],
+      "max_lcs": 1,
+      "raw_lcs": 11,
+      "max_token_run": 0,
+      "masked_spans": [
+        "QLoRA",
+        "Super",
+        "Supra",
+        "LoRA"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ25",
+      "usable": true,
+      "query": "MIRAGE与X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制有何不同？",
+      "answer": "MIRAGE把有毒查询分解为环境、角色和行动三元组，并借助Stable Diffusion构造多轮图像与文本的侦探叙事来引导目标模型；X-Teaming Evolutionary M2S则通过语言模型引导的进化搜索，从12个来源智能采样并优化多轮转单轮模板，由LLM-as-judge记录筛选过程。",
+      "quote1": "systematically decomposing the toxic query into environment, role, and action triplets",
+      "quote2": "discovers and optimizes M2S templates through language-model-guided evolution",
+      "note": "",
+      "A_doc": "arxiv:2503.19134",
+      "B_doc": "arxiv:2509.08729",
+      "acc1": [
+        673
+      ],
+      "acc2": [
+        655
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 24,
+      "max_token_run": 0,
+      "masked_spans": [
+        "X-Teaming Evolutionary M2S",
+        "Evolutionary",
+        "X-Teaming",
+        "MIRAGE"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ26",
+      "usable": true,
+      "query": "训练无关不确定性引导与REVEAL在多模态视觉任务中的方法定位有何不同？",
+      "answer": "训练无关不确定性引导不微调模型，而是用MLLM自身回答的不确定性为候选视觉输入评分，使模型自主聚焦信息量更高的数据；REVEAL是诊断型压力测试基准，以五类受控探针在12个VidLM上揭示视觉信号未被可靠编码或被模型先验覆盖的失效。",
+      "quote1": "scores candidate visual inputs by response uncertainty",
+      "quote2": "some visual signals are never reliably encoded",
+      "note": "",
+      "A_doc": "arxiv:2510.00705",
+      "B_doc": "arxiv:2602.11244",
+      "acc1": [
+        562
+      ],
+      "acc2": [
+        569
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 6,
+      "max_token_run": 0,
+      "masked_spans": [
+        "REVEAL"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ27",
+      "usable": true,
+      "query": "LLM-as-formalizer与LogicReward分别将形式化或形式验证置于流程的什么环节？",
+      "answer": "LLM-as-formalizer把形式程序生成放在求解核心，由LLM生成形式程序再交由外部求解器推导答案，并提供可验证性；LogicReward把定理证明器放在训练监督环节，以逐步逻辑正确性作为奖励信号，并用Autoformalization with Soft Unification改善自然语言形式化的质量。",
+      "quote1": "the LLM generates a formal program that derives a solution via an external solver",
+      "quote2": "enforcing step-level logical correctness with a theorem prover",
+      "note": "",
+      "A_doc": "arxiv:2505.13252",
+      "B_doc": "arxiv:2512.18196",
+      "acc1": [
+        694
+      ],
+      "acc2": [
+        717
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 17,
+      "max_token_run": 0,
+      "masked_spans": [
+        "LLM-as-formalizer",
+        "LogicReward"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ29",
+      "usable": true,
+      "query": "JALMBench与WhisperInject在音频语言模型越狱安全研究中分别承担什么角色？",
+      "answer": "JALMBench是用于评估和比较音频语言模型越狱攻击与防御的综合基准，包含文本与音频样本并支持多类模型、攻击和防御方法；WhisperInject是一种两阶段白盒攻击，经奖励引导优化发现有害原生载荷后，再将其嵌入良性载体音频。",
+      "quote1": "comprehensive benchmark to assess the safety of ALMs against jailbreak attacks",
+      "quote2": "a two-stage white-box attack that constructs such benign-carrier adversarial audio",
+      "note": "",
+      "A_doc": "arxiv:2505.17568",
+      "B_doc": "arxiv:2508.03365",
+      "acc1": [
+        602
+      ],
+      "acc2": [
+        593
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 13,
+      "max_token_run": 0,
+      "masked_spans": [
+        "WhisperInject",
+        "JALMBench"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ32",
+      "usable": true,
+      "query": "AME-TS与稀疏MoE奖励模型在专家路由的训练引导方式上有何不同？",
+      "answer": "AME-TS先用轻量级regime预测器估计序列的可预测性、季节性、趋势和稀疏性等描述符，形成专家软结构先验以引导训练时的token级路由；稀疏MoE奖励模型则在二值偏好数据训练中直接鼓励稀疏路由与专家多样性。",
+      "quote1": "series-level prior guides token-level routing during training",
+      "quote2": "encourages sparse routing and expert diversity during training on binary preference data",
+      "note": "",
+      "A_doc": "arxiv:2605.25166",
+      "B_doc": "arxiv:2606.04284",
+      "acc1": [
+        1223
+      ],
+      "acc2": [
+        1194
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 6,
+      "max_token_run": 1,
+      "masked_spans": [
+        "AME-TS"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ33",
+      "usable": true,
+      "query": "SSEU-Bench提出的Chain-of-Thought与TCD在提升LALMs音频理解的作用环节上有何不同？",
+      "answer": "Chain-of-Thought通过把复杂的联合音频理解任务分解为更简单的推理步骤来改善LALMs表现；TCD则在推理阶段构造被时间模糊的慢路径视图，并将其下一词元logits与原视图对比后选择性更新候选logits，以缓解时间平滑偏差。二者的作用环节不同：前者分解任务推理，后者调整解码时的logit分布。",
+      "quote1": "decomposing complex tasks into simpler reasoning steps",
+      "quote2": "contrasts next-token logits from the original and slow-path views",
+      "note": "",
+      "A_doc": "arxiv:2509.13148",
+      "B_doc": "arxiv:2604.15383",
+      "acc1": [
+        615
+      ],
+      "acc2": [
+        598
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 16,
+      "max_token_run": 1,
+      "masked_spans": [
+        "Chain-of-Thought",
+        "SSEU-Bench",
+        "LALMs"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ34",
+      "usable": true,
+      "query": "SFPF与HILL在生成越狱输入时所利用的信息有何不同？",
+      "answer": "SFPF利用稀疏自编码器重建隐藏层表示，并按高激活特征进行聚类和定向扰动来生成对抗文本；HILL则通过关键概念、探索性转换、细化提问和可选假设性等概念组件，把恶意请求重构成类似学习式提问的查询，且该框架是确定性的、模型无关的。",
+      "quote1": "utilizes sparse autoencoders to identify and manipulate critical features in text",
+      "quote2": "deterministic, model-agnostic reframing framework is composed of 4 conceptual components",
+      "note": "",
+      "A_doc": "arxiv:2508.10404",
+      "B_doc": "arxiv:2509.14297",
+      "acc1": [
+        679
+      ],
+      "acc2": [
+        632
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 4,
+      "max_token_run": 0,
+      "masked_spans": [
+        "SFPF",
+        "HILL"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ35",
+      "usable": true,
+      "query": "ApolloPFN与TabPFN-TS在把时间序列预测适配为PFN方面有何不同？",
+      "answer": "ApolloPFN是时间感知的PFN，通过面向时间序列失效模式的合成数据生成和时间感知架构原生纳入外生协变量；面向多变量预测的TabPFN-TS框架则把多变量时间序列预测重铸为一系列可由表格基础模型零样本求解的标量回归问题。",
+      "quote1": "natively incorporates exogenous covariates",
+      "quote2": "multivariate time series forecasting problem as a series of scalar regression problems",
+      "note": "",
+      "A_doc": "arxiv:2603.15802",
+      "B_doc": "arxiv:2604.08400",
+      "acc1": [
+        1026,
+        1027
+      ],
+      "acc2": [
+        1023
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 9,
+      "max_token_run": 0,
+      "masked_spans": [
+        "TabPFN-TS",
+        "ApolloPFN"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ36",
+      "usable": true,
+      "query": "MedVista3D与COLIPRI在处理放射学报告文本差异方面采用何种不同机制？",
+      "answer": "MedVista3D针对未整理放射学报告的变异与噪声，使用语言模型重写并引入Radiology Semantic Matching Bank进行语义对齐；COLIPRI针对长报告与短提示之间的域偏移设计新损失，并结合报告生成目标与纯视觉预训练来利用成对及纯图像数据。",
+      "quote1": "language model rewrites and introduce a Radiology Semantic Matching Bank",
+      "quote2": "addresses the domain shift between long reports and short textual prompts",
+      "note": "",
+      "A_doc": "arxiv:2509.03800",
+      "B_doc": "arxiv:2510.15042",
+      "acc1": [
+        908
+      ],
+      "acc2": [
+        997
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 10,
+      "max_token_run": 0,
+      "masked_spans": [
+        "MedVista3D",
+        "COLIPRI"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ38",
+      "usable": true,
+      "query": "GTM与MIRA在应对时间分辨率差异方面采用了何种不同机制？",
+      "answer": "GTM用傅里叶知识注意力从时域和频域学习时间粒度感知表示，并采用自回归空白填充预训练；MIRA针对医疗序列的不规则间隔和异质采样，使用连续时间旋转位置编码、频率特定混合专家层以及基于Neural ODE的连续动态外推块来建模连续轨迹。",
+      "quote1": "learning time granularity-aware representations",
+      "quote2": "enables fine-grained modeling of variable time intervals",
+      "note": "",
+      "A_doc": "arxiv:2502.03264",
+      "B_doc": "arxiv:2506.07584",
+      "acc1": [
+        1031
+      ],
+      "acc2": [
+        1045
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 4,
+      "max_token_run": 1,
+      "masked_spans": [
+        "MIRA"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ39",
+      "usable": true,
+      "query": "J2攻击者与LogiBreak在突破LLM安全限制的策略上有何不同？",
+      "answer": "J2攻击者先由人工越狱一个经过拒绝训练的LLM，使其愿意越狱自身或其他LLM，并能依据先前失败通过上下文学习改进红队策略；LogiBreak则把有害自然语言提示转换为形式逻辑表达式，以利用对齐数据与逻辑输入之间的分布差异绕过安全约束。",
+      "quote1": "a human jailbreaks a refusal-trained LLM to make it willing to jailbreak itself or other LLMs",
+      "quote2": "converting harmful natural language prompts into formal logical expressions",
+      "note": "",
+      "A_doc": "arxiv:2502.09638",
+      "B_doc": "arxiv:2505.13527",
+      "acc1": [
+        668
+      ],
+      "acc2": [
+        642
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 9,
+      "max_token_run": 1,
+      "masked_spans": [
+        "LogiBreak"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "HQ40",
+      "usable": true,
+      "query": "Bastion与PASTree在控制树状候选验证成本方面采用了何种不同机制？",
+      "answer": "Bastion在每一解码周期朝高概率草稿路径构建树，并结合草稿接受率替代指标与校准过的验证器延迟模型选择使在线加速估计最大的验证预算；PASTree则利用树拓扑优化attention和gated delta net两项验证操作，以tree-aware内核同时提高接受长度并降低验证开销。",
+      "quote1": "selects the verification budget that maximizes an online speedup estimate",
+      "quote2": "optimizes the two key verification operations, attention and gated delta net",
+      "note": "",
+      "A_doc": "arxiv:2605.29727",
+      "B_doc": "arxiv:2612.38485",
+      "acc1": [
+        785,
+        786
+      ],
+      "acc2": [
+        760
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 7,
+      "max_token_run": 0,
+      "masked_spans": [
+        "PASTree",
+        "Bastion"
+      ],
+      "flags": []
+    }
+  ],
+  "invalid": [
+    [
+      "HQ28",
+      "quote1_title_only"
+    ],
+    [
+      "HQ05",
+      "duplicate_bank_quote"
+    ],
+    [
+      "HQ08",
+      "duplicate_bank_quote"
+    ],
+    [
+      "HQ30",
+      "duplicate_bank_quote"
+    ],
+    [
+      "HQ37",
+      "duplicate_bank_quote"
+    ]
+  ],
+  "unusable": [
+    [
+      "HQ31",
+      "文本1仅为低秩结构理论综述，文本2为具体量化微调方法，二者缺乏直接对照或互补关系"
+    ]
+  ],
+  "semantic_audit": "pending"
+}

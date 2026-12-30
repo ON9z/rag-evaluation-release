@@ -1,0 +1,27 @@
+{
+  "docs": 148,
+  "parent_dirs": 84,
+  "chunks": 1897,
+  "roots": {
+    "Financial-API": 126,
+    "_pandaai_skill_review": 7,
+    "kronos": 6,
+    ".agents": 4,
+    "pandaai_mining": 3,
+    ".pandadata_skill": 2
+  },
+  "old_quote_leak_chunks": 0,
+  "old_gold_answer_13gram_any": 1,
+  "old_gold_answer_13gram_total": 159,
+  "cross_old_embedding_max": 0.8785,
+  "cross_old_gt_0.9": 0,
+  "within_fresh_gt0.95_doc_pairs": 627,
+  "within_fresh_gt0.95_docs": 94,
+  "components_0.95": 63,
+  "components_0.95_largest": 30,
+  "rep_chunks_components_0.95": 1022,
+  "components_0.90": 43,
+  "components_0.90_largest": 69,
+  "rep_chunks_components_0.90": 770,
+  "note": "components computed from max chunk embedding cosine > threshold between docs; reps choose max chunk doc per component"
+}

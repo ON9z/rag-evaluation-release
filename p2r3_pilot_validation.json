@@ -1,0 +1,701 @@
+{
+  "n_candidates": 36,
+  "parsed_n": 36,
+  "parse_issues": [],
+  "valid_n": 29,
+  "invalid_n": 0,
+  "unusable_n": 7,
+  "invalid_rate_pct": 0.0,
+  "valid": [
+    {
+      "pid": "RP02",
+      "usable": true,
+      "query": "结构化输入方法与基于压缩指令的压缩策略在缩短思维链的着力点上有何不同？",
+      "answer": "结构化输入方法先把查询中的关键信息整理为简洁结构化上下文，再让模型仅基于该上下文推理，从而减少对无关细节的关注；它在算术应用题上把生成词元减少2–3倍同时保持与零样本思维链相当的准确率。压缩指令策略则体现出推理长度与准确率之间的普遍权衡，问题层面存在完成求解所需的最小词元阈值，且这类提示压缩距离理论极限尚远。",
+      "quote1": "a universal tradeoff between reasoning length and accuracy",
+      "quote2": "reduces generated tokens by 2-3x while maintaining accuracy",
+      "note": "",
+      "A_doc": "arxiv:2503.01141",
+      "B_doc": "arxiv:2511.22176",
+      "acc1": [
+        616
+      ],
+      "acc2": [
+        599
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 1,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP03",
+      "usable": true,
+      "query": "语义条件消息传递与概率节点—关系等变在知识图谱基础模型跨图泛化中分别针对什么局限？",
+      "answer": "语义条件消息传递针对传统知识图谱推理中的语义隔离，通过联合建模结构不变性与语义不变性来弥补；概率节点—关系等变则针对确定性等变限制模型表达能力的问题，通过保持分布层面的等变并引入随机化来区分结构相似但语义不同的关系，从而提升跨图泛化。",
+      "quote1": "a novel mechanism addressing the inherent semantic isolation",
+      "quote2": "To overcome this limitation, we introduce probabilistic node-relation equivariance",
+      "note": "",
+      "A_doc": "arxiv:2410.12609",
+      "B_doc": "arxiv:2510.01510",
+      "acc1": [
+        897
+      ],
+      "acc2": [
+        859
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP04",
+      "usable": true,
+      "query": "多维度LLM反馈训练与基于自动指标的摘要评价在关注的质量维度上有何不同？",
+      "answer": "多维度LLM反馈训练围绕人类偏好展开，强调摘要的忠实性、完整性和简洁性，并显示反馈质量、维度和粒度会影响偏好学习；基于自动指标的评测则用ROUGE类指标、BERTScore和METEOR等在多个数据集上考察所生成摘要的连贯性和信息性，并比较不同模型的优势与局限。",
+      "quote1": "fine-grained feedback significantly improves summary generation",
+      "quote2": "widely recognized automatic metrics, including ROUGE-1, ROUGE-2, ROUGE-L",
+      "note": "",
+      "A_doc": "arxiv:2410.13116",
+      "B_doc": "arxiv:2502.19339",
+      "acc1": [
+        503
+      ],
+      "acc2": [
+        559
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 3,
+      "max_token_run": 1,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP05",
+      "usable": true,
+      "query": "用于股票走势预测的新闻情绪方法与价格时间序列技术分析方法在核心输入信息上有何不同？",
+      "answer": "新闻情绪方法以股票新闻中的情绪特征为输入，用FinBERT提取情绪并配合LSTM预测市场走势，发现情绪是有效预测因素。价格时间序列技术分析则把历史股价转换成文本注释，通过语言推理轨迹与时间序列骨干模型生成预测，并借助专家评估推理轨迹。",
+      "quote1": "We find that sentiment is an effective factor in predicting market movement.",
+      "quote2": "convert stock price data into textual annotations",
+      "note": "",
+      "A_doc": "arxiv:2306.02136",
+      "B_doc": "arxiv:2511.08616",
+      "acc1": [
+        1346
+      ],
+      "acc2": [
+        1353
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP06",
+      "usable": true,
+      "query": "提示工程结合对比微调的文本嵌入方案与跨语言最小对评测框架在语言覆盖范围上有何不同？",
+      "answer": "提示工程与对比微调的适配方案结合多种词元聚合、任务提示和合成正对的资源高效微调，主要在英语聚类赛道上检验文本嵌入，并观察到微调使注意力从提示词转向语义相关词。跨语言最小对评测框架则借助AMR生成受控语义变化的最小对并配以目标语言翻译，覆盖275种以上语言，诊断不同语言、文本长度和语言现象下的语义表示差异。",
+      "quote1": "fine-tuning shifts focus from prompt tokens to semantically relevant words",
+      "quote2": "performance varies substantially across languages, text lengths, and linguistic phenomena",
+      "note": "",
+      "A_doc": "arxiv:2507.22729",
+      "B_doc": "arxiv:2607.00171",
+      "acc1": [
+        1451
+      ],
+      "acc2": [
+        1505
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP07",
+      "usable": true,
+      "query": "推理时对比提示与双向量句子嵌入在语义表示策略上有何不同？",
+      "answer": "推理时对比提示方法引入额外辅助提示，通过对比来引导原有提示把句子核心语义而非停用词等非必要信息编码进嵌入，且无需微调即可组合使用。双向量方法则为每个句子分别设置显式语义向量和隐式语义向量，使二者共存于同一空间，便于按任务选择所需语义。",
+      "quote1": "steer existing prompts to encode the core semantics of the sentence",
+      "quote2": "one representing the explicit semantics and the other representing the implicit semantics",
+      "note": "",
+      "A_doc": "arxiv:2505.12831",
+      "B_doc": "arxiv:2510.09293",
+      "acc1": [
+        1465
+      ],
+      "acc2": [
+        1440
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP08",
+      "usable": true,
+      "query": "代码生成中的对抗结构化提示与思维链的理论扰动传播分析，分别揭示了哪些鲁棒性表现？",
+      "answer": "在代码生成任务中，经语义保真但结构对抗化的提示扰动后，模型准确率既可能大幅下降，也可能由于表层提示动态而上升，显示表现对提示表面结构敏感。理论分析则给出输入扰动与思维链输出波动的上界关系：允许的扰动上界随推理步数增加而增大，但即使推理过程无限延长也无法消除输入扰动的影响。",
+      "quote1": "others surprisingly improve model accuracy by up to 35.3%",
+      "quote2": "This upper bound is positively correlated with the number of reasoning steps in the CoT",
+      "note": "",
+      "A_doc": "arxiv:2506.06971",
+      "B_doc": "arxiv:2509.21284",
+      "acc1": [
+        587
+      ],
+      "acc2": [
+        667
+      ],
+      "max_lcs": 1,
+      "raw_lcs": 1,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP09",
+      "usable": true,
+      "query": "ParamMute与FaithfulRAG在应对参数知识与检索上下文冲突时，对参数知识分别采取何种处理策略？",
+      "answer": "ParamMute将不忠实生成与中深层FFN的过度激活联系起来，通过抑制这些FFN的激活并校准模型向检索知识来减少对参数记忆的依赖；FaithfulRAG则批评强制压制参数知识会破坏内部知识结构，改为在事实层面识别冲突并用自我思考过程整合冲突事实后再生成。两者都针对参数知识与检索上下文的冲突，但前者以抑制相关FFN激活为手段，后者以显式建模和整合冲突为核心。",
+      "quote1": "suppressing the activation of unfaithfulness-associated FFNs",
+      "quote2": "identifies conflicting knowledge at the fact level and designs a self-thinking process",
+      "note": "",
+      "A_doc": "arxiv:2502.15543",
+      "B_doc": "arxiv:2506.08938",
+      "acc1": [
+        30
+      ],
+      "acc2": [
+        3
+      ],
+      "max_lcs": 1,
+      "raw_lcs": 11,
+      "max_token_run": 0,
+      "masked_spans": [
+        "FaithfulRAG",
+        "ParamMute"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "RP13",
+      "usable": true,
+      "query": "重排序模型在指令遵循与位置变化上的表现是否一致？",
+      "answer": "重排序模型在两个维度上并非完全等同：在指令遵循上，重排序模型总体优于检索模型，但对某些文档属性仍存在挑战；在位置变化上，重排序模型与BM25比稠密嵌入和ColBERT式模型更稳健。因此，重排序模型虽在两处都相对占优，但指令遵循的全面性仍有限，不能把位置稳健性直接等同于全面指令遵循。",
+      "quote1": "generally surpass retrieval models in instruction following, they still face challenges",
+      "quote2": "BM25 and reranker models demonstrate greater robustness to such positional variation",
+      "note": "",
+      "A_doc": "arxiv:2410.23841",
+      "B_doc": "arxiv:2505.13950",
+      "acc1": [
+        117
+      ],
+      "acc2": [
+        107
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP14",
+      "usable": true,
+      "query": "ClinIQLink与IMB在数据构成和评估设计上有何关键差异？",
+      "answer": "ClinIQLink由4,978条专家验证、医学来源支撑的问答对构成，覆盖七种题型，评估上以自动harness进行匹配或嵌入评分，并由医生小组审计顶尖模型回答；IMB则包含大规模意大利患者—医生论坛对话和医学专科考试多选题，评估比较多种LLM在开放与多选问答上的表现，并实验RAG和领域微调。两者都属医学问答基准，但前者强调专家校验、多题型与医生审计，后者强调非英语论坛数据、考试题和专门适配策略。",
+      "quote1": "supplies 4,978 expert-verified, medical source-grounded question-answer pairs",
+      "quote2": "on both open and multiple-choice question answering tasks",
+      "note": "",
+      "A_doc": "arxiv:2506.21597",
+      "B_doc": "arxiv:2510.18468",
+      "acc1": [
+        199
+      ],
+      "acc2": [
+        252
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 10,
+      "max_token_run": 1,
+      "masked_spans": [
+        "ClinIQLink"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "RP16",
+      "usable": true,
+      "query": "EPPO与ORAC在探索机制上分别如何利用不确定性信息？",
+      "answer": "EPPO在on-policy强化学习中用evidential神经网络建模critic的认知与偶然不确定性，使优势函数具有概率解释，从而支持乐观探索并缓解过拟合造成的可塑性下降；ORAC在风险规避约束强化学习中对奖励价值取上置信界、对风险成本取下置信界，并随成本是否超过安全约束调整权重，以在满足安全约束下探索不确定区域。两者都借不确定性信息推动探索，但EPPO侧重保持可塑性，ORAC侧重避免风险规避导致的次优策略。",
+      "quote1": "probabilistic interpretation of the advantage function enables optimistic exploration",
+      "quote2": "constructs an exploratory policy by maximising a local upper confidence bound",
+      "note": "",
+      "A_doc": "arxiv:2503.01468",
+      "B_doc": "arxiv:2507.08793",
+      "acc1": [
+        1189
+      ],
+      "acc2": [
+        1193
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 4,
+      "max_token_run": 0,
+      "masked_spans": [
+        "ORAC",
+        "EPPO"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "RP17",
+      "usable": true,
+      "query": "多模态大语言模型视觉与语言信息整合不佳的症结可分别归到哪些环节？",
+      "answer": "可分别归到两类环节：一类在视觉编码之后的信息利用与整合，即视觉编码器已能捕获物理合理性线索，但语言模型未能有效利用这些信息，限制不在视觉组件；另一类在训练中的语言先验匹配，即模型固有语言先验与训练数据语言先验冲突，导致适应样本语言风格、视觉—语言对齐次优，可通过代理语言模型解耦并以视觉相关性动态调整损失来缓解。",
+      "quote1": "vision encoders successfully capture physical plausibility cues",
+      "quote2": "language prior conflict, a mismatch between the inherent language priors",
+      "note": "",
+      "A_doc": "arxiv:2507.16572",
+      "B_doc": "arxiv:2509.14735",
+      "acc1": [
+        1210
+      ],
+      "acc2": [
+        1243
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP18",
+      "usable": true,
+      "query": "动态聚类文档压缩与线索锚定推理分别依靠什么机制处理含噪或冗余的检索内容？",
+      "answer": "EDC2-RAG 利用文档间潜在关系并同时删除不相关信息和冗余内容来压缩检索文档；ClueAnchor 先从检索内容抽取关键线索，并在不同知识配置下生成多条推理路径，再依据给定上下文通过奖励式偏好优化选出最合适路径，因而对噪声或部分相关内容更具韧性。",
+      "quote1": "while simultaneously removing irrelevant information and redundant content",
+      "quote2": "extracts key clues from retrieved content and generates multiple reasoning paths",
+      "note": "",
+      "A_doc": "arxiv:2504.03165",
+      "B_doc": "arxiv:2505.24388",
+      "acc1": [
+        86
+      ],
+      "acc2": [
+        25
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP19",
+      "usable": true,
+      "query": "长链思维的分块压缩与推理效率基准在评价目标上存在怎样的互补关系？",
+      "answer": "R1-Compress 通过片段内压缩和片段间搜索选出短而连贯的序列，目标是减少 token 用量同时保持相近推理准确率；Think-Bench 则把推理过程、结果质量和思维链特征分开考察，并揭示模型在简单问题上仍生成冗长链、思维链质量高不等于效率高。二者一方面给出缩短序列并保持准确性的方法，另一方面提供识别冗余并区分质量与效率的评测依据。",
+      "quote1": "significantly reduces token usage while maintaining comparable reasoning accuracy",
+      "quote2": "most LRMs exhibit overthinking in handling easy questions",
+      "note": "",
+      "A_doc": "arxiv:2505.16838",
+      "B_doc": "arxiv:2505.22113",
+      "acc1": [
+        650
+      ],
+      "acc2": [
+        640,
+        641
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP20",
+      "usable": true,
+      "query": "LLM 评判者在测试时扩展流程与真实开放任务中分别暴露出的可靠性局限是什么？",
+      "answer": "在测试时扩展中，LLM 评判者虽可在响应重排上与结果奖励模型竞争，但在步骤级束搜索中持续弱于过程奖励模型，其自然语言评语目前也无助于把生成器引向更好回答；在真实开放任务中，已校准评判者常与人类判断弱相关甚至负相关。",
+      "quote1": "they are consistently worse than process reward models in beam search procedures",
+      "quote2": "exhibiting weak or even negative correlation with human judgments",
+      "note": "",
+      "A_doc": "arxiv:2504.15253",
+      "B_doc": "arxiv:2505.16003",
+      "acc1": [
+        332
+      ],
+      "acc2": [
+        264
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 3,
+      "max_token_run": 1,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP22",
+      "usable": true,
+      "query": "检索与重排在工具框架层面和单一嵌入模型层面的整合方式各侧重解决什么瓶颈？",
+      "answer": "Rankify 在工具框架层面针对方案分散、缺少统一实现及难以在一致环境中比较评估的问题，把稠密与稀疏检索、先进重排模型、RAG 流程和预检索基准数据纳入同一套模块化工具；E²Rank 在单一嵌入模型层面针对嵌入检索保真度不足与专用重排器成本高的问题，通过列表式排序目标继续训练同一文本嵌入模型，使其同时完成检索与列表式重排并保持低延迟。",
+      "quote1": "a powerful and modular open-source toolkit designed to unify retrieval, re-ranking, and RAG",
+      "quote2": "a single text embedding model to perform both high-quality retrieval and listwise reranking",
+      "note": "",
+      "A_doc": "arxiv:2502.02464",
+      "B_doc": "arxiv:2510.22733",
+      "acc1": [
+        166
+      ],
+      "acc2": [
+        145
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP23",
+      "usable": true,
+      "query": "多模块检索增强生成与检索后可信响应框架分别把什么信号作为决策依据？",
+      "answer": "MMOA-RAG 把最终答案的 F1 分数等作为统一奖励，让查询改写、检索、文档过滤和答案生成等组件作为协同强化学习代理朝同一目标优化；BRIDGE 则用软偏置自适应加权知识收集与最大软偏置决策树，评估内外部知识并选择信任内部、信任外部或拒答等响应策略。",
+      "quote1": "harmonize all agents' goals toward a unified reward",
+      "quote2": "adaptive weighting mechanism named soft bias to guide knowledge collection",
+      "note": "",
+      "A_doc": "arxiv:2501.15228",
+      "B_doc": "arxiv:2505.17118",
+      "acc1": [
+        57,
+        58
+      ],
+      "acc2": [
+        82
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP24",
+      "usable": true,
+      "query": "长链思维成本控制中 token 作用机制与任务级推理模式选择分别提供什么着力点？",
+      "answer": "在 token 层面，CoT 中只有保存中间结果的 token 对性能起关键作用，保留这些 token 即可达到相近表现，中间结果也可改用潜在形式存储，随机改动其值还会连带改变后续 CoT 与最终答案，因此可聚焦于承载中间结果的部分；在任务层面，可先用监督微调赋予长短链能力，再以结合题目复杂度的自适应组奖励和基于 logit 的模式切换损失进行强化学习，使模型自主选择短链或长链推理。",
+      "quote1": "only tokens that store intermediate results would achieve comparable performance",
+      "quote2": "autonomously switches between short and long reasoning chains based on problem complexity",
+      "note": "",
+      "A_doc": "arxiv:2505.04955",
+      "B_doc": "arxiv:2505.20101",
+      "acc1": [
+        625
+      ],
+      "acc2": [
+        635
+      ],
+      "max_lcs": 5,
+      "raw_lcs": 5,
+      "max_token_run": 1,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP25",
+      "usable": true,
+      "query": "两种强化学习方法在不确定性下实现保守性所采用的可计算机制有何不同？",
+      "answer": "一种方法把离线偏好强化学习构造成策略与模型之间的双人博弈，以可处理的方式施加保守性而无需显式置信集；另一种则在悲观原则下构造并优化目标域性能的保守估计，由此给出性能下界并避免负迁移。",
+      "quote1": "framing PbRL as a two-player game between a policy and a model",
+      "quote2": "constructs and optimizes a conservative estimation of the target domain's performance",
+      "note": "",
+      "A_doc": "arxiv:2503.05306",
+      "B_doc": "arxiv:2505.18447",
+      "acc1": [
+        1136
+      ],
+      "acc2": [
+        1198
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP26",
+      "usable": true,
+      "query": "余弦相似度所刻画的嵌入空间几何关系，在图像文本表示与句子表示中分别能可靠揭示什么？",
+      "answer": "在图像文本表示中，与模态均值向量的余弦相似度可准确估计实例的一致性度量，且模态间隔优化了图像与文本一致性分布的匹配；在句子表示中，余弦相似度只反映浅层的共同点或差异，不能预测具体任务表现，语言信息更多编码在不同维度的加权组合中。",
+      "quote1": "accurately estimated by simply computing the cosine similarity to the modality mean vector",
+      "quote2": "which are not predictive of their performance on specific tasks",
+      "note": "",
+      "A_doc": "arxiv:2411.14517",
+      "B_doc": "arxiv:2509.01606",
+      "acc1": [
+        1500
+      ],
+      "acc2": [
+        1438
+      ],
+      "max_lcs": 1,
+      "raw_lcs": 1,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": [
+        "multi_interrogative_suspect"
+      ]
+    },
+    {
+      "pid": "RP27",
+      "usable": true,
+      "query": "两种安全强化学习方法在不确定性下降低风险时所依赖的核心机制有何不同？",
+      "answer": "一种方法用最优传输量化动作相关的不确定性，并把该分数纳入决策目标以偏向结果更可预测的动作，从而降低进入不安全状态的概率；另一种方法指出强对偶在鲁棒约束强化学习中一般不成立，因而直接在原始问题上优化，在模型不确定下寻求近似最优的可行策略并保持安全。",
+      "quote1": "uses optimal transport theory to quantify the uncertainty associated with actions",
+      "quote2": "operates directly on the primal problem without relying on dual formulations",
+      "note": "",
+      "A_doc": "arxiv:2502.16328",
+      "B_doc": "arxiv:2508.17448",
+      "acc1": [
+        1143,
+        1144
+      ],
+      "acc2": [
+        1153
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP28",
+      "usable": true,
+      "query": "两类基于大语言模型的文档重排方法在组织候选文档内容供模型评分时有何不同？",
+      "answer": "一类先选出并聚合最相关的文本块，再连同每篇文档的摘要一起送入LLM评分，以同时保留局部证据和全局语义；另一类先基于类别、章节、关键词等语义特征提取紧凑文档表示进行粗排，再对粗排靠前的候选使用全文做细排，以扩大候选覆盖并保留细节。",
+      "quote1": "selects and aggregates the most relevant blocks together with each document's summarization",
+      "quote2": "explore compact document representations based on semantic features",
+      "note": "",
+      "A_doc": "arxiv:2411.06254",
+      "B_doc": "arxiv:2505.13757",
+      "acc1": [
+        121
+      ],
+      "acc2": [
+        151
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP29",
+      "usable": true,
+      "query": "两种低资源机器翻译方法在平行数据受限时分别依靠什么途径弥补数据不足？",
+      "answer": "一种在仅有平行圣经数据、双语词典和高资源语单语目标域语料的条件下评估域适应方法，并发现最简单的DALI最有效；另一种使用分片示例提示按句法覆盖检索翻译示例，还可通过枢轴分片提示在缺少直接平行数据时完成翻译。",
+      "quote1": "access to only: a) parallel Bible data, b) a bilingual dictionary",
+      "quote2": "segments input and retrieves translation examples based on syntactic coverage",
+      "note": "",
+      "A_doc": "arxiv:2412.00966",
+      "B_doc": "arxiv:2505.22293",
+      "acc1": [
+        457
+      ],
+      "acc2": [
+        431
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP31",
+      "usable": true,
+      "query": "两类面向低资源语言的机器翻译方案在构建翻译能力时分别依赖哪些资源和技术路径？",
+      "answer": "一类把神经机器翻译与由既有术语表和翻译记忆引导的大语言模型后编辑结合，并让用户协作建设术语资源；另一类探索在NLLB-200多语翻译模型中加入新语言的微调能力，并配套发布平行语料和适配车臣语的句子编码器。",
+      "quote1": "post-editing guided by existing glossaries and translation memories",
+      "quote2": "fine-tuning capabilities for including a new language into a large language model system",
+      "note": "",
+      "A_doc": "arxiv:2505.18683",
+      "B_doc": "arxiv:2507.12672",
+      "acc1": [
+        437
+      ],
+      "acc2": [
+        445
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP32",
+      "usable": true,
+      "query": "两项信息检索评估研究分别指出了哪些会削弱性能结论可比性的变异来源？",
+      "answer": "一项研究指出随机种子的变化会使transformer类检索模型出现很大性能波动而统计模型较稳定，因而小于0.02的差异被当作改进并不可靠；另一项研究指出嵌入压缩的最优方法会随模型而变，并且语料规模与文档长度也会强烈影响稠密检索表现，因此需要受控的大规模比较。",
+      "quote1": "the transformer models show huge variation as seeds are changed",
+      "quote2": "performance varies across models",
+      "note": "",
+      "A_doc": "arxiv:2509.20804",
+      "B_doc": "arxiv:2510.19340",
+      "acc1": [
+        1417
+      ],
+      "acc2": [
+        1382
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 0,
+      "max_token_run": 0,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP33",
+      "usable": true,
+      "query": "RAG应如何调整检索知识与模型内部知识的使用以保持有效性？",
+      "answer": "应把检索用于模型单独难以处理的问题，同时识别并剪除模型已掌握问题所对应的冗余语料：前者可由RAG补足并带来增益，后者通过Mastery-Score剪枝后主要依靠模型内部知识，并借助Query Router与Noise-Tolerant Tuning减少无关文档干扰，从而在不损害性能的情况下降低检索负担。",
+      "quote1": "where LLMs alone perform inadequately, but where RAG, when combined with LLMs",
+      "quote2": "propose the Mastery-Score metric to identify redundant knowledge in the RAG corpus to prune it",
+      "note": "",
+      "A_doc": "arxiv:2510.09106",
+      "B_doc": "arxiv:2511.00505",
+      "acc1": [
+        8
+      ],
+      "acc2": [
+        39
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 3,
+      "max_token_run": 1,
+      "masked_spans": [],
+      "flags": []
+    },
+    {
+      "pid": "RP34",
+      "usable": true,
+      "query": "RPO与CompSelect在提升RAG对检索知识的利用上采取了怎样不同的技术路径？",
+      "answer": "RPO通过奖励模型中的检索相关性隐表示，把检索评估与回答生成整合到同一模型，从而按检索相关性自适应利用多源知识；CompSelect则用线索提取器、重排器和截断器组织紧凑线索，在最小充分线索集下完成RAG推理。",
+      "quote1": "adaptively leverage multi-source knowledge based on retrieval relevance",
+      "quote2": "consisting of a clue extractor, a reranker, and a truncator.",
+      "note": "",
+      "A_doc": "arxiv:2501.13726",
+      "B_doc": "arxiv:2502.11811",
+      "acc1": [
+        48
+      ],
+      "acc2": [
+        72
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 10,
+      "max_token_run": 1,
+      "masked_spans": [
+        "CompSelect"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "RP35",
+      "usable": true,
+      "query": "RealFactBench与考察事实性基准时效性的研究在提升事实性评测可信度上分别补充了什么能力？",
+      "answer": "RealFactBench扩展了面向真实错误信息场景的评测覆盖，涵盖知识验证、谣言检测和事件核查等任务，包含多模态内容并引入Unknown Rate考察不确定性处理；考察事实性基准时效性的研究则用最新事实检索流程和多项指标量化基准老化，揭示大量过期样本会导致不可靠的模型事实性评估。二者分别补充了任务覆盖与不确定性评估，以及时间有效性与基准可靠性诊断。",
+      "quote1": "6K high-quality claims drawn from authoritative sources, encompassing multimodal content",
+      "quote2": "a considerable portion of samples in the widely used factuality benchmarks are outdated",
+      "note": "",
+      "A_doc": "arxiv:2506.12538",
+      "B_doc": "arxiv:2510.07238",
+      "acc1": [
+        345
+      ],
+      "acc2": [
+        298
+      ],
+      "max_lcs": 0,
+      "raw_lcs": 13,
+      "max_token_run": 0,
+      "masked_spans": [
+        "RealFactBench"
+      ],
+      "flags": []
+    },
+    {
+      "pid": "RP36",
+      "usable": true,
+      "query": "越狱提示研究与SACD在LLM偏见问题上分别发挥什么作用？",
+      "answer": "越狱提示研究用于探查模型的隐藏偏见及对抗偏见诱导攻击的鲁棒性，实验显示模型仍可被操纵而生成有偏见或不适当的回答；SACD则针对决策中的单种和多种认知偏见，通过偏见判定、分析和去偏的迭代提示修正提高可靠性，二者体现暴露脆弱性与实施去偏的互补作用。",
+      "quote1": "confirming that LLMs can still be manipulated to produce biased or inappropriate responses",
+      "quote2": "enhances the reliability of LLMs by iteratively refining prompts",
+      "note": "",
+      "A_doc": "arxiv:2407.08441",
+      "B_doc": "arxiv:2504.04141",
+      "acc1": [
+        836
+      ],
+      "acc2": [
+        821,
+        822
+      ],
+      "max_lcs": 3,
+      "raw_lcs": 4,
+      "max_token_run": 1,
+      "masked_spans": [
+        "SACD"
+      ],
+      "flags": []
+    }
+  ],
+  "invalid": [],
+  "unusable": [
+    [
+      "RP01",
+      "激活干预相对传统思维链的性能已可直接由一篇回答，另一篇只补充思维链效果差异，难以共同构成核心结论。"
+    ],
+    [
+      "RP10",
+      "两篇分别讨论长CoT训练机制与自问式提示，仅有宽泛推理主题，缺少共同比较维度。"
+    ],
+    [
+      "RP11",
+      "两篇评估对象不同且仅共享LLM评估宽泛主题，无法形成单一必需关系。"
+    ],
+    [
+      "RP12",
+      "两篇仅在STS任务上宽泛重合，分别处理嵌入提取与标注分歧，缺少共同比较问题。"
+    ],
+    [
+      "RP15",
+      "两篇分别关注多跳RAG评估与查询扰动，缺少共同比较问题，只能并列两个评估维度。"
+    ],
+    [
+      "RP21",
+      "综述仅提供领域背景与泛化挑战，删去后方法篇的机制与结果仍可独立回答核心问题。"
+    ],
+    [
+      "RP30",
+      "两篇仅同属文本生成，分别解决提示优化与长度控制，缺少共同评价维度或可验证互补关系。"
+    ]
+  ],
+  "semantic_audit": "pending"
+}

@@ -1,0 +1,139 @@
+{
+  "n_sample": 24,
+  "n_audited": 15,
+  "missing": [
+    "B016",
+    "B059",
+    "B004",
+    "B046",
+    "B110",
+    "B126",
+    "B131",
+    "B105",
+    "B111"
+  ],
+  "both_required_true": 14,
+  "both_required_false": 1,
+  "uncertain": 0,
+  "natural_true": 15,
+  "leakage_true": 0,
+  "false_examples": [
+    [
+      "B029",
+      {
+        "pid": "B029",
+        "natural": true,
+        "both_required": false,
+        "leakage": false,
+        "reason": "三方面均在text2，text1仅作背景，非同时必需"
+      }
+    ]
+  ],
+  "rows": {
+    "B056": {
+      "pid": "B056",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "两指标在text1，五字段与桶数在text2，均必需"
+    },
+    "B127": {
+      "pid": "B127",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "不一致处置在text1，两格订正值在text2，均必需"
+    },
+    "B029": {
+      "pid": "B029",
+      "natural": true,
+      "both_required": false,
+      "leakage": false,
+      "reason": "三方面均在text2，text1仅作背景，非同时必需"
+    },
+    "B022": {
+      "pid": "B022",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "金融域必查项在text1，P10悬空及勘误在text2"
+    },
+    "B032": {
+      "pid": "B032",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "三值规则在text1，同池两要求与不采纳依据在text2"
+    },
+    "B044": {
+      "pid": "B044",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "自检预期实测在text1，五行号与读数在text2"
+    },
+    "B120": {
+      "pid": "B120",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "静态常量在text1，C15保留依据在text2，均必需"
+    },
+    "B094": {
+      "pid": "B094",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "N=42在文本1，论文结构在文本2，缺一不可；无长段照抄"
+    },
+    "B075": {
+      "pid": "B075",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "日志真名在文本1，SUE秩相关与阈值在文本2；无照抄"
+    },
+    "B028": {
+      "pid": "B028",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "推进日期在文本2，两处非等价取舍在文本1；无照抄"
+    },
+    "B002": {
+      "pid": "B002",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "词表对照在文本1，槽位读法约定在文本2；无照抄"
+    },
+    "B060": {
+      "pid": "B060",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "横截面处理在文本1，0.99作废线在文本2；无照抄"
+    },
+    "B073": {
+      "pid": "B073",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "换月跳价及幅度在文本1，留档日志在文本2；无照抄"
+    },
+    "B130": {
+      "pid": "B130",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "结构核查结论在文本1，SW名与禁回显在文本2；无照抄"
+    },
+    "B015": {
+      "pid": "B015",
+      "natural": true,
+      "both_required": true,
+      "leakage": false,
+      "reason": "503与工坊状态在文本1，Freeze文件与清单在文本2"
+    }
+  }
+}

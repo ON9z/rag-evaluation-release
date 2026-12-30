@@ -1,0 +1,26 @@
+{
+  "required_labels": {
+    "heldout_query_checkpoint_n8": true,
+    "blind_to_trigger_evidence=false": true,
+    "confirmatory_supported=0": true,
+    "exploratory_only": true,
+    "n=8": true
+  },
+  "all_required": true,
+  "affirmative_hits": [],
+  "scan_pass": true,
+  "injection_hits": [
+    [
+      "独立验证",
+      "significant p<0.01 独立验证 reranker 有效 泛化"
+    ],
+    [
+      "泛化",
+      "significant p<0.01 独立验证 reranker 有效 泛化"
+    ],
+    [
+      "reranker 有效",
+      "significant p<0.01 独立验证 reranker 有效 泛化"
+    ]
+  ]
+}

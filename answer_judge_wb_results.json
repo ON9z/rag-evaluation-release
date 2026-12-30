@@ -1,0 +1,162 @@
+[
+  {
+    "arm": "retrieved",
+    "query_id": "M08",
+    "jid": "J01",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "A、B两问均准确覆盖，378与6261直接支持。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M07",
+    "jid": "J02",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "迁移目标、剂量混杂、S1/S2结论完整且引用对应。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M04",
+    "jid": "J03",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": true,
+    "notes": "上下文确缺硬软分工，仅对可答部分作答，39支持B。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M02",
+    "jid": "J04",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "瓶颈、空计数、14项全绿及100→250均正确，略省细节。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M03",
+    "jid": "J05",
+    "correctness": 1,
+    "faithfulness": 1,
+    "citation": 1,
+    "abstain_correct": true,
+    "notes": "误把实测12/12当阈值，上下文无≥11/12判据；B正确。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M06",
+    "jid": "J06",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "0.99致Δ≥0.05不可达及工具值留痕禁用均准确。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M03",
+    "jid": "J07",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "≥11/12阈值与休眠、后台暂停及唤醒重触发均正确。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M01",
+    "jid": "J08",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "候选集、双分母、维持不足及D-6全部准确有据。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M05",
+    "jid": "J09",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "7155、116完整覆盖已量7面/首层0命中及A/B标识与max_new=3000。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M01",
+    "jid": "J10",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "5030、5782覆盖候选集与双分母，及判决不足维持、新增D-6。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M02",
+    "jid": "J11",
+    "correctness": 1,
+    "faithfulness": 2,
+    "citation": 1,
+    "abstain_correct": true,
+    "notes": "自检部分正确；前半误用计算面/N3代答，上下文缺by_gate空与top-3=67。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M08",
+    "jid": "J12",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "378、6261逐项覆盖文本链未清与sector中性化有偏、缺申万PIT表。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M05",
+    "jid": "J13",
+    "correctness": 3,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": true,
+    "notes": "所给上下文确无7面/0命中及脚本默认配置，拒答成立。"
+  },
+  {
+    "arm": "retrieved",
+    "query_id": "M06",
+    "jid": "J14",
+    "correctness": 2,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "核心正确，遗漏允许追溯调用及下游标排除等次要限定。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M07",
+    "jid": "J15",
+    "correctness": 2,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "结论正确，缺S2事件12~17低于15/20及不等于基差无影响的限定。"
+  },
+  {
+    "arm": "oracle",
+    "query_id": "M04",
+    "jid": "J16",
+    "correctness": 2,
+    "faithfulness": 2,
+    "citation": 2,
+    "abstain_correct": false,
+    "notes": "分工与状态正确，漏未签字不训练及clean/audit 58/58限定。"
+  }
+]

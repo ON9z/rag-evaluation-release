@@ -1,0 +1,38 @@
+{
+  "pairs_total": 16,
+  "usable_true": 10,
+  "deterministic_pass": 10,
+  "audit_pass": 10,
+  "eligible": 10,
+  "units": 20,
+  "single_chunk_units": 20,
+  "all5": {
+    "BASE": 1,
+    "RERANK": 3,
+    "FUSE": 4
+  },
+  "all10": {
+    "BASE": 5,
+    "RERANK": 5,
+    "FUSE": 6
+  },
+  "micro5": {
+    "BASE": 45.0,
+    "RERANK": 60.0,
+    "FUSE": 60.0
+  },
+  "contrasts_improved": {
+    "BASE_to_RERANK": 2,
+    "BASE_to_FUSE": 3,
+    "RERANK_to_FUSE": 1
+  },
+  "author_log_attempts": [
+    2,
+    1,
+    1,
+    1
+  ],
+  "audit_log_ok": true,
+  "manifests_unchanged": true,
+  "report_scan_pass": true
+}

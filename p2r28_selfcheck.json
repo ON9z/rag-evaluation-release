@@ -1,0 +1,46 @@
+{
+  "corpus_docs": 150,
+  "chunks": 760,
+  "raw_entries": 200,
+  "dup_within": 33,
+  "pairs": 20,
+  "usable_true": 13,
+  "det_pass": 13,
+  "audit_pass": 13,
+  "eligible": 13,
+  "units": 26,
+  "all5": {
+    "BASE": 3,
+    "RERANK": 2,
+    "FUSE": 3
+  },
+  "all10": {
+    "BASE": 11,
+    "RERANK": 6,
+    "FUSE": 10
+  },
+  "micro5": {
+    "BASE": 53.85,
+    "RERANK": 50.0,
+    "FUSE": 53.85
+  },
+  "contrasts": {
+    "BASE_to_RERANK": [
+      1,
+      10,
+      2
+    ],
+    "BASE_to_FUSE": [
+      2,
+      9,
+      2
+    ],
+    "RERANK_to_FUSE": [
+      1,
+      12,
+      0
+    ]
+  },
+  "manifest_unchanged": true,
+  "report_scan_pass": true
+}

@@ -1,0 +1,47 @@
+{
+  "corpus_docs": 150,
+  "chunks": 744,
+  "raw_entries": 400,
+  "dup_within": 49,
+  "old_id": 29,
+  "pairs": 20,
+  "usable_true": 9,
+  "det_pass": 9,
+  "audit_pass": 9,
+  "eligible": 9,
+  "units": 18,
+  "all5": {
+    "BASE": 5,
+    "RERANK": 5,
+    "RERANK_H": 6,
+    "FUSE": 5,
+    "FUSE_H": 6
+  },
+  "all10": {
+    "BASE": 7,
+    "RERANK": 9,
+    "RERANK_H": 9,
+    "FUSE": 8,
+    "FUSE_H": 7
+  },
+  "primary_all10_RERANK_to_H": [
+    0,
+    9,
+    0
+  ],
+  "secondary_all5_RERANK_to_H": [
+    2,
+    6,
+    1
+  ],
+  "token": {
+    "body_max": 237,
+    "h_max": 248,
+    "body_gt512": 0,
+    "h_gt512": 0
+  },
+  "positive_control_p2r28": true,
+  "stability_ok": true,
+  "manifest_unchanged": true,
+  "report_scan_pass": true
+}

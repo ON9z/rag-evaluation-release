@@ -1,0 +1,1443 @@
+{
+  "definition_version": "rag-def-v3-20261224",
+  "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+  "unicode_version": "16.0.0",
+  "python": "3.14.6",
+  "bank_sha256": "310ee0b005dc0d9df785fdc00d30a09b5886d48c290d58a8de5d7a059e64dc87",
+  "db_sha256": "eb31ae65bff8952598db8b867ed666c8bc15bf2389d86562b153aca41f4b060f",
+  "ext_docs_sha256": "e434d064a4e03822dac3d032ca60e52a33866eeee119dfef67af37a11bc5c845",
+  "n_queries": 24,
+  "n_units": 48,
+  "gold_verify": "48/48; each len 1; 1-based negative 0/48",
+  "shared_docs": {
+    "arxiv:2506.23611": 2,
+    "arxiv:2507.05248": 2,
+    "arxiv:2509.13211": 2,
+    "arxiv:2502.19982": 2,
+    "arxiv:2510.00705": 2
+  },
+  "shared_acceptable_chunks": {
+    "23": [
+      [
+        "HQ07",
+        "A",
+        "arxiv:2506.23611"
+      ],
+      [
+        "HQ15",
+        "B",
+        "arxiv:2506.23611"
+      ]
+    ],
+    "664": [
+      [
+        "HQ10",
+        "A",
+        "arxiv:2507.05248"
+      ],
+      [
+        "HQ21",
+        "B",
+        "arxiv:2507.05248"
+      ]
+    ],
+    "859": [
+      [
+        "HQ14",
+        "A",
+        "arxiv:2509.13211"
+      ],
+      [
+        "HQ22",
+        "B",
+        "arxiv:2509.13211"
+      ]
+    ],
+    "562": [
+      [
+        "HQ17",
+        "A",
+        "arxiv:2510.00705"
+      ],
+      [
+        "HQ26",
+        "A",
+        "arxiv:2510.00705"
+      ]
+    ]
+  },
+  "distinct_acceptable_chunks": 44,
+  "query_doc_connected_components": 19,
+  "topics": {
+    "1": 2,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "10": 2,
+    "12": 3,
+    "13": 2,
+    "15": 4,
+    "17": 1,
+    "18": 1,
+    "20": 1
+  },
+  "nearest_old_layers": {
+    "HQ01": {
+      "cos_A": 0.861083,
+      "cos_B": 0.838982,
+      "max_cos": 0.861083,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 3,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ02": {
+      "cos_A": 0.870988,
+      "cos_B": 0.853385,
+      "max_cos": 0.870988,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 13,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ03": {
+      "cos_A": 0.877048,
+      "cos_B": 0.888719,
+      "max_cos": 0.888719,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 7,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ04": {
+      "cos_A": 0.846131,
+      "cos_B": 0.860091,
+      "max_cos": 0.860091,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 4,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ06": {
+      "cos_A": 0.884101,
+      "cos_B": 0.842662,
+      "max_cos": 0.884101,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 4,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ07": {
+      "cos_A": 0.83788,
+      "cos_B": 0.756413,
+      "max_cos": 0.83788,
+      "touch_085": false,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": false,
+      "topic_batch": 1,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": false
+    },
+    "HQ09": {
+      "cos_A": 0.897027,
+      "cos_B": 0.850966,
+      "max_cos": 0.897027,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 15,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ10": {
+      "cos_A": 0.86307,
+      "cos_B": 0.864953,
+      "max_cos": 0.864953,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 12,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": true
+    },
+    "HQ11": {
+      "cos_A": 0.856624,
+      "cos_B": 0.872998,
+      "max_cos": 0.872998,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 20,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ12": {
+      "cos_A": 0.868661,
+      "cos_B": 0.849557,
+      "max_cos": 0.868661,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 15,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ13": {
+      "cos_A": 0.836448,
+      "cos_B": 0.872536,
+      "max_cos": 0.872536,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 17,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ14": {
+      "cos_A": 0.840846,
+      "cos_B": 0.874325,
+      "max_cos": 0.874325,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 15,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": false
+    },
+    "HQ15": {
+      "cos_A": 0.794882,
+      "cos_B": 0.83788,
+      "max_cos": 0.83788,
+      "touch_085": false,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": false,
+      "topic_batch": 1,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": false
+    },
+    "HQ16": {
+      "cos_A": 0.898603,
+      "cos_B": 0.855756,
+      "max_cos": 0.898603,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 4,
+      "shared_doc": true,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ17": {
+      "cos_A": 0.830955,
+      "cos_B": 0.833292,
+      "max_cos": 0.833292,
+      "touch_085": false,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 10,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": false
+    },
+    "HQ18": {
+      "cos_A": 0.874256,
+      "cos_B": 0.87456,
+      "max_cos": 0.87456,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 6,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ19": {
+      "cos_A": 0.825329,
+      "cos_B": 0.83727,
+      "max_cos": 0.83727,
+      "touch_085": false,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 18,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ20": {
+      "cos_A": 0.898603,
+      "cos_B": 0.862655,
+      "max_cos": 0.898603,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 4,
+      "shared_doc": true,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ21": {
+      "cos_A": 0.851451,
+      "cos_B": 0.86307,
+      "max_cos": 0.86307,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 12,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": true
+    },
+    "HQ22": {
+      "cos_A": 0.864551,
+      "cos_B": 0.840846,
+      "max_cos": 0.864551,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 15,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": false
+    },
+    "HQ24": {
+      "cos_A": 0.902986,
+      "cos_B": 0.835101,
+      "max_cos": 0.902986,
+      "touch_085": true,
+      "both_085": false,
+      "touch_090": true,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 5,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ25": {
+      "cos_A": 0.815764,
+      "cos_B": 0.829536,
+      "max_cos": 0.829536,
+      "touch_085": false,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 12,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    },
+    "HQ26": {
+      "cos_A": 0.830955,
+      "cos_B": 0.845908,
+      "max_cos": 0.845908,
+      "touch_085": false,
+      "both_085": false,
+      "touch_090": false,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 10,
+      "shared_doc": true,
+      "shared_chunk": true,
+      "near_dup_quote": false
+    },
+    "HQ27": {
+      "cos_A": 0.938419,
+      "cos_B": 0.871659,
+      "max_cos": 0.938419,
+      "touch_085": true,
+      "both_085": true,
+      "touch_090": true,
+      "touch_080": true,
+      "both_080": true,
+      "topic_batch": 13,
+      "shared_doc": false,
+      "shared_chunk": false,
+      "near_dup_quote": false
+    }
+  },
+  "nearest_old_ge085_docs": [
+    "arxiv:2501.05559",
+    "arxiv:2502.17510",
+    "arxiv:2502.19982",
+    "arxiv:2503.03149",
+    "arxiv:2504.06803",
+    "arxiv:2505.13252",
+    "arxiv:2507.02844",
+    "arxiv:2507.05248",
+    "arxiv:2507.12297",
+    "arxiv:2507.23726",
+    "arxiv:2509.10025",
+    "arxiv:2509.12603",
+    "arxiv:2509.14297",
+    "arxiv:2509.25241",
+    "arxiv:2510.00774",
+    "arxiv:2510.24256",
+    "arxiv:2511.07419",
+    "arxiv:2511.08884",
+    "arxiv:2512.05648",
+    "arxiv:2512.06520",
+    "arxiv:2512.08960",
+    "arxiv:2512.18196",
+    "arxiv:2602.18093",
+    "arxiv:2611.06168",
+    "arxiv:2611.17864",
+    "arxiv:2611.36251"
+  ],
+  "nearest_old_ge090_docs": [
+    "arxiv:2505.13252",
+    "arxiv:2509.25241"
+  ],
+  "shared_doc_pairs": [
+    "HQ07",
+    "HQ10",
+    "HQ14",
+    "HQ15",
+    "HQ16",
+    "HQ17",
+    "HQ20",
+    "HQ21",
+    "HQ22",
+    "HQ26"
+  ],
+  "shared_chunk_pairs": [
+    "HQ07",
+    "HQ10",
+    "HQ14",
+    "HQ15",
+    "HQ17",
+    "HQ21",
+    "HQ22",
+    "HQ26"
+  ],
+  "units": [
+    {
+      "pid": "HQ01",
+      "label": "A",
+      "doc_id": "arxiv:2503.03149",
+      "quote": "parallel self-verification architecture for continuous quality assessment",
+      "acceptable": [
+        178
+      ],
+      "acceptable_if_heading_included": [
+        178
+      ],
+      "topic_batch": 3,
+      "query": "DSVD 与 HaluNet 在处理大语言模型生成幻觉时所依赖的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ01",
+      "label": "B",
+      "doc_id": "arxiv:2512.24562",
+      "quote": "HaluNet jointly models token likelihood, predictive entropy, and hidden-state information",
+      "acceptable": [
+        188
+      ],
+      "acceptable_if_heading_included": [
+        188
+      ],
+      "topic_batch": 3,
+      "query": "DSVD 与 HaluNet 在处理大语言模型生成幻觉时所依赖的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ02",
+      "label": "A",
+      "doc_id": "arxiv:2507.23726",
+      "quote": "we design three test-time inference strategies that enable both deep and broad reasoning",
+      "acceptable": [
+        708
+      ],
+      "acceptable_if_heading_included": [
+        708
+      ],
+      "topic_batch": 13,
+      "query": "Seed-Prover 与 EconProver 在自动定理证明的测试时推理策略设计上有何不同？"
+    },
+    {
+      "pid": "HQ02",
+      "label": "B",
+      "doc_id": "arxiv:2509.12603",
+      "quote": "a dynamic Chain-of-Thought (CoT) switching mechanism",
+      "acceptable": [
+        700
+      ],
+      "acceptable_if_heading_included": [
+        700
+      ],
+      "topic_batch": 13,
+      "query": "Seed-Prover 与 EconProver 在自动定理证明的测试时推理策略设计上有何不同？"
+    },
+    {
+      "pid": "HQ03",
+      "label": "A",
+      "doc_id": "arxiv:2510.00774",
+      "quote": "residue- and sequence-level graph descriptors",
+      "acceptable": [
+        399
+      ],
+      "acceptable_if_heading_included": [
+        399
+      ],
+      "topic_batch": 7,
+      "query": "GeoGraph 与 Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时有何不同侧重？"
+    },
+    {
+      "pid": "HQ03",
+      "label": "B",
+      "doc_id": "arxiv:2512.06520",
+      "quote": "local information can be aggregated to reduce memory and runtime requirements",
+      "acceptable": [
+        380
+      ],
+      "acceptable_if_heading_included": [
+        380
+      ],
+      "topic_batch": 7,
+      "query": "GeoGraph 与 Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时有何不同侧重？"
+    },
+    {
+      "pid": "HQ04",
+      "label": "A",
+      "doc_id": "arxiv:2512.07374",
+      "quote": "reconstructing full-model gradient directions from low-rank LoRA adapter updates",
+      "acceptable": [
+        245
+      ],
+      "acceptable_if_heading_included": [
+        245
+      ],
+      "topic_batch": 4,
+      "query": "R2F 与 VKCR 在实现参数高效遗忘时的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ04",
+      "label": "B",
+      "doc_id": "arxiv:2611.06168",
+      "quote": "localizes the edit to a compact association-conditioned parameter subspace",
+      "acceptable": [
+        193
+      ],
+      "acceptable_if_heading_included": [
+        193
+      ],
+      "topic_batch": 4,
+      "query": "R2F 与 VKCR 在实现参数高效遗忘时的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ06",
+      "label": "A",
+      "doc_id": "arxiv:2512.05648",
+      "quote": "SGTM zero-masks selected gradients",
+      "acceptable": [
+        208
+      ],
+      "acceptable_if_heading_included": [
+        208
+      ],
+      "topic_batch": 4,
+      "query": "SGTM 与 RLCP 在通过梯度操作实现知识移除时有何不同？"
+    },
+    {
+      "pid": "HQ06",
+      "label": "B",
+      "doc_id": "arxiv:2601.10810",
+      "quote": "specific factual dependencies linearly undecodable via deep-layer gradient reversal",
+      "acceptable": [
+        224
+      ],
+      "acceptable_if_heading_included": [
+        224
+      ],
+      "topic_batch": 4,
+      "query": "SGTM 与 RLCP 在通过梯度操作实现知识移除时有何不同？"
+    },
+    {
+      "pid": "HQ07",
+      "label": "A",
+      "doc_id": "arxiv:2506.23611",
+      "quote": "geometric attention to rapidly recover the global scene structure",
+      "acceptable": [
+        23
+      ],
+      "acceptable_if_heading_included": [
+        23
+      ],
+      "topic_batch": 1,
+      "query": "AttentionGS 与 Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ07",
+      "label": "B",
+      "doc_id": "arxiv:2604.27422",
+      "quote": "reference-guided view refinement with a diffusion model",
+      "acceptable": [
+        18
+      ],
+      "acceptable_if_heading_included": [
+        18
+      ],
+      "topic_batch": 1,
+      "query": "AttentionGS 与 Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ09",
+      "label": "A",
+      "doc_id": "arxiv:2502.17510",
+      "quote": "dynamic estimation of parameter importance distributions",
+      "acceptable": [
+        877
+      ],
+      "acceptable_if_heading_included": [
+        877
+      ],
+      "topic_batch": 15,
+      "query": "Recurrent-KIF与RegCL在持续学习中的知识融合依据上有何不同？"
+    },
+    {
+      "pid": "HQ09",
+      "label": "B",
+      "doc_id": "arxiv:2507.12297",
+      "quote": "guided by weight optimization, which minimizes prediction discrepancies",
+      "acceptable": [
+        902
+      ],
+      "acceptable_if_heading_included": [
+        902,
+        903
+      ],
+      "topic_batch": 15,
+      "query": "Recurrent-KIF与RegCL在持续学习中的知识融合依据上有何不同？"
+    },
+    {
+      "pid": "HQ10",
+      "label": "A",
+      "doc_id": "arxiv:2507.05248",
+      "quote": "uses an auxiliary LLM to generate a mildly harmful response",
+      "acceptable": [
+        664
+      ],
+      "acceptable_if_heading_included": [
+        664
+      ],
+      "topic_batch": 12,
+      "query": "Response Attack与HILL在构造越狱攻击输入时的核心组织方式有何不同？"
+    },
+    {
+      "pid": "HQ10",
+      "label": "B",
+      "doc_id": "arxiv:2509.14297",
+      "quote": "learning-style queries are constructed by a novel reframing paradigm: HILL",
+      "acceptable": [
+        632
+      ],
+      "acceptable_if_heading_included": [
+        632
+      ],
+      "topic_batch": 12,
+      "query": "Response Attack与HILL在构造越狱攻击输入时的核心组织方式有何不同？"
+    },
+    {
+      "pid": "HQ11",
+      "label": "A",
+      "doc_id": "arxiv:2509.10025",
+      "quote": "sub-categorical structures that often transcend human-defined class boundaries",
+      "acceptable": [
+        1185
+      ],
+      "acceptable_if_heading_included": [
+        1185
+      ],
+      "topic_batch": 20,
+      "query": "SMoE-VAE的无监督路由与RoMA的路由训练分别依赖什么信息来确定专家分配？"
+    },
+    {
+      "pid": "HQ11",
+      "label": "B",
+      "doc_id": "arxiv:2511.07419",
+      "quote": "routing weights of each sample to be close to those of its successful neighbors",
+      "acceptable": [
+        1149
+      ],
+      "acceptable_if_heading_included": [
+        1149
+      ],
+      "topic_batch": 20,
+      "query": "SMoE-VAE的无监督路由与RoMA的路由训练分别依赖什么信息来确定专家分配？"
+    },
+    {
+      "pid": "HQ12",
+      "label": "A",
+      "doc_id": "arxiv:2512.08960",
+      "quote": "magnitude-based merging strategy to consolidate sequential adapters",
+      "acceptable": [
+        873
+      ],
+      "acceptable_if_heading_included": [
+        873
+      ],
+      "topic_batch": 15,
+      "query": "PS-LoRA与CoPre-MoE在持续学习中整合历史参数的方式有何不同？"
+    },
+    {
+      "pid": "HQ12",
+      "label": "B",
+      "doc_id": "arxiv:2611.18417",
+      "quote": "consolidate overlapping experts across tasks into a fixed-capacity generic expert pool",
+      "acceptable": [
+        819
+      ],
+      "acceptable_if_heading_included": [
+        819
+      ],
+      "topic_batch": 15,
+      "query": "PS-LoRA与CoPre-MoE在持续学习中整合历史参数的方式有何不同？"
+    },
+    {
+      "pid": "HQ13",
+      "label": "A",
+      "doc_id": "arxiv:2510.19710",
+      "quote": "high-energy frequency signals but also the low-energy yet informative frequency signals",
+      "acceptable": [
+        1013
+      ],
+      "acceptable_if_heading_included": [
+        1013
+      ],
+      "topic_batch": 17,
+      "query": "SEMPO的energy-aware spectral decomposition模块与spectral predictability Ω在时间序列预测中的用途有何不同？"
+    },
+    {
+      "pid": "HQ13",
+      "label": "B",
+      "doc_id": "arxiv:2511.08884",
+      "quote": "systematically stratifies model family performance, enabling fast model selection",
+      "acceptable": [
+        1017
+      ],
+      "acceptable_if_heading_included": [
+        1017
+      ],
+      "topic_batch": 17,
+      "query": "SEMPO的energy-aware spectral decomposition模块与spectral predictability Ω在时间序列预测中的用途有何不同？"
+    },
+    {
+      "pid": "HQ14",
+      "label": "A",
+      "doc_id": "arxiv:2509.13211",
+      "quote": "dynamically groups tasks based on adapter similarity",
+      "acceptable": [
+        859
+      ],
+      "acceptable_if_heading_included": [
+        859
+      ],
+      "topic_batch": 15,
+      "query": "HAM与采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式有何不同？"
+    },
+    {
+      "pid": "HQ14",
+      "label": "B",
+      "doc_id": "arxiv:2611.36251",
+      "quote": "a single adapter outperforms multi-adapter methods on all three benchmarks",
+      "acceptable": [
+        869
+      ],
+      "acceptable_if_heading_included": [
+        869
+      ],
+      "topic_batch": 15,
+      "query": "HAM与采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式有何不同？"
+    },
+    {
+      "pid": "HQ15",
+      "label": "A",
+      "doc_id": "arxiv:2506.10335",
+      "quote": "reconstruct a dense point cloud for Gaussian initialization",
+      "acceptable": [
+        55
+      ],
+      "acceptable_if_heading_included": [
+        55
+      ],
+      "topic_batch": 1,
+      "query": "PointGS与AttentionGS在3DGS初始化中对点云的使用方式有何不同？"
+    },
+    {
+      "pid": "HQ15",
+      "label": "B",
+      "doc_id": "arxiv:2506.23611",
+      "quote": "eliminates the dependency on high-quality initial point clouds",
+      "acceptable": [
+        23
+      ],
+      "acceptable_if_heading_included": [
+        23
+      ],
+      "topic_batch": 1,
+      "query": "PointGS与AttentionGS在3DGS初始化中对点云的使用方式有何不同？"
+    },
+    {
+      "pid": "HQ16",
+      "label": "A",
+      "doc_id": "arxiv:2502.19982",
+      "quote": "eliminate fact-related tokens from the logit distribution",
+      "acceptable": [
+        241
+      ],
+      "acceptable_if_heading_included": [
+        241
+      ],
+      "topic_batch": 4,
+      "query": "PerMU与UUE在大语言模型知识遗忘中修改的目标对象有何不同？"
+    },
+    {
+      "pid": "HQ16",
+      "label": "B",
+      "doc_id": "arxiv:2611.17864",
+      "quote": "stores unlearning updates in detachable adapters on a frozen backbone",
+      "acceptable": [
+        280
+      ],
+      "acceptable_if_heading_included": [
+        280
+      ],
+      "topic_batch": 4,
+      "query": "PerMU与UUE在大语言模型知识遗忘中修改的目标对象有何不同？"
+    },
+    {
+      "pid": "HQ17",
+      "label": "A",
+      "doc_id": "arxiv:2510.00705",
+      "quote": "a model's uncertainty decreases when provided with relevant visual information.",
+      "acceptable": [
+        562
+      ],
+      "acceptable_if_heading_included": [
+        562
+      ],
+      "topic_batch": 10,
+      "query": "训练无关的不确定性引导与视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节有何关键差异？"
+    },
+    {
+      "pid": "HQ17",
+      "label": "B",
+      "doc_id": "arxiv:2510.26027",
+      "quote": "introduces stacked temporal attention modules directly within the vision encoder.",
+      "acceptable": [
+        538
+      ],
+      "acceptable_if_heading_included": [
+        538
+      ],
+      "topic_batch": 10,
+      "query": "训练无关的不确定性引导与视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节有何关键差异？"
+    },
+    {
+      "pid": "HQ18",
+      "label": "A",
+      "doc_id": "arxiv:2504.06803",
+      "quote": "adapts model width conditioned on the generation timesteps",
+      "acceptable": [
+        348
+      ],
+      "acceptable_if_heading_included": [
+        348
+      ],
+      "topic_batch": 6,
+      "query": "DyDiT与PrediT在降低扩散Transformer生成开销时针对的计算环节有何关键差异？"
+    },
+    {
+      "pid": "HQ18",
+      "label": "B",
+      "doc_id": "arxiv:2602.18093",
+      "quote": "formulates feature prediction as a linear multistep problem",
+      "acceptable": [
+        369
+      ],
+      "acceptable_if_heading_included": [
+        369
+      ],
+      "topic_batch": 6,
+      "query": "DyDiT与PrediT在降低扩散Transformer生成开销时针对的计算环节有何关键差异？"
+    },
+    {
+      "pid": "HQ19",
+      "label": "A",
+      "doc_id": "arxiv:2601.20334",
+      "quote": "applies an LLM agent framework directly to embodied manipulation without modification.",
+      "acceptable": [
+        1056
+      ],
+      "acceptable_if_heading_included": [
+        1056
+      ],
+      "topic_batch": 18,
+      "query": "FAEA与R&B-EnCoRe在降低具身控制监督需求上的实现路径有何关键差异？"
+    },
+    {
+      "pid": "HQ19",
+      "label": "B",
+      "doc_id": "arxiv:2602.08167",
+      "quote": "treating reasoning as a latent variable within importance-weighted variational inference",
+      "acceptable": [
+        1082
+      ],
+      "acceptable_if_heading_included": [
+        1082
+      ],
+      "topic_batch": 18,
+      "query": "FAEA与R&B-EnCoRe在降低具身控制监督需求上的实现路径有何关键差异？"
+    },
+    {
+      "pid": "HQ20",
+      "label": "A",
+      "doc_id": "arxiv:2502.19982",
+      "quote": "a broader unlearning scope that includes both target data and logically associated samples",
+      "acceptable": [
+        239
+      ],
+      "acceptable_if_heading_included": [
+        239
+      ],
+      "topic_batch": 4,
+      "query": "PerMU与基于损失曲率分解的权重编辑在移除模型知识或记忆的范围上有何关键差异？"
+    },
+    {
+      "pid": "HQ20",
+      "label": "B",
+      "doc_id": "arxiv:2510.24256",
+      "quote": "suppresses far more recitation of untargeted memorized data",
+      "acceptable": [
+        229
+      ],
+      "acceptable_if_heading_included": [
+        229
+      ],
+      "topic_batch": 4,
+      "query": "PerMU与基于损失曲率分解的权重编辑在移除模型知识或记忆的范围上有何关键差异？"
+    },
+    {
+      "pid": "HQ21",
+      "label": "A",
+      "doc_id": "arxiv:2507.02844",
+      "quote": "fabricates contextual dialogue using four distinct vision-focused strategies",
+      "acceptable": [
+        647
+      ],
+      "acceptable_if_heading_included": [
+        647
+      ],
+      "topic_batch": 12,
+      "query": "VisCo与Response Attack在诱导模型产生有害响应时利用的上下文信号有何关键差异？"
+    },
+    {
+      "pid": "HQ21",
+      "label": "B",
+      "doc_id": "arxiv:2507.05248",
+      "quote": "generate a mildly harmful response to a paraphrased version of the original malicious query",
+      "acceptable": [
+        664
+      ],
+      "acceptable_if_heading_included": [
+        664
+      ],
+      "topic_batch": 12,
+      "query": "VisCo与Response Attack在诱导模型产生有害响应时利用的上下文信号有何关键差异？"
+    },
+    {
+      "pid": "HQ22",
+      "label": "A",
+      "doc_id": "arxiv:2501.05559",
+      "quote": "merges currently training models with earlier checkpoints during the course of training.",
+      "acceptable": [
+        832
+      ],
+      "acceptable_if_heading_included": [
+        832
+      ],
+      "topic_batch": 15,
+      "query": "SFA与HAM在持续学习中通过合并参数缓解遗忘的实现路径有何关键差异？"
+    },
+    {
+      "pid": "HQ22",
+      "label": "B",
+      "doc_id": "arxiv:2509.13211",
+      "quote": "trains a low-rank adapter along with an importance scalar",
+      "acceptable": [
+        859
+      ],
+      "acceptable_if_heading_included": [
+        859
+      ],
+      "topic_batch": 15,
+      "query": "SFA与HAM在持续学习中通过合并参数缓解遗忘的实现路径有何关键差异？"
+    },
+    {
+      "pid": "HQ24",
+      "label": "A",
+      "doc_id": "arxiv:2509.25241",
+      "quote": "LoRA and QLoRA achieve comparable performance to SFT",
+      "acceptable": [
+        321
+      ],
+      "acceptable_if_heading_included": [
+        321
+      ],
+      "topic_batch": 5,
+      "query": "LoRA/QLoRA与Super/Supra在参数高效微调中的适配策略有何关键差异？"
+    },
+    {
+      "pid": "HQ24",
+      "label": "B",
+      "doc_id": "arxiv:2607.09287",
+      "quote": "fixes a small trainable support using a Wanda-style activation-weighted magnitude score",
+      "acceptable": [
+        300
+      ],
+      "acceptable_if_heading_included": [
+        300
+      ],
+      "topic_batch": 5,
+      "query": "LoRA/QLoRA与Super/Supra在参数高效微调中的适配策略有何关键差异？"
+    },
+    {
+      "pid": "HQ25",
+      "label": "A",
+      "doc_id": "arxiv:2503.19134",
+      "quote": "systematically decomposing the toxic query into environment, role, and action triplets",
+      "acceptable": [
+        673
+      ],
+      "acceptable_if_heading_included": [
+        673
+      ],
+      "topic_batch": 12,
+      "query": "MIRAGE与X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ25",
+      "label": "B",
+      "doc_id": "arxiv:2509.08729",
+      "quote": "discovers and optimizes M2S templates through language-model-guided evolution",
+      "acceptable": [
+        655
+      ],
+      "acceptable_if_heading_included": [
+        655
+      ],
+      "topic_batch": 12,
+      "query": "MIRAGE与X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制有何不同？"
+    },
+    {
+      "pid": "HQ26",
+      "label": "A",
+      "doc_id": "arxiv:2510.00705",
+      "quote": "scores candidate visual inputs by response uncertainty",
+      "acceptable": [
+        562
+      ],
+      "acceptable_if_heading_included": [
+        562
+      ],
+      "topic_batch": 10,
+      "query": "训练无关不确定性引导与REVEAL在多模态视觉任务中的方法定位有何不同？"
+    },
+    {
+      "pid": "HQ26",
+      "label": "B",
+      "doc_id": "arxiv:2602.11244",
+      "quote": "some visual signals are never reliably encoded",
+      "acceptable": [
+        569
+      ],
+      "acceptable_if_heading_included": [
+        569
+      ],
+      "topic_batch": 10,
+      "query": "训练无关不确定性引导与REVEAL在多模态视觉任务中的方法定位有何不同？"
+    },
+    {
+      "pid": "HQ27",
+      "label": "A",
+      "doc_id": "arxiv:2505.13252",
+      "quote": "the LLM generates a formal program that derives a solution via an external solver",
+      "acceptable": [
+        694
+      ],
+      "acceptable_if_heading_included": [
+        694
+      ],
+      "topic_batch": 13,
+      "query": "LLM-as-formalizer与LogicReward分别将形式化或形式验证置于流程的什么环节？"
+    },
+    {
+      "pid": "HQ27",
+      "label": "B",
+      "doc_id": "arxiv:2512.18196",
+      "quote": "enforcing step-level logical correctness with a theorem prover",
+      "acceptable": [
+        717
+      ],
+      "acceptable_if_heading_included": [
+        717
+      ],
+      "topic_batch": 13,
+      "query": "LLM-as-formalizer与LogicReward分别将形式化或形式验证置于流程的什么环节？"
+    }
+  ],
+  "queries": [
+    {
+      "pid": "HQ01",
+      "query": "DSVD 与 HaluNet 在处理大语言模型生成幻觉时所依赖的核心机制有何不同？",
+      "A_doc": "arxiv:2503.03149",
+      "B_doc": "arxiv:2512.24562",
+      "acc1": [
+        178
+      ],
+      "acc2": [
+        188
+      ]
+    },
+    {
+      "pid": "HQ02",
+      "query": "Seed-Prover 与 EconProver 在自动定理证明的测试时推理策略设计上有何不同？",
+      "A_doc": "arxiv:2507.23726",
+      "B_doc": "arxiv:2509.12603",
+      "acc1": [
+        708
+      ],
+      "acc2": [
+        700
+      ]
+    },
+    {
+      "pid": "HQ03",
+      "query": "GeoGraph 与 Hierarchical geometric deep learning 在利用图结构处理分子构象与动力学信息时有何不同侧重？",
+      "A_doc": "arxiv:2510.00774",
+      "B_doc": "arxiv:2512.06520",
+      "acc1": [
+        399
+      ],
+      "acc2": [
+        380
+      ]
+    },
+    {
+      "pid": "HQ04",
+      "query": "R2F 与 VKCR 在实现参数高效遗忘时的核心机制有何不同？",
+      "A_doc": "arxiv:2512.07374",
+      "B_doc": "arxiv:2611.06168",
+      "acc1": [
+        245
+      ],
+      "acc2": [
+        193
+      ]
+    },
+    {
+      "pid": "HQ06",
+      "query": "SGTM 与 RLCP 在通过梯度操作实现知识移除时有何不同？",
+      "A_doc": "arxiv:2512.05648",
+      "B_doc": "arxiv:2601.10810",
+      "acc1": [
+        208
+      ],
+      "acc2": [
+        224
+      ]
+    },
+    {
+      "pid": "HQ07",
+      "query": "AttentionGS 与 Sparse-View 3D Gaussian Splatting in the Wild 在降低三维高斯泼溅对理想输入条件依赖时采用的核心机制有何不同？",
+      "A_doc": "arxiv:2506.23611",
+      "B_doc": "arxiv:2604.27422",
+      "acc1": [
+        23
+      ],
+      "acc2": [
+        18
+      ]
+    },
+    {
+      "pid": "HQ09",
+      "query": "Recurrent-KIF与RegCL在持续学习中的知识融合依据上有何不同？",
+      "A_doc": "arxiv:2502.17510",
+      "B_doc": "arxiv:2507.12297",
+      "acc1": [
+        877
+      ],
+      "acc2": [
+        902
+      ]
+    },
+    {
+      "pid": "HQ10",
+      "query": "Response Attack与HILL在构造越狱攻击输入时的核心组织方式有何不同？",
+      "A_doc": "arxiv:2507.05248",
+      "B_doc": "arxiv:2509.14297",
+      "acc1": [
+        664
+      ],
+      "acc2": [
+        632
+      ]
+    },
+    {
+      "pid": "HQ11",
+      "query": "SMoE-VAE的无监督路由与RoMA的路由训练分别依赖什么信息来确定专家分配？",
+      "A_doc": "arxiv:2509.10025",
+      "B_doc": "arxiv:2511.07419",
+      "acc1": [
+        1185
+      ],
+      "acc2": [
+        1149
+      ]
+    },
+    {
+      "pid": "HQ12",
+      "query": "PS-LoRA与CoPre-MoE在持续学习中整合历史参数的方式有何不同？",
+      "A_doc": "arxiv:2512.08960",
+      "B_doc": "arxiv:2611.18417",
+      "acc1": [
+        873
+      ],
+      "acc2": [
+        819
+      ]
+    },
+    {
+      "pid": "HQ13",
+      "query": "SEMPO的energy-aware spectral decomposition模块与spectral predictability Ω在时间序列预测中的用途有何不同？",
+      "A_doc": "arxiv:2510.19710",
+      "B_doc": "arxiv:2511.08884",
+      "acc1": [
+        1013
+      ],
+      "acc2": [
+        1017
+      ]
+    },
+    {
+      "pid": "HQ14",
+      "query": "HAM与采用closed-form drift compensation的单适配器方案在持续学习中组织任务知识的方式有何不同？",
+      "A_doc": "arxiv:2509.13211",
+      "B_doc": "arxiv:2611.36251",
+      "acc1": [
+        859
+      ],
+      "acc2": [
+        869
+      ]
+    },
+    {
+      "pid": "HQ15",
+      "query": "PointGS与AttentionGS在3DGS初始化中对点云的使用方式有何不同？",
+      "A_doc": "arxiv:2506.10335",
+      "B_doc": "arxiv:2506.23611",
+      "acc1": [
+        55
+      ],
+      "acc2": [
+        23
+      ]
+    },
+    {
+      "pid": "HQ16",
+      "query": "PerMU与UUE在大语言模型知识遗忘中修改的目标对象有何不同？",
+      "A_doc": "arxiv:2502.19982",
+      "B_doc": "arxiv:2611.17864",
+      "acc1": [
+        241
+      ],
+      "acc2": [
+        280
+      ]
+    },
+    {
+      "pid": "HQ17",
+      "query": "训练无关的不确定性引导与视觉编码器中的堆叠时间注意力在MLLM视频任务中的作用环节有何关键差异？",
+      "A_doc": "arxiv:2510.00705",
+      "B_doc": "arxiv:2510.26027",
+      "acc1": [
+        562
+      ],
+      "acc2": [
+        538
+      ]
+    },
+    {
+      "pid": "HQ18",
+      "query": "DyDiT与PrediT在降低扩散Transformer生成开销时针对的计算环节有何关键差异？",
+      "A_doc": "arxiv:2504.06803",
+      "B_doc": "arxiv:2602.18093",
+      "acc1": [
+        348
+      ],
+      "acc2": [
+        369
+      ]
+    },
+    {
+      "pid": "HQ19",
+      "query": "FAEA与R&B-EnCoRe在降低具身控制监督需求上的实现路径有何关键差异？",
+      "A_doc": "arxiv:2601.20334",
+      "B_doc": "arxiv:2602.08167",
+      "acc1": [
+        1056
+      ],
+      "acc2": [
+        1082
+      ]
+    },
+    {
+      "pid": "HQ20",
+      "query": "PerMU与基于损失曲率分解的权重编辑在移除模型知识或记忆的范围上有何关键差异？",
+      "A_doc": "arxiv:2502.19982",
+      "B_doc": "arxiv:2510.24256",
+      "acc1": [
+        239
+      ],
+      "acc2": [
+        229
+      ]
+    },
+    {
+      "pid": "HQ21",
+      "query": "VisCo与Response Attack在诱导模型产生有害响应时利用的上下文信号有何关键差异？",
+      "A_doc": "arxiv:2507.02844",
+      "B_doc": "arxiv:2507.05248",
+      "acc1": [
+        647
+      ],
+      "acc2": [
+        664
+      ]
+    },
+    {
+      "pid": "HQ22",
+      "query": "SFA与HAM在持续学习中通过合并参数缓解遗忘的实现路径有何关键差异？",
+      "A_doc": "arxiv:2501.05559",
+      "B_doc": "arxiv:2509.13211",
+      "acc1": [
+        832
+      ],
+      "acc2": [
+        859
+      ]
+    },
+    {
+      "pid": "HQ24",
+      "query": "LoRA/QLoRA与Super/Supra在参数高效微调中的适配策略有何关键差异？",
+      "A_doc": "arxiv:2509.25241",
+      "B_doc": "arxiv:2607.09287",
+      "acc1": [
+        321
+      ],
+      "acc2": [
+        300
+      ]
+    },
+    {
+      "pid": "HQ25",
+      "query": "MIRAGE与X-Teaming Evolutionary M2S在越狱攻击构造上的核心机制有何不同？",
+      "A_doc": "arxiv:2503.19134",
+      "B_doc": "arxiv:2509.08729",
+      "acc1": [
+        673
+      ],
+      "acc2": [
+        655
+      ]
+    },
+    {
+      "pid": "HQ26",
+      "query": "训练无关不确定性引导与REVEAL在多模态视觉任务中的方法定位有何不同？",
+      "A_doc": "arxiv:2510.00705",
+      "B_doc": "arxiv:2602.11244",
+      "acc1": [
+        562
+      ],
+      "acc2": [
+        569
+      ]
+    },
+    {
+      "pid": "HQ27",
+      "query": "LLM-as-formalizer与LogicReward分别将形式化或形式验证置于流程的什么环节？",
+      "A_doc": "arxiv:2505.13252",
+      "B_doc": "arxiv:2512.18196",
+      "acc1": [
+        694
+      ],
+      "acc2": [
+        717
+      ]
+    }
+  ]
+}

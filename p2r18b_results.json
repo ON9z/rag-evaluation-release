@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "design_label": "answer_layer_oracle_docs_vs_oracle2_corrected_run",
+    "blind_to_trigger_evidence": false,
+    "p2r17c_result_visible": true,
+    "p2r18_stop_visible": true,
+    "design_origin": "post_hoc_after_p2r17c_and_p2r18_stop",
+    "researcher_df": "unaccounted_post_hoc_design_selection",
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "judge_model": "Hy4.1 flash single LLM; arm-label blind; not human gold/answer accuracy",
+    "generator": "DeepSeek v4 flash (same model as bank author)",
+    "n": 24,
+    "pairs": 48,
+    "judge_batches": 8,
+    "retries_used": 0,
+    "attempts": "all 8 batches valid on attempt 1",
+    "oracle_note": "ORACLE_DOCS=8-11 chunks/3383-5168 chars vs ORACLE2=2 chunks/~1155 chars vs top5=5 chunks; unequal budget; not deployable/causal; paired by pid across batches in same run, not same prompt"
+  },
+  "arm_summaries": {
+    "ORACLE2": {
+      "n": 24,
+      "score_counts": {
+        "0": 3,
+        "1": 5,
+        "2": 16
+      },
+      "mean_score": 1.5417,
+      "both_sides": 23,
+      "difference_correct": 22,
+      "hallucinated_or_unsupported": 3,
+      "refusal_or_empty": 1
+    },
+    "ORACLE_DOCS": {
+      "n": 24,
+      "score_counts": {
+        "0": 2,
+        "1": 3,
+        "2": 19
+      },
+      "mean_score": 1.7083,
+      "both_sides": 24,
+      "difference_correct": 24,
+      "hallucinated_or_unsupported": 4,
+      "refusal_or_empty": 0
+    }
+  },
+  "primary_paired": {
+    "score2_oracle2": 16,
+    "score2_oracle_docs": 19,
+    "score2_diff": 3,
+    "matrix": {
+      "0->0": 0,
+      "0->1": 2,
+      "0->2": 1,
+      "1->0": 1,
+      "1->1": 1,
+      "1->2": 3,
+      "2->0": 1,
+      "2->1": 0,
+      "2->2": 15
+    },
+    "improved_pids": [
+      "HQ04",
+      "HQ06",
+      "HQ13",
+      "HQ18",
+      "HQ20",
+      "HQ24"
+    ],
+    "same_pids": [
+      "HQ01",
+      "HQ02",
+      "HQ03",
+      "HQ07",
+      "HQ09",
+      "HQ10",
+      "HQ11",
+      "HQ12",
+      "HQ14",
+      "HQ16",
+      "HQ17",
+      "HQ21",
+      "HQ22",
+      "HQ25",
+      "HQ26",
+      "HQ27"
+    ],
+    "worse_pids": [
+      "HQ15",
+      "HQ19"
+    ],
+    "mean_delta_score": 0.1667
+  },
+  "old_oracle2_consistency": {
+    "matrix_old_vs_new": {
+      "0->0": 1,
+      "0->1": 0,
+      "0->2": 0,
+      "1->0": 1,
+      "1->1": 3,
+      "1->2": 0,
+      "2->0": 1,
+      "2->1": 2,
+      "2->2": 16
+    },
+    "exact_agree_n": 20,
+    "n": 24,
+    "dir_agree_n": 21
+  },
+  "per_query": [
+    {
+      "pid": "HQ01",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "并行自验证加动态回滚与内部信号风险建模两侧对应准确，无矛盾",
+      "oracle_docs_reason": "两侧机制及风险估计与解码期纠错对比完全对应。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ02",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧测试时策略与机制对应准确，经济目标表述无实质矛盾。",
+      "oracle_docs_reason": "两侧策略均准确覆盖，三种测试时策略与动态CoT、可训练前缀并行扩展对应无误",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ03",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "残基与序列图描述符预测系综平均、层级聚合保原子细节均准确",
+      "oracle_docs_reason": "两侧侧重均准确对应，附加背景限定不改变核心对比。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ04",
+      "old_oracle2_score": 1,
+      "new_oracle2_score": 1,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "R2F 覆盖完整；VKCR 缺反事实重绑定与非敏感替代这一关键机制。",
+      "oracle_docs_reason": "LoRA梯度解码迁移与紧凑子空间定位加反事实重绑定均覆盖准确",
+      "oracle2_missing": [
+        "VKCR 的反事实重绑定机制",
+        "VKCR 偏向有效的非敏感替代"
+      ],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ06",
+      "old_oracle2_score": 1,
+      "new_oracle2_score": 1,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "核心梯度机制正确，但遗漏SGTM抗噪抗微调稳健性及RLCP推理行为变化",
+      "oracle_docs_reason": "两侧梯度机制与关键差异准确，效果表述略有简化但无矛盾。",
+      "oracle2_missing": [
+        "SGTM在标签噪声下改善保留与遗忘权衡、增强对抗微调稳健性",
+        "RLCP在移除目标事实关联的同时产生推理行为变化"
+      ],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ07",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧核心机制与对比关系准确，个别细节省略不影响等价性。",
+      "oracle_docs_reason": "随机初始化双阶段注意力与扩散视图精化、伪视图复制均准确对应",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ09",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧融合依据均覆盖且关系正确：动态参数重要性与剪枝合并对比预测差异引导的权重优化。",
+      "oracle_docs_reason": "重要度分布引导与预测差异优化均准确覆盖。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ10",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧核心组织方式及组件均准确覆盖，无矛盾。",
+      "oracle_docs_reason": "两侧组织方式均准确：辅助LLM温和响应加触发提示对比学习风格重框架与四组件。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ11",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "均准确覆盖：无监督路由不依赖标签、识别子类结构；RoMA以成功邻居路由权重正则。",
+      "oracle_docs_reason": "无标签路由与流形正则依据均覆盖，关系正确。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ12",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧整合方式与关键差异均覆盖，与gold等价。",
+      "oracle_docs_reason": "两侧整合路径与关键差异均覆盖：子空间双重正则与幅度合并对比功能重叠专家池分解。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ13",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 1,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧用途方向正确，但遗漏提升预训练效率、支持轻量模型及初筛大小模型的限定。",
+      "oracle_docs_reason": "频谱分解用途与Ω初筛作用均覆盖且一致。",
+      "oracle2_missing": [
+        "SEMPO模块提高预训练数据利用效率以支持轻量预测模型",
+        "Ω分层刻画模型族并作为大模型或更简单模型的初筛指标"
+      ],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ14",
+      "old_oracle2_score": 1,
+      "new_oracle2_score": 1,
+      "oracle_docs_score": 1,
+      "oracle2_reason": "覆盖两侧组织方式，但遗漏单适配器侧两项重要结论。",
+      "oracle_docs_reason": "两侧机制基本覆盖，遗漏单适配器超越多适配器及隔离适配器适用条件；固定组数表述无据。",
+      "oracle2_missing": [
+        "单适配器修正后可超过多适配器方法",
+        "隔离适配器仅在任务明显不同时有帮助"
+      ],
+      "oracle_docs_missing": [
+        "单适配器修正后可超过多适配器方法",
+        "隔离适配器仅在任务明显不同时有帮助"
+      ]
+    },
+    {
+      "pid": "HQ15",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 0,
+      "oracle2_reason": "稠密点云初始化与随机初始化加结构注意力的差异准确",
+      "oracle_docs_reason": "初始化差异正确，但增补早期几何/后期纹理注意力分阶段细节，gold未提",
+      "oracle2_missing": [],
+      "oracle_docs_missing": [
+        "AttentionGS还消除对SfM的依赖"
+      ]
+    },
+    {
+      "pid": "HQ16",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧修改对象与关系等价，对跖点为反面参考表示的合理转述",
+      "oracle_docs_reason": "两侧修改对象及反面参考表示均与gold等价，无编造",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ17",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧作用环节与机制均对应gold，差异关系准确",
+      "oracle_docs_reason": "两侧作用环节与关键差异完整对应gold，无矛盾或编造",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ18",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 0,
+      "oracle_docs_score": 1,
+      "oracle2_reason": "环节差异正确，但高动态区域启用校正器为gold所无，且漏动态步调制",
+      "oracle_docs_reason": "计算环节差异正确，但PrediT在高动态区域校正无gold依据，漏动态步调制与误差累积抑制",
+      "oracle2_missing": [
+        "用动态步调制抑制误差累积",
+        "减少迭代去噪开销的目标"
+      ],
+      "oracle_docs_missing": [
+        "PrediT的动态步调制",
+        "用校正器抑制误差累积",
+        "从历史信息预测未来输出"
+      ]
+    },
+    {
+      "pid": "HQ19",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 1,
+      "oracle_docs_score": 0,
+      "oracle2_reason": "两侧路径基本正确，但漏无示范/微调及无验证器/标注限定，并额外引入互联网规模知识",
+      "oracle_docs_reason": "核心路径差异正确，但增补可选人类反馈与互联网规模知识，gold不支持",
+      "oracle2_missing": [
+        "FAEA不依赖任务示范或微调",
+        "R&B-EnCoRe无需验证器或人工标注",
+        "特权环境状态用于完成具身操作而非仅评估"
+      ],
+      "oracle_docs_missing": [
+        "FAEA不加修改复用框架并利用特权环境状态"
+      ]
+    },
+    {
+      "pid": "HQ20",
+      "old_oracle2_score": 0,
+      "new_oracle2_score": 0,
+      "oracle_docs_score": 1,
+      "oracle2_reason": "范围差异正确，但称后者保持较低困惑度和下游表现，与gold负面影响矛盾",
+      "oracle_docs_reason": "核心范围差异正确，但额外称保留开卷检索与一般推理，gold未支持，且漏强于BalancedSubnet",
+      "oracle2_missing": [
+        "基于损失曲率分解的权重编辑会持续负面影响事实检索和算术任务",
+        "PerMU通过概率扰动共同降低所有答案关联token的概率"
+      ],
+      "oracle_docs_missing": [
+        "效果强于BalancedSubnet"
+      ]
+    },
+    {
+      "pid": "HQ21",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧均覆盖：VisCo依赖视觉内容与辅助图像，Response Attack依赖历史回复启动，差异正确。",
+      "oracle_docs_reason": "两侧均覆盖：VisCo靠视觉内容与辅助图像，Response Attack靠历史回复启动，核心差异正确。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ22",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "准确区分当前模型与历史检查点合并、低秩适配器分组缩放合并两条实现路径。",
+      "oracle_docs_reason": "两侧均覆盖：SFA合并当前模型与历史检查点，HAM围绕任务适配器动态分组归并，差异正确。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ24",
+      "old_oracle2_score": 1,
+      "new_oracle2_score": 0,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "仅覆盖LoRA/QLoRA与Super，明确称无法确认Supra策略，未完成两侧比较。",
+      "oracle_docs_reason": "准确对照低秩适配与Wanda式稀疏支持选择，并涵盖Supra混合LoRA及预算匹配。",
+      "oracle2_missing": [
+        "Supra将稀疏更新与LoRA结合并在匹配可训练参数预算下使用",
+        "Super/Supra与LoRA/QLoRA的适配策略对比"
+      ],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ25",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "准确区分叙事角色多模态构造与M2S模板进化搜索，核心机制对照正确。",
+      "oracle_docs_reason": "两侧均覆盖：MIRAGE为图文侦探叙事，X-Teaming为进化搜索优化M2S模板，机制差异正确。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ26",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "两侧均覆盖：前者用内在不确定性评分视觉输入，后者为诊断性压力测试基准，定位差异正确。",
+      "oracle_docs_reason": "准确区分自主聚焦数据的改进框架与五类探针的诊断性压力测试基准，定位无误。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    },
+    {
+      "pid": "HQ27",
+      "old_oracle2_score": 2,
+      "new_oracle2_score": 2,
+      "oracle_docs_score": 2,
+      "oracle2_reason": "均指出形式程序置于求解环节、定理证明置于训练奖励环节，差异与细节一致。",
+      "oracle_docs_reason": "两侧均覆盖：形式化置于求解核心/前端，LogicReward置于训练监督作逐步奖励，关系正确。",
+      "oracle2_missing": [],
+      "oracle_docs_missing": []
+    }
+  ]
+}

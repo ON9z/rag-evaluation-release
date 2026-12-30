@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "batch_design_ok": true,
+    "contexts_match_generation": true,
+    "prompts_context_match": true,
+    "no_arm_labels": true,
+    "protected_hashes": {
+      "p2r17c_answers.json": "54d564fe9079db54c8652e065f30242f851a4d9a4eef1f361d43f9b718e9ee0b",
+      "p2r17c_judge_batches.json": "2ebb6ac91d64984b9a5e640412602786310607643e9da5ea94d1c0e8e9ab871a",
+      "p2r17c_judge_results.json": "16e80d70f15eac681ef63a68ef32ba0d2a9711bd32e9acd78153134eba441bab",
+      "p2r17c_results.json": "f9f26845464bb280611f6c582ab572615881dd3a11b25eff9392b781b696df65",
+      "p2r17_contexts.json": "f850cb06c551295c5e297bb78acfe6b46752fa11646f475d6625ebe8d81cd443",
+      "p2r17c_jid_map.json": "ee655ca21ff4b952903ab7508d10b7765ab8babdadd43df8d7db8701ce899257",
+      "p2r10_bank.json": "310ee0b005dc0d9df785fdc00d30a09b5886d48c290d58a8de5d7a059e64dc87",
+      "p2r11_gold_units.json": "8d8889760936a169f5091b1c2fdc46825ea7570549339312a38804193d5ee57c",
+      "p2r21_prereg.md": "3fe9d74037c2744d13d8cbd4b46b3fdc16ca52a13279bf23695c56de7511a136",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_1.md": "24ac36875bcad0a3374b2113860bfa932adeaa6851716e5fb353243b84c4902d",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_2.md": "12ca792f80d73bc5efcd57a24671980422fc61d3b729fe4990ed421f6ba17c24",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_3.md": "22f42541eec859144f40faf9341b903079a28c2cd6b5d4113242c06ed054efb2",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_4.md": "6c6f7328176c832526fb4139d5b4f1f5125ecb85c7258bf7b4521141432e45c9",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_5.md": "09572c935cca64b44c2c30109e86db9451b6f88ba778692b46bc630c7db40c3f",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_6.md": "33a497ea8c66ef694a81e9743dcb4927e082dc2599858a6fb103dbcdd366b4a6",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_7.md": "eb3377b7031c3d0ba3781c5e653b5bdd9ff69610960ed580c057c0776fbe44a8",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_8.md": "c30ad20413663d4d6bee47b89f683906c7efe604753b71ae6eb809790cdc54cd",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_9.md": "91ecec3fa76ca6def8bed196437836c6d2db8f0d2e8ccb55556d34fba59bde3d",
+      "p2r17c_judge_prompts/p2r17c_judge_prompt_10.md": "0ea379b88f99178a263ece5ccc20b20dacca5fe0e72f8abad14e3c0fce07ce8f"
+    },
+    "context_chars_by_arm": {
+      "BASE5": [
+        1560,
+        2889,
+        48
+      ],
+      "ORACLE2": [
+        1104,
+        1190,
+        48
+      ],
+      "RERANK5": [
+        1769,
+        2936,
+        48
+      ],
+      "FUSE5": [
+        2025,
+        2930,
+        48
+      ],
+      "NO_CONTEXT": [
+        0,
+        0,
+        48
+      ]
+    }
+  },
+  "pass": true
+}

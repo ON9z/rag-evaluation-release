@@ -1,0 +1,112 @@
+{
+  "retrieval_banks": 6,
+  "rows_checked": 228,
+  "implications_support": {
+    "all5_implies_docrep": 80,
+    "all5_implies_cand_all": 80,
+    "any0_implies_all0": 27
+  },
+  "implication_counterexamples": 0,
+  "six_bank_directions": {
+    "all5|RERANK_minus_BASE": {
+      "improved": 4,
+      "tie": 1,
+      "worse": 1
+    },
+    "all5|FUSE_minus_BASE": {
+      "improved": 3,
+      "tie": 3,
+      "worse": 0
+    },
+    "all5|FUSE_minus_RERANK": {
+      "improved": 2,
+      "tie": 1,
+      "worse": 3
+    },
+    "all10|RERANK_minus_BASE": {
+      "improved": 4,
+      "tie": 1,
+      "worse": 1
+    },
+    "all10|FUSE_minus_BASE": {
+      "improved": 4,
+      "tie": 1,
+      "worse": 1
+    },
+    "all10|FUSE_minus_RERANK": {
+      "improved": 3,
+      "tie": 1,
+      "worse": 2
+    }
+  },
+  "answer_H1_combined": {
+    "P2R21": {
+      "cov1_score2": 27,
+      "cov1_score_lt2": 0,
+      "cov0_score2": 20,
+      "cov0_score_lt2": 25,
+      "cov1_lt2_pids": [],
+      "cov0_s2_pids": [
+        "HQ01",
+        "HQ04",
+        "HQ26",
+        "HQ20",
+        "HQ19",
+        "HQ24",
+        "HQ18",
+        "HQ03",
+        "HQ01",
+        "HQ04",
+        "HQ20",
+        "HQ26",
+        "HQ04",
+        "HQ03",
+        "HQ10",
+        "HQ01",
+        "HQ24",
+        "HQ18",
+        "HQ20",
+        "HQ26"
+      ]
+    },
+    "P2R23C": {
+      "cov1_score2": 9,
+      "cov1_score_lt2": 3,
+      "cov0_score2": 5,
+      "cov0_score_lt2": 7,
+      "cov1_lt2_pids": [
+        "HQ36",
+        "HQ36",
+        "HQ36"
+      ],
+      "cov0_s2_pids": [
+        "HQ33",
+        "HQ34",
+        "HQ33",
+        "HQ34",
+        "HQ33"
+      ]
+    },
+    "P2R25": {
+      "cov1_score2": 8,
+      "cov1_score_lt2": 0,
+      "cov0_score2": 6,
+      "cov0_score_lt2": 16,
+      "cov1_lt2_pids": [],
+      "cov0_s2_pids": [
+        "P2R24C013",
+        "P2R24C013",
+        "P2R24C012",
+        "P2R24C015",
+        "P2R24C013",
+        "P2R24C012"
+      ]
+    }
+  },
+  "ORACLE2_H1_cov1_lt2": {
+    "P2R21": 3,
+    "P2R23C": 1,
+    "P2R25": 2
+  },
+  "report_scan_pass": true
+}

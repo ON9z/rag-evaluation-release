@@ -1,0 +1,1962 @@
+{
+ "meta": {
+  "expected_n": 390,
+  "parsed_n": 390,
+  "missing_n": 0,
+  "missing": [],
+  "yes_n": 178,
+  "pool_sha256": "6eb4d3c39fb0e94d09d509ca437f64ee048dd82ed67210de69d7e354957ccc45"
+ },
+ "results": {
+  "P2R10C0001": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属隐私保护联邦学习，任务与机制不同"
+  },
+  "P2R10C0002": {
+   "related": true,
+   "connection": "均研究去中心化学习中通过邻居噪声关联提升隐私与效用，LPPA消除噪声影响而MF用于相关噪声的隐私核算。",
+   "reason": "共享去中心化学习相关噪声隐私机制"
+  },
+  "P2R10C0003": {
+   "related": true,
+   "connection": "均针对联邦隐私聚合中噪声导致的精度损失，LPPA用噪声差守恒，WinFLoRA按客户端噪声加权。",
+   "reason": "同为噪声感知的隐私联邦聚合"
+  },
+  "P2R10C0004": {
+   "related": true,
+   "connection": "均设计无中心或环状拓扑的隐私保护模型聚合，LPPA处理梯度噪声，FIRMA保护分类头并加权邻居。",
+   "reason": "同为服务器无关的隐私聚合协议"
+  },
+  "P2R10C0005": {
+   "related": true,
+   "connection": "均解决持续学习中的灾难性遗忘，SFA用检查点模型平均，EB用合成边界样本回放与双模型聚合。",
+   "reason": "同一任务的不同遗忘缓解机制"
+  },
+  "P2R10C0006": {
+   "related": true,
+   "connection": "均在持续学习中通过合并模型或适配器缓解遗忘，SFA合并历史检查点，HAM分层合并LoRA适配器。",
+   "reason": "共享参数或适配器合并式持续学习机制"
+  },
+  "P2R10C0007": {
+   "related": true,
+   "connection": "均关注持续学习遗忘，SFA合并训练中模型，该研究比较顺序训练与独立适配器合并对保留性能的影响。",
+   "reason": "共享适配器或模型合并缓解遗忘"
+  },
+  "P2R10C0008": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视频多模态理解，任务与机制不同"
+  },
+  "P2R10C0009": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视频LLM理解，关注区域表征与幻觉推理不同"
+  },
+  "P2R10C0010": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属医学影像基础模型，模态与方法不同"
+  },
+  "P2R10C0011": {
+   "related": true,
+   "connection": "均构建3D医学影像预训练基础模型并在分割分类上评估，3DINO为视觉自监督，COLIPRI加入语言监督。",
+   "reason": "同为3D医学预训练模型且任务重叠"
+  },
+  "P2R10C0012": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅泛泛涵盖医学基础模型，未针对3DINO"
+  },
+  "P2R10C0013": {
+   "related": true,
+   "connection": "均改进基于树结构的推测解码，AdaServe按SLO构造选择token树，TreeFlash用MLP近似自回归分布改进树草稿。",
+   "reason": "共享树式推测解码的具体机制"
+  },
+  "P2R10C0014": {
+   "related": true,
+   "connection": "均面向LLM服务的树式推测解码，AdaServe按SLO动态选token，AdaTree按请求率等动态调整树配置。",
+   "reason": "同为服务感知的自适应树式推测解码"
+  },
+  "P2R10C0015": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属生物分子性质预测，对象与表示方法不同"
+  },
+  "P2R10C0016": {
+   "related": true,
+   "connection": "两文均检验分子建模中局部信息是否足以替代长程相互作用：前者用于肽功能预测，后者用于大规模分子动力学分析。",
+   "reason": "共享局部/长程分子表征这一具体机制问题。"
+  },
+  "P2R10C0017": {
+   "related": true,
+   "connection": "两文均为多变量时间序列基础模型，并针对不同时间粒度/采样频率设计频率感知表示与注意力/MoE机制。",
+   "reason": "共享时间粒度与频率建模的TS基础模型问题。"
+  },
+  "P2R10C0018": {
+   "related": true,
+   "connection": "GTM以频域/时间粒度建模TSFM，谱可预测性Ω则用于判断TSFM相对轻量基线的优势，二者构成频域特性与TSFM选型的直接关联。",
+   "reason": "共享TSFM频域建模与选型诊断。"
+  },
+  "P2R10C0019": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属时间序列基础模型/预测，外生变量非GTM核心问题。"
+  },
+  "P2R10C0020": {
+   "related": true,
+   "connection": "两者均面向多变量时间序列预测的基础模型：GTM用傅里叶注意力与空白填充预训练，后者用表格PFN重铸多通道标量回归。",
+   "reason": "同一MTS预测任务的不同基础模型机制。"
+  },
+  "P2R10C0021": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛属扩散式图像/视频生成，任务与条件机制不同。"
+  },
+  "P2R10C0022": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多模态/视频生成，具体任务与生成范式不同。"
+  },
+  "P2R10C0023": {
+   "related": true,
+   "connection": "两文均研究LLM安全对齐绕过：前者用被越狱模型作红队攻击，后者将有害提示转成形式逻辑表达式以绕过防护。",
+   "reason": "同一LLM越狱任务的不同攻击机制。"
+  },
+  "P2R10C0024": {
+   "related": true,
+   "connection": "两文均提出LLM越狱攻击机制：前者让被越狱模型递归攻击，后者以学习式查询重构隐藏恶意意图并利用有帮助性。",
+   "reason": "同一越狱任务的不同提示/红队机制。"
+  },
+  "P2R10C0025": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属医疗因果决策，未共享混杂处理或多结局建模机制。"
+  },
+  "P2R10C0026": {
+   "related": true,
+   "connection": "两文均在半参数效率框架下处理未观测/运行时混杂，以支持反事实结果或策略的稳健推断与决策。",
+   "reason": "共享混杂下反事实推断与半参数去偏。"
+  },
+  "P2R10C0027": {
+   "related": true,
+   "connection": "Recurrent-KIF以内外循环动态融合新旧知识，后文将持续学习/模型合并统一为贝叶斯后验修正，构成具体机制对应。",
+   "reason": "共享持续学习中的知识修正/融合机制。"
+  },
+  "P2R10C0028": {
+   "related": true,
+   "connection": "两文均将模型合并用于持续学习以平衡知识迁移和遗忘：前者动态融合LLM参数，后者优化合并SAM的LoRA适配模块。",
+   "reason": "共享基于模型合并的持续学习机制。"
+  },
+  "P2R10C0029": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属持续学习/防遗忘，方法机制与任务域不同。"
+  },
+  "P2R10C0030": {
+   "related": true,
+   "connection": "两文均通过整合任务共享与任务特定知识缓解持续学习遗忘：前者循环剪枝合并，后者用共享/专用LoRA合并。",
+   "reason": "共享持续学习中的知识整合/合并机制。"
+  },
+  "P2R10C0031": {
+   "related": true,
+   "connection": "二者均针对持续学习中的灾难性遗忘，采用低秩适配器并权衡稳定性与可塑性，可比较共享路由与零空间门控专家。",
+   "reason": "同为持续学习低秩适配器防遗忘，机制可对比。"
+  },
+  "P2R10C0032": {
+   "related": true,
+   "connection": "二者均用LoRA缓解域或任务增量学习的灾难性遗忘，并处理共享知识与任务特异知识的稳定性-可塑性权衡。",
+   "reason": "同为持续域增量LoRA，聚焦共享与专属知识。"
+  },
+  "P2R10C0033": {
+   "related": true,
+   "connection": "二者均面向类或任务增量学习，以LoRA减轻跨任务干扰与遗忘，可比较单一共享适配器与任务专用LoRA专家。",
+   "reason": "同为增量学习LoRA防干扰，共享与专家方案可对比。"
+  },
+  "P2R10C0034": {
+   "related": true,
+   "connection": "二者均针对LLM反学习未能真正删除知识的问题，分别关注隐式关联残留与伪反学习神经元导致的表面隐藏。",
+   "reason": "同为LLM忠实遗忘，分别诊断隐式残留与假性抑制。"
+  },
+  "P2R10C0035": {
+   "related": true,
+   "connection": "二者均研究移除transformer记忆知识及其对相关事实的影响，可比较隐式知识遗忘与基于曲率的记忆方向编辑。",
+   "reason": "同涉记忆知识移除与事实检索影响，机制互补。"
+  },
+  "P2R10C0036": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属模型遗忘或修改，任务与机制无具体交集。"
+  },
+  "P2R10C0037": {
+   "related": true,
+   "connection": "二者均针对LLM目标知识彻底移除，区别在后训练隐式关联遗忘与预训练期知识局部化及抗微调恢复。",
+   "reason": "均为LLM彻底知识移除，可互补比较鲁棒性。"
+  },
+  "P2R10C0038": {
+   "related": true,
+   "connection": "二者均在TOFU/WMDP等基准上做LLM遗忘并权衡遗忘-效用，可比较概率扰动与零空间适配器编辑。",
+   "reason": "同基准同问题，两种遗忘机制可直接对比。"
+  },
+  "P2R10C0039": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛属机器遗忘，T2为语言智能体编辑小分类器的干预强度研究。"
+  },
+  "P2R10C0040": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属遗忘，联邦适配器覆写与LLM伪神经元抑制无具体交集。"
+  },
+  "P2R10C0041": {
+   "related": true,
+   "connection": "二者均在不改基座参数的前提下用参数高效适配器承载遗忘更新，可比较稀疏选择性适配器与LoRA方案。",
+   "reason": "同属适配器式遗忘，机制可直接对比。"
+  },
+  "P2R10C0042": {
+   "related": true,
+   "connection": "二者均将遗忘机制外置于基座参数（稀疏适配器或可删除记忆键），实现低成本、少重训的定向遗忘。",
+   "reason": "同可外置式遗忘，适配器覆写与键删除可对比。"
+  },
+  "P2R10C0043": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属遗忘，联邦模型适配器与扩散模型潜空间审计无具体交集。"
+  },
+  "P2R10C0044": {
+   "related": true,
+   "connection": "二者均围绕LLM幻觉检测与事实性，Poly-FEVER可评估DSVD实时自验证的多语言泛化。",
+   "reason": "同属幻觉检测事实性，基准可检验解码方法。"
+  },
+  "P2R10C0045": {
+   "related": true,
+   "connection": "二者均旨在减少LLM幻觉并提升事实可靠性，区别在解码时自验证回滚与基于置信度的回答或弃答。",
+   "reason": "同为幻觉缓解，可比较解码纠错与置信度弃答。"
+  },
+  "P2R10C0046": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属幻觉检测，但任务、模态和验证机制不同。"
+  },
+  "P2R10C0047": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛涉及幻觉/事实核查，长上下文验证数据与解码期自验证无具体关联。"
+  },
+  "P2R10C0048": {
+   "related": true,
+   "connection": "两者均针对LLM问答的实时幻觉问题：DSVD解码期自验证并回滚纠错，HaluNet用内部信号估计答案风险，可互补比较。",
+   "reason": "同属实时问答幻觉检测与可靠生成，机制互补。"
+  },
+  "P2R10C0049": {
+   "related": true,
+   "connection": "两者都研究自验证/推理能否提升LLM事实可靠性：DSVD用解码期自验证回滚，后者揭示受限推理的自验证失真权衡。",
+   "reason": "共享自验证与事实可靠性问题，可形成对比。"
+  },
+  "P2R10C0050": {
+   "related": true,
+   "connection": "两者均为Lean形式验证与长链推理驱动的自动定理证明：MA-LoT多智能体协同NL/FL，Seed-Prover引理式整证明并可对比。",
+   "reason": "同属形式化定理证明，方法可直接比较。"
+  },
+  "P2R10C0051": {
+   "related": true,
+   "connection": "两者都面向自动定理证明中的长链推理：MA-LoT多智能体NL/FL验证，EconProver优化测试时扩展成本，可比较效率与性能。",
+   "reason": "同属Lean/ATP长链推理，可比较成本与准确率。"
+  },
+  "P2R10C0052": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习隐私保护大主题，无具体任务或机制连接。"
+  },
+  "P2R10C0053": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属可信/隐私联邦学习，拜占庭容错与用户退出缺失数据问题不同。"
+  },
+  "P2R10C0054": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛涉及联邦学习隐私与异构，具体问题和方法无实质连接。"
+  },
+  "P2R10C0055": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属隐私联邦学习，可信聚合与医学域泛化机制不同。"
+  },
+  "P2R10C0056": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同用3D高斯泼溅，但生成与重建任务及机制不同。"
+  },
+  "P2R10C0057": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属点云/高斯泼溅相关，但文本生成3D与点云转高斯任务不同。"
+  },
+  "P2R10C0058": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅3DGS/NeRF宽泛主题，综述不构成具体方法连接。"
+  },
+  "P2R10C0059": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属具身智能/规划宽泛主题，单机导航与多智能体通信不同。"
+  },
+  "P2R10C0060": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享智能体/规划宽泛词，导航推理与布局生成无具体连接。"
+  },
+  "P2R10C0061": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分属导航行为分析与LLM机械臂控制，无共同任务或方法。"
+  },
+  "P2R10C0062": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属具身推理，任务分别为导航机理分析与VLA推理自举训练。"
+  },
+  "P2R10C0063": {
+   "related": true,
+   "connection": "同攻扩散模型推理加速：LTC-Accel免训练采样外推，DyDiT动态分配计算，机制互补。",
+   "reason": "同一扩散效率问题下的互补加速方案。"
+  },
+  "P2R10C0064": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别研究采样加速与计数幻觉评估，仅共享扩散模型背景。"
+  },
+  "P2R10C0065": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为扩散采样加速，一为MLLM潜空间规划生成，无具体连接。"
+  },
+  "P2R10C0066": {
+   "related": true,
+   "connection": "两者均为免训练扩散加速，利用相邻步/历史特征预测减少去噪计算。",
+   "reason": "共享跨步预测加速这一具体机制。"
+  },
+  "P2R10C0067": {
+   "related": true,
+   "connection": "同攻LLM知识遗忘：前者SAE特征钳制移除有害概念，后者由LoRA重建梯度实现轻量遗忘。",
+   "reason": "同一LLM遗忘任务的不同机制。"
+  },
+  "P2R10C0068": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别面向LLM SAE遗忘与图像模型键删除式遗忘，模型和任务不同。"
+  },
+  "P2R10C0069": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为LLM特征级遗忘，一为扩散模型概念擦除，仅共享遗忘概念。"
+  },
+  "P2R10C0070": {
+   "related": true,
+   "connection": "同攻LLM遗忘且涉及WMDP：SAE特征钳制与零空间适配器编辑对比。",
+   "reason": "同一任务与评测集下的不同遗忘方法。"
+  },
+  "P2R10C0071": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者LLM概念遗忘，后者在MNIST分类器上研究语言代理权重编辑。"
+  },
+  "P2R10C0072": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM幻觉/事实性主题，分别是多语言基准与约束推理失真。"
+  },
+  "P2R10C0073": {
+   "related": true,
+   "connection": "均为多轮结构化红队越狱：MIRAGE用视觉叙事，X-Teaming自动演化多轮转单轮模板。",
+   "reason": "共享多轮结构化越狱这一具体任务。"
+  },
+  "P2R10C0074": {
+   "related": true,
+   "connection": "同攻LLM越狱：MIRAGE多模态叙事沉浸，HILL学习式提问重构隐藏意图。",
+   "reason": "同一越狱任务下的不同诱导机制。"
+  },
+  "P2R10C0075": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "虽均属红队评测，但一为多模态越狱，一为系统提示下隐私泄露。"
+  },
+  "P2R10C0076": {
+   "related": true,
+   "connection": "两文均围绕低秩适应/LoRA：综述讨论低秩结构原理，QR-Adaptor联合搜索量化组件与低秩空间秩以提升量化LoRA微调。",
+   "reason": "共享低秩适应与LoRA秩机制，具理论-方法连接"
+  },
+  "P2R10C0077": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享LoRA/QLoRA术语，综述为背景，另一为领域应用"
+  },
+  "P2R10C0078": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属分子/蛋白图上的GNN，任务与机制不同"
+  },
+  "P2R10C0079": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享GNN和蛋白/分子图，任务是图表达与亲和力预测"
+  },
+  "P2R10C0080": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享GNN与分子/蛋白建模，分别图表达和分子动力学加速"
+  },
+  "P2R10C0081": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属GNN图分类评测，架构与课程训练无直接连接"
+  },
+  "P2R10C0082": {
+   "related": true,
+   "connection": "两文都研究LLM投机解码加速：SPIRe优化稀疏KV草稿模型吞吐，CARD以缓存并行解耦草稿与验证。",
+   "reason": "同为投机解码加速，机制互补可比"
+  },
+  "P2R10C0083": {
+   "related": true,
+   "connection": "两文都面向LLM投机解码加速：SPIRe改进草稿模型稀疏注意力，FastMTP提升多令牌草稿质量。",
+   "reason": "共享投机解码与草稿质量/吞吐问题"
+  },
+  "P2R10C0084": {
+   "related": true,
+   "connection": "两文均以投机解码降低LLM推理开销：SPIRe做稀疏草稿模型吞吐，另一文做边缘资源感知并行调度。",
+   "reason": "同为投机解码加速，模型层与系统层互补"
+  },
+  "P2R10C0085": {
+   "related": true,
+   "connection": "两文均用稀疏注意力改进投机解码：SPIRe用静态稀疏草稿KV，Vegas以验证引导选择关键KV。",
+   "reason": "同为稀疏注意力投机解码，直接可比"
+  },
+  "P2R10C0086": {
+   "related": true,
+   "connection": "两文均评估投机解码的推理效率：SPIRe报告吞吐提升，该文基准分析不同投机解码策略的能耗节省。",
+   "reason": "同为投机解码效率，吞吐与能耗互补诊断"
+  },
+  "P2R10C0087": {
+   "related": true,
+   "connection": "两文都研究投机解码加速：SPIRe用静态稀疏注意力草稿模型，SP2ec为VLM自适应选择自投机草稿配置。",
+   "reason": "同属投机解码加速，草稿配置互补"
+  },
+  "P2R10C0088": {
+   "related": true,
+   "connection": "两文均针对投机解码的草稿-验证流程：SPIRe提升草稿模型吞吐，SpecRelay在边缘-云异步流水与路由降低往返开销。",
+   "reason": "同为投机解码加速，模型与系统机制互补"
+  },
+  "P2R10C0089": {
+   "related": true,
+   "connection": "两文都旨在降低扩散Transformer视觉生成的计算成本：DyDiT动态宽度/令牌，PrediT用多步特征预测跳过冗余计算。",
+   "reason": "共享DiT加速问题，机制互补"
+  },
+  "P2R10C0090": {
+   "related": true,
+   "connection": "两文都研究持续学习中的专家模型集成：一文用任务条件成员信息，另一文零样本任务无关专家组合。",
+   "reason": "共享持续学习专家集成问题，方法互补"
+  },
+  "P2R10C0091": {
+   "related": true,
+   "connection": "两文均研究持续学习中新任务模型整合且避免遗忘：前者用任务条件专家集成，后者用最优传输掩码融合任务模型。",
+   "reason": "同为持续学习抗遗忘，机制可对比"
+  },
+  "P2R10C0092": {
+   "related": true,
+   "connection": "两文均用专家/混合专家机制实现持续学习并缓解遗忘，且都关注无需测试时任务标签的动态路由或任务识别。",
+   "reason": "持续学习专家路由与免任务标签相关"
+  },
+  "P2R10C0093": {
+   "related": true,
+   "connection": "两文都针对3DGS依赖高质量初始点云或初始化不可靠的问题，分别用低光MVS先验初始化与结构注意力随机初始化。",
+   "reason": "共同解决3DGS初始化不可靠"
+  },
+  "P2R10C0094": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享3DGS/点云术语，输入任务与目标不同"
+  },
+  "P2R10C0095": {
+   "related": true,
+   "connection": "两文均用扩散先验增强3DGS重建以弥补低质或不完整观测，分别面向低光图像与LiDAR新视角合成。",
+   "reason": "共同机制为扩散先验增强3DGS重建"
+  },
+  "P2R10C0096": {
+   "related": true,
+   "connection": "两文均在3DGS新视角合成中用扩散模型或先验恢复细节/增强重建，分别针对低光退化与VAE潜空间多视角不一致。",
+   "reason": "同为扩散增强3DGS新视角合成"
+  },
+  "P2R10C0097": {
+   "related": true,
+   "connection": "两文都研究通过权重空间编辑或任务向量实现Transformer遗忘/知识移除，并关注保留其他能力与泛化。",
+   "reason": "同为权重编辑遗忘，机制不同可比较"
+  },
+  "P2R10C0098": {
+   "related": true,
+   "connection": "两文均针对LLM知识/能力移除并强调保留其他能力，前者用任务向量否定，后者用梯度路由/选择性梯度掩码。",
+   "reason": "共同问题为LLM能力移除与保留"
+  },
+  "P2R10C0099": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "后者是宽泛后训练分类综述，仅泛含编辑/遗忘"
+  },
+  "P2R10C0100": {
+   "related": true,
+   "connection": "两文均研究稀疏MoE的路由训练如何影响专家分工：前者补全路由器稠密梯度，后者比较无监督/有监督路由与专家专门化。",
+   "reason": "共同聚焦MoE路由训练与专家专门化"
+  },
+  "P2R10C0101": {
+   "related": true,
+   "connection": "两者均通过改进稀疏MoE路由/训练获得更专门的专家：前者用默认输出补全路由器梯度，后者用稀疏路由和专家多样性建模个性化偏好。",
+   "reason": "共享稀疏MoE路由与专家专门化机制"
+  },
+  "P2R10C0102": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同为LLM多智能体，任务和协作机制不同"
+  },
+  "P2R10C0103": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为优化任务多智能体，一为代理一致性度量"
+  },
+  "P2R10C0104": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛属LLM代理规划执行，具体任务不同"
+  },
+  "P2R10C0105": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属医学视觉语言模型，模态与目标不同"
+  },
+  "P2R10C0106": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述宽泛覆盖医学基础模型，UniBiomed仅为其一实例，无具体对应任务或机制。"
+  },
+  "P2R10C0107": {
+   "related": true,
+   "connection": "均构建统一多任务多模态医学模型，覆盖分割、分类与视觉问答推理，可比较通用与专科设计。",
+   "reason": "同为多任务多模态医学模型，任务组合与架构目标重合。"
+  },
+  "P2R10C0108": {
+   "related": true,
+   "connection": "均面向医学视觉语言基础模型的分割泛化，分别采用大规模视觉语言强化训练与超声域参数高效适配。",
+   "reason": "同属医学视觉语言模型分割泛化，机制互补可比较。"
+  },
+  "P2R10C0109": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视觉基础模型泛化，SyRe未涉及前列腺MRI或预训练目标失配问题。"
+  },
+  "P2R10C0110": {
+   "related": true,
+   "connection": "均改进QLoRA参数高效微调，分别联合搜索量化秩与位宽、以及多数据集适配器集成。",
+   "reason": "同为QLoRA改进方法，优化机制可直接比较。"
+  },
+  "P2R10C0111": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共用QLoRA技术，后者是网络安全问答应用，无具体任务或机制关联。"
+  },
+  "P2R10C0112": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共用LoRA，前者是通用量化微调，后者是病理报告多任务提取。"
+  },
+  "P2R10C0113": {
+   "related": true,
+   "connection": "同攻持续模型合并中的遗忘与可塑性问题，均采用零空间约束并结合低秩适配器。",
+   "reason": "同一持续模型合并问题，均用零空间与低秩机制。"
+  },
+  "P2R10C0114": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属因果推断，前者是贝叶斯网络归因，后者是动力系统数据同化。"
+  },
+  "P2R10C0115": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅广义因果推断，前者研究贝叶斯网络归因，后者研究神经网络TMLE治疗效应。"
+  },
+  "P2R10C0116": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属因果推断，前者是结构化贝叶斯网络归因，后者是双变量因果方向判别。"
+  },
+  "P2R10C0117": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属因果推断，前者提出网络归因框架，后者做高维密度比估计去偏。"
+  },
+  "P2R10C0118": {
+   "related": true,
+   "connection": "均让LLM生成可验证的形式化表示并结合外部形式系统，覆盖CSP形式化与定理证明。",
+   "reason": "同属LLM形式化加外部验证推理，任务可对比。"
+  },
+  "P2R10C0119": {
+   "related": true,
+   "connection": "均以定理证明器或外部形式验证支持LLM形式化，分别评估CSP形式化与步骤级逻辑奖励。",
+   "reason": "共享自动形式化与证明器监督机制。"
+  },
+  "P2R10C0120": {
+   "related": true,
+   "connection": "均针对LLM安全对齐开展越狱，分别采用形式逻辑表达式转换与语境启动攻击并评估效果。",
+   "reason": "同一越狱任务下两种具体攻击机制。"
+  },
+  "P2R10C0121": {
+   "related": true,
+   "connection": "两文均为重构提示以绕过LLM安全机制的越狱方法，可比较逻辑表达式转换与学习式提问的绕过机制及效果。",
+   "reason": "共享LLM越狱与提示重构任务，机制不同可比较。"
+  },
+  "P2R10C0122": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属因果推断，应用场景与方法均不同。"
+  },
+  "P2R10C0123": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属因果推断，ACI面向动力系统，后者面向差分隐私ATE。"
+  },
+  "P2R10C0124": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享因果推断和高维术语，具体目标与机制不同。"
+  },
+  "P2R10C0125": {
+   "related": true,
+   "connection": "JALMBench提供ALM越狱统一评测基准，WhisperInject提出音频原生越狱攻击，可用该基准评估攻击。",
+   "reason": "共享ALM越狱问题，基准与攻击直接互补。"
+  },
+  "P2R10C0126": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "评价对象不同，仅同属音频模型评测。"
+  },
+  "P2R10C0127": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属AI辅助科学，具体任务和数据无关。"
+  },
+  "P2R10C0128": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属AI科学发现，甲烷通量预测与世界模型控制无具体连接。"
+  },
+  "P2R10C0129": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享迁移学习通用词，甲烷通量与分子势能跨域适应任务不同。"
+  },
+  "P2R10C0130": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享遗忘与编辑泛化概念，LLM知识遗忘与工业IoT类遗忘对象不同。"
+  },
+  "P2R10C0131": {
+   "related": true,
+   "connection": "两文均研究以编辑实现LLM遗忘，可比较知识编辑基线与零空间适配器编辑的遗忘-效用权衡。",
+   "reason": "共享LLM编辑式遗忘任务，方法可直接对比。"
+  },
+  "P2R10C0132": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享LLM微调与LoRA术语，多数据集集成与网络安全问答无具体连接。"
+  },
+  "P2R10C0133": {
+   "related": true,
+   "connection": "两文均研究多任务LoRA微调，可比较多适配器分组集成与共享LoRA并行分类头的效率和性能。",
+   "reason": "共享多任务LoRA适配问题，适配策略可比。"
+  },
+  "P2R10C0134": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享LoRA/PEFT通用方法名，多数据集集成与稀疏支撑选择无具体连接。"
+  },
+  "P2R10C0135": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享量化LoRA术语，一聚焦多数据集集成，一聚焦原生4-bit尺度保码导出。"
+  },
+  "P2R10C0136": {
+   "related": true,
+   "connection": "均通过定理证明器反馈迭代修正证明，前者用于NLI解释验证，后者用于数学竞赛证明。",
+   "reason": "共享LLM-定理证明器反馈迭代机制，任务不同但连接具体。"
+  },
+  "P2R10C0137": {
+   "related": true,
+   "connection": "均用定理证明器进行自然语言推理的自动形式化与逻辑监督，前者改进解释，后者构建步骤级奖励。",
+   "reason": "同聚焦NLI/逻辑推理中的形式化与证明器监督。"
+  },
+  "P2R10C0138": {
+   "related": true,
+   "connection": "均面向治疗决策的反事实/干预结果预测与不确定性量化，前者多结果联合分布，后者并发混淆下保形区间。",
+   "reason": "同属反事实治疗结果不确定性预测，方法互补。"
+  },
+  "P2R10C0139": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛同属联邦学习，前者客户端选择，后者实时EMG解码评估。"
+  },
+  "P2R10C0140": {
+   "related": true,
+   "connection": "均处理联邦学习跨客户端分布异质性，前者以联盟与客户端选择降方差，后者用近端正则稳定域对抗训练。",
+   "reason": "共享跨客户端异质性/域偏移问题，机制不同可比较。"
+  },
+  "P2R10C0141": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇为具体深度正则方法，一篇为宽泛前馈3D重建综述。"
+  },
+  "P2R10C0142": {
+   "related": true,
+   "connection": "均利用深度信息改善3DGS几何/重建质量，前者以点图正则平滑边界深度，后者按深度沿像素锥误差增密。",
+   "reason": "同属3DGS几何与高斯放置改进，深度信息连接具体。"
+  },
+  "P2R10C0143": {
+   "related": true,
+   "connection": "同属前馈3DGS几何改进，均以深度相关正则提升边界或表面几何一致性。",
+   "reason": "共享前馈3DGS与深度几何正则的具体问题。"
+  },
+  "P2R10C0144": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属前馈3DGS，前者深度边界正则，后者序列位姿与渲染比较。"
+  },
+  "P2R10C0145": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享前馈3DGS，前者深度正则，后者高斯预算与空间采样。"
+  },
+  "P2R10C0146": {
+   "related": true,
+   "connection": "均关注LLM事实可靠性与幻觉，前者以置信度拒答，后者揭示强约束推理导致事实扭曲。",
+   "reason": "共同指向幻觉/事实准确性，构成拒答与约束推理诊断对比。"
+  },
+  "P2R10C0147": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属时间序列基础模型预测，前者医疗建模，后者轻量化通用架构。"
+  },
+  "P2R10C0148": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属医学视觉语言模型，模态、任务和机制均不同。"
+  },
+  "P2R10C0149": {
+   "related": true,
+   "connection": "均考察自然图像基础模型向医学影像迁移，前者用超声专用适配器，后者基准测试DINOv3直接迁移。",
+   "reason": "共享通用视觉基础模型医学迁移与领域适配问题。"
+  },
+  "P2R10C0150": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅宽泛同属通用基础模型医学迁移，模型、模态与任务均不同。"
+  },
+  "P2R10C0151": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属医学视觉语言基础模型，但分别针对超声适配与3D预训练，任务和机制不同。"
+  },
+  "P2R10C0152": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇为超声VLM适配方法，一篇为医学基础模型综述，无具体任务或机制连接。"
+  },
+  "P2R10C0153": {
+   "related": true,
+   "connection": "均以频域特征处理缓解医学影像域差异，并面向包含超声的少样本医学图像分割任务。",
+   "reason": "共享少样本分割任务及频域去域差异机制。"
+  },
+  "P2R10C0154": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及基础模型向医学影像迁移，但分别研究超声VLM适配与MRI预训练目标对齐，对象不同。"
+  },
+  "P2R10C0155": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属医学VLM，但一为超声适配，一为病灶检测与纵向追踪，任务不同。"
+  },
+  "P2R10C0156": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为医学影像基础模型与基准，但分别面向视网膜OCT和乳腺X线，无共同任务对象。"
+  },
+  "P2R10C0157": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一篇为OCT基础模型与基准，一篇为医学基础模型综述，仅宽泛主题重合。"
+  },
+  "P2R10C0158": {
+   "related": true,
+   "connection": "均以注意力增强3DGS应对稀疏/受限视角重建，分别用立体先验初始化与结构注意力摆脱点云初始化。",
+   "reason": "共享3DGS稀疏视角重建与注意力增强机制。"
+  },
+  "P2R10C0159": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为稀疏视角3DGS合成，一为神经点云绑定动画，任务与机制不同。"
+  },
+  "P2R10C0160": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉及音频语言模型，但一是多语言对比预训练，一是对抗越狱攻击，无具体连接。"
+  },
+  "P2R10C0161": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属音频语言模型研究，但分别为跨语言预训练与推理期对比解码，任务无交集。"
+  },
+  "P2R10C0162": {
+   "related": true,
+   "connection": "均研究稀疏MoE中自动/无监督路由与专家特化：SIMoE自动发现领域专家，SMoE-VAE表明无监督路由可形成超越标签的专家结构。",
+   "reason": "共享稀疏MoE路由与专家特化机制。"
+  },
+  "P2R10C0163": {
+   "related": true,
+   "connection": "均针对稠密模型升级为MoE时的专家特化问题：SIMoE自动发现并路由专家，DPSL以Dirichlet先验正则路由分布。",
+   "reason": "同属MoE upcycling中的专家特化/路由改进。"
+  },
+  "P2R10C0164": {
+   "related": true,
+   "connection": "均改进稀疏MoE的专家路由/交互机制：SIMoE学习输入依赖的专家合并，SymphonySMoE以专家图增强路由鲁棒性。",
+   "reason": "共享稀疏MoE专家交互与路由改进机制。"
+  },
+  "P2R10C0165": {
+   "related": true,
+   "connection": "均聚焦长视频多模态问答中的证据检索：AdaVideoRAG提出自适应多模态检索，EC-Bench将长视频计数归因于证据检索、时间定位与聚合。",
+   "reason": "共享长视频QA证据检索/聚合问题，方法互补。"
+  },
+  "P2R10C0166": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "长视频RAG问答与实时音视频轮次交互任务不同，仅同属多模态视频。"
+  },
+  "P2R10C0167": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为跨场景适应理论框架，后者为单适配器类增量方法，仅共享持续学习背景。"
+  },
+  "P2R10C0168": {
+   "related": true,
+   "connection": "两者都在持续学习下组合或融合多个任务模型/专家以避免遗忘，分别用零样本集成与最优传输掩码融合。",
+   "reason": "同一持续组合任务的不同融合机制。"
+  },
+  "P2R10C0169": {
+   "related": true,
+   "connection": "两者都关注MoE中任务/输入到专家的路由，MoRA处理重叠特征致路由歧义，RoMA以任务嵌入对齐路由权重。",
+   "reason": "共享MoE路由机制且互补。"
+  },
+  "P2R10C0170": {
+   "related": true,
+   "connection": "两者都针对MoE整专家激活过粗，分别以秩1专家稀疏选择与可伸缩宽度实现细粒度条件计算。",
+   "reason": "同一专家粒度条件计算机制。"
+  },
+  "P2R10C0171": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "曲线重建与初始化自由场景重建均用3DGS，但任务和机制无具体关联。"
+  },
+  "P2R10C0172": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者重建参数曲线，后者增强潜空间新视角细节，仅共享3DGS。"
+  },
+  "P2R10C0173": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "场景初始点云重建与人体场景动画任务不同，仅共享3DGS。"
+  },
+  "P2R10C0174": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "RGB场景无初始化重建与LiDAR外推重建模态和问题不同，仅共享3DGS。"
+  },
+  "P2R10C0175": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "初始化自由3DGS与VAE潜空间细节恢复关注问题不同。"
+  },
+  "P2R10C0176": {
+   "related": true,
+   "connection": "两者均针对稀疏/受限视角下3DGS退化：AttentionGS用结构注意力免点云初始化，后者用扩散细化与伪视角补稀疏区域。",
+   "reason": "同一稀疏受限视角重建问题的不同机制。"
+  },
+  "P2R10C0177": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "3DGS初始化自由重建与PAPR点云绑定动画分属重建和动画。"
+  },
+  "P2R10C0178": {
+   "related": true,
+   "connection": "两者均通过构建对话上下文实施越狱：VisCo用视觉上下文对话，Response Attack用前序回答的上下文启动效应。",
+   "reason": "共享对话上下文启动的越狱机制。"
+  },
+  "P2R10C0179": {
+   "related": true,
+   "connection": "两者均通过重写或混淆恶意查询的意图表达实施越狱，VisCo用毒性混淆与语义精炼，HILL用学习式提问重构。",
+   "reason": "共享意图混淆重构机制。"
+  },
+  "P2R10C0180": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "对话上下文启动越狱与SAE特征扰动仅同属LLM越狱，无具体技术关联。"
+  },
+  "P2R10C0181": {
+   "related": true,
+   "connection": "两者均为LLM越狱攻击，分别利用上下文启动与助人式重述诱导有害输出，可作机制对比。",
+   "reason": "同属越狱任务但机制不同，具直接可比性"
+  },
+  "P2R10C0182": {
+   "related": true,
+   "connection": "两者均面向域增量持续学习，采用LoRA参数合并/整合以减轻灾难性遗忘，可比较。",
+   "reason": "同属域增量LoRA持续学习，均处理遗忘"
+  },
+  "P2R10C0183": {
+   "related": true,
+   "connection": "两者均针对干扰估计引发的一阶偏差，提出去偏的因果推断估计并追求半参数效率。",
+   "reason": "同为因果推断去偏方法，可比较偏差控制"
+  },
+  "P2R10C0184": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习，EMG在线解码与opt-out/掉队者处理无具体关联"
+  },
+  "P2R10C0185": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习；EMG解码与多视图聚类/张量分解无具体关联"
+  },
+  "P2R10C0186": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习隐私安全，EMG接口与激励/拜占庭防御无具体关联"
+  },
+  "P2R10C0187": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习隐私；EMG共适应与医学影像域泛化无具体关联"
+  },
+  "P2R10C0188": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习隐私；EMG神经解码与IoT僵尸网络检测无具体关联"
+  },
+  "P2R10C0189": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享联邦学习/差分隐私；EMG在线解码与矩阵分解隐私核算无具体关联"
+  },
+  "P2R10C0190": {
+   "related": true,
+   "connection": "两综述均分析NeRF/3DGS在稀疏视角与pose-free三维重建中的质量、效率与泛化权衡。",
+   "reason": "同聚焦3D重建中NeRF/3DGS方法，综述视角互补"
+  },
+  "P2R10C0191": {
+   "related": true,
+   "connection": "两综述都比较NeRF与3DGS在实时三维重建/渲染中的质量效率，并覆盖SLAM等应用。",
+   "reason": "共享NeRF/3DGS比较与3D重建渲染任务，视角互补"
+  },
+  "P2R10C0192": {
+   "related": true,
+   "connection": "前者综述稀疏视角重建并涵盖3DGS，后者提出无约束稀疏视图下的3DGS改进方法。",
+   "reason": "后者是前者所综述稀疏视角3DGS的具体方法"
+  },
+  "P2R10C0193": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享持续学习/遗忘主题；合成边界回放与LoRA域增量机制无具体关联"
+  },
+  "P2R10C0194": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享持续学习/遗忘主题；合成回放与子空间更新对齐LoRA无具体关联"
+  },
+  "P2R10C0195": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享持续学习主题；合成边界回放与类增量LoRA专家无具体关联"
+  },
+  "P2R10C0196": {
+   "related": true,
+   "connection": "两者均用经验回放缓解遗忘，分别补充边界合成样本与按学习动态分配回放，属互补改进。",
+   "reason": "同属回放式抗遗忘且机制互补"
+  },
+  "P2R10C0197": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛涉及持续学习与遗忘，优化器研究与回放合成数据无交集。"
+  },
+  "P2R10C0198": {
+   "related": true,
+   "connection": "同攻自动定理证明，均研究测试时扩展；Seed-Prover扩展深度广度，EconProver降低其计算成本。",
+   "reason": "同一ATP任务与测试时扩展对象，成本互补。"
+  },
+  "P2R10C0199": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "虽都涉数学证明，但形式ATP系统与研究级证明基准任务和对象不同。"
+  },
+  "P2R10C0200": {
+   "related": true,
+   "connection": "两者均用定理证明器提供形式化验证信号，分别用于整证明ATP与步骤级逻辑奖励。",
+   "reason": "定理证明器验证作为训练信号机制相同。"
+  },
+  "P2R10C0201": {
+   "related": true,
+   "connection": "均聚焦Lean形式定理证明；前者提出ATP系统，后者用后继定理编译检验语义正确性。",
+   "reason": "同一形式定理证明任务，系统与评测直接对应。"
+  },
+  "P2R10C0202": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "都涉蛋白质与图模型，但研究HAT势能面与无序蛋白构象，任务不同。"
+  },
+  "P2R10C0203": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享生物分子MD与GNN背景，一学势能面一做轨迹分析。"
+  },
+  "P2R10C0204": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属具身智能，一为多智能体通信规划，一为LLM安全规划修正。"
+  },
+  "P2R10C0205": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享世界模型与规划宽泛主题，具体任务和机制无直接对应。"
+  },
+  "P2R10C0206": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅属具身智能，多智能体通信与子目标经验迁移无具体机制关联。"
+  },
+  "P2R10C0207": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为ALM安全问题，但分别研究对抗音频越狱与谄媚基准。"
+  },
+  "P2R10C0208": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属音频语言模型，一为攻击安全，一为通用音频理解生成。"
+  },
+  "P2R10C0209": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属音频语言模型，攻击鲁棒性与流式交互架构无具体连接。"
+  },
+  "P2R10C0210": {
+   "related": true,
+   "connection": "两者均改进推测解码以加速LLM推理；CARD并行缓存解耦草稿验证，Vegas用验证引导稀疏注意。",
+   "reason": "同一推测解码任务，不同加速机制可直接对比。"
+  },
+  "P2R10C0211": {
+   "related": true,
+   "connection": "同属投机解码加速：CARD以缓存并行解耦草稿与验证，另一文冻结短上下文草稿器并约束注意力缓存/旋转位置以维持长上下文加速。",
+   "reason": "同一投机解码任务，均改进草稿-验证效率，可直接对比。"
+  },
+  "P2R10C0212": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "虽同属医学影像基础模型，但MRI与乳腺钼靶的模态、任务和评测均不同。"
+  },
+  "P2R10C0213": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述泛论医学影像基础模型适配，未具体连接PRISM的多序列MRI预训练。"
+  },
+  "P2R10C0214": {
+   "related": true,
+   "connection": "均针对LLM越狱式对抗文本生成：SFPF利用稀疏自编码器特征扰动，HILL通过学习式提问重构提示，机制可对比。",
+   "reason": "同属绕过安全防护的越狱攻击生成，攻击机制不同可比较。"
+  },
+  "P2R10C0215": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享MoE路由术语，分别用于时间序列预测和LLM泛化，任务不同。"
+  },
+  "P2R10C0216": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "分别优化时序MoE门控与LLM可变宽度专家，虽同为MoE但问题不同。"
+  },
+  "P2R10C0217": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "MCP-Bench为通用工具代理评测，MACF聚焦推荐系统多代理协作，任务不同。"
+  },
+  "P2R10C0218": {
+   "related": true,
+   "connection": "MCP-Bench评测代理从模糊指令检索工具并规划多跳执行，SkillComposer联合预测技能子集、数量与顺序，均关注外部能力组合规划。",
+   "reason": "同为LLM代理的工具/技能选择与多步规划问题，可互补。"
+  },
+  "P2R10C0219": {
+   "related": true,
+   "connection": "均为3D医学影像-文本预训练编码器，支持零样本分类、分割和报告生成，并都处理长报告与短提示/报告噪声的语义对齐。",
+   "reason": "同一3D医学视觉语言预训练任务，可对比对齐策略与下游表现。"
+  },
+  "P2R10C0220": {
+   "related": true,
+   "connection": "两者均检验自然域通用基础模型零样本迁移至医学影像：一文评测DINOv3分类/分割/配准，另一文评测视频模型分割/去噪/超分/运动预测。",
+   "reason": "同一零样本医学迁移评测问题，模型与任务可对照。"
+  },
+  "P2R10C0221": {
+   "related": true,
+   "connection": "DINOv3医学基准检验其跨模态表征及局限，DINO-AugSeg直接利用DINOv3特征并缓解医学域差异以做少样本分割，前后直接关联。",
+   "reason": "同以DINOv3做医学视觉迁移，且共享分割任务与域差异问题。"
+  },
+  "P2R10C0222": {
+   "related": true,
+   "connection": "同属LLM安全攻防：HILL用学习式提示重构绕过安全对齐，AntiDote以双层对抗训练抵御含越狱提示和权重篡改的攻击，可直接对照。",
+   "reason": "越狱攻击与抗篡改防御同属LLM安全对齐攻防，可评估关联。"
+  },
+  "P2R10C0223": {
+   "related": true,
+   "connection": "AntiDote训练LLM抵御越狱提示及权重攻击，另一文展示LLM劝说式多轮对话覆盖前沿模型护栏，构成防护与攻击的直接对照。",
+   "reason": "均为LLM护栏/安全对齐攻防，可检验抗劝说越狱能力。"
+  },
+  "P2R10C0224": {
+   "related": true,
+   "connection": "均用自然图像预训练基础模型做医学图像分割并缓解领域差异/标注稀缺：CLAPS以CLIP自动提示SAM，DINO-AugSeg用DINOv3特征增强与融合。",
+   "reason": "同为医学影像基础模型分割，均应对域差异/标注不足，方法互补。"
+  },
+  "P2R10C0225": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "CLAPS为具体视网膜分割框架，综述泛论FM适配，无具体技术连接。"
+  },
+  "P2R10C0226": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属LLM红队安全，但前者自动搜索M2S越狱模板，后者评估保密指令与信息泄露，问题与机制不同。"
+  },
+  "P2R10C0227": {
+   "related": true,
+   "connection": "均关注稀疏MoE的专家专业化：前者用无监督路由形成细分结构，后者以Dirichlet先验显式引导专家分工。",
+   "reason": "共享专家专业化与路由分化这一核心问题，方法互补。"
+  },
+  "P2R10C0228": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属稀疏MoE；前者研究无监督专家细分，后者用图建模专家交互提升鲁棒性。"
+  },
+  "P2R10C0229": {
+   "related": true,
+   "connection": "两者都研究稀疏MoE路由如何结合数据或任务结构形成专家分工：前者无监督涌现子类，后者用流形对齐绑定任务与专家。",
+   "reason": "同属路由与专家-任务分工问题，可比较两种机制。"
+  },
+  "P2R10C0230": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属MoE；前者关注专家专业化，后者渐进扩展专家池以提升训练效率。"
+  },
+  "P2R10C0231": {
+   "related": true,
+   "connection": "两者都分析SMoE专家专业化与路由：前者展示无监督路由形成子类专家，后者用专家权重特征向量避免塌缩并替代路由。",
+   "reason": "共享专家分化与路由机制，可讨论塌缩与专门化关系。"
+  },
+  "P2R10C0232": {
+   "related": true,
+   "connection": "两者都利用稀疏路由考察可解释专家专业化：前者无监督发现子类结构，后者在偏好奖励模型中形成专门专家。",
+   "reason": "核心均为稀疏MoE专家是否形成可解释专门化。"
+  },
+  "P2R10C0233": {
+   "related": true,
+   "connection": "两者都针对稀疏MoE专家异质化：前者靠无监督路由涌现细分专家，后者用SVD残差初始化引入受控专家多样性。",
+   "reason": "共享专家多样性与专门化问题，初始化与路由机制互补。"
+  },
+  "P2R10C0234": {
+   "related": true,
+   "connection": "同属LLM自动定理证明：前者降低测试时缩放成本，后者以后继定理编译测试补充语义正确性评价。",
+   "reason": "同一ATP任务上的效率方法与语义评测可交叉检验。"
+  },
+  "P2R10C0235": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LALM音频；前者是多成分联合理解基准，后者是受限语音数据下的SLU微调。"
+  },
+  "P2R10C0236": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为LALM评测，但前者诊断语音、场景与事件联合理解，后者诊断音频谄媚，失效机制不同。"
+  },
+  "P2R10C0237": {
+   "related": true,
+   "connection": "SSEU-Bench揭示LALM联合理解中不同能量音频成分的利用短板，TCD针对声学线索被时间平滑偏置弱化，可检验其是否改善该类短板。",
+   "reason": "均针对LALM声学证据利用不足，基准与解码方法互补。"
+  },
+  "P2R10C0238": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LALM；前者是离线联合音频理解基准，后者构建实时流式交互模型。"
+  },
+  "P2R10C0239": {
+   "related": true,
+   "connection": "两者研究适配器持续或类增量学习中的遗忘：HAM合并分组适配器，后者证明纠偏后单适配器可优于多适配器。",
+   "reason": "直接对比多适配器隔离或合并与单适配器方案。"
+  },
+  "P2R10C0240": {
+   "related": true,
+   "connection": "两者都研究绕过LLM护栏的有害内容诱导：HILL用学习式单轮重构，后者用多轮LLM说服施压。",
+   "reason": "同一护栏越狱目标下的两种提示攻击机制，可直接比较。"
+  },
+  "P2R10C0241": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅都涉及LALM，任务分别为语音理解与音文对齐，方法场景不同"
+  },
+  "P2R10C0242": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属语音大模型，任务与核心机制分别为SLU微调和扩散流式生成"
+  },
+  "P2R10C0243": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享LALM主题，分别为数据受限微调与推理期解码，无具体任务连接"
+  },
+  "P2R10C0244": {
+   "related": true,
+   "connection": "都面向投机解码加速，分别用多令牌预测头和级联非自回归草稿改善草稿效率",
+   "reason": "共享投机解码与草稿质量这一具体技术问题"
+  },
+  "P2R10C0245": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM推理加速，分别为草稿生成与MoE专家激活优化"
+  },
+  "P2R10C0246": {
+   "related": true,
+   "connection": "都做统一多模态理解与生成及1024px图像编辑，分别采用掩码扩散和自回归下一尺度预测",
+   "reason": "同一统一多模态任务下的不同生成范式，可直接对比"
+  },
+  "P2R10C0247": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属扩散生成，分别为统一多模态模型与DiT推理加速"
+  },
+  "P2R10C0248": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属医学影像基础模型，模态和临床任务分别为乳腺摄影与病理"
+  },
+  "P2R10C0249": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅属医学图像分析，分别为乳腺摄影基础模型与3D脑肿瘤分割诊断"
+  },
+  "P2R10C0250": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛涉及医学视觉基础模型迁移，模态、任务与评测对象不同"
+  },
+  "P2R10C0251": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "综述仅泛述医学基础模型适配，未与乳腺摄影模型形成具体技术连接"
+  },
+  "P2R10C0252": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视频扩散生成，分别为物理可控生成与DiT加速"
+  },
+  "P2R10C0253": {
+   "related": true,
+   "connection": "都研究投机解码加速；FastEagle优化草稿生成，Routing分析MoE验证成本与草稿树形状",
+   "reason": "共享投机解码草稿与验证成本的具体技术问题"
+  },
+  "P2R10C0254": {
+   "related": true,
+   "connection": "同做持续模型合并并避免遗忘，分别用零空间过滤加LoRA和最优传输掩码融合",
+   "reason": "同一持续模型合并问题的不同机制，可直接对比"
+  },
+  "P2R10C0255": {
+   "related": true,
+   "connection": "都针对MoE路由器的专家选择质量；EMoE训练弹性激活数，RoMA用流形对齐改善泛化",
+   "reason": "共享MoE路由与专家选择机制的具体技术连接"
+  },
+  "P2R10C0256": {
+   "related": true,
+   "connection": "两者都解决MoE单模型在推理时适配不同计算预算的问题，分别弹性调整激活专家数量与专家宽度。",
+   "reason": "同一推理自适应计算问题，机制互补。"
+  },
+  "P2R10C0257": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同用MoE术语，任务与机制无具体关联。"
+  },
+  "P2R10C0258": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛属空间/机器人规划，任务与方法不同。"
+  },
+  "P2R10C0259": {
+   "related": true,
+   "connection": "都研究联邦学习中差分隐私与客户端激励的耦合设计，分别采用博弈奖励与噪声感知聚合权重。",
+   "reason": "共享隐私异构下FL激励机制这一具体问题。"
+  },
+  "P2R10C0260": {
+   "related": true,
+   "connection": "都提出隐私保护联邦学习模型聚合方案，分别侧重服务器端鲁棒激励聚合与无服务器环形聚合。",
+   "reason": "同一FL安全聚合问题下的对比性方案。"
+  },
+  "P2R10C0261": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者为广泛3DGS/NeRF综述，后者为具体潜空间方法，仅背景关系。"
+  },
+  "P2R10C0262": {
+   "related": true,
+   "connection": "都面向科学AI预测可靠性估计，分别用扩散模型联合似然与物理定律违背作为不确定性代理。",
+   "reason": "同一科学回归可靠性评估问题，方法互补。"
+  },
+  "P2R10C0263": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "可靠性OOD检测与方程发现任务不同，仅共享科学AI大主题。"
+  },
+  "P2R10C0264": {
+   "related": true,
+   "connection": "都研究LLM参数高效微调，前者评估LoRA/QLoRA，后者将剪枝所得稀疏支撑与LoRA结合。",
+   "reason": "同一PEFT问题，机制相关且可比较。"
+  },
+  "P2R10C0265": {
+   "related": true,
+   "connection": "都评测LLM数学证明能力，前者测研究级非形式证明，后者以Lean后继定理测试形式证明语义正确性。",
+   "reason": "同一数学证明评测任务的不同对象与诊断方式。"
+  },
+  "P2R10C0266": {
+   "related": true,
+   "connection": "都提升MLLM/Video-LLM的视频时序理解，前者以不确定性做免训练引导，后者在视觉编码器加入时序注意力。",
+   "reason": "同一视频时序理解任务上的互补机制。"
+  },
+  "P2R10C0267": {
+   "related": true,
+   "connection": "都关注视频语言模型的时间与视觉grounding可靠性，前者用不确定性引导补充视觉信息，后者用压力测试诊断视觉证据失效。",
+   "reason": "诊断与缓解视觉grounding失败的直接关联。"
+  },
+  "P2R10C0268": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "IDP构象系综描述符与人类蛋白嵌入数据库任务不同。"
+  },
+  "P2R10C0269": {
+   "related": true,
+   "connection": "都用图表示分析分子动力学与蛋白构象系综，前者预测IDP接触图统计，后者以分层GNN扩展MD轨迹分析。",
+   "reason": "共享MD/构象系综的图学习分析问题。"
+  },
+  "P2R10C0270": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "IDP残基接触图与蛋白-配体亲和力预测任务不同。"
+  },
+  "P2R10C0271": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同涉蛋白接触图，任务分别为IDP系综预测与PLM可解释性"
+  },
+  "P2R10C0272": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属扩散模型，前者计数幻觉评测，后者特征预测加速"
+  },
+  "P2R10C0273": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属音频语言模型，前者对齐训练，后者解码去时域平滑"
+  },
+  "P2R10C0274": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属音频语言模型，前者对齐模块，后者流式交互模型"
+  },
+  "P2R10C0275": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属医学视觉语言模型，具体任务与数据维度不同"
+  },
+  "P2R10C0276": {
+   "related": true,
+   "connection": "均针对持续学习遗忘，前者整合共享/特定LoRA，后者低秩稀疏合并新旧模型参数",
+   "reason": "共享持续学习遗忘控制与低秩参数整合"
+  },
+  "P2R10C0277": {
+   "related": true,
+   "connection": "均用任务特定LoRA缓解持续学习干扰，并设计任务/原型匹配改善推断模块选择",
+   "reason": "共享LoRA增量学习与任务匹配问题"
+  },
+  "P2R10C0278": {
+   "related": true,
+   "connection": "均研究LoRA顺序持续学习中的遗忘控制与适配权衡，前者整合共享/特定知识，后者分析优化器影响",
+   "reason": "共享LoRA持续学习遗忘-适配权衡"
+  },
+  "P2R10C0279": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均改进SMoE路由，但前者专家图鲁棒性，后者负载均衡理论"
+  },
+  "P2R10C0280": {
+   "related": true,
+   "connection": "均关注专家间关系对稀疏MoE路由的影响：前者用交互图，后者分析相干性与正交性",
+   "reason": "共享专家关系与路由机制的具体连接"
+  },
+  "P2R10C0281": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属稀疏MoE，前者通用路由鲁棒性，后者奖励模型个性化"
+  },
+  "P2R10C0282": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属稀疏MoE路由，前者通用鲁棒性，后者社交媒体用户建模"
+  },
+  "P2R10C0283": {
+   "related": true,
+   "connection": "均综述医学影像基础模型，前者全领域分类并指出适配挑战，后者专析适配机制与部署权衡",
+   "reason": "同一综述对象，适配与部署问题互补"
+  },
+  "P2R10C0284": {
+   "related": true,
+   "connection": "均以频谱特性分析时间序列预测：SEMPO用谱分解，Ω按谱可预测性区分基础模型与轻量模型",
+   "reason": "共享频谱特性与轻量时序模型适用性"
+  },
+  "P2R10C0285": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属时间序列基础模型，前者轻量谱分解，后者不规则采样流形建模"
+  },
+  "P2R10C0286": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享蛋白质嵌入/ESM-2与酶分类，任务与贡献不同，未形成直接比较或机制连接。"
+  },
+  "P2R10C0287": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉事实核验/幻觉，但一为放射报告句级验证，一为长上下文合成数据评估。"
+  },
+  "P2R10C0288": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属模型编辑/遗忘主题，前者曲率权重编辑，后者综述分类法，无具体连接。"
+  },
+  "P2R10C0289": {
+   "related": true,
+   "connection": "前者用视觉编码器内堆叠时序注意力增强Video-LLM跨帧时序建模，后者以REVEAL探针诊断跨帧整合等失败，可检验该机制能否缓解诊断问题。",
+   "reason": "共指Video-LLM时序理解与跨帧整合，可形成机制改进与诊断评测的实质关联。"
+  },
+  "P2R10C0290": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属Video-LLM，但一关注时序建模，一关注物理先验支配，问题不同。"
+  },
+  "P2R10C0291": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属Video-LLM，但一改时序编码器，一研究数据污染反事实评测，无实质连接。"
+  },
+  "P2R10C0292": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享推测解码加速，分别面向边缘LLM资源调度与连续时序接受准则，属机械并列。"
+  },
+  "P2R10C0293": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者边缘资源调度，后者MoE专家共享；仅共同提及推测解码加速，未形成直接连接。"
+  },
+  "P2R10C0294": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均用推测解码加速，但分别优化MEC资源分配与VLM自推测草稿配置，无具体连接。"
+  },
+  "P2R10C0295": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为医学影像基础模型，但病理WSI预训练与前列腺MR迁移限制研究并无具体连接。"
+  },
+  "P2R10C0296": {
+   "related": true,
+   "connection": "二者均研究3DGS在有限高斯基元预算下的自适应分配：前者按像素视锥误差致密化，后者用场景感知采样实现前馈分配。",
+   "reason": "共同目标为预算约束下高斯基元高效空间分配与重建质量提升。"
+  },
+  "P2R10C0297": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属MoE，但前者对齐路由流形提升泛化，后者子空间权重适配，问题机制不同。"
+  },
+  "P2R10C0298": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属MoE，但一改路由泛化，一改专家可变宽度效率，无实质连接。"
+  },
+  "P2R10C0299": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属MoE，但一为路由微调，一为稠密模型升级初始化，任务不同。"
+  },
+  "P2R10C0300": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属时间序列预测，但一为模型选择指标，一为零样本表格基础模型方法，无具体连接。"
+  },
+  "P2R10C0301": {
+   "related": true,
+   "connection": "均针对LLM幻觉：HalluClean用推理分阶段检测并修正，HaluNet用内部信号估计QA答案风险，可比较互补。",
+   "reason": "同一幻觉检测/缓解问题，机制不同且QA为共同场景"
+  },
+  "P2R10C0302": {
+   "related": true,
+   "connection": "二者均考察无外部知识下推理对事实可靠性的影响，一提修正幻觉，一揭示严格约束下推理会扭曲事实。",
+   "reason": "共享无外源推理与事实性核心问题，结论形成直接张力"
+  },
+  "P2R10C0303": {
+   "related": true,
+   "connection": "均面向选择性遗忘并保持模型效用：PTE用探针编辑与推拉约束，UUE用零空间适配器编辑。",
+   "reason": "同一机器遗忘问题，均以参数编辑平衡遗忘与保留能力"
+  },
+  "P2R10C0304": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享3DGS表示，任务分别是人体场景动画与稀疏视角新视图合成"
+  },
+  "P2R10C0305": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属AI科学应用；一为符号曲面方程发现，一为FSS逆向设计"
+  },
+  "P2R10C0306": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为LLM科学基准，但评估对象分别是曲面方程发现与科研想法合理性"
+  },
+  "P2R10C0307": {
+   "related": true,
+   "connection": "均用低秩/子空间约束与合并缓解持续学习遗忘：Retrofit免回放合并教师，PS-LoRA对齐更新并合并适配器。",
+   "reason": "同一切向遗忘-稳定问题，机制高度可比"
+  },
+  "P2R10C0308": {
+   "related": true,
+   "connection": "均平衡持续学习中的适应与遗忘：Retrofit免历史数据合并模型，RoD按学习动态在线分配回放。",
+   "reason": "同一适应-遗忘权衡，RoD还直接对比模型合并基线"
+  },
+  "P2R10C0309": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为医学影像模型，但任务分别是血液病理多任务统一模型与前列腺MRI迁移限制分析"
+  },
+  "P2R10C0310": {
+   "related": true,
+   "connection": "均面向工具使用LLM智能体的训练与稳定性：Agent-R1提供端到端RL框架，RSD可用作一致性奖励。",
+   "reason": "RSD奖励可嵌入Agent-R1训练，具体互补"
+  },
+  "P2R10C0311": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为多跳QA的RL训练框架，一为企业Text-to-SQL需求发现与交付评估"
+  },
+  "P2R10C0312": {
+   "related": true,
+   "connection": "均改进投机解码以加速Transformer推理，分别处理时间序列高斯补丁接受与VLM自适应草稿配置。",
+   "reason": "共享投机解码机制，均解决草稿-验证适配问题"
+  },
+  "P2R10C0313": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属多智能体：一为推荐协同过滤编排，一为协作能力实验评估框架"
+  },
+  "P2R10C0314": {
+   "related": true,
+   "connection": "均针对Video-LLM感知不足或语义先验压过视觉证据的问题，提出视觉证据锚定的推理与评测方法。",
+   "reason": "共同诊断视频模型幻觉/先验偏置并提出感知纠正"
+  },
+  "P2R10C0315": {
+   "related": true,
+   "connection": "均关注Video-LLM是否依据真实视频而非先验或记忆作答：一以循环感知抗幻觉，一以反事实编辑测污染。",
+   "reason": "共享视觉证据与记忆/先验依赖问题，诊断与缓解互补"
+  },
+  "P2R10C0316": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属模型遗忘/修改，具体问题与机制不同。"
+  },
+  "P2R10C0317": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛化为遗忘与参数定位，任务对象不同。"
+  },
+  "P2R10C0318": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属具身智能，一为策略微调一为安全规划。"
+  },
+  "P2R10C0319": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属机器人，一为策略微调一为世界模型规划。"
+  },
+  "P2R10C0320": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享MoE术语，一为负载均衡一为子空间适配。"
+  },
+  "P2R10C0321": {
+   "related": true,
+   "connection": "两者均针对稀疏MoE训练中的专家负载不均衡，分别给出ALF-LB理论分析与均衡流量的并行架构。",
+   "reason": "共享稀疏MoE负载均衡问题，一为理论分析一为均衡通信架构。"
+  },
+  "P2R10C0322": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享稀疏MoE架构，任务与问题不同。"
+  },
+  "P2R10C0323": {
+   "related": true,
+   "connection": "两者均通过梯度层面的训练干预定位或解耦目标事实知识，以实现选择性遗忘同时保留通用能力。",
+   "reason": "同用梯度干预选择性移除/解耦事实知识并保留能力。"
+  },
+  "P2R10C0324": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属LLM遗忘但机制与侧效应问题不同。"
+  },
+  "P2R10C0325": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属GNN分子动力学，一分析轨迹一模拟势能。"
+  },
+  "P2R10C0326": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属蛋白质GNN，任务与评价对象不同。"
+  },
+  "P2R10C0327": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属GNN，一为MD分析一为训练课程。"
+  },
+  "P2R10C0328": {
+   "related": true,
+   "connection": "两者均提出参数高效LLM遗忘方法，分别用LoRA梯度重构与紧凑子空间编辑删除目标知识并保留通用能力。",
+   "reason": "同属参数高效LLM遗忘，均避免全模型微调。"
+  },
+  "P2R10C0329": {
+   "related": true,
+   "connection": "两者均面向连续任务中的灾难性遗忘，利用低秩/子空间模块的分解与合并来保留旧知识。",
+   "reason": "同用低秩/子空间模块分解合并缓解连续学习遗忘。"
+  },
+  "P2R10C0330": {
+   "related": true,
+   "connection": "两者均研究LoRA适配器的持续学习遗忘问题，并涉及顺序任务适配器合并与保持/适应权衡。",
+   "reason": "同在LoRA持续学习中研究遗忘与适配器合并。"
+  },
+  "P2R10C0331": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属3DGS新视角合成；前者做VAE潜空间细节恢复，后者做在线自回归重建与位姿误差补偿。"
+  },
+  "P2R10C0332": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享360°与3DGS；前者单图视角生成，后者360图像几何一致重建，任务不同。"
+  },
+  "P2R10C0333": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛涉及3DGS与单目新视角合成；前者360方向解耦，后者高斯预算采样，无直接连接。"
+  },
+  "P2R10C0334": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属扩散生成；前者MLLM潜空间规划，后者DiT去噪加速，问题不同。"
+  },
+  "P2R10C0335": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享MoE；前者参数高效子空间适配，后者分布式并行通信，无具体机制连接。"
+  },
+  "P2R10C0336": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "前者具体医学VLM框架，后者医学基础模型适配综述，仅宽泛领域关联。"
+  },
+  "P2R10C0337": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属视觉生成；前者统一AR多模态生成，后者扩散Transformer加速，无具体连接。"
+  },
+  "P2R10C0338": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享MoE；前者路由/正交性理论，后者可伸缩专家宽度，机制问题不同。"
+  },
+  "P2R10C0339": {
+   "related": true,
+   "connection": "二者都处理推理模型中的定向遗忘：RLCP以梯度反转解耦事实与逻辑，VKCR以反事实重绑定移除跨模态关联并保留推理。",
+   "reason": "同属推理模型遗忘并关注推理能力保持，可比较机制与副作用。"
+  },
+  "P2R10C0340": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属LLM具身规划；前者多机器人PDDL/行为树，后者单机器人操作代理，任务与机制不同。"
+  },
+  "P2R10C0341": {
+   "related": true,
+   "connection": "二者都用形式逻辑约束LLM具身规划：EmboTeam经PDDL与经典规划器生成行为树，VIRF由逻辑导师反馈迭代修复计划。",
+   "reason": "同属可信可验证的LLM具身规划，机制互补可直接对比。"
+  },
+  "P2R10C0342": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅泛泛共享科学发现与不确定性；前者物理约束逆设计，后者原则空间贝叶斯优化，无具体连接。"
+  },
+  "P2R10C0343": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享物理信息与科学发现；前者逆设计不确定性，后者方程发现RL，任务不同。"
+  },
+  "P2R10C0344": {
+   "related": true,
+   "connection": "二者都面向具身学习的监督瓶颈：FAEA无需示范/微调生成成功轨迹，R&B-EnCoRe无人工标注蒸馏推理数据。",
+   "reason": "同为减少具身控制人工监督的自主数据生成路径，可互补比较。"
+  },
+  "P2R10C0345": {
+   "related": true,
+   "connection": "二者同属机器遗忘但路径相反：前者分析后验表征误导遗忘的副作用，后者以记忆键删除实现设计即遗忘。",
+   "reason": "同任务不同机制，且后者直接针对后验遗忘局限，可对比。"
+  },
+  "P2R10C0346": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属音频大模型，任务与机制不同"
+  },
+  "P2R10C0347": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为音频大模型，但任务与核心方法各异"
+  },
+  "P2R10C0348": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属LLM科学发现，但任务与优化对象不同"
+  },
+  "P2R10C0349": {
+   "related": true,
+   "connection": "均优化自推测解码效率：Vegas用验证引导稀疏注意力选KV，SP2ec用bandit自适应选草稿配置。",
+   "reason": "同一自推测解码任务上的互补加速机制"
+  },
+  "P2R10C0350": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属具身智能，但推理自举与经验迁移机制不同"
+  },
+  "P2R10C0351": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅同属具身规划，安全验证与世界模型无直接关联"
+  },
+  "P2R10C0352": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属语音/音频LLM推理，但加速与解码目标不同"
+  },
+  "P2R10C0353": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "仅共享推测解码术语，能源评测与MoE方法无实质连接"
+  },
+  "P2R10C0354": {
+   "related": true,
+   "connection": "均诊断视频语言模型是否真正依赖视觉证据：REVEAL用受控压力测试，CoVE用反事实编辑检测污染。",
+   "reason": "同一评测对象的不同诊断，互补验证先验依赖"
+  },
+  "P2R10C0355": {
+   "related": true,
+   "connection": "均为训练无关的推测解码加速：MoE-Spec做专家预算，SP2ec自适应选择VLM草稿配置。",
+   "reason": "同一推测解码效率任务上的互补方法"
+  },
+  "P2R10C0356": {
+   "related": true,
+   "connection": "均针对MoE推测解码专家激活过多：MoE-Spec限制专家预算，Routing用激活足迹建模指导树形选择。",
+   "reason": "直接围绕MoE验证专家激活开销"
+  },
+  "P2R10C0357": {
+   "related": true,
+   "connection": "均为前馈3D高斯泼溅重建：ReCoSplat用渲染对比校正位姿，SampleSplat做场景感知采样分配高斯。",
+   "reason": "同一前馈3DGS任务上的互补重建机制"
+  },
+  "P2R10C0358": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属机器遗忘，但键删除与跨模态关联编辑任务不同"
+  },
+  "P2R10C0359": {
+   "related": true,
+   "connection": "均用先验拟合网络做零样本预测：ApolloPFN加入时间感知与外生变量，另一篇重铸多变量为表格回归。",
+   "reason": "同一零样本时间序列预测任务上的互补方法"
+  },
+  "P2R10C0360": {
+   "related": true,
+   "connection": "均关注时间序列基础模型的外生信息：ApolloPFN原生纳入外生协变量，QiYao-M按内/外生模态角色分离建模。",
+   "reason": "共同解决外生信息建模问题"
+  },
+  "P2R10C0361": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属AI科学家可靠性，但一为实验反馈学习，一为研究提案健全性判断，任务对象不同"
+  },
+  "P2R10C0362": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为AI科学家实验反馈学习，一为分子势能迁移学习，领域与任务均不同"
+  },
+  "P2R10C0363": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同涉视频模型视觉证据，但一为长视频计数枚举，一为物理先验判断，评测对象不同"
+  },
+  "P2R10C0364": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为长视频定量推理诊断，一为全双工音视频轮流发言系统，任务不同"
+  },
+  "P2R10C0365": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属因果推断，但一为AI与人类数据结合，一为高维密度比干扰偏差，机制不同"
+  },
+  "P2R10C0366": {
+   "related": true,
+   "connection": "均诊断Video-LLM忽视视觉证据而依赖语义先验/记忆，前者建PriorPair+PhyAR，后者用反事实编辑测污染",
+   "reason": "同一核心失效：依赖先验或记忆而非感知，互补诊断"
+  },
+  "P2R10C0367": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "同属MoE，但一为渐进扩充专家提升训练效率，一为免训练谱路由防专家坍塌，问题不同"
+  },
+  "P2R10C0368": {
+   "related": true,
+   "connection": "均针对稀疏MoE路由专家专业化不明确/不稳定，用结构化可解释路由实现专家专业化",
+   "reason": "共享MoE可解释路由与专家专业化机制，跨域互补"
+  },
+  "P2R10C0369": {
+   "related": true,
+   "connection": "同为块/一步并行draft的树状投机解码：Bastion自适应验证预算，TreeFlash用MLP近似AR条件分布提升树质量",
+   "reason": "同一任务同一draft类型，分别优化预算与draft分布"
+  },
+  "P2R10C0370": {
+   "related": true,
+   "connection": "同为面向服务的自适应投机解码树配置，均依执行时延与接受长度动态选树形以最大化效率",
+   "reason": "同一自适应树构造问题，均用运行时成本模型选配置"
+  },
+  "P2R10C0371": {
+   "related": true,
+   "connection": "同为树状投机解码验证代价建模与树形/预算选择：Bastion建模时延选预算，后者补专家激活足迹项",
+   "reason": "共享验证成本建模与树宽决策，机制直接互补"
+  },
+  "P2R10C0372": {
+   "related": true,
+   "connection": "同为块扩散draft上的树状投机解码：PASTree用成对分数排序节点并优化验证核，Bastion自适应验证预算",
+   "reason": "同draft类型同树解码问题，分别改排序核与预算时延"
+  },
+  "P2R10C0373": {
+   "related": true,
+   "connection": "同为视觉语言模型投机解码加速：DREAM-S用NAS选draft架构/交互，SP²ec用bandit按prompt自适应选draft配置",
+   "reason": "同一VLM SD加速任务，均做自适应draft配置选择"
+  },
+  "P2R10C0374": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "一为VLM draft架构NAS选择，一为MoE目标验证成本模型，对象机制不同"
+  },
+  "P2R10C0375": {
+   "related": true,
+   "connection": "同为块并行draft树状投机解码，均解决边际概率忽略前序token问题：TreeFlash用MLP近似AR，PASTree用成对分数",
+   "reason": "同一子问题同一机制，均为条件概率近似，直接可比"
+  },
+  "P2R10C0376": {
+   "related": true,
+   "connection": "两者均用稀疏MoE的专家分化与路由来解耦异质用户偏好，分别用于个性化奖励建模和漂移感知用户表征。",
+   "reason": "共享稀疏专家解耦偏好的具体机制，任务场景不同但可直接比较。"
+  },
+  "P2R10C0377": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为LLM智能体评估，但合作能力与运行一致性无具体共同任务或机制。"
+  },
+  "P2R10C0378": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为工具使用智能体，但技能组合与依赖记忆为不同问题。"
+  },
+  "P2R10C0379": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为LLM智能体研究，但技能组合与轨迹一致性无具体机制连接。"
+  },
+  "P2R10C0380": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "技能组合与交接摘要策略诊断分属不同问题，仅共享智能体背景。"
+  },
+  "P2R10C0381": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均涉因果推断，但隐私合成数据与高维密度比去偏无具体共同方法。"
+  },
+  "P2R10C0382": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为LLM适配，但稀疏支撑选择与量化尺度训练无具体技术连接。"
+  },
+  "P2R10C0383": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均属时间序列基础模型，但多模态角色建模与不规则流形建模问题不同。"
+  },
+  "P2R10C0384": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为投机解码，但长上下文草稿器与MoE验证成本是不同瓶颈。"
+  },
+  "P2R10C0385": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为因果推断，但双变量因果方向识别与高维效应去偏不同。"
+  },
+  "P2R10C0386": {
+   "related": true,
+   "connection": "两者都处理长时智能体持久化信息不可靠：Tether按依赖撤销失效结论，后者诊断交接摘要中的无依据权限。",
+   "reason": "同为长时智能体记忆或交接中的失效与无依据信息问题，具互补性。"
+  },
+  "P2R10C0387": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均用表征学习，但世界模型动力学习与分子迁移学习无具体连接。"
+  },
+  "P2R10C0388": {
+   "related": false,
+   "connection": "无具体连接",
+   "reason": "均为投机解码系统，但边缘云调度与MoE树成本建模分属不同问题。"
+  },
+  "P2R10C0389": {
+   "related": true,
+   "connection": "两者都诊断适配器持续学习中的遗忘来源：前者归因分类器陈旧，后者比较适应强度与保留能力。",
+   "reason": "共享适配器持续学习遗忘诊断，涉及表示适应与输出或分类器因素。"
+  },
+  "P2R10C0390": {
+   "related": true,
+   "connection": "两者均面向树式投机解码的树构建：前者按服务条件自适应选树，后者为块并行草稿器改进节点评分与验证。",
+   "reason": "同属树式投机解码树构造与验证效率，方法和目标互补。"
+  }
+ }
+}

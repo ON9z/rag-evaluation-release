@@ -1,0 +1,484 @@
+{
+ "definition_version": "rag-def-v3-20261224",
+ "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+ "unicode_version": "16.0.0",
+ "source": "p2r27 new-doc expansion (DeepSeek author; DeepSeek clean audit same-family; deterministic pass)",
+ "pids": [
+  "P2R27C001",
+  "P2R27C003",
+  "P2R27C004",
+  "P2R27C005",
+  "P2R27C007",
+  "P2R27C009",
+  "P2R27C012",
+  "P2R27C014",
+  "P2R27C016",
+  "P2R27C018",
+  "P2R27C019",
+  "P2R27C020"
+ ],
+ "n_queries": 12,
+ "n_units": 24,
+ "multi_acceptable_units": [
+  "P2R27C003-A",
+  "P2R27C007-A",
+  "P2R27C014-A",
+  "P2R27C014-B"
+ ],
+ "units": [
+  {
+   "pid": "P2R27C001",
+   "label": "A",
+   "doc_id": "arxiv:2506.02897",
+   "quote": "forms nonoverlapping coalitions of clients based on asymptotic agreement",
+   "acceptable": [
+    423
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 72,
+   "quote_len_nonwhite": 64
+  },
+  {
+   "pid": "P2R27C001",
+   "label": "B",
+   "doc_id": "arxiv:2509.23688",
+   "quote": "proximal regularization method that stabilizes adversarial training among clients",
+   "acceptable": [
+    444
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 81,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R27C003",
+   "label": "A",
+   "doc_id": "arxiv:2505.14825",
+   "quote": "ACI solves an inverse problem via Bayesian data assimilation",
+   "acceptable": [
+    497,
+    498
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 60,
+   "quote_len_nonwhite": 52
+  },
+  {
+   "pid": "P2R27C003",
+   "label": "B",
+   "doc_id": "arxiv:2612.36245",
+   "quote": "uses density-ratio and outcome information to select projection directions",
+   "acceptable": [
+    492
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 74,
+   "quote_len_nonwhite": 66
+  },
+  {
+   "pid": "P2R27C004",
+   "label": "A",
+   "doc_id": "arxiv:2502.20709",
+   "quote": "the adapters are trained without altering the original parameters",
+   "acceptable": [
+    214
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 65,
+   "quote_len_nonwhite": 57
+  },
+  {
+   "pid": "P2R27C004",
+   "label": "B",
+   "doc_id": "arxiv:2509.22263",
+   "quote": "employs attribution-guided regularization to prevent spurious negative influence",
+   "acceptable": [
+    266
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 80,
+   "quote_len_nonwhite": 73
+  },
+  {
+   "pid": "P2R27C005",
+   "label": "A",
+   "doc_id": "arxiv:2510.16077",
+   "quote": "consolidations between task-shared LORA to extract common knowledge",
+   "acceptable": [
+    887
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 67,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R27C005",
+   "label": "B",
+   "doc_id": "arxiv:2511.11439",
+   "quote": "parameter-level merging that eliminates the need for historical data",
+   "acceptable": [
+    813
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 68,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R27C007",
+   "label": "A",
+   "doc_id": "arxiv:2505.19855",
+   "quote": "information is modified to a refusal or \"empty set\"",
+   "acceptable": [
+    290,
+    291
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 51,
+   "quote_len_nonwhite": 43
+  },
+  {
+   "pid": "P2R27C007",
+   "label": "B",
+   "doc_id": "arxiv:2511.09414",
+   "quote": "push branch actively dismantles the decision region of the target class",
+   "acceptable": [
+    275
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 71,
+   "quote_len_nonwhite": 61
+  },
+  {
+   "pid": "P2R27C009",
+   "label": "A",
+   "doc_id": "arxiv:2510.03513",
+   "quote": "distributed devices to collaboratively train models without exchanging raw data",
+   "acceptable": [
+    468
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 79,
+   "quote_len_nonwhite": 70
+  },
+  {
+   "pid": "P2R27C009",
+   "label": "B",
+   "doc_id": "arxiv:2605.22898",
+   "quote": "Fibonacci-weighted neighbour blending and permanently private classification heads",
+   "acceptable": [
+    433
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 82,
+   "quote_len_nonwhite": 75
+  },
+  {
+   "pid": "P2R27C012",
+   "label": "A",
+   "doc_id": "arxiv:2602.16052",
+   "quote": "enforcing a fixed expert capacity limit at each layer",
+   "acceptable": [
+    736
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 53,
+   "quote_len_nonwhite": 45
+  },
+  {
+   "pid": "P2R27C012",
+   "label": "B",
+   "doc_id": "arxiv:2612.32635",
+   "quote": "because the grouped expert GEMM pays for every activated expert, not per token",
+   "acceptable": [
+    803
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 78,
+   "quote_len_nonwhite": 66
+  },
+  {
+   "pid": "P2R27C014",
+   "label": "A",
+   "doc_id": "arxiv:2512.10293",
+   "quote": "distinctly differentiates between isotropic and anisotropic contributions",
+   "acceptable": [
+    64,
+    65
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 73,
+   "quote_len_nonwhite": 67
+  },
+  {
+   "pid": "P2R27C014",
+   "label": "B",
+   "doc_id": "arxiv:2601.02102",
+   "quote": "regularization is introduced to couple rendered depth gradients with normal information",
+   "acceptable": [
+    60,
+    61
+   ],
+   "n_acceptable": 2,
+   "quote_len_raw": 87,
+   "quote_len_nonwhite": 77
+  },
+  {
+   "pid": "P2R27C016",
+   "label": "A",
+   "doc_id": "arxiv:2606.03819",
+   "quote": "an MLP layer conditioned on the drafter's hidden state and the previous token",
+   "acceptable": [
+    750
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 77,
+   "quote_len_nonwhite": 65
+  },
+  {
+   "pid": "P2R27C016",
+   "label": "B",
+   "doc_id": "arxiv:2611.38572",
+   "quote": "predicts model execution time and acceptance length across different tree configurations",
+   "acceptable": [
+    791
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 88,
+   "quote_len_nonwhite": 78
+  },
+  {
+   "pid": "P2R27C018",
+   "label": "A",
+   "doc_id": "arxiv:2511.18413",
+   "quote": "orchestrator agent to adaptively manage the collaboration between user and item agents",
+   "acceptable": [
+    152
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 86,
+   "quote_len_nonwhite": 75
+  },
+  {
+   "pid": "P2R27C018",
+   "label": "B",
+   "doc_id": "arxiv:2606.06399",
+   "quote": "combines a theory-grounded definition of collaborative capabilities",
+   "acceptable": [
+    104
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 67,
+   "quote_len_nonwhite": 61
+  },
+  {
+   "pid": "P2R27C019",
+   "label": "A",
+   "doc_id": "arxiv:2506.08900",
+   "quote": "a new evaluation benchmark with OCT/SLO classification and segmentation tasks",
+   "acceptable": [
+    963
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 77,
+   "quote_len_nonwhite": 68
+  },
+  {
+   "pid": "P2R27C019",
+   "label": "B",
+   "doc_id": "arxiv:2509.20271",
+   "quote": "a benchmark comprising 92 specific tasks, including 68 internal tasks",
+   "acceptable": [
+    991
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 69,
+   "quote_len_nonwhite": 60
+  },
+  {
+   "pid": "P2R27C020",
+   "label": "A",
+   "doc_id": "arxiv:2505.11883",
+   "quote": "which restricts gating updates to subspaces orthogonal to prior task representations",
+   "acceptable": [
+    864
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 84,
+   "quote_len_nonwhite": 74
+  },
+  {
+   "pid": "P2R27C020",
+   "label": "B",
+   "doc_id": "arxiv:2509.21413",
+   "quote": "preserves prior responses by filtering overlapping components of new task vectors",
+   "acceptable": [
+    848
+   ],
+   "n_acceptable": 1,
+   "quote_len_raw": 81,
+   "quote_len_nonwhite": 71
+  }
+ ],
+ "queries": [
+  {
+   "pid": "P2R27C001",
+   "query": "基于谱聚类的客户端选择方法与FedDAPL在应对联邦学习客户端数据异质性和站点域偏移上的核心机制有何不同？",
+   "A_doc": "arxiv:2506.02897",
+   "B_doc": "arxiv:2509.23688",
+   "acc1": [
+    423
+   ],
+   "acc2": [
+    444
+   ],
+   "cos": 0.874
+  },
+  {
+   "pid": "P2R27C003",
+   "query": "ACI与APPDRE实现高维因果推断的核心策略有何不同？",
+   "A_doc": "arxiv:2505.14825",
+   "B_doc": "arxiv:2612.36245",
+   "acc1": [
+    497,
+    498
+   ],
+   "acc2": [
+    492
+   ],
+   "cos": 0.872
+  },
+  {
+   "pid": "P2R27C004",
+   "query": "FUSED与Ssiuu在参数更新方式上有何不同？",
+   "A_doc": "arxiv:2502.20709",
+   "B_doc": "arxiv:2509.22263",
+   "acc1": [
+    214
+   ],
+   "acc2": [
+    266
+   ],
+   "cos": 0.871
+  },
+  {
+   "pid": "P2R27C005",
+   "query": "在持续学习中，CONEC-LoRA与RETROFIT分别通过什么方式协调知识迁移与遗忘控制？",
+   "A_doc": "arxiv:2510.16077",
+   "B_doc": "arxiv:2511.11439",
+   "acc1": [
+    887
+   ],
+   "acc2": [
+    813
+   ],
+   "cos": 0.869
+  },
+  {
+   "pid": "P2R27C007",
+   "query": "WISE与PTE在遗忘任务中所要达成的目标状态有何不同？",
+   "A_doc": "arxiv:2505.19855",
+   "B_doc": "arxiv:2511.09414",
+   "acc1": [
+    290,
+    291
+   ],
+   "acc2": [
+    275
+   ],
+   "cos": 0.867
+  },
+  {
+   "pid": "P2R27C009",
+   "query": "用于IoT僵尸网络检测的轻量联邦学习方案与FIRMA在联邦聚合的隐私保护机制上有何不同？",
+   "A_doc": "arxiv:2510.03513",
+   "B_doc": "arxiv:2605.22898",
+   "acc1": [
+    468
+   ],
+   "acc2": [
+    433
+   ],
+   "cos": 0.866
+  },
+  {
+   "pid": "P2R27C012",
+   "query": "MoE-Spec与基于验证成本模型选择推测树形状的方法在控制MoE推测解码的验证开销时有何不同？",
+   "A_doc": "arxiv:2602.16052",
+   "B_doc": "arxiv:2612.32635",
+   "acc1": [
+    736
+   ],
+   "acc2": [
+    803
+   ],
+   "cos": 0.86
+  },
+  {
+   "pid": "P2R27C014",
+   "query": "Disentangled360 与 360-GeoGS 对 360 度场景质量的关注重点有何不同？",
+   "A_doc": "arxiv:2512.10293",
+   "B_doc": "arxiv:2601.02102",
+   "acc1": [
+    64,
+    65
+   ],
+   "acc2": [
+    60,
+    61
+   ],
+   "cos": 0.86
+  },
+  {
+   "pid": "P2R27C016",
+   "query": "TreeFlash与AdaTree在提升树状推测解码效率时分别采用了什么机制？",
+   "A_doc": "arxiv:2606.03819",
+   "B_doc": "arxiv:2611.38572",
+   "acc1": [
+    750
+   ],
+   "acc2": [
+    791
+   ],
+   "cos": 0.856
+  },
+  {
+   "pid": "P2R27C018",
+   "query": "MACF与CollabSim围绕LLM多智能体协作的核心设计有何不同？",
+   "A_doc": "arxiv:2511.18413",
+   "B_doc": "arxiv:2606.06399",
+   "acc1": [
+    152
+   ],
+   "acc2": [
+    104
+   ],
+   "cos": 0.855
+  },
+  {
+   "pid": "P2R27C019",
+   "query": "MIRAGE 与 VersaMammo 在评测任务覆盖范围上有何不同？",
+   "A_doc": "arxiv:2506.08900",
+   "B_doc": "arxiv:2509.20271",
+   "acc1": [
+    963
+   ],
+   "acc2": [
+    991
+   ],
+   "cos": 0.854
+  },
+  {
+   "pid": "P2R27C020",
+   "query": "MINGLE和NUFILT在持续模型合并中利用零空间机制平衡旧任务与新任务时有何不同？",
+   "A_doc": "arxiv:2505.11883",
+   "B_doc": "arxiv:2509.21413",
+   "acc1": [
+    864
+   ],
+   "acc2": [
+    848
+   ],
+   "cos": 0.854
+  }
+ ]
+}

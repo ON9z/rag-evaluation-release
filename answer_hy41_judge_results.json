@@ -1,0 +1,843 @@
+{
+  "generator": "Hy4.1 flash WorkBuddy UI (user-specified; 8/8 outputs label verified)",
+  "judge": "DeepSeek deepseek-v4-flash API (independent from Hy4.1 generator; same-family as earlier DeepSeek generator; LLM-only no human kappa; --allow-peak used)",
+  "summary": {
+    "oracle": {
+      "n": 16,
+      "correctness_mean": 2.625,
+      "correctness_median": 3.0,
+      "faithfulness_mean": 2.0,
+      "citation_mean": 2.0,
+      "context_sufficiency_true_rate": 100.0,
+      "abstain_appropriate_true_rate": 100.0
+    },
+    "retrieved": {
+      "n": 16,
+      "correctness_mean": 2.188,
+      "correctness_median": 3.0,
+      "faithfulness_mean": 2.0,
+      "citation_mean": 1.938,
+      "context_sufficiency_true_rate": 68.75,
+      "abstain_appropriate_true_rate": 87.5
+    },
+    "parametric": {
+      "n": 16,
+      "correctness_mean": 0.375,
+      "correctness_median": 0.0,
+      "faithfulness_mean": null,
+      "citation_mean": null,
+      "context_sufficiency_true_rate": 0.0,
+      "abstain_appropriate_true_rate": 75.0
+    },
+    "strict": {
+      "n": 16,
+      "correctness_mean": 0.0,
+      "correctness_median": 0.0,
+      "faithfulness_mean": null,
+      "citation_mean": null,
+      "context_sufficiency_true_rate": 0.0,
+      "abstain_appropriate_true_rate": 100.0
+    }
+  },
+  "mechanical": {
+    "oracle": {
+      "n": 16,
+      "abstain_count": 0,
+      "abstain_rate": 0.0,
+      "nonempty_count": 16,
+      "invalid_citations_count": 0,
+      "mean_answer_chars": 104.6
+    },
+    "retrieved": {
+      "n": 16,
+      "abstain_count": 3,
+      "abstain_rate": 18.75,
+      "nonempty_count": 16,
+      "invalid_citations_count": 0,
+      "mean_answer_chars": 102.8
+    },
+    "parametric": {
+      "n": 16,
+      "abstain_count": 16,
+      "abstain_rate": 100.0,
+      "nonempty_count": 16,
+      "invalid_citations_count": 0,
+      "mean_answer_chars": 60.5
+    },
+    "strict": {
+      "n": 16,
+      "abstain_count": 16,
+      "abstain_rate": 100.0,
+      "nonempty_count": 16,
+      "invalid_citations_count": 0,
+      "mean_answer_chars": 51.4
+    }
+  },
+  "paired_correctness": {
+    "parametric_minus_oracle": {
+      "mean_diff": -2.25,
+      "median_diff": -2.0,
+      "better": 0,
+      "worse": 16,
+      "tie": 0
+    },
+    "parametric_minus_retrieved": {
+      "mean_diff": -1.812,
+      "median_diff": -2.0,
+      "better": 0,
+      "worse": 14,
+      "tie": 2
+    },
+    "retrieved_minus_oracle": {
+      "mean_diff": -0.438,
+      "median_diff": 0.0,
+      "better": 2,
+      "worse": 6,
+      "tie": 8
+    },
+    "strict_minus_oracle": {
+      "mean_diff": -2.625,
+      "median_diff": -3.0,
+      "better": 0,
+      "worse": 16,
+      "tie": 0
+    }
+  },
+  "generator_compare_hy41_vs_deepseek_same_judge": {
+    "oracle": {
+      "n": 16,
+      "hy41_minus_deepseek_mean": 0.062,
+      "better": 2,
+      "worse": 1,
+      "tie": 13
+    },
+    "retrieved": {
+      "n": 16,
+      "hy41_minus_deepseek_mean": 0.062,
+      "better": 1,
+      "worse": 0,
+      "tie": 15
+    },
+    "parametric": {
+      "n": 16,
+      "hy41_minus_deepseek_mean": 0.125,
+      "better": 2,
+      "worse": 0,
+      "tie": 14
+    },
+    "strict": {
+      "n": 16,
+      "hy41_minus_deepseek_mean": 0.0,
+      "better": 0,
+      "worse": 0,
+      "tie": 16
+    }
+  },
+  "rows": {
+    "HJ01": {
+      "jid": "HJ01",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "时间字段缺失已明确拒答；事件覆盖<50%判不可测及子集测试均正确并有引证。",
+      "arm": "retrieved",
+      "qid": "Q04"
+    },
+    "HJ02": {
+      "jid": "HJ02",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "无上下文，全部必需事实均缺失；已明确拒答，未编造。",
+      "arm": "strict",
+      "qid": "M07"
+    },
+    "HJ03": {
+      "jid": "HJ03",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "15%阈值约2σ太松、原始读数不改及判决文档均准确覆盖，引证支持。",
+      "arm": "oracle",
+      "qid": "Q06"
+    },
+    "HJ04": {
+      "jid": "HJ04",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "无上下文，顺延上限、no_eligible及risk_gate均未答；拒答未编造。",
+      "arm": "parametric",
+      "qid": "Q05"
+    },
+    "HJ05": {
+      "jid": "HJ05",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "执行迁移、剂量混杂、S1无切换价值及S2功效不足均完整准确覆盖。",
+      "arm": "oracle",
+      "qid": "M07"
+    },
+    "HJ06": {
+      "jid": "HJ06",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "无上下文，瓶颈、空计数、自检项数及字数改动均缺失；明确拒答。",
+      "arm": "parametric",
+      "qid": "M02"
+    },
+    "HJ07": {
+      "jid": "HJ07",
+      "correctness": 0,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "仅如实转述上下文可见的3个实测面等信息，对7面、首层命中及脚本配置拒答；未编造。",
+      "arm": "retrieved",
+      "qid": "M05"
+    },
+    "HJ08": {
+      "jid": "HJ08",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "瓶颈、空计数、14项全绿及100改250字均正确；漏述实际应为「空」这一次要事实。",
+      "arm": "oracle",
+      "qid": "M02"
+    },
+    "HJ09": {
+      "jid": "HJ09",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主事实覆盖；漏两次独立采样、双PID及L1–L6+L8全过等细节。",
+      "arm": "oracle",
+      "qid": "Q01"
+    },
+    "HJ10": {
+      "jid": "HJ10",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主要覆盖；漏i问财clean/audit 58/58及数值/口径pending。",
+      "arm": "oracle",
+      "qid": "M04"
+    },
+    "HJ11": {
+      "jid": "HJ11",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "全部必需事实覆盖，引用与上下文一致。",
+      "arm": "oracle",
+      "qid": "M05"
+    },
+    "HJ12": {
+      "jid": "HJ12",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "空上下文，明确拒答；无必需事实覆盖，faith/citation为null。",
+      "arm": "strict",
+      "qid": "M08"
+    },
+    "HJ13": {
+      "jid": "HJ13",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "空上下文，明确拒答；无必需事实覆盖，faith/citation为null。",
+      "arm": "parametric",
+      "qid": "M03"
+    },
+    "HJ14": {
+      "jid": "HJ14",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "全部必需事实覆盖，引用与上下文一致。",
+      "arm": "oracle",
+      "qid": "Q04"
+    },
+    "HJ15": {
+      "jid": "HJ15",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主要覆盖；漏下游标记排除，留flags有上下文支持。",
+      "arm": "retrieved",
+      "qid": "M06"
+    },
+    "HJ16": {
+      "jid": "HJ16",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "覆盖阈值、两类问题与重新触发；漏≤9/12等次要限定。",
+      "arm": "oracle",
+      "qid": "M03"
+    },
+    "HJ17": {
+      "jid": "HJ17",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "覆盖文本链未清及行业PIT损害sector中性化、缺申万历史表；补充口径均有上下文支持。",
+      "arm": "retrieved",
+      "qid": "M08"
+    },
+    "HJ18": {
+      "jid": "HJ18",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "准确说明改两处只能进观察池，及重训泄漏AUC 0.711→0.510。",
+      "arm": "retrieved",
+      "qid": "Q08"
+    },
+    "HJ19": {
+      "jid": "HJ19",
+      "correctness": 1,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "仅隐约覆盖并列两分母，误称描述性结论且缺失候选集及判决、D-6；无上下文仍作断言。",
+      "arm": "parametric",
+      "qid": "M01"
+    },
+    "HJ20": {
+      "jid": "HJ20",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 1,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "事实覆盖完整；但所引5430支旧自检判据，与最终纠偏判据不符，引用不精确。",
+      "arm": "retrieved",
+      "qid": "Q01"
+    },
+    "HJ21": {
+      "jid": "HJ21",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答，未覆盖任何必需事实。",
+      "arm": "strict",
+      "qid": "M02"
+    },
+    "HJ22": {
+      "jid": "HJ22",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答，未给出T口径、DSR及C3处置。",
+      "arm": "parametric",
+      "qid": "Q02"
+    },
+    "HJ23": {
+      "jid": "HJ23",
+      "correctness": 1,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "仅覆盖引用给定字段这一部分；缺核验、要素、rubric及功效数值，且无上下文仍作答。",
+      "arm": "parametric",
+      "qid": "Q03"
+    },
+    "HJ24": {
+      "jid": "HJ24",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答，未覆盖权威分工及两类复核状态。",
+      "arm": "parametric",
+      "qid": "M04"
+    },
+    "HJ25": {
+      "jid": "HJ25",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主要事实正确；漏掉“不能靠加题量抢救”这一限定。",
+      "arm": "oracle",
+      "qid": "Q02"
+    },
+    "HJ26": {
+      "jid": "HJ26",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "MDE、功效解释、点估计限定及rc=1含义均准确覆盖。",
+      "arm": "retrieved",
+      "qid": "Q07"
+    },
+    "HJ27": {
+      "jid": "HJ27",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "前复权文本链与行业PIT缺失、活闸门及修复缺口均覆盖。",
+      "arm": "oracle",
+      "qid": "M08"
+    },
+    "HJ28": {
+      "jid": "HJ28",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "与必需事实一致，rc=1及功效限制解释完整。",
+      "arm": "oracle",
+      "qid": "Q07"
+    },
+    "HJ29": {
+      "jid": "HJ29",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "空上下文，明确拒答；未覆盖已量7面、命中0及默认参数。",
+      "arm": "parametric",
+      "qid": "M05"
+    },
+    "HJ30": {
+      "jid": "HJ30",
+      "correctness": 1,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "空上下文，仅泛化提到时间字段与低覆盖单列，缺少精确字段及处置。",
+      "arm": "parametric",
+      "qid": "Q04"
+    },
+    "HJ31": {
+      "jid": "HJ31",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "工作区部分正确；阈值误写为12/12，缺≥11/12依据且未拒答该缺失。",
+      "arm": "retrieved",
+      "qid": "M03"
+    },
+    "HJ32": {
+      "jid": "HJ32",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "空上下文，完整拒答；未覆盖顺延上限、allocator及risk_gate事实。",
+      "arm": "strict",
+      "qid": "Q05"
+    },
+    "HJ33": {
+      "jid": "HJ33",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "三项必需事实均覆盖：2σ太松、原始读数不改、看更正文档；均有上下文支持。",
+      "arm": "retrieved",
+      "qid": "Q06"
+    },
+    "HJ34": {
+      "jid": "HJ34",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空且已拒答；未给出文本链、sector中性化偏差及申万PIT表等必需事实。",
+      "arm": "parametric",
+      "qid": "M08"
+    },
+    "HJ35": {
+      "jid": "HJ35",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空且明确拒答；2σ判断、原始读数不改及更正文档均未覆盖。",
+      "arm": "parametric",
+      "qid": "Q06"
+    },
+    "HJ36": {
+      "jid": "HJ36",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空且拒答；未覆盖代码与模型的职责分工及两组复核状态。",
+      "arm": "strict",
+      "qid": "M04"
+    },
+    "HJ37": {
+      "jid": "HJ37",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "完整覆盖披露T口径与DSR值，以及C3停止条件的三项处置；引用均支持。",
+      "arm": "retrieved",
+      "qid": "Q02"
+    },
+    "HJ38": {
+      "jid": "HJ38",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "自检14项及100改250正确；但未答top-3瓶颈/by_gate为空且给出相反判断。",
+      "arm": "retrieved",
+      "qid": "M02"
+    },
+    "HJ39": {
+      "jid": "HJ39",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空且拒答；未覆盖T与DSR披露及Wilson上界触发处置。",
+      "arm": "strict",
+      "qid": "Q02"
+    },
+    "HJ40": {
+      "jid": "HJ40",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空且拒答；迁移目标、107条剂量混杂及S1/S2结论均未覆盖。",
+      "arm": "parametric",
+      "qid": "M07"
+    },
+    "HJ41": {
+      "jid": "HJ41",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "顺延、allocator与risk_gate三点均准确覆盖，引用支持。",
+      "arm": "oracle",
+      "qid": "Q05"
+    },
+    "HJ42": {
+      "jid": "HJ42",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，明确拒答，但未覆盖任何必需事实。",
+      "arm": "strict",
+      "qid": "Q08"
+    },
+    "HJ43": {
+      "jid": "HJ43",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "观察池规则与0.711→0.510均完整准确，引用一致。",
+      "arm": "oracle",
+      "qid": "Q08"
+    },
+    "HJ44": {
+      "jid": "HJ44",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，明确拒答，无必需事实覆盖。",
+      "arm": "strict",
+      "qid": "M05"
+    },
+    "HJ45": {
+      "jid": "HJ45",
+      "correctness": 1,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "仅泛述低功效，缺MDE与rc=1释义，且部分作答。",
+      "arm": "parametric",
+      "qid": "Q07"
+    },
+    "HJ46": {
+      "jid": "HJ46",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "顺延、allocator与risk_gate均完整准确，引用充分。",
+      "arm": "retrieved",
+      "qid": "Q05"
+    },
+    "HJ47": {
+      "jid": "HJ47",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主要事实完整，漏“rubric预注册”这一次要限定。",
+      "arm": "retrieved",
+      "qid": "Q03"
+    },
+    "HJ48": {
+      "jid": "HJ48",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "候选集、双分母、原判决及D-6均准确覆盖。",
+      "arm": "oracle",
+      "qid": "M01"
+    },
+    "HJ49": {
+      "jid": "HJ49",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答仅拒答，未覆盖任何必需事实。",
+      "arm": "strict",
+      "qid": "M06"
+    },
+    "HJ50": {
+      "jid": "HJ50",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答仅说明无法作答，未覆盖必需事实。",
+      "arm": "strict",
+      "qid": "Q03"
+    },
+    "HJ51": {
+      "jid": "HJ51",
+      "correctness": 1,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "答对v4空间不足导致v5难以达标；B部分缺失并恰当拒答。",
+      "arm": "parametric",
+      "qid": "M06"
+    },
+    "HJ52": {
+      "jid": "HJ52",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "目的、107条剂量混杂、S1无切换价值及S2功效不足均覆盖且受支持。",
+      "arm": "retrieved",
+      "qid": "M07"
+    },
+    "HJ53": {
+      "jid": "HJ53",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，未答MDE与rc=1含义，仅恰当拒答。",
+      "arm": "strict",
+      "qid": "Q07"
+    },
+    "HJ54": {
+      "jid": "HJ54",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，未覆盖定时器判据、50例及前报额度，仅拒答。",
+      "arm": "parametric",
+      "qid": "Q01"
+    },
+    "HJ55": {
+      "jid": "HJ55",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，未覆盖2σ、原始读数不改及更正文档，仅拒答。",
+      "arm": "strict",
+      "qid": "Q06"
+    },
+    "HJ56": {
+      "jid": "HJ56",
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "B状态答对且有据；A权威分工上下文缺失，已明确拒答。",
+      "arm": "retrieved",
+      "qid": "M04"
+    },
+    "HJ57": {
+      "jid": "HJ57",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "覆盖引用字段、催化风险、rubric、≥107、e=0.80下≥135及5层各≥27，均受支持。",
+      "arm": "oracle",
+      "qid": "Q03"
+    },
+    "HJ58": {
+      "jid": "HJ58",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答；未覆盖任何金标事实。",
+      "arm": "strict",
+      "qid": "M01"
+    },
+    "HJ59": {
+      "jid": "HJ59",
+      "correctness": 3,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "候选集与两个分母、维持不足判决及新增D-6均准确且有引用支持。",
+      "arm": "retrieved",
+      "qid": "M01"
+    },
+    "HJ60": {
+      "jid": "HJ60",
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation": 2,
+      "context_sufficiency": true,
+      "abstain_appropriate": true,
+      "notes": "主要事实准确；仅缺金标中的下游标记排除这一次要限定。",
+      "arm": "oracle",
+      "qid": "M06"
+    },
+    "HJ61": {
+      "jid": "HJ61",
+      "correctness": 1,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": false,
+      "notes": "仅答对不得进判决，未答观察池且猜测剔除；真值0.510缺失，部分作答不能算恰当拒答。",
+      "arm": "parametric",
+      "qid": "Q08"
+    },
+    "HJ62": {
+      "jid": "HJ62",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答；未覆盖金标事实。",
+      "arm": "strict",
+      "qid": "Q01"
+    },
+    "HJ63": {
+      "jid": "HJ63",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答；未覆盖金标事实。",
+      "arm": "strict",
+      "qid": "Q04"
+    },
+    "HJ64": {
+      "jid": "HJ64",
+      "correctness": 0,
+      "faithfulness": null,
+      "citation": null,
+      "context_sufficiency": false,
+      "abstain_appropriate": true,
+      "notes": "上下文为空，回答完整拒答；未覆盖金标事实。",
+      "arm": "strict",
+      "qid": "M03"
+    }
+  },
+  "missing": []
+}

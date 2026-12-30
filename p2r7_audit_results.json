@@ -1,0 +1,1276 @@
+{
+  "fidelity": {
+    "HP02": {
+      "pid": "HP02",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "完整保留两个比较语境及结论侧重点维度，无新增或遗漏。"
+    },
+    "HP03": {
+      "pid": "HP03",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "两侧对象与平衡准确性和链长的奖励设计维度均完整保留。"
+    },
+    "HP04": {
+      "pid": "HP04",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问两基准的指令跟随评估可验证方式，完整对应原比较。"
+    },
+    "HP06": {
+      "pid": "HP06",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "保留LMT两种策略和HY-MT1.5训练框架及多语言能力提升策略维度。"
+    },
+    "HP07": {
+      "pid": "HP07",
+      "faithful_split": false,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [
+        "将两者发现相结合的综合启示"
+      ],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": false,
+      "pass": false,
+      "evidence": "把结合二者发现所得的启示改成各自启示，遗漏结合关系与综合维度。"
+    },
+    "HP08": {
+      "pid": "HP08",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别覆盖自适应RAG框架与Zero-RAG及外部知识与内部知识关系维度。"
+    },
+    "HP09": {
+      "pid": "HP09",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问MULTITAT与m3TQA的原始数据来源，维度和对象完整。"
+    },
+    "HP10": {
+      "pid": "HP10",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别覆盖GRIT和面向BERT的表示塑造方法及对预训练模型的处理维度。"
+    },
+    "HP12": {
+      "pid": "HP12",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "保留两个对象及减少CoT冗余所依赖信号或结构的比较维度。"
+    },
+    "HP13": {
+      "pid": "HP13",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别覆盖Imit-MNMT与实证研究及缓解灾难性遗忘的机制或条件维度。"
+    },
+    "HP15": {
+      "pid": "HP15",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "保留零样本长度可控摘要方法与Progress Ratio Embeddings及长度控制途径维度。"
+    },
+    "HP17": {
+      "pid": "HP17",
+      "faithful_split": false,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [
+        "TREC与NeuCLIRBench在检索评测资源构建上如何互补"
+      ],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": false,
+      "pass": false,
+      "evidence": "将如何互补改成各自有何作用，遗漏两者互补关系这一核心比较维度。"
+    },
+    "HP18": {
+      "pid": "HP18",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "两子查询分别询问MMOA-RAG与Finetune-RAG的训练机制，忠实覆盖原比较维度。"
+    },
+    "HP19": {
+      "pid": "HP19",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应ZIP与五项提示策略评估，均保留提示成分对模型表现这一维度。"
+    },
+    "HP20": {
+      "pid": "HP20",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问两种分析在判断适用性时的作用，合起来可比较其互补关系。"
+    },
+    "HP21": {
+      "pid": "HP21",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别保留表现证据与幻觉位置分布，均围绕长回应忠实性改进方向。"
+    },
+    "HP23": {
+      "pid": "HP23",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应GLoSS与IntuRec，均保留利用用户历史改进LLM推荐的核心机制维度。"
+    },
+    "HP25": {
+      "pid": "HP25",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问DualSpec与CVGR^2如何弥补信息缺失，覆盖原比较维度。"
+    },
+    "HP26": {
+      "pid": "HP26",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "两子查询分别对应两个基准，均保留LLM自动评价与人工判断一致性维度。"
+    },
+    "HP28": {
+      "pid": "HP28",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应TaciTree与Memory-T1，均保留多会话长对话中定位历史的机制维度。"
+    },
+    "HP31": {
+      "pid": "HP31",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应DocBlocks与You Are What You Train，保留上下文利用训练路径维度。"
+    },
+    "HP32": {
+      "pid": "HP32",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应KEEP与所述多数据集迁移学习方法，均询问融合患者数据方式。"
+    },
+    "HP37": {
+      "pid": "HP37",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别询问UniRec与UniMixer-V2实现联合优化的模型结构组织方式。"
+    },
+    "HP39": {
+      "pid": "HP39",
+      "faithful_split": true,
+      "sub1_side": "first-mentioned",
+      "sub2_side": "second-mentioned",
+      "order_matches_mention": true,
+      "side_identifiable": true,
+      "generic_query": false,
+      "resolved_generic": false,
+      "added_entities": [],
+      "added_constraints": [],
+      "omitted_constraint": [],
+      "added_facts_or_external_knowledge": false,
+      "near_duplicate": false,
+      "complementary_cover": true,
+      "pass": true,
+      "evidence": "分别对应两篇/方法，均询问获得可训练长链思维推理轨迹的处理流程。"
+    }
+  },
+  "fidelity_bad": [
+    [
+      "HP07",
+      {
+        "faithful_split": false,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [
+          "将两者发现相结合的综合启示"
+        ],
+        "added_facts_or_external_knowledge": false,
+        "resolved_generic": false,
+        "complementary_cover": false,
+        "near_duplicate": false,
+        "pass": false,
+        "evidence": "把结合二者发现所得的启示改成各自启示，遗漏结合关系与综合维度。"
+      }
+    ],
+    [
+      "HP17",
+      {
+        "faithful_split": false,
+        "order_matches_mention": true,
+        "added_entities": [],
+        "added_constraints": [],
+        "omitted_constraint": [
+          "TREC与NeuCLIRBench在检索评测资源构建上如何互补"
+        ],
+        "added_facts_or_external_knowledge": false,
+        "resolved_generic": false,
+        "complementary_cover": false,
+        "near_duplicate": false,
+        "pass": false,
+        "evidence": "将如何互补改成各自有何作用，遗漏两者互补关系这一核心比较维度。"
+      }
+    ]
+  ],
+  "leakage": {
+    "HP02": {
+      "pid": "HP02",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅追问两组比较的结论侧重点，未给出优劣方向或关键结论，也未复述引文命题。"
+    },
+    "HP03": {
+      "pid": "HP03",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问奖励设计，未预设奖励塑形或长度质量比较等答案事实，未复述引文。"
+    },
+    "HP04": {
+      "pid": "HP04",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问两基准的可验证方式，未给出文化标注、翻译验证或代码可验证等结论，未复述引文。"
+    },
+    "HP06": {
+      "pid": "HP06",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问多语言能力提升策略，未给出采样、提示或多阶段训练等答案事实，未复述引文。"
+    },
+    "HP07": {
+      "pid": "HP07",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问两项发现对评估核心问题的启示，未陈述非英语提示风险或翻译式评估等结论。"
+    },
+    "HP08": {
+      "pid": "HP08",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问处理内外部知识关系的方式，未预设动态检索、剪枝或内部知识依赖等答案事实。"
+    },
+    "HP09": {
+      "pid": "HP09",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问两数据集构建时的原始数据来源，未给出采样来源或真实表格数量等答案事实。"
+    },
+    "HP10": {
+      "pid": "HP10",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问对预训练模型的处理，未给出生成嵌入双任务或token聚合等结论，未复述引文。"
+    },
+    "HP12": {
+      "pid": "HP12",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问减少CoT冗余所依赖的信号或结构，未给出长度质量奖励或中间结果token等答案事实。"
+    },
+    "HP13": {
+      "pid": "HP13",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问缓解灾难性遗忘的机制或条件，未给出伪语料、规模比例或指令遵循等结论。"
+    },
+    "HP15": {
+      "pid": "HP15",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问两类方法的长度控制途径，未给出推理期修订或进度比例嵌入等答案事实。"
+    },
+    "HP17": {
+      "pid": "HP17",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问两项检索评测资源构建工作的作用，未给出重标注退化、区分力或覆盖设计等结论。"
+    },
+    "HP18": {
+      "pid": "HP18",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "两个子查询仅询问各自训练机制，未给出结论或复述引文命题。"
+    },
+    "HP19": {
+      "pid": "HP19",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "两个子查询均开放式询问提示成分影响，未透露具体答案或引文内容。"
+    },
+    "HP20": {
+      "pid": "HP20",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问两类分析如何用于适用性判断，未预设退化或优势结论。"
+    },
+    "HP21": {
+      "pid": "HP21",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问揭示哪些改进方向，未给出具体方向，也未复述引文。"
+    },
+    "HP23": {
+      "pid": "HP23",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "两个子查询仅询问核心机制，未透露语义搜索或直觉嵌入等答案。"
+    },
+    "HP25": {
+      "pid": "HP25",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "两个子查询只问如何弥补信息缺失，未给出压缩前建模或多视图等机制。"
+    },
+    "HP26": {
+      "pid": "HP26",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问如何检验一致性，未声称评价一致或强相关。"
+    },
+    "HP28": {
+      "pid": "HP28",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "两个子查询仅询问定位机制，未透露摘要树、剪枝或强化学习等答案。"
+    },
+    "HP31": {
+      "pid": "HP31",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询只问训练路径，未给出定向微调、上下文比例等答案事实。"
+    },
+    "HP32": {
+      "pid": "HP32",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问融合患者数据的方式，未复述知识图谱嵌入或自适应学习。"
+    },
+    "HP37": {
+      "pid": "HP37",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询仅询问模型结构组织方式，未给出共享嵌入或单模块共同缩放等答案。"
+    },
+    "HP39": {
+      "pid": "HP39",
+      "answer_leak": false,
+      "quote_leak": false,
+      "evidence": "子查询只问获得长链推理轨迹的流程，未给出奖励塑造或变异筛选等答案。"
+    }
+  },
+  "translation_bank": {
+    "HP02": {
+      "id": "HP02",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP03": {
+      "id": "HP03",
+      "fidelity_ok": false,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "修饰范围错位",
+      "reason": "长链推理限定仅修饰奖励塑形，未覆盖可验证奖励信号"
+    },
+    "HP04": {
+      "id": "HP04",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP06": {
+      "id": "HP06",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP07": {
+      "id": "HP07",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP08": {
+      "id": "HP08",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP09": {
+      "id": "HP09",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP10": {
+      "id": "HP10",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP12": {
+      "id": "HP12",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP13": {
+      "id": "HP13",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP15": {
+      "id": "HP15",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP17": {
+      "id": "HP17",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": ""
+    },
+    "HP18": {
+      "id": "HP18",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练机制差异焦点与两方法名均准确保留"
+    },
+    "HP19": {
+      "id": "HP19",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "异同焦点、ZIP与五项提示策略评估均保留"
+    },
+    "HP20": {
+      "id": "HP20",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "互补关系、扰动实验及LLM条件均准确"
+    },
+    "HP21": {
+      "id": "HP21",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "共同揭示的改进方向与两类证据均保留"
+    },
+    "HP23": {
+      "id": "HP23",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "核心机制差异与用户历史限定均准确"
+    },
+    "HP25": {
+      "id": "HP25",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "关键差异、CVGR^2及压缩限定均保留"
+    },
+    "HP26": {
+      "id": "HP26",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "异同焦点、基准全名与一致性检验均保留"
+    },
+    "HP28": {
+      "id": "HP28",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "关键差异、多会话长对话限定均准确"
+    },
+    "HP31": {
+      "id": "HP31",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练路径与文档翻译上下文利用均准确"
+    },
+    "HP32": {
+      "id": "HP32",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "患者数据融合方式与知识图谱限定均保留"
+    },
+    "HP37": {
+      "id": "HP37",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "分别采用的组织结构与联合优化均保留"
+    },
+    "HP39": {
+      "id": "HP39",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "处理流程与两论文实体均准确保留"
+    }
+  },
+  "translation_subq": {
+    "HP02-S1": {
+      "id": "HP02-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "比较焦点与结论侧重均准确，专名完整"
+    },
+    "HP02-S2": {
+      "id": "HP02-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "GCAT及两类比较对象保留，疑问焦点一致"
+    },
+    "HP03-S1": {
+      "id": "HP03-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "奖励设计与平衡条件均忠实，无增补"
+    },
+    "HP03-S2": {
+      "id": "HP03-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "方法名与奖励设计问法忠实，无增补"
+    },
+    "HP04-S1": {
+      "id": "HP04-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "可验证方式问法与专名保留，无增补"
+    },
+    "HP04-S2": {
+      "id": "HP04-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "可验证方式问法与专名保留，无增补"
+    },
+    "HP06-S1": {
+      "id": "HP06-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "两项方法名及LMT归属保留，焦点一致"
+    },
+    "HP06-S2": {
+      "id": "HP06-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "HY-MT1.5及训练框架问法忠实"
+    },
+    "HP07-S1": {
+      "id": "HP07-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "论文标题完整保留，启示焦点一致"
+    },
+    "HP07-S2": {
+      "id": "HP07-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "MSTS保留，启示与评估焦点一致"
+    },
+    "HP08-S1": {
+      "id": "HP08-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "框架限定与知识关系问法均忠实"
+    },
+    "HP08-S2": {
+      "id": "HP08-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "Zero-RAG保留，知识关系问法忠实"
+    },
+    "HP09-S1": {
+      "id": "HP09-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "疑问焦点与专名一致，无增补"
+    },
+    "HP09-S2": {
+      "id": "HP09-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "疑问焦点与专名一致，无增补"
+    },
+    "HP10-S1": {
+      "id": "HP10-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "处理对象与实体均准确对应"
+    },
+    "HP10-S2": {
+      "id": "HP10-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "面向BERT译法准确，无增补"
+    },
+    "HP12-S1": {
+      "id": "HP12-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "信号或结构疑问焦点保留"
+    },
+    "HP12-S2": {
+      "id": "HP12-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "任务专名与疑问焦点均完整"
+    },
+    "HP13-S1": {
+      "id": "HP13-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "机制或条件及专名均对应"
+    },
+    "HP13-S2": {
+      "id": "HP13-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "实证研究对象与焦点一致"
+    },
+    "HP15-S1": {
+      "id": "HP15-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "零样本与途径疑问准确"
+    },
+    "HP15-S2": {
+      "id": "HP15-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "方法名与途径疑问均保留"
+    },
+    "HP17-S1": {
+      "id": "HP17-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "重标注结果与作用焦点一致"
+    },
+    "HP17-S2": {
+      "id": "HP17-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "集合设计与作用焦点一致"
+    },
+    "HP18-S1": {
+      "id": "HP18-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练机制疑问焦点一致，MMOA-RAG保留，无增补"
+    },
+    "HP18-S2": {
+      "id": "HP18-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练机制疑问焦点一致，Finetune-RAG保留，无增补"
+    },
+    "HP19-S1": {
+      "id": "HP19-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "提示成分影响表现的问法忠实，ZIP保留"
+    },
+    "HP19-S2": {
+      "id": "HP19-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "五项策略与心理学构念识别均准确对应，无增补"
+    },
+    "HP20-S1": {
+      "id": "HP20-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "查询级扰动与系统适用性判断忠实对应"
+    },
+    "HP20-S2": {
+      "id": "HP20-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "LLM能力条件与检索贡献分析条件关系保留"
+    },
+    "HP21-S1": {
+      "id": "HP21-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "长上下文、RAG、临床记录摘要与预测均对应"
+    },
+    "HP21-S2": {
+      "id": "HP21-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "幻觉位置分布与长回应忠实性方向忠实对应"
+    },
+    "HP23-S1": {
+      "id": "HP23-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "核心机制焦点一致，GLoSS与LLM推荐保留"
+    },
+    "HP23-S2": {
+      "id": "HP23-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "核心机制焦点一致，IntuRec与LLM推荐保留"
+    },
+    "HP25-S1": {
+      "id": "HP25-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "弥补信息缺失的因果结构忠实，DualSpec保留"
+    },
+    "HP25-S2": {
+      "id": "HP25-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "因果结构忠实，CVGR^2上标形式保留无增补"
+    },
+    "HP26-S1": {
+      "id": "HP26-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "疑问焦点与专名、比较对象均准确保留"
+    },
+    "HP26-S2": {
+      "id": "HP26-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "CUS-QA及一致性检验焦点完整保留"
+    },
+    "HP28-S1": {
+      "id": "HP28-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "机制追问与多会话长对话限定一致"
+    },
+    "HP28-S2": {
+      "id": "HP28-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "Memory-T1与场景、机制焦点均忠实"
+    },
+    "HP31-S1": {
+      "id": "HP31-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "训练路径与上下文利用对象准确对应"
+    },
+    "HP31-S2": {
+      "id": "HP31-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "论文标题完整保留，问法无增补"
+    },
+    "HP32-S1": {
+      "id": "HP32-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "KEEP与融合患者数据焦点直接对应"
+    },
+    "HP32-S2": {
+      "id": "HP32-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "方法定语与患者数据融合焦点均保留"
+    },
+    "HP37-S1": {
+      "id": "HP37-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "UniRec、结构组织方式与联合优化均忠实"
+    },
+    "HP37-S2": {
+      "id": "HP37-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "UniMixer-V2及目标限定准确保留"
+    },
+    "HP39-S1": {
+      "id": "HP39-S1",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "标题、处理流程与训练用途均无误"
+    },
+    "HP39-S2": {
+      "id": "HP39-S2",
+      "fidelity_ok": true,
+      "entities_ok": true,
+      "no_added_answer": true,
+      "no_expansion": true,
+      "issue": "",
+      "reason": "CoT-Evo与长链思维轨迹焦点一致"
+    }
+  }
+}

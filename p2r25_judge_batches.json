@@ -1,0 +1,282 @@
+{
+  "seed": 20261256,
+  "arms": [
+    "NO_CONTEXT",
+    "BASE5",
+    "RERANK5",
+    "FUSE5",
+    "ORACLE2"
+  ],
+  "batches": [
+    [
+      {
+        "pid": "P2R24C011",
+        "arm": "ORACLE2",
+        "jid": "M048"
+      },
+      {
+        "pid": "P2R24C009",
+        "arm": "RERANK5",
+        "jid": "M014"
+      },
+      {
+        "pid": "P2R24C004",
+        "arm": "BASE5",
+        "jid": "M004"
+      },
+      {
+        "pid": "P2R24C003",
+        "arm": "NO_CONTEXT",
+        "jid": "M015"
+      },
+      {
+        "pid": "P2R24C010",
+        "arm": "FUSE5",
+        "jid": "M046"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C009",
+        "arm": "FUSE5",
+        "jid": "M034"
+      },
+      {
+        "pid": "P2R24C010",
+        "arm": "ORACLE2",
+        "jid": "M008"
+      },
+      {
+        "pid": "P2R24C003",
+        "arm": "BASE5",
+        "jid": "M049"
+      },
+      {
+        "pid": "P2R24C004",
+        "arm": "RERANK5",
+        "jid": "M038"
+      },
+      {
+        "pid": "P2R24C011",
+        "arm": "NO_CONTEXT",
+        "jid": "M016"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C009",
+        "arm": "ORACLE2",
+        "jid": "M027"
+      },
+      {
+        "pid": "P2R24C011",
+        "arm": "BASE5",
+        "jid": "M018"
+      },
+      {
+        "pid": "P2R24C004",
+        "arm": "FUSE5",
+        "jid": "M037"
+      },
+      {
+        "pid": "P2R24C010",
+        "arm": "NO_CONTEXT",
+        "jid": "M001"
+      },
+      {
+        "pid": "P2R24C003",
+        "arm": "RERANK5",
+        "jid": "M010"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C011",
+        "arm": "RERANK5",
+        "jid": "M045"
+      },
+      {
+        "pid": "P2R24C004",
+        "arm": "ORACLE2",
+        "jid": "M019"
+      },
+      {
+        "pid": "P2R24C009",
+        "arm": "NO_CONTEXT",
+        "jid": "M042"
+      },
+      {
+        "pid": "P2R24C003",
+        "arm": "FUSE5",
+        "jid": "M035"
+      },
+      {
+        "pid": "P2R24C010",
+        "arm": "BASE5",
+        "jid": "M036"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C003",
+        "arm": "ORACLE2",
+        "jid": "M011"
+      },
+      {
+        "pid": "P2R24C009",
+        "arm": "BASE5",
+        "jid": "M043"
+      },
+      {
+        "pid": "P2R24C010",
+        "arm": "RERANK5",
+        "jid": "M025"
+      },
+      {
+        "pid": "P2R24C011",
+        "arm": "FUSE5",
+        "jid": "M021"
+      },
+      {
+        "pid": "P2R24C004",
+        "arm": "NO_CONTEXT",
+        "jid": "M041"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C014",
+        "arm": "RERANK5",
+        "jid": "M050"
+      },
+      {
+        "pid": "P2R24C012",
+        "arm": "NO_CONTEXT",
+        "jid": "M005"
+      },
+      {
+        "pid": "P2R24C013",
+        "arm": "BASE5",
+        "jid": "M007"
+      },
+      {
+        "pid": "P2R24C015",
+        "arm": "FUSE5",
+        "jid": "M030"
+      },
+      {
+        "pid": "P2R24C016",
+        "arm": "ORACLE2",
+        "jid": "M017"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C014",
+        "arm": "FUSE5",
+        "jid": "M028"
+      },
+      {
+        "pid": "P2R24C013",
+        "arm": "RERANK5",
+        "jid": "M013"
+      },
+      {
+        "pid": "P2R24C012",
+        "arm": "BASE5",
+        "jid": "M031"
+      },
+      {
+        "pid": "P2R24C015",
+        "arm": "ORACLE2",
+        "jid": "M024"
+      },
+      {
+        "pid": "P2R24C016",
+        "arm": "NO_CONTEXT",
+        "jid": "M020"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C012",
+        "arm": "RERANK5",
+        "jid": "M044"
+      },
+      {
+        "pid": "P2R24C014",
+        "arm": "ORACLE2",
+        "jid": "M039"
+      },
+      {
+        "pid": "P2R24C013",
+        "arm": "FUSE5",
+        "jid": "M003"
+      },
+      {
+        "pid": "P2R24C015",
+        "arm": "NO_CONTEXT",
+        "jid": "M026"
+      },
+      {
+        "pid": "P2R24C016",
+        "arm": "BASE5",
+        "jid": "M002"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C016",
+        "arm": "RERANK5",
+        "jid": "M023"
+      },
+      {
+        "pid": "P2R24C013",
+        "arm": "ORACLE2",
+        "jid": "M040"
+      },
+      {
+        "pid": "P2R24C015",
+        "arm": "BASE5",
+        "jid": "M009"
+      },
+      {
+        "pid": "P2R24C014",
+        "arm": "NO_CONTEXT",
+        "jid": "M032"
+      },
+      {
+        "pid": "P2R24C012",
+        "arm": "FUSE5",
+        "jid": "M047"
+      }
+    ],
+    [
+      {
+        "pid": "P2R24C014",
+        "arm": "BASE5",
+        "jid": "M006"
+      },
+      {
+        "pid": "P2R24C015",
+        "arm": "RERANK5",
+        "jid": "M033"
+      },
+      {
+        "pid": "P2R24C013",
+        "arm": "NO_CONTEXT",
+        "jid": "M029"
+      },
+      {
+        "pid": "P2R24C016",
+        "arm": "FUSE5",
+        "jid": "M012"
+      },
+      {
+        "pid": "P2R24C012",
+        "arm": "ORACLE2",
+        "jid": "M022"
+      }
+    ]
+  ]
+}

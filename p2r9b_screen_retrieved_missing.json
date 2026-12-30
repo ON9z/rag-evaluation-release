@@ -1,0 +1,2380 @@
+[
+ {
+  "idx": 1000,
+  "q": "事实核查开放域检索评测与检索器自身事实能力诊断在覆盖的检索难点上有何互补？",
+  "a": "FactIR把来自生产日志并经人工标注的数据建成真实开放域零样本检索评测，要求为需要支持或反驳的复杂主张寻找证据，并针对需要间接推理的主张；另一项工作则直接诊断检索器的事实能力，发现嵌入版本明显低于其基座语言模型，且候选池扩大时最强检索器的top-1准确率也会下降。前者提供面向复杂事实核查的任务级基准，后者揭示检索器自身能力和抗干扰方面的薄弱点，二者在评测难点上互补。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 165,
+    "doc_id": "arxiv:2511.09539",
+    "text": "- a task central to hallucination detection and fact-checking. Our framework examines three dimensions: (i) input characteristics, by varying context length and testing generalization to out-of-domain benchmarks; (ii) synthesis logic, by controlling claim complexity and error type variation; and (iii) explanation quality, measuring the degree to which model explanations provide evidence consistent"
+   },
+   {
+    "cid": 163,
+    "doc_id": "arxiv:2511.09539",
+    "text": "SynClaimEval: A Framework for Evaluating the Utility of Synthetic Data in Long-Context Claim Verification"
+   },
+   {
+    "cid": 1136,
+    "doc_id": "arxiv:2605.30329",
+    "text": "reduces false approvals but substantially increases false rejections. Additional analyses show that optimism persists under controls for public corpus contamination, and surface features, as well as in literature-grounded agent evaluation. These results suggest a limitation in judging scientific soundness, indicating that current LLMs are not yet reliable as standalone gatekeepers for scientific r"
+   },
+   {
+    "cid": 443,
+    "doc_id": "arxiv:2509.23688",
+    "text": "ct this shift by directly comparing data across sites, conflicting with FL's privacy constraints. Domain Generalization (DG) offers a privacy-friendly alternative - learning site-invariant representations without sharing raw data - but standard DG pipelines still assume centralized access to multi-site data, again violating FL's guarantees. This paper meets these difficulties with a straightforwar"
+   },
+   {
+    "cid": 119,
+    "doc_id": "arxiv:2611.03551",
+    "text": "ntify four bottlenecks in this engagement: (1) incomplete discovery, with 40% of withheld requirements missing or misrepresented; (2) unreliable execution; (3) underused compute budgets and a lack of systematic comparisons across base models and post-training methods; and (4) benchmark accuracy does not guarantee production readiness. We suggest human review of discovered requirements, monitoring "
+   },
+   {
+    "cid": 123,
+    "doc_id": "arxiv:2610.25123",
+    "text": "ion turns memory into a liability: in long simulated chats, an agent reading a memory of atomic facts publishes 62% of the objects whose failure lies upstream, each backed by a record that was true when written. Yet derivation is local even when invalidation is not. Tether records, at write time, the exact versions each verdict derives from, and at read time withdraws any verdict whose support has"
+   },
+   {
+    "cid": 659,
+    "doc_id": "arxiv:2509.08000",
+    "text": "The release of open-weight large language models (LLMs) creates a tension between advancing accessible research and preventing misuse, such as malicious fine-tuning to elicit harmful content. Current safety measures struggle to preserve the general capabilities of the LLM while resisting a determined adversary with full access to the model's weights and architecture, who can use full-parameter fin"
+   },
+   {
+    "cid": 1135,
+    "doc_id": "arxiv:2605.30329",
+    "text": "flawed methodology rather than accelerating meaningful science. We introduce , a curated benchmark of 1,099 real research proposals, with source verified extraction, reviewer-derived proxy labels, and proposal-only expert judgments on a subset of 327 proposals. Across 12 frontier LLMs, our evaluation reveals a pervasive : standard prompting yields a  mean false-positive rate. Aggressive prompting "
+   },
+   {
+    "cid": 34,
+    "doc_id": "arxiv:2507.14501",
+    "text": "key tasks such as pose-free reconstruction, dynamic 3D reconstruction, and 3D-aware image and video synthesis, highlighting their applications in digital humans, SLAM, robotics, and beyond. In addition, we review commonly used datasets with detailed statistics, along with evaluation protocols for various downstream tasks. We conclude by discussing open research challenges and promising directions "
+   },
+   {
+    "cid": 1177,
+    "doc_id": "arxiv:2512.23448",
+    "text": "l constraints provide rigorous worst-case bounds on the dynamic update. The code is available at https://github. com/VladimerKhasia/DSC"
+   }
+  ]
+ },
+ {
+  "idx": 1001,
+  "q": "面向可迁移图推理的两类知识图谱基础模型在统一表示机制上有何不同？",
+  "a": "SCR先在知识图谱上设计任务特定结构以统一不同任务拓扑，再用语义条件消息传递联合建模结构不变性与语义不变性；GraphOracle则把知识图谱转换为关系依赖图，以更少边显式编码组合模式，并用查询相关注意力学习关系与实体的归纳表示。两者都服务于向新图或新任务迁移，但前者侧重统一拓扑与结构—语义不变性建模，后者侧重关系依赖图与查询相关注意力。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 359,
+    "doc_id": "arxiv:2502.06957",
+    "text": "We introduce a generalizable and unified framework to synthesize view-consistent and temporally coherent avatars from a single image, addressing the challenging problem of single-image avatar generation. While recent methods employ diffusion models conditioned on human templates like depth or normal maps, they often struggle to preserve appearance information due to the discrepancy between sparse "
+   },
+   {
+    "cid": 990,
+    "doc_id": "arxiv:2509.20271",
+    "text": "ining data, limited model generalizability, and a lack of comprehensive evaluation across clinically relevant tasks. Here, we introduce VersaMammo, a versatile foundation model for mammograms, designed to overcome these limitations. We curated the largest multi-institutional mammogram dataset to date, comprising 706,239 images from 21 sources. To improve generalization, we propose a two-stage pre-"
+   },
+   {
+    "cid": 911,
+    "doc_id": "arxiv:2511.02826",
+    "text": "Foundation models trained on large-scale pathology image corpora have demonstrated strong transfer capabilities across diverse histopathology tasks. Building on this progress, we introduce PLUTO-4, our next generation of pathology foundation models that extend the Pathology-Universal Transformer (PLUTO) to frontier scale. We share two complementary Vision Transformer architectures in the PLUTO-4 f"
+   },
+   {
+    "cid": 1169,
+    "doc_id": "arxiv:2608.25773",
+    "text": "interest prediction and interaction prediction tasks."
+   },
+   {
+    "cid": 931,
+    "doc_id": "arxiv:2504.21336",
+    "text": "AI-generated findings with visual evidence (e.g., tiny lesions) in images and interpret the results of AI models. To address this challenge, we introduce UniBiomed, the first universal foundation model for grounded biomedical image interpretation, which is capable of generating accurate diagnostic findings and simultaneously segmenting the corresponding biomedical targets. UniBiomed is based on a "
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   },
+   {
+    "cid": 79,
+    "doc_id": "arxiv:2603.09968",
+    "text": "Online novel view synthesis remains challenging, requiring robust scene reconstruction from sequential, often unposed, observations. We present ReCoSplat, an autoregressive feed-forward Gaussian Splatting model supporting posed or unposed inputs, with or without camera intrinsics. While assembling local Gaussians using camera poses scales better than canonical-space prediction, it creates a dilemm"
+   },
+   {
+    "cid": 529,
+    "doc_id": "arxiv:2604.14575",
+    "text": "se Generative Augmented Inference (GAI), a framework that treats AI outputs as general, potentially high-dimensional informative features for learning human labels rather than as surrogates. GAI flexibly models this relationship using nonparametric methods, enabling consistent estimation and valid inference from combined human and AI data. We establish asymptotic normality and show that, under ran"
+   },
+   {
+    "cid": 929,
+    "doc_id": "arxiv:2504.21336",
+    "text": "UniBiomed: A Universal Foundation Model for Grounded Biomedical Image Interpretation"
+   },
+   {
+    "cid": 360,
+    "doc_id": "arxiv:2502.06957",
+    "text": "driving signals and the actual human subject, resulting in multi-view and temporal inconsistencies. Our approach bridges this gap by combining the reconstruction power of regression-based 3D human reconstruction with the generative capabilities of a diffusion model. The dense driving signal from the initial reconstructed human provides comprehensive conditioning, ensuring high-quality synthesis fa"
+   }
+  ]
+ },
+ {
+  "idx": 1002,
+  "q": "不同提示设计会怎样影响LLM评判与人类评估的一致性？",
+  "a": "一项系统评估发现提示模板会显著影响LLM评判表现，且受测评判者与人类评价者只有中等一致性；另一项针对重要性权衡缺口的提示设计通过显式权重机制让评判者优先关注相关信息，使Human Alignment Rate平均提高6%。因此，提示设计既可改变评判总体稳定性与人机一致性，也能通过定向加权带来可测提升。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 691,
+    "doc_id": "arxiv:2505.24264",
+    "text": "WorldTree using different LLMs demonstrate that the proposed strategies yield significant improvements in autoformalisation (+18.46%, +34.2%, +39.77%) and explanation refinement (+29.5%, +51.5%, +41.25%) over the state-of-the-art model. Moreover, we show that specific interventions on the hybrid LLM-TP architecture can substantially improve efficiency, drastically reducing the number of iterations"
+   },
+   {
+    "cid": 690,
+    "doc_id": "arxiv:2505.24264",
+    "text": ", this paper investigates strategies to (1) alleviate semantic loss during autoformalisation, (2) efficiently identify and correct syntactic errors in logical representations, (3) explicitly use logical expressions to guide LLMs in generating structured proof sketches, and (4) increase LLMs' capacity of interpreting TP's feedback for iterative refinement. Our empirical results on e-SNLI, QASC and "
+   },
+   {
+    "cid": 1136,
+    "doc_id": "arxiv:2605.30329",
+    "text": "reduces false approvals but substantially increases false rejections. Additional analyses show that optimism persists under controls for public corpus contamination, and surface features, as well as in literature-grounded agent evaluation. These results suggest a limitation in judging scientific soundness, indicating that current LLMs are not yet reliable as standalone gatekeepers for scientific r"
+   },
+   {
+    "cid": 641,
+    "doc_id": "arxiv:2505.13527",
+    "text": "Despite substantial advancements in aligning large language models (LLMs) with human values, current safety mechanisms remain susceptible to jailbreak attacks. We hypothesize that this vulnerability stems from distributional discrepancies between alignment-oriented prompts and malicious prompts. To investigate this, we introduce LogiBreak, a novel and universal black-box jailbreak method that leve"
+   },
+   {
+    "cid": 182,
+    "doc_id": "arxiv:2601.01490",
+    "text": "With the widespread adoption of large language models (LLMs), hallucinations, which are non-factual fabrications in model outputs, have become serious concerns. Reasoning capabilities have received attention as a self-verification process to improve output reliability. However, the effect of reasoning within a closed system where LLMs cannot rely on external tools or knowledge has yet to be clarif"
+   },
+   {
+    "cid": 715,
+    "doc_id": "arxiv:2512.18196",
+    "text": "LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision"
+   },
+   {
+    "cid": 738,
+    "doc_id": "arxiv:2509.18362",
+    "text": "FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction"
+   },
+   {
+    "cid": 739,
+    "doc_id": "arxiv:2509.18362",
+    "text": "As large language models (LLMs) become increasingly powerful, the sequential nature of autoregressive generation creates a fundamental throughput bottleneck that limits the practical deployment. While Multi-Token Prediction (MTP) has demonstrated remarkable benefits for model training efficiency and performance, its inherent potential for inference acceleration remains largely unexplored. This pap"
+   },
+   {
+    "cid": 793,
+    "doc_id": "arxiv:2504.06419",
+    "text": "SPIRe: Boosting LLM Inference Throughput with Speculative Decoding"
+   },
+   {
+    "cid": 722,
+    "doc_id": "arxiv:2501.12162",
+    "text": "to enhance the efficiency and adaptability of LLM deployments across varied application scenarios."
+   }
+  ]
+ },
+ {
+  "idx": 1003,
+  "q": "常规表示重塑与文本嵌入中的异常词元对下游嵌入任务表现有何不同影响？",
+  "a": "表示重塑类提取方法在所考虑的所有模型上都提升了STS和聚类表现，说明聚合与后处理可改善句子嵌入；而对粘性词元的检测与评估显示，它们会扰乱嵌入距离分布，并在聚类和检索等下游任务中造成最高50%的性能下降，且过度支配模型内部表示。两类现象分别体现嵌入构建的可优化性和词元级异常造成的可靠性风险。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 195,
+    "doc_id": "arxiv:2611.06168",
+    "text": "on, and modality-specific utility. Experiments show that VKCR substantially reduces image-conditioned target leakage and hallucinated reassociation, including across heterogeneous task formulations, while preserving non-sensitive visual reasoning and permitted text-only knowledge."
+   },
+   {
+    "cid": 1148,
+    "doc_id": "arxiv:2511.07419",
+    "text": "s paper, we show that aligning the manifold of routing weights with that of task embedding can effectively reduce the gap and improve MoE LLMs' generalization performance. Our method, \"Routing Manifold Alignment (RoMA)\", introduces an additional manifold regularization term in the post-training objective and only requires lightweight finetuning of routers (with other parameters frozen). Specifical"
+   },
+   {
+    "cid": 1149,
+    "doc_id": "arxiv:2511.07419",
+    "text": "ly, the regularization encourages the routing weights of each sample to be close to those of its successful neighbors (whose routing weights lead to correct answers) in a task embedding space. Consequently, samples targeting similar tasks will share similar expert choices across layers. Building such bindings between tasks and experts over different samples is essential to achieve better generaliz"
+   },
+   {
+    "cid": 976,
+    "doc_id": "arxiv:2505.03380",
+    "text": "oop refinement enables efficient case-level correction when greater precision is required. These results establish SyRe as a generalizable foundation for scalable quantitative oncology and clinician-guided segmentation refinement."
+   },
+   {
+    "cid": 45,
+    "doc_id": "arxiv:2503.06900",
+    "text": "2D supervisions. The proposed TriRenderer is fully differentiable, so that the rendering loss can supervise both texture and geometry encoding. Furthermore, the triplane representation can be compressed using a Variational Autoencoder (VAE), which can subsequently be utilized in latent diffusion to generate 3D objects. The experiments demonstrate that the proposed generation framework can produce "
+   },
+   {
+    "cid": 46,
+    "doc_id": "arxiv:2503.06900",
+    "text": "high-quality 3D object geometry and rendering results in the text-to-3D task."
+   },
+   {
+    "cid": 801,
+    "doc_id": "arxiv:2612.32635",
+    "text": "Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding"
+   },
+   {
+    "cid": 374,
+    "doc_id": "arxiv:2605.10985",
+    "text": "etwork with differentiable Gumbel-softmax substructure pooling, to perform structure-aware message passing  learn coarse functional substructures for downstream prediction tasks. Across enzyme classification, SoftBlobGIN achieves 92.8\\% accuracy  0.898 macro-F1. Unlike post hoc analysis of protein language models alone, our method produces directly auditable structural explanations: GNNExplainer r"
+   },
+   {
+    "cid": 1182,
+    "doc_id": "arxiv:2602.06154",
+    "text": "nsistently shifts the Pareto frontier for accuracy vs. cost, achieving comparable performance with significantly fewer FLOPs."
+   },
+   {
+    "cid": 1147,
+    "doc_id": "arxiv:2511.07419",
+    "text": "Sparse Mixture-of-Experts (MoE) have been widely adopted in recent large language models since it can efficiently scale up the model capability without increasing the inference cost. However, evaluations on broad downstream tasks reveal a consistent suboptimality of the routers in existing MoE LLMs, which results in a severe performance gap (e.g., 10-20% in accuracy) to the optimal routing. In thi"
+   }
+  ]
+ },
+ {
+  "idx": 1004,
+  "q": "显式CoT词元与激活空间干预在语言模型推理中的作用有何差异？",
+  "a": "显式CoT词元的实验显示，仅保留存储中间结果的词元即可获得相近表现，且把中间结果改为潜变量形式不影响性能，随机改动其值还会改变后续词元和最终答案，表明其像程序变量；激活空间干预则通过注入引导向量，无需自然语言提示就能诱导CoT式推理，并在多个推理基准上达到与常规CoT提示相当或更好的表现。前者以显式词元承载中间状态，后者直接在激活空间诱导推理模式。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1081,
+    "doc_id": "arxiv:2602.08167",
+    "text": "Embodied Chain-of-Thought (CoT) reasoning has significantly enhanced Vision-Language-Action (VLA) models, yet current methods rely on rigid templates to specify reasoning primitives (e.g., objects in the scene, high-level plans, structural affordances). These templates can force policies to process irrelevant information that distracts from critical action-prediction signals. This creates a bottle"
+   },
+   {
+    "cid": 693,
+    "doc_id": "arxiv:2505.13252",
+    "text": "Large Language Models as Formalizers on Constraint Satisfaction Problems"
+   },
+   {
+    "cid": 698,
+    "doc_id": "arxiv:2509.12603",
+    "text": "Large Language Models (LLMs) have recently advanced the field of Automated Theorem Proving (ATP), attaining substantial performance gains through widely adopted test-time scaling strategies, notably reflective Chain-of-Thought (CoT) reasoning and increased sampling passes. However, they both introduce significant computational overhead for inference. Moreover, existing cost analyses typically regu"
+   },
+   {
+    "cid": 1075,
+    "doc_id": "arxiv:2509.22720",
+    "text": "LayoutAgent: A Vision-Language Agent Guided Compositional Diffusion for Spatial Layout Planning"
+   },
+   {
+    "cid": 225,
+    "doc_id": "arxiv:2601.10810",
+    "text": "transition: the model achieves near-zero retention of targeted factual associations (Accuracy < 7%) while exhibiting changes consistent with an emergent \"structural crystallization\" effect. Empirical analysis on GSM8K reveals that the \"metabolized\" model spontaneously adopts chain-of-thought (CoT) scaffolding, which we interpret as compensating for the loss of direct associative recall (shifting f"
+   },
+   {
+    "cid": 521,
+    "doc_id": "arxiv:2505.12094",
+    "text": "ing large language models. Theoretical verification shows that AP-Calculus not only extends but can also subsume traditional do-calculus for many practical applications, offering a more direct approach to causal inference in supervised learning contexts."
+   },
+   {
+    "cid": 744,
+    "doc_id": "arxiv:2610.18735",
+    "text": "Speculative Decoding (SD) has demonstrated its efficacy in accelerating large language model inference, but for Vision-Language Models (VLMs), the diverse input modalities make it difficult for a small trained drafter to achieve consistently high throughput. Self-speculative decoding reuses parts of the target model as a drafter which retains the multi-modal capability of the VLMs, yet its efficie"
+   },
+   {
+    "cid": 700,
+    "doc_id": "arxiv:2509.12603",
+    "text": "ntly reduce token usage and sample passes while maintaining the original performance. Specifically, we propose two complementary methods that can be integrated into a unified EconRL pipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching mechanism designed to mitigate unnecessary token consumption, and (2) Diverse parallel-scaled reinforcement learning (RL) with trainable p"
+   },
+   {
+    "cid": 735,
+    "doc_id": "arxiv:2602.16052",
+    "text": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying multiple drafted tokens in parallel. However, for Mixture-of-Experts (MoE) models, this parallelism introduces a severe bottleneck: large draft trees activate many unique experts, significantly increasing memory pressure and diminishing speedups from speculative decoding relative to autoregressive decoding. Prior me"
+   },
+   {
+    "cid": 1233,
+    "doc_id": "arxiv:2602.04870",
+    "text": "Large language models have transformed many applications but remain expensive to train. Sparse Mixture of Experts (MoE) addresses this through conditional computation, with Expert Parallel (EP) as the standard distributed training method. However, EP has three limitations: communication cost grows linearly with the number of activated experts k, load imbalance affects latency and memory usage, and"
+   }
+  ]
+ },
+ {
+  "idx": 1005,
+  "q": "应如何为LLM评判选择提示模板以兼顾其可靠性和与人类评价的对齐？",
+  "a": "测试显示提示模板会显著影响LLM评判者的表现，且评判者与人类评价的对齐仅为中等；鉴于不同规模模型之间存在提示偏好一致性，可用较小模型为较大模型筛选有效模板，从而降低提示工程成本并达到候选最优模板的表现。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 722,
+    "doc_id": "arxiv:2501.12162",
+    "text": "to enhance the efficiency and adaptability of LLM deployments across varied application scenarios."
+   },
+   {
+    "cid": 715,
+    "doc_id": "arxiv:2512.18196",
+    "text": "LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision"
+   },
+   {
+    "cid": 712,
+    "doc_id": "arxiv:2604.23698",
+    "text": "Recent advances in large language models (LLMs) have shown promise in formal theorem proving, yet evaluating semantic correctness remains challenging. Existing evaluations rely on indirect proxies such as lexical overlap with human-annotated proof, or expensive manual inspection. Inspired by the shift from lexical comparison to test-based evaluation in code generation, we propose T , a framework t"
+   },
+   {
+    "cid": 738,
+    "doc_id": "arxiv:2509.18362",
+    "text": "FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction"
+   },
+   {
+    "cid": 1136,
+    "doc_id": "arxiv:2605.30329",
+    "text": "reduces false approvals but substantially increases false rejections. Additional analyses show that optimism persists under controls for public corpus contamination, and surface features, as well as in literature-grounded agent evaluation. These results suggest a limitation in judging scientific soundness, indicating that current LLMs are not yet reliable as standalone gatekeepers for scientific r"
+   },
+   {
+    "cid": 1134,
+    "doc_id": "arxiv:2605.30329",
+    "text": "Autonomous AI research agents aim to speed up scientific discovery by automating the research pipeline from hypothesis generation to peer review. However, existing benchmarks rarely test a fundamental bottleneck whether LLMs can judge the methodological viability of a research idea \ninvesting time and computational resources. Without a reliable ``first-gate'' filter, autonomous agents risk scaling"
+   },
+   {
+    "cid": 719,
+    "doc_id": "arxiv:2501.12162",
+    "text": "AdaServe: SLO-Customized LLM Serving with Fine-Grained Speculative Decoding"
+   },
+   {
+    "cid": 739,
+    "doc_id": "arxiv:2509.18362",
+    "text": "As large language models (LLMs) become increasingly powerful, the sequential nature of autoregressive generation creates a fundamental throughput bottleneck that limits the practical deployment. While Multi-Token Prediction (MTP) has demonstrated remarkable benefits for model training efficiency and performance, its inherent potential for inference acceleration remains largely unexplored. This pap"
+   },
+   {
+    "cid": 132,
+    "doc_id": "arxiv:2606.32025",
+    "text": "Generative Skill Composition for LLM Agents"
+   },
+   {
+    "cid": 793,
+    "doc_id": "arxiv:2504.06419",
+    "text": "SPIRe: Boosting LLM Inference Throughput with Speculative Decoding"
+   }
+  ]
+ },
+ {
+  "idx": 1006,
+  "q": "RPO与EDC2-RAG在处理检索到的外部内容时分别依赖什么信号来改进生成？",
+  "a": "RPO从检索相关性构造隐式表示并纳入奖励模型，使检索评估与回答生成合为一体，且在四个数据集上比普通RAG准确率高4-10%；EDC2-RAG则利用文档间潜在关系进行动态文档压缩，去除无关和冗余内容，并在知识问答与幻觉检测场景中取得一致提升。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 1196,
+    "doc_id": "arxiv:2605.13247",
+    "text": "EMO: Frustratingly Easy Progressive Training of Extendable MoE"
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 900,
+    "doc_id": "arxiv:2507.12297",
+    "text": "RegCL: Continual Adaptation of Segment Anything Model via Model Merging"
+   },
+   {
+    "cid": 899,
+    "doc_id": "arxiv:2504.08626",
+    "text": "ts highlight the benefits of the proposed method. The source code is available at this https URL."
+   },
+   {
+    "cid": 742,
+    "doc_id": "arxiv:2509.18362",
+    "text": "by 82%. FastMTP requires only lightweight training and seamlessly integrates with existing inference frameworks, offering a practical and rapidly deployable solution for accelerating LLM inference."
+   },
+   {
+    "cid": 107,
+    "doc_id": "arxiv:2511.14460",
+    "text": "Large Language Models (LLMs) are increasingly being explored for building Agents capable of active environmental interaction (e.g., via tool use) to solve complex problems. Reinforcement Learning (RL) is considered a key technology with significant potential for training such Agents; however, the effective application of RL to LLM Agents is still in its nascent stages and faces considerable challe"
+   },
+   {
+    "cid": 918,
+    "doc_id": "arxiv:2501.11755",
+    "text": "sizes. Our 3DINO framework and 3DINO-ViT will be made available to enable research on 3D foundation models or further finetuning for a wide range of medical imaging applications."
+   }
+  ]
+ },
+ {
+  "idx": 1007,
+  "q": "SR-RAG与Zero-RAG在减少不必要的外部检索时分别依赖什么机制？",
+  "a": "SR-RAG让LLM在检索外部知识与表达自身参数知识之间动态选择，并用多任务目标联合优化知识来源选择、知识表达和回答生成，还以最近邻搜索提高来源决策准确性；Zero-RAG先用Mastery-Score识别并剪除语料中的冗余知识，再通过Query Router和噪声容忍调优减少无关文档干扰。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 1024,
+    "doc_id": "arxiv:2603.15802",
+    "text": "Time-Aware Prior Fitted Networks for Zero-Shot Forecasting with Exogenous Variables"
+   },
+   {
+    "cid": 156,
+    "doc_id": "arxiv:2511.08916",
+    "text": "nced paradigm, explicitly decomposing the process into planning, execution, and revision stages to identify and refine unsupported claims. It employs minimal task-routing prompts to enable zero-shot generalization across diverse domains, without relying on external knowledge sources or supervised detectors. We conduct extensive evaluations on five representative tasks-question answering, dialogue,"
+   },
+   {
+    "cid": 940,
+    "doc_id": "arxiv:2510.10254",
+    "text": "Are Video Models Emerging as Zero-Shot Learners and Reasoners in Medical Imaging?"
+   },
+   {
+    "cid": 1020,
+    "doc_id": "arxiv:2604.08400",
+    "text": "Zero-shot Multivariate Time Series Forecasting Using Tabular Prior Fitted Networks"
+   },
+   {
+    "cid": 1127,
+    "doc_id": "arxiv:2511.10833",
+    "text": "tation forms. Each task includes ground-truth equations, variable semantics, and synthetically sampled three dimensional data. Unlike prior SR datasets, our tasks reflect surface-level structure, resist LLM memorization through novel symbolic compositions, and are grounded in scientific domains such as fluid dynamics, robotics, electromagnetics, and geometry. To evaluate equation discovery quality"
+   },
+   {
+    "cid": 287,
+    "doc_id": "arxiv:2603.15033",
+    "text": "transformer that decouples instance-specific memorization from model weights. Here, unlearning corresponds to removing the instance-identifying key, enabling direct zero-shot forgetting without weight updates or access to the original samples or labels. Across natural image benchmarks, fine-grained recognition, and medical datasets, MUNKEY outperforms all post-hoc baselines. Our results establish "
+   },
+   {
+    "cid": 823,
+    "doc_id": "arxiv:2506.15566",
+    "text": "Compositionality is one of the fundamental abilities of the human reasoning process, that allows to decompose a complex problem into simpler elements. Such property is crucial also for neural networks, especially when aiming for a more efficient and sustainable AI framework. We propose a compositional approach by ensembling zero-shot a set of expert models, assessing our methodology using a challe"
+   },
+   {
+    "cid": 676,
+    "doc_id": "arxiv:2503.19134",
+    "text": "sults highlight critical weaknesses in current multimodal safety mechanisms and underscore the urgent need for more robust defences against cross-modal threats."
+   }
+  ]
+ },
+ {
+  "idx": 1008,
+  "q": "GLoSS与CVGR²在生成推荐中利用稠密语义信息的方式有何不同？",
+  "a": "GLoSS以LLM生成查询并用语义搜索检索超出词面匹配的相关物品；CVGR²则构建多个独立SID视图，并以稠密表示补充量化时丢失的细粒度信息，还在生成与重排中融合多维预测。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 585,
+    "doc_id": "arxiv:2506.11350",
+    "text": "chieving competitive performance on standard audio-text retrieval benchmarks like Clotho and AudioCaps, while significantly surpassing existing methods in speech retrieval and classification tasks. Additionally, GLAP achieves strong results on widely used sound-event zero-shot benchmarks, while simultaneously outperforming previous methods on speech content benchmarks. Further keyword spotting eva"
+   },
+   {
+    "cid": 584,
+    "doc_id": "arxiv:2506.11350",
+    "text": "Contrastive Language Audio Pretraining (CLAP) is a widely-used method to bridge the gap between audio and text domains. Current CLAP methods enable sound and music retrieval in English, ignoring multilingual spoken content. To address this, we introduce general language audio pretraining (GLAP), which expands CLAP with multilingual and multi-domain abilities. GLAP demonstrates its versatility by a"
+   },
+   {
+    "cid": 860,
+    "doc_id": "arxiv:2509.13211",
+    "text": "t methods, particularly as the number of tasks increases."
+   },
+   {
+    "cid": 359,
+    "doc_id": "arxiv:2502.06957",
+    "text": "We introduce a generalizable and unified framework to synthesize view-consistent and temporally coherent avatars from a single image, addressing the challenging problem of single-image avatar generation. While recent methods employ diffusion models conditioned on human templates like depth or normal maps, they often struggle to preserve appearance information due to the discrepancy between sparse "
+   },
+   {
+    "cid": 1013,
+    "doc_id": "arxiv:2510.19710",
+    "text": "of pre-training data by modeling not only the high-energy frequency signals but also the low-energy yet informative frequency signals that are ignored in current methods; and 2) Mixture-of-PrOmpts enabled Transformer, that learns heterogeneous temporal patterns through small dataset-specific prompts and adaptively routes time series tokens to prompt-based experts for parameter-efficient model adap"
+   },
+   {
+    "cid": 583,
+    "doc_id": "arxiv:2506.11350",
+    "text": "GLAP: General contrastive audio-text pretraining across domains and languages"
+   },
+   {
+    "cid": 900,
+    "doc_id": "arxiv:2507.12297",
+    "text": "RegCL: Continual Adaptation of Segment Anything Model via Model Merging"
+   },
+   {
+    "cid": 362,
+    "doc_id": "arxiv:2502.06957",
+    "text": "pose animation. Results demonstrate the superior generalization ability of our method across in-domain and out-of-domain in-the-wild datasets. Project page: this https URL"
+   },
+   {
+    "cid": 332,
+    "doc_id": "arxiv:2512.11464",
+    "text": "Multimodal learning has rapidly advanced visual understanding, largely via multimodal large language models (MLLMs) that use powerful LLMs as cognitive cores. In visual generation, however, these powerful core models are typically reduced to global text encoders for diffusion models, leaving most of their reasoning and planning ability unused. This creates a gap: current multimodal LLMs can parse "
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   }
+  ]
+ },
+ {
+  "idx": 1009,
+  "q": "概念级提示修改与线性人格方向干预在引导大模型行为时的适用边界有何不同？",
+  "a": "ConceptX通过修改提示中的概念且无需重训练，在三个大模型上实现情感偏移和降低有害性；线性大五人格方向虽能有效探测特质，但引导效果依赖情境，仅在强制选择任务中稳定，在开放式生成或提示含额外上下文时影响有限。因此，前者通过概念级提示修改进行行为引导，后者的人格方向干预则明显受任务形式与上下文约束。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 258,
+    "doc_id": "arxiv:2511.19566",
+    "text": "ModHiFi: Identifying High Fidelity predictive components for Model Modification"
+   },
+   {
+    "cid": 1182,
+    "doc_id": "arxiv:2602.06154",
+    "text": "nsistently shifts the Pareto frontier for accuracy vs. cost, achieving comparable performance with significantly fewer FLOPs."
+   },
+   {
+    "cid": 176,
+    "doc_id": "arxiv:2503.03149",
+    "text": "DSVD: Dynamic Self-Verify Decoding for Faithful Generation in Large Language Models"
+   },
+   {
+    "cid": 268,
+    "doc_id": "arxiv:2504.10957",
+    "text": "When is Task Vector Provably Effective for Model Editing? A Generalization Analysis of Nonlinear Transformers"
+   },
+   {
+    "cid": 1081,
+    "doc_id": "arxiv:2602.08167",
+    "text": "Embodied Chain-of-Thought (CoT) reasoning has significantly enhanced Vision-Language-Action (VLA) models, yet current methods rely on rigid templates to specify reasoning primitives (e.g., objects in the scene, high-level plans, structural affordances). These templates can force policies to process irrelevant information that distracts from critical action-prediction signals. This creates a bottle"
+   },
+   {
+    "cid": 659,
+    "doc_id": "arxiv:2509.08000",
+    "text": "The release of open-weight large language models (LLMs) creates a tension between advancing accessible research and preventing misuse, such as malicious fine-tuning to elicit harmful content. Current safety measures struggle to preserve the general capabilities of the LLM while resisting a determined adversary with full access to the model's weights and architecture, who can use full-parameter fin"
+   },
+   {
+    "cid": 195,
+    "doc_id": "arxiv:2611.06168",
+    "text": "on, and modality-specific utility. Experiments show that VKCR substantially reduces image-conditioned target leakage and hallucinated reassociation, including across heterogeneous task formulations, while preserving non-sensitive visual reasoning and permitted text-only knowledge."
+   },
+   {
+    "cid": 561,
+    "doc_id": "arxiv:2510.00705",
+    "text": "Multimodal Large Language Models (MLLMs) often struggle with fine-grained perception, such as identifying small objects in high-resolution images or detecting key moments in long videos. Existing methods typically rely on complex, task-specific fine-tuning, which reduces generalizability and increases system complexity. In this work, we propose an effective, training-free framework that uses an ML"
+   },
+   {
+    "cid": 1069,
+    "doc_id": "arxiv:2609.03565",
+    "text": "higher effective transition dimension than LeWorldModel and improves planning over IDM alone, supporting state alignment as an effective complement to inverse dynamics for robotic planning."
+   },
+   {
+    "cid": 1075,
+    "doc_id": "arxiv:2509.22720",
+    "text": "LayoutAgent: A Vision-Language Agent Guided Compositional Diffusion for Spatial Layout Planning"
+   }
+  ]
+ },
+ {
+  "idx": 1010,
+  "q": "ClueAnchor与查询级扰动分析在定位RAG失效来源时各自覆盖什么环节？",
+  "a": "ClueAnchor针对检索内容未被充分利用以及证据隐式、分散或被噪声遮蔽的问题，抽取关键线索并生成、优选多条推理路径，对含噪或部分相关检索内容表现稳健；查询级扰动研究则覆盖输入查询质量这一环节，发现常用检索器在轻微查询变化下也会显著退化，并据此评估整个RAG流程。两者分别覆盖检索内容侧与查询侧的失效来源。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 774,
+    "doc_id": "arxiv:2611.18963",
+    "text": "n flight while earlier replies are still outstanding, and the cloud rejects stale requests before the target-model forward pass (the asynchronous schedule). At the query level, an RTT-conditioned router (the Latency-Aware Router) estimates quality and completion latency for three on-device modes (direct generation, Chain-of-Draft, and full reasoning) and cloud speculative decoding, selecting among"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 766,
+    "doc_id": "arxiv:2508.04462",
+    "text": "CARD: Cache-Assisted Parallel Speculative Decoding for Efficient Large Language Model Inference"
+   },
+   {
+    "cid": 893,
+    "doc_id": "arxiv:2502.17920",
+    "text": "without catastrophic forgetting, without requiring any module selection or fusion at inference. The core of C-LoRA is a learnable routing matrix R that explicitly controls how each rank-one subspace contributes to the weight update. This matrix is decomposed into a stability component (R_base), which preserves knowledge from prior tasks, and a plasticity component (R_delta), which drives adaptatio"
+   },
+   {
+    "cid": 854,
+    "doc_id": "arxiv:2609.40089",
+    "text": "and model merging without prescribing a replay allocation in advance. Replay concentrates on sources that are more vulnerable to forgetting and dynamically increases and redistributes as forgetting emerges during training. Together, our results show that replay can be allocated online from the model's evolving state, targeting what is needed, when it is needed."
+   },
+   {
+    "cid": 748,
+    "doc_id": "arxiv:2606.03819",
+    "text": "TreeFlash: Parallel AR-Approximation for Faster Speculative Decoding"
+   },
+   {
+    "cid": 771,
+    "doc_id": "arxiv:2611.18963",
+    "text": "SpecRelay: Amortize or Avoid the Round Trip in Edge-Cloud Speculative Decoding"
+   },
+   {
+    "cid": 806,
+    "doc_id": "arxiv:2509.20416",
+    "text": "FastEagle: Cascaded Drafting for Accelerating Speculative Decoding"
+   },
+   {
+    "cid": 80,
+    "doc_id": "arxiv:2603.09968",
+    "text": "a during training: using ground-truth poses ensures stability but causes a distribution mismatch when predicted poses are used at inference. To address this, we introduce a Render-and-Compare (ReCo) module. ReCo renders the current reconstruction from the predicted viewpoint and compares it with the incoming observation, providing a stable conditioning signal that compensates for pose errors. To s"
+   }
+  ]
+ },
+ {
+  "idx": 1011,
+  "q": "扩充疾病本体及额外关联与结合临床记录训练，在改善医学知识图谱嵌入表现上的收益侧重点有何不同？",
+  "a": "在医学知识图谱嵌入中，丰富疾病本体语义仅带来小幅提升，而增加跨本体关联影响更大，且链接预测方法更能利用图谱语义并总体优于节点对分类；KEEP则先由知识图谱生成嵌入，再用患者记录做正则化训练，在保留本体关系的同时吸收真实世界经验模式，并兼顾多任务应用和较低计算需求。两者分别侧重图谱结构语义的扩充与临床实证数据的融合。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 484,
+    "doc_id": "arxiv:2506.01533",
+    "text": "A Diffusion-Based Method for Learning the Multi-Outcome Distribution of Medical Treatments"
+   },
+   {
+    "cid": 955,
+    "doc_id": "arxiv:2512.24013",
+    "text": "ential to improve the accuracy and reliability of medical VLM-based analysis."
+   },
+   {
+    "cid": 882,
+    "doc_id": "arxiv:2612.38495",
+    "text": "more out-of-domain performance, but they also reduce the training-domain validation loss far less; pooled across 36 specialists, stronger adaptation goes with greater forgetting (Spearman \\rho = -0.92). Muon takes smaller update steps that spread over more singular directions, yet neither property alone explains retention. In sequential Medical-to-Legal-to-Code training, the Muon variants keep mor"
+   },
+   {
+    "cid": 934,
+    "doc_id": "arxiv:2504.21336",
+    "text": "mizing AI-assisted biomedical image analysis."
+   },
+   {
+    "cid": 298,
+    "doc_id": "arxiv:2604.13328",
+    "text": "potential to enhance clinical decision support and accelerate data-driven oncology research."
+   },
+   {
+    "cid": 956,
+    "doc_id": "arxiv:2603.27176",
+    "text": "MEDIC-AD: Towards Medical Vision-Language Model's Clinical Intelligence"
+   },
+   {
+    "cid": 925,
+    "doc_id": "arxiv:2601.08078",
+    "text": "Deep learning-based automatic medical image segmentation plays a critical role in clinical diagnosis and treatment planning but remains challenging in few-shot scenarios due to the scarcity of annotated training data. Recently, self-supervised foundation models such as DINOv3, which were trained on large natural image datasets, have shown strong potential for dense feature extraction that can help"
+   },
+   {
+    "cid": 1211,
+    "doc_id": "arxiv:2606.16456",
+    "text": "SPRI: SVD-Partitioned Residual Initialization for Data-Constrained MoE Upcycling"
+   },
+   {
+    "cid": 957,
+    "doc_id": "arxiv:2603.27176",
+    "text": "Lesion detection, symptom tracking, and visual explainability are central to real-world medical image analysis, yet current medical Vision-Language Models (VLMs) still lack mechanisms that translate their broad knowledge into clinically actionable outputs. To bridge this gap, we present MEDIC-AD, a clinically oriented VLM that strengthens these three capabilities through a stage-wise framework. Fi"
+   },
+   {
+    "cid": 933,
+    "doc_id": "arxiv:2504.21336",
+    "text": "n on 70 internal and 14 external datasets demonstrated the state-of-the-art performance of UniBiomed in diverse biomedical tasks, including image segmentation, disease recognition, region-aware diagnosis, vision question answering, and report generation. In summary, UniBiomed is a powerful and versatile biomedical foundation model, unlocking the untapped grounded interpretation capability for opti"
+   }
+  ]
+ },
+ {
+  "idx": 1012,
+  "q": "主动话题转移框架与多粒度记忆系统在利用历史对话信息上的侧重点有何不同？",
+  "a": "主动话题转移框架以检索增强方式先总结并检索历史主题，再检测并生成话题转移，使对话在合适时机转向相关历史主题；多粒度记忆系统则针对单一粒度切分检索的不足，用高斯混合模型关联新旧记忆，并通过熵路由器选择合适粒度、再由大模型过滤检索结果，以兼顾信息完整性与噪声控制。前者侧重于主动对话的话题引导，后者侧重于长期记忆的关联与自适应选取。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 123,
+    "doc_id": "arxiv:2610.25123",
+    "text": "ion turns memory into a liability: in long simulated chats, an agent reading a memory of atomic facts publishes 62% of the objects whose failure lies upstream, each backed by a record that was true when written. Yet derivation is local even when invalidation is not. Tether records, at write time, the exact versions each verdict derives from, and at read time withdraws any verdict whose support has"
+   },
+   {
+    "cid": 980,
+    "doc_id": "arxiv:2511.13889",
+    "text": "1K question-answer pairs, and is built upon Hema-Former, a multimodal module that bridges visual and textual representations at the hierarchy level for the different tasks (detection, classification, segmentation, morphology, mask language modeling and visual question answer) at different granularity. Extensive experiments demonstrate that Uni-Hema achieves comparable or superior performance to tr"
+   },
+   {
+    "cid": 122,
+    "doc_id": "arxiv:2610.25123",
+    "text": "Agents now act on the Web, publishing packages, models and datasets through registry APIs, and remembering past verifications spares them the work. But a verdict rests on premises. When a signing key is revoked, everything built on it stops passing, yet the advisory names only the key, and the old verdicts of its dependents may never share a retrieval window with it. This non-locality of invalidat"
+   },
+   {
+    "cid": 877,
+    "doc_id": "arxiv:2502.17510",
+    "text": "In this paper, we present Recurrent-KIF, a novel CL framework for Recurrent Knowledge Identification and Fusion, which enables dynamic estimation of parameter importance distributions to enhance knowledge transfer. Inspired by human continual learning, Recurrent-KIF employs an inner loop that rapidly adapts to new tasks while identifying important parameters, coupled with an outer loop that global"
+   },
+   {
+    "cid": 226,
+    "doc_id": "arxiv:2601.10810",
+    "text": "rom O(1) recall to O(N) reasoning). While the causal mechanism underlying this behavioral shift requires further investigation, our findings provide a dynamic weight-level counterpart to architectural innovations like DeepSeek's Engram, paving the way for modular \"Neural CPU + Symbolic RAM\" architectures."
+   },
+   {
+    "cid": 240,
+    "doc_id": "arxiv:2502.19982",
+    "text": "d relation-reversed data. To rigorously evaluate generalisation, we introduce UGBench, the first comprehensive benchmark specifically designed to assess the unlearning of in-scope implicit knowledge covering 13 state-of-the-art methods across three datasets. UGBench reveals that unlearned models can still recall paraphrased answers and retain target facts in intermediate layers. This motivates us "
+   },
+   {
+    "cid": 483,
+    "doc_id": "arxiv:2507.12435",
+    "text": "nd prior post-hoc approaches. In doing so, TDA establishes a direct, scalable pathway toward rigorous causal inference within modern deep architectures for complex multi-parameter targets."
+   },
+   {
+    "cid": 195,
+    "doc_id": "arxiv:2611.06168",
+    "text": "on, and modality-specific utility. Experiments show that VKCR substantially reduces image-conditioned target leakage and hallucinated reassociation, including across heterogeneous task formulations, while preserving non-sensitive visual reasoning and permitted text-only knowledge."
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   },
+   {
+    "cid": 477,
+    "doc_id": "arxiv:2507.23115",
+    "text": "g data from a variety of sources that introduces bias and degrades model performance. In this paper, we present FLOSS, a system that mitigates the impacts of such missing data on federated learning in the presence of stragglers and user opt-out, and empirically demonstrate its performance in simulations."
+   }
+  ]
+ },
+ {
+  "idx": 1013,
+  "q": "低资源机器翻译中，DALI与Tulun在领域适配策略上有何不同？",
+  "a": "在仅有宗教平行语料、双语词典和高资源目标领域单语语料的设定下，所测领域适配方法效果不一，其中最简单的DALI最有效，但人工评价仍提示需要更细致研究；Tulun则将神经机器翻译与大模型后编辑结合，由术语表和翻译记忆引导，无需模型微调，并在医疗、救灾等任务上较基线提高16.90至22.41个ChrF++点。两者分别体现资源受限设定下的简单适配方法选择与可协作的术语感知后编辑路线。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1055,
+    "doc_id": "arxiv:2601.20334",
+    "text": "Robotic manipulation has increasingly adopted vision-language-action (VLA) models, which achieve strong performance but typically require task-specific demonstrations and fine-tuning, and often generalize poorly under domain shift. We investigate whether general-purpose large language model (LLM) agent frameworks, originally developed for software engineering, can serve as an alternative control p"
+   },
+   {
+    "cid": 854,
+    "doc_id": "arxiv:2609.40089",
+    "text": "and model merging without prescribing a replay allocation in advance. Replay concentrates on sources that are more vulnerable to forgetting and dynamically increases and redistributes as forgetting emerges during training. Together, our results show that replay can be allocated online from the model's evolving state, targeting what is needed, when it is needed."
+   },
+   {
+    "cid": 1059,
+    "doc_id": "arxiv:2601.20334",
+    "text": "h for robotics systems to leverage actively maintained agent infrastructure and benefit directly from ongoing advances in frontier models. Code is available at this https URL"
+   },
+   {
+    "cid": 852,
+    "doc_id": "arxiv:2609.40089",
+    "text": "Continued pretraining enables language models to adapt to new domains and knowledge, but often at the cost of forgetting previously acquired capabilities. Replay can mitigate this trade-off, but fixed replay mixtures allocate training independently of the model's actual retention needs. We introduce Replay on Demand (RoD), which instead derives the replay allocation from the model's learning dynam"
+   },
+   {
+    "cid": 1069,
+    "doc_id": "arxiv:2609.03565",
+    "text": "higher effective transition dimension than LeWorldModel and improves planning over IDM alone, supporting state alignment as an effective complement to inverse dynamics for robotic planning."
+   },
+   {
+    "cid": 111,
+    "doc_id": "arxiv:2504.16918",
+    "text": "OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents"
+   },
+   {
+    "cid": 253,
+    "doc_id": "arxiv:2612.37502",
+    "text": "etworks, yet reproduced little of the difference in predictions between retained and excluded examples. Our findings suggest that locating the weights underlying a learned association and controlling how strongly it is expressed pose distinct challenges for language agents operating in weight space."
+   },
+   {
+    "cid": 299,
+    "doc_id": "arxiv:2607.09287",
+    "text": "Super-Tuning: From Activation-Aware Pruning to Sparse Fine-Tuning"
+   },
+   {
+    "cid": 144,
+    "doc_id": "arxiv:2611.06545",
+    "text": "When Do Summaries Become Instructions? Unsupported Policy in LLM Agents' Self-Written Handoff Summaries"
+   },
+   {
+    "cid": 734,
+    "doc_id": "arxiv:2602.16052",
+    "text": "MoE-Spec: Expert Budgeting for Efficient Speculative Decoding"
+   }
+  ]
+ },
+ {
+  "idx": 1014,
+  "q": "多智能体联合优化与紧凑线索选择在改进检索增强生成流程时的优化取向有何不同？",
+  "a": "多智能体联合优化把查询改写、检索、过滤和答案生成等模块视为协同智能体，以最终答案质量等统一奖励协调其目标；紧凑线索选择则采用最大提取与最小充分线索的取向，通过线索抽取、重排和截断为模型提供最少但充分的证据。前者侧重模块目标对齐与整体准确率，后者在保持问答提升的同时侧重降低推理成本与延迟。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 837,
+    "doc_id": "arxiv:2507.23534",
+    "text": "jointly leverages exemplars and SBD. Unlike standard experience replay, SBD enriches the feature space near decision boundaries, leading to more stable and robust continual learning. Extensive experiments on CIFAR-10, CIFAR-100, and Tiny ImageNet demonstrate consistent accuracy improvements of 10%, 6%, and 13%, respectively, over strong baselines."
+   },
+   {
+    "cid": 655,
+    "doc_id": "arxiv:2509.08729",
+    "text": "Multi-turn-to-single-turn (M2S) compresses iterative red-teaming into one structured prompt, but prior work relied on a handful of manually written templates. We present X-Teaming Evolutionary M2S, an automated framework that discovers and optimizes M2S templates through language-model-guided evolution. The system pairs smart sampling from 12 sources with an LLM-as-judge inspired by StrongREJECT a"
+   },
+   {
+    "cid": 1050,
+    "doc_id": "arxiv:2601.11063",
+    "text": "In embodied artificial intelligence, enabling heterogeneous robot teams to execute long-horizon tasks from high-level instructions remains a critical challenge. While large language models (LLMs) show promise in instruction parsing and preliminary planning, they exhibit limitations in long-term reasoning and dynamic multi-robot coordination. We propose EmboTeam, a novel embodied multi-robot task p"
+   },
+   {
+    "cid": 10,
+    "doc_id": "arxiv:2606.06685",
+    "text": "on, or category template. On synthetic subjects, RigPAPR matches the strongest baseline at the supervised view and exceeds mesh-based and Gaussian-splatting baselines at novel views by 3+dB PSNR, with cleaner joint-boundary renderings of both synthetic and real subjects."
+   },
+   {
+    "cid": 852,
+    "doc_id": "arxiv:2609.40089",
+    "text": "Continued pretraining enables language models to adapt to new domains and knowledge, but often at the cost of forgetting previously acquired capabilities. Replay can mitigate this trade-off, but fixed replay mixtures allocate training independently of the model's actual retention needs. We introduce Replay on Demand (RoD), which instead derives the replay allocation from the model's learning dynam"
+   },
+   {
+    "cid": 830,
+    "doc_id": "arxiv:2501.05559",
+    "text": "Soup to go: mitigating forgetting during continual learning with model averaging"
+   },
+   {
+    "cid": 9,
+    "doc_id": "arxiv:2606.06685",
+    "text": "and spikes. Proximity attention point rendering (PAPR) instead carries no per-primitive shape; each pixel is recomposed at render time from the deformed primitives' positions, so the surface re-forms naturally with the articulation. We present RigPAPR, which auto-rigs a static PAPR cloud and drives it under direct LBS from a single fixed-viewpoint video, without mesh proxy, pose-dependent correcti"
+   },
+   {
+    "cid": 72,
+    "doc_id": "arxiv:2509.23555",
+    "text": "a roadmap for leveraging neural rendering not only for image synthesis but also for perception, interaction, and content creation across real and virtual environments."
+   },
+   {
+    "cid": 45,
+    "doc_id": "arxiv:2503.06900",
+    "text": "2D supervisions. The proposed TriRenderer is fully differentiable, so that the rendering loss can supervise both texture and geometry encoding. Furthermore, the triplane representation can be compressed using a Variational Autoencoder (VAE), which can subsequently be utilized in latent diffusion to generate 3D objects. The experiments demonstrate that the proposed generation framework can produce "
+   }
+  ]
+ },
+ {
+  "idx": 1015,
+  "q": "显式推理模型使用链式思维提示的准确率收益和计算开销，与LRMs的推理效率与结果质量相比有何共同问题？",
+  "a": "大型推理模型在简单问题上会生成不必要地冗长的推理链，许多模型虽有较高链式思维质量却效率偏低；显式推理模型接受链式思维提示时准确率往往只有边际收益甚至没有提升，却显著增加生成时间和词元消耗，两者都呈现推理质量或形式上更长的思考与成本效率不匹配的问题。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 169,
+    "doc_id": "arxiv:2506.07309",
+    "text": "dmit \"I am unsure\". But there are two key factors that make the training highly effective. First, we introduce a dampening prompt \"answer only if you are confident\" to explicitly guide the behavior, without which hallucination remains high as 15%-25%. Second, we leverage simple factual statements, specifically attribute values from knowledge graphs, to help LLMs calibrate the confidence, resulting"
+   },
+   {
+    "cid": 698,
+    "doc_id": "arxiv:2509.12603",
+    "text": "Large Language Models (LLMs) have recently advanced the field of Automated Theorem Proving (ATP), attaining substantial performance gains through widely adopted test-time scaling strategies, notably reflective Chain-of-Thought (CoT) reasoning and increased sampling passes. However, they both introduce significant computational overhead for inference. Moreover, existing cost analyses typically regu"
+   },
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 1108,
+    "doc_id": "arxiv:2603.26177",
+    "text": "lucination rates from ${\\sim}33\\%$--$45\\%$ to ${\\sim}3$--$9\\%$, converting a non-significant ICL effect ($+0.8$, $p = 0.32$) into a large and highly significant improvement ($+11.0$, $p=0.003$) for the best ICL strategy. These results suggest that effective in-context learning from experimental feedback emerges only once models reach a sufficient capability threshold."
+   },
+   {
+    "cid": 793,
+    "doc_id": "arxiv:2504.06419",
+    "text": "SPIRe: Boosting LLM Inference Throughput with Speculative Decoding"
+   },
+   {
+    "cid": 737,
+    "doc_id": "arxiv:2602.16052",
+    "text": ". Experiments across multiple model scales and datasets show that this method yields 10--30\\% higher throughput than state-of-the-art speculative decoding baselines (EAGLE-3) at comparable quality, with flexibility to trade accuracy for further latency reductions through tighter budgets."
+   },
+   {
+    "cid": 1107,
+    "doc_id": "arxiv:2603.26177",
+    "text": "f pretraining knowledge, we introduce a random feedback control in which hit/miss labels are permuted. Under this control, the performance gain disappears, indicating that the observed improvement depends on the structure of the feedback signal ($+13.0$ hits, $p = 0.003$). We further examine how model capability affects feedback utilization. Upgrading from Claude Sonnet 4.5 to 4.6 reduces gene hal"
+   },
+   {
+    "cid": 306,
+    "doc_id": "arxiv:2505.03802",
+    "text": "performance of quantized models, but previous methods often optimize low-rank subspaces or quantization components separately, without considering their synergy. To address this, we propose \\textbf{QR-Adaptor}, a unified, gradient-free strategy that uses partial calibration data to jointly search the quantization components and the rank of low-rank spaces for each layer, thereby continuously impro"
+   },
+   {
+    "cid": 1139,
+    "doc_id": "arxiv:2601.18638",
+    "text": "rformance due to erroneous predictions in data-sparse regions. Here, we introduce and validate a fundamentally different paradigm of Physics-Informed Uncertainty, where the degree to which a model's prediction violates fundamental physical laws serves as a computationally-cheap and effective proxy for predictive uncertainty. By integrating physics-informed uncertainty into a multi-fidelity uncerta"
+   },
+   {
+    "cid": 1112,
+    "doc_id": "arxiv:2602.10576",
+    "text": "gorously enforces hierarchical physical validity while simultaneously applying fine-grained, token-level penalties to suppress redundant structures. Consequently, PiT-PO aligns LLM to produce equations that are both scientifically consistent and structurally parsimonious. Empirically, PiT-PO achieves state-of-the-art performance on standard benchmarks and successfully discovers novel turbulence mo"
+   }
+  ]
+ },
+ {
+  "idx": 1016,
+  "q": "对比提示干预与嵌入空间几何分析在判断句子嵌入质量上的侧重点有何不同？",
+  "a": "前者通过对比辅助提示引导现有提示编码句子核心语义、减少非必要信息，从而提升现有基于提示的方法在STS任务和下游分类上的表现；后者考察不同方式得到的句子嵌入，发现其嵌入空间的余弦几何不能预测多项任务上的相对表现，语言信息更多体现在不同维度的加权组合中。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 793,
+    "doc_id": "arxiv:2504.06419",
+    "text": "SPIRe: Boosting LLM Inference Throughput with Speculative Decoding"
+   },
+   {
+    "cid": 794,
+    "doc_id": "arxiv:2504.06419",
+    "text": "Speculative decoding (SD) has been shown to reduce the latency of autoregressive decoding (AD) by 2-3x for small batch sizes. However, increasing throughput and therefore reducing the cost per token requires decoding with large batch sizes. Recent work shows that SD can accelerate decoding with large batch sizes too if the context is sufficiently long and the draft model's KV cache is sparse. We i"
+   },
+   {
+    "cid": 737,
+    "doc_id": "arxiv:2602.16052",
+    "text": ". Experiments across multiple model scales and datasets show that this method yields 10--30\\% higher throughput than state-of-the-art speculative decoding baselines (EAGLE-3) at comparable quality, with flexibility to trade accuracy for further latency reductions through tighter budgets."
+   },
+   {
+    "cid": 836,
+    "doc_id": "arxiv:2507.23534",
+    "text": "spired noise into latent features to create boundary-adjacent representations that implicitly regularize decision boundaries. Building on this idea, we propose Experience Blending (EB), a framework that jointly trains on exemplars and SBD through a dual-model aggregation strategy. EB has two components: (1) latent-space noise injection to synthesize boundary data, and (2) end-to-end training that "
+   },
+   {
+    "cid": 893,
+    "doc_id": "arxiv:2502.17920",
+    "text": "without catastrophic forgetting, without requiring any module selection or fusion at inference. The core of C-LoRA is a learnable routing matrix R that explicitly controls how each rank-one subspace contributes to the weight update. This matrix is decomposed into a stability component (R_base), which preserves knowledge from prior tasks, and a plasticity component (R_delta), which drives adaptatio"
+   },
+   {
+    "cid": 509,
+    "doc_id": "arxiv:2604.03772",
+    "text": "ed machine learning framework that allows for valid prediction intervals when only a subset of confounders is measured in the target population, a common challenge referred to as runtime confounding. Grounded in semiparametric efficiency theory, we show the resulting prediction intervals achieve desired coverage rates with faster convergence compared to standard methods. Through numerous synthetic"
+   },
+   {
+    "cid": 795,
+    "doc_id": "arxiv:2504.06419",
+    "text": "ntroduce SPIRe, a draft model that combines static sparse attention, pruned initialization, and feedback memory to increase the modeled throughput of speculative decoding by over 100% compared to speculation with a much smaller draft model and by over 35% compared to the strong baseline of sparse self-speculation. Our approach is particularly effective when context lengths vary significantly acros"
+   },
+   {
+    "cid": 160,
+    "doc_id": "arxiv:2510.23217",
+    "text": "ocess Reward Model (PRM) adapted for this vision-language task. Our PRM predicts the factual correctness of each generated sentence, conditioned on clinical context and preceding text. When fine-tuned on MIMIC-CXR with weakly-supervised labels, a lightweight 0.5B-parameter PRM outperforms existing verification techniques, demonstrating, for instance, relative improvements of 7.5% in Matthews Corre"
+   },
+   {
+    "cid": 71,
+    "doc_id": "arxiv:2509.23555",
+    "text": "h questions that explain why 3DGS is increasingly displacing NeRF-based approaches: What technical advantages drive its adoption? How does it adapt to different input modalities and domain-specific constraints? What limitations remain? By systematically comparing domain-specific pipelines, we show that 3DGS balances photorealism, geometric fidelity, and computational efficiency. The survey offers "
+   },
+   {
+    "cid": 1148,
+    "doc_id": "arxiv:2511.07419",
+    "text": "s paper, we show that aligning the manifold of routing weights with that of task embedding can effectively reduce the gap and improve MoE LLMs' generalization performance. Our method, \"Routing Manifold Alignment (RoMA)\", introduces an additional manifold regularization term in the post-training objective and only requires lightweight finetuning of routers (with other parameters frozen). Specifical"
+   }
+  ]
+ },
+ {
+  "idx": 1017,
+  "q": "在RAG流程中，参数知识与检索知识的协调和输入查询的变化分别作用于哪个环节？",
+  "a": "参数知识与检索知识的协调问题出现在生成前，模型在两类知识冲突或不可靠时难以平衡，可用BRIDGE选择信任内部知识、外部知识或拒答；输入查询变化则作用于查询和检索层面，轻微变化就可能使常用检索器明显退化，并影响端到端问答。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 900,
+    "doc_id": "arxiv:2507.12297",
+    "text": "RegCL: Continual Adaptation of Segment Anything Model via Model Merging"
+   },
+   {
+    "cid": 475,
+    "doc_id": "arxiv:2507.23115",
+    "text": "FLOSS: Federated Learning with Opt-Out and Straggler Support"
+   },
+   {
+    "cid": 209,
+    "doc_id": "arxiv:2512.05648",
+    "text": "asks selected gradients such that target domain examples only update their dedicated parameters. We test SGTM's effectiveness in two applications: removing knowledge of one language from a model trained on a bilingual synthetic dataset, and removing biology knowledge from a model trained on English Wikipedia. In both cases SGTM provides better retain/forget trade-off in the presence of labeling er"
+   },
+   {
+    "cid": 163,
+    "doc_id": "arxiv:2511.09539",
+    "text": "SynClaimEval: A Framework for Evaluating the Utility of Synthetic Data in Long-Context Claim Verification"
+   },
+   {
+    "cid": 903,
+    "doc_id": "arxiv:2507.12297",
+    "text": "uided by weight optimization, which minimizes prediction discrepancies between the merged model and each of the domain-specific models. RegCL effectively consolidates multi-domain knowledge while maintaining parameter efficiency, i.e., the model size remains constant regardless of the number of tasks, and no historical data storage is required. Experimental results demonstrate that RegCL achieves "
+   },
+   {
+    "cid": 31,
+    "doc_id": "arxiv:2507.14501",
+    "text": "Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey"
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   },
+   {
+    "cid": 110,
+    "doc_id": "arxiv:2511.14460",
+    "text": "ectiveness of our proposed methods and framework."
+   }
+  ]
+ },
+ {
+  "idx": 1018,
+  "q": "Finetune-RAG与Zero-RAG在缓解检索知识干扰时，对模型适配和外部语料处理的侧重点有何不同？",
+  "a": "Finetune-RAG通过模仿真实不完美检索的RAG训练数据微调模型，以抵制无关检索内容引发的幻觉，并使事实准确率比基座模型提高21.2%；Zero-RAG则用Mastery-Score裁剪外部语料中的冗余知识，再以查询路由器和噪声容忍调优减少无关文档干扰、更多利用模型内部知识，实现约30%的语料裁剪和22%的检索加速。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 318,
+    "doc_id": "arxiv:2509.25241",
+    "text": "Fine-tuning of Large Language Models for Domain-Specific Cybersecurity Knowledge"
+   },
+   {
+    "cid": 1150,
+    "doc_id": "arxiv:2511.07419",
+    "text": "ation. Moreover, RoMA demonstrates the advantage of unifying the task understanding (by embedding models) with solution generation (by MoE LLMs). In experiments, we finetune routers in OLMoE, DeepSeekMoE, and Qwen3-MoE using RoMA. Evaluations on diverse benchmarks and extensive comparisons with baselines show the substantial improvement brought by RoMA."
+   },
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 268,
+    "doc_id": "arxiv:2504.10957",
+    "text": "When is Task Vector Provably Effective for Model Editing? A Generalization Analysis of Nonlinear Transformers"
+   },
+   {
+    "cid": 1024,
+    "doc_id": "arxiv:2603.15802",
+    "text": "Time-Aware Prior Fitted Networks for Zero-Shot Forecasting with Exogenous Variables"
+   },
+   {
+    "cid": 585,
+    "doc_id": "arxiv:2506.11350",
+    "text": "chieving competitive performance on standard audio-text retrieval benchmarks like Clotho and AudioCaps, while significantly surpassing existing methods in speech retrieval and classification tasks. Additionally, GLAP achieves strong results on widely used sound-event zero-shot benchmarks, while simultaneously outperforming previous methods on speech content benchmarks. Further keyword spotting eva"
+   },
+   {
+    "cid": 277,
+    "doc_id": "arxiv:2511.09414",
+    "text": "te that PTE achieves an excellent balance between unlearning effectiveness and model utility across multiple general and industrial benchmarks such as CWRU and SCUT-FD."
+   },
+   {
+    "cid": 297,
+    "doc_id": "arxiv:2604.13328",
+    "text": ", successfully resolving complex contextual ambiguities and heterogeneous reporting formats that challenge traditional extraction methods including rule-based natural language processing (NLP) pipelines, zero-shot LLMs, and single-task LLM baselines. The proposed adapter-efficient, multi-task architecture enables reliable, scalable pathology-derived cancer staging and biomarker profiling, with the"
+   },
+   {
+    "cid": 940,
+    "doc_id": "arxiv:2510.10254",
+    "text": "Are Video Models Emerging as Zero-Shot Learners and Reasoners in Medical Imaging?"
+   }
+  ]
+ },
+ {
+  "idx": 1019,
+  "q": "在文本嵌入适配中，结合提示工程与对比微调的方案和采用自监督增强的方案在数据条件与适用表现上有何不同？",
+  "a": "结合提示工程并基于合成正例做对比微调的方案，通过适配解码器LLM的聚合方式、任务提示和文本级增强来形成竞争性的聚类嵌入；采用自监督增强的方案则比较数据增强策略，发现裁剪明显优于随机失活，且域内短时微调即可得到高质量嵌入，但域外数据上仍明显低于监督先进模型。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 166,
+    "doc_id": "arxiv:2511.09539",
+    "text": "with predictions. Experiments across benchmarks show that long-context synthesis can improve verification in base instruction-tuned models, particularly when augmenting existing human-written datasets. Moreover, synthesis enhances explanation quality, even when verification scores do not improve, underscoring its potential to strengthen both performance and explainability."
+   },
+   {
+    "cid": 795,
+    "doc_id": "arxiv:2504.06419",
+    "text": "ntroduce SPIRe, a draft model that combines static sparse attention, pruned initialization, and feedback memory to increase the modeled throughput of speculative decoding by over 100% compared to speculation with a much smaller draft model and by over 35% compared to the strong baseline of sparse self-speculation. Our approach is particularly effective when context lengths vary significantly acros"
+   },
+   {
+    "cid": 939,
+    "doc_id": "arxiv:2603.14271",
+    "text": "ine how adaptation choices interact with validation protocols, calibration stability, multi-institutional deployment, and regulatory oversight. By reframing adaptation as a process of controlled representational change under clinical constraints, this review provides practical guidance for designing FM-based systems that are robust, auditable, and compatible with clinical deployment."
+   },
+   {
+    "cid": 598,
+    "doc_id": "arxiv:2604.15383",
+    "text": "ing method for unified LALMs that mitigates this effect at inference time. TCD constructs a temporally blurred slow-path view by smoothing the input waveform and re-encoding it, then contrasts next-token logits from the original and slow-path views. The contrastive signal is applied as a token-level logit update restricted to a small candidate set. A self-normalized stability score sets the blur w"
+   },
+   {
+    "cid": 1138,
+    "doc_id": "arxiv:2601.18638",
+    "text": "Inverse design is a central goal in much of science and engineering, including frequency-selective surfaces (FSS) that are critical to microelectronics for telecommunications and optical metamaterials. Traditional surrogate-assisted optimization methods using deep learning can accelerate the design process but do not usually incorporate uncertainty quantification, leading to poorer optimization pe"
+   },
+   {
+    "cid": 691,
+    "doc_id": "arxiv:2505.24264",
+    "text": "WorldTree using different LLMs demonstrate that the proposed strategies yield significant improvements in autoformalisation (+18.46%, +34.2%, +39.77%) and explanation refinement (+29.5%, +51.5%, +41.25%) over the state-of-the-art model. Moreover, we show that specific interventions on the hybrid LLM-TP architecture can substantially improve efficiency, drastically reducing the number of iterations"
+   },
+   {
+    "cid": 160,
+    "doc_id": "arxiv:2510.23217",
+    "text": "ocess Reward Model (PRM) adapted for this vision-language task. Our PRM predicts the factual correctness of each generated sentence, conditioned on clinical context and preceding text. When fine-tuned on MIMIC-CXR with weakly-supervised labels, a lightweight 0.5B-parameter PRM outperforms existing verification techniques, demonstrating, for instance, relative improvements of 7.5% in Matthews Corre"
+   },
+   {
+    "cid": 794,
+    "doc_id": "arxiv:2504.06419",
+    "text": "Speculative decoding (SD) has been shown to reduce the latency of autoregressive decoding (AD) by 2-3x for small batch sizes. However, increasing throughput and therefore reducing the cost per token requires decoding with large batch sizes. Recent work shows that SD can accelerate decoding with large batch sizes too if the context is sufficiently long and the draft model's KV cache is sparse. We i"
+   },
+   {
+    "cid": 1226,
+    "doc_id": "arxiv:2508.17515",
+    "text": "GateTS: Versatile and Efficient Forecasting via Attention-Inspired routed Mixture-of-Experts"
+   },
+   {
+    "cid": 901,
+    "doc_id": "arxiv:2507.12297",
+    "text": "To address the performance limitations of the Segment Anything Model (SAM) in specific domains, existing works primarily adopt adapter-based one-step adaptation paradigms. However, some of these methods are specific developed for specific domains. If used on other domains may lead to performance degradation. This issue of catastrophic forgetting severely limits the model's scalability. To address "
+   }
+  ]
+ },
+ {
+  "idx": 1020,
+  "q": "长文档分块重排与科学检索紧凑特征重排方案在候选覆盖和细粒度相关性上的取舍有何不同？",
+  "a": "分块重排把文档切成短块离线编码，以查询—块相似度聚合和Top-k交互精化降低长文档交叉编码开销并提升排序，同时暴露贡献块；紧凑特征重排则离线提取类别、章节、关键词等特征先扩大候选覆盖，再对入选候选全文精排，从而提升科学检索表现。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1175,
+    "doc_id": "arxiv:2512.23448",
+    "text": "Mixture of Experts (MoE) models scale capacity but often suffer from representation collapse and gradient instability. We propose Dynamic Subspace Composition (DSC), a framework that approximates context-dependent weights via a state-dependent, sparse expansion of a shared basis bank. Formally, DSC models the weight update as a residual trajectory within a Star- Shaped Domain, employing a Magnitud"
+   },
+   {
+    "cid": 1129,
+    "doc_id": "arxiv:2511.10833",
+    "text": "diagnostic testbed that bridges symbolic reasoning with geometric reconstruction, enabling principled benchmarking of progress in compositional generalization, data-driven scientific induction, and geometry-aware reasoning with LLMs. We release the code here: this https URL"
+   },
+   {
+    "cid": 85,
+    "doc_id": "arxiv:2612.34595",
+    "text": "through scene-aware probabilistic sampling. Given 3D anchors constructed from image features and estimated geometry, our sampling module jointly learns anchor selection and spatial offsets, enabling Gaussians to be adaptively allocated and positioned under a shared budget. The module is trained end-to-end using only reconstruction supervision, without handcrafted complexity measures or auxiliary a"
+   },
+   {
+    "cid": 1176,
+    "doc_id": "arxiv:2512.23448",
+    "text": "e-Gated Simplex Interpolation to ensure continuity at the identity. Unlike standard Mixture-of-LoRAs, which incurs O(M rd) parameter complexity by retrieving independent rank-r matrices, DSC constructs a compositional rank-K approximation from decoupled unit-norm basis vectors. This reduces parameter complexity to O(M d) and memory traffic to O(Kd), while Frame-Theoretic regularization and spectra"
+   },
+   {
+    "cid": 784,
+    "doc_id": "arxiv:2605.29727",
+    "text": "Block-diffusion drafters have recently shown strong potential for speculative decoding by predicting multiple future-token distributions in a single forward pass. To exploit these parallel predictions, tree-based verification can check multiple plausible continuations instead of committing to a single greedy draft path, often increasing the number of accepted tokens per decoding cycle. However, ex"
+   },
+   {
+    "cid": 902,
+    "doc_id": "arxiv:2507.12297",
+    "text": "this issue, this paper proposes RegCL, a novel non-replay continual learning (CL) framework designed for efficient multi-domain knowledge integration through model merging. Specifically, RegCL incorporates the model merging algorithm into the continual learning paradigm by merging the parameters of SAM's adaptation modules (e.g., LoRA modules) trained on different domains. The merging process is g"
+   },
+   {
+    "cid": 1149,
+    "doc_id": "arxiv:2511.07419",
+    "text": "ly, the regularization encourages the routing weights of each sample to be close to those of its successful neighbors (whose routing weights lead to correct answers) in a task embedding space. Consequently, samples targeting similar tasks will share similar expert choices across layers. Building such bindings between tasks and experts over different samples is essential to achieve better generaliz"
+   },
+   {
+    "cid": 1033,
+    "doc_id": "arxiv:2502.03264",
+    "text": "outperforms state-of-the-art (SOTA) methods across all generative tasks, including long-term forecasting, anomaly detection, and imputation."
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 162,
+    "doc_id": "arxiv:2510.23217",
+    "text": "a novel weighted best-of-N selection process on the MIMIC-CXR test set, our PRM show relative improvements in clinical metrics of 7.4% for F1-CheXbert and 0.6% for BERTScore. These results demonstrate that a lightweight, context-aware PRM provides a model-agnostic safety layer for clinical LVLMs without access to internal activations"
+   }
+  ]
+ },
+ {
+  "idx": 1021,
+  "q": "TaciTree的层级摘要检索与MemGAS的多粒度记忆选择在长期对话历史的信息组织与检索方式上有何不同？",
+  "a": "TaciTree把长期对话历史组织成多级摘要树，并通过逐层选择相关细节的检索方式处理隐式上下文依赖；MemGAS则构造多粒度记忆单元，用高斯混合模型关联新旧记忆，并由熵路由器按查询自适应选择粒度后再经LLM过滤，在多个长期记忆基准的问答和检索上优于现有方法。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 123,
+    "doc_id": "arxiv:2610.25123",
+    "text": "ion turns memory into a liability: in long simulated chats, an agent reading a memory of atomic facts publishes 62% of the objects whose failure lies upstream, each backed by a record that was true when written. Yet derivation is local even when invalidation is not. Tether records, at write time, the exact versions each verdict derives from, and at read time withdraws any verdict whose support has"
+   },
+   {
+    "cid": 122,
+    "doc_id": "arxiv:2610.25123",
+    "text": "Agents now act on the Web, publishing packages, models and datasets through registry APIs, and remembering past verifications spares them the work. But a verdict rests on premises. When a signing key is revoked, everything built on it stops passing, yet the advisory names only the key, and the old verdicts of its dependents may never share a retrieval window with it. This non-locality of invalidat"
+   },
+   {
+    "cid": 166,
+    "doc_id": "arxiv:2511.09539",
+    "text": "with predictions. Experiments across benchmarks show that long-context synthesis can improve verification in base instruction-tuned models, particularly when augmenting existing human-written datasets. Moreover, synthesis enhances explanation quality, even when verification scores do not improve, underscoring its potential to strengthen both performance and explainability."
+   },
+   {
+    "cid": 980,
+    "doc_id": "arxiv:2511.13889",
+    "text": "1K question-answer pairs, and is built upon Hema-Former, a multimodal module that bridges visual and textual representations at the hierarchy level for the different tasks (detection, classification, segmentation, morphology, mask language modeling and visual question answer) at different granularity. Extensive experiments demonstrate that Uni-Hema achieves comparable or superior performance to tr"
+   },
+   {
+    "cid": 165,
+    "doc_id": "arxiv:2511.09539",
+    "text": "- a task central to hallucination detection and fact-checking. Our framework examines three dimensions: (i) input characteristics, by varying context length and testing generalization to out-of-domain benchmarks; (ii) synthesis logic, by controlling claim complexity and error type variation; and (iii) explanation quality, measuring the degree to which model explanations provide evidence consistent"
+   },
+   {
+    "cid": 335,
+    "doc_id": "arxiv:2512.11464",
+    "text": "or narrowing the gap between multimodal understanding and generation."
+   },
+   {
+    "cid": 500,
+    "doc_id": "arxiv:2505.14825",
+    "text": "lete datasets. Notably, ACI does not require observations of candidate causes, which is a key advantage since potential drivers are often unknown or unmeasured. The effectiveness of ACI is demonstrated by complex dynamical systems showcasing intermittency and extreme events."
+   },
+   {
+    "cid": 899,
+    "doc_id": "arxiv:2504.08626",
+    "text": "ts highlight the benefits of the proposed method. The source code is available at this https URL."
+   },
+   {
+    "cid": 124,
+    "doc_id": "arxiv:2610.25123",
+    "text": "failed anywhere in the store; the agent reads the same fields as before. On Fallout, a generator of versioned worlds with hypothesis-blind simulated histories shared by every memory, Tether publishes 0.3% of upstream-failing objects across three domains when relations are stated with their verdicts, with 37% fewer verification calls than checking everything. A-Mem and Graphiti re-verify most candi"
+   },
+   {
+    "cid": 332,
+    "doc_id": "arxiv:2512.11464",
+    "text": "Multimodal learning has rapidly advanced visual understanding, largely via multimodal large language models (MLLMs) that use powerful LLMs as cognitive cores. In visual generation, however, these powerful core models are typically reduced to global text encoders for diffusion models, leaving most of their reasoning and planning ability unused. This creates a gap: current multimodal LLMs can parse "
+   }
+  ]
+ },
+ {
+  "idx": 1022,
+  "q": "这两种排序方法在生成最终排序分数时分别把与输入相关的计算放在哪一环节？",
+  "a": "前者用候选聚合编码器压缩全局候选信息并以缓存嵌入内积排序，同时把额外推理放在测试时扩展环节，对分区条件化的查询嵌入集成排序分数；后者先由线性教师给出位置固定的分数，再蒸馏到能依据上下文学习物品影响变化的神经学生，并可组合师生分数进行排序。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 719,
+    "doc_id": "arxiv:2501.12162",
+    "text": "AdaServe: SLO-Customized LLM Serving with Fine-Grained Speculative Decoding"
+   },
+   {
+    "cid": 832,
+    "doc_id": "arxiv:2501.05559",
+    "text": "ng methods, and L2-regression, we propose Sequential Fine-tuning with Averaging (SFA), a method that merges currently training models with earlier checkpoints during the course of training. SOTA approaches typically maintain a data buffer of past tasks or impose a penalty at each gradient step. In contrast, our method achieves comparable results without the need to store past data, or multiple cop"
+   },
+   {
+    "cid": 830,
+    "doc_id": "arxiv:2501.05559",
+    "text": "Soup to go: mitigating forgetting during continual learning with model averaging"
+   },
+   {
+    "cid": 347,
+    "doc_id": "arxiv:2504.06803",
+    "text": "Diffusion Transformer (DiT), an emerging diffusion model for visual generation, has demonstrated superior performance but suffers from substantial computational costs. Our investigations reveal that these costs primarily stem from the \\emph{static} inference paradigm, which inevitably introduces redundant computation in certain \\emph{diffusion timesteps} and \\emph{spatial regions}. To overcome thi"
+   },
+   {
+    "cid": 338,
+    "doc_id": "arxiv:2503.09675",
+    "text": "ch often only works with specific network structures. To address this issue, we discover a new statistical relationship in the transition operator between adjacent steps, focusing on the relationship of the outputs from the network. This relationship does not impose any requirements on the network structure. Based on this observation, we propose a novel training-free acceleration method called LTC"
+   },
+   {
+    "cid": 698,
+    "doc_id": "arxiv:2509.12603",
+    "text": "Large Language Models (LLMs) have recently advanced the field of Automated Theorem Proving (ATP), attaining substantial performance gains through widely adopted test-time scaling strategies, notably reflective Chain-of-Thought (CoT) reasoning and increased sampling passes. However, they both introduce significant computational overhead for inference. Moreover, existing cost analyses typically regu"
+   },
+   {
+    "cid": 805,
+    "doc_id": "arxiv:2612.32635",
+    "text": "g no harm where hardware leaves no headroom. We validate the effect on three MoE targets spanning  in activated-expert count, recovering the fit to $\\Rsq\\approx0.90$-- on all three."
+   },
+   {
+    "cid": 893,
+    "doc_id": "arxiv:2502.17920",
+    "text": "without catastrophic forgetting, without requiring any module selection or fusion at inference. The core of C-LoRA is a learnable routing matrix R that explicitly controls how each rank-one subspace contributes to the weight update. This matrix is decomposed into a stability component (R_base), which preserves knowledge from prior tasks, and a plasticity component (R_delta), which drives adaptatio"
+   },
+   {
+    "cid": 883,
+    "doc_id": "arxiv:2612.38495",
+    "text": "re general performance but at rank 32 lose about 15 percentage points on Code execution, with one-fifth of their direct outputs failing to parse. Domain-specific response formats can also break answer extraction and inflate measured forgetting. Merging independently trained adapters preserves general performance better than sequential training in all 24 three-domain comparisons. Optimizers for con"
+   },
+   {
+    "cid": 1020,
+    "doc_id": "arxiv:2604.08400",
+    "text": "Zero-shot Multivariate Time Series Forecasting Using Tabular Prior Fitted Networks"
+   }
+  ]
+ },
+ {
+  "idx": 1023,
+  "q": "这两种思维链研究对内部推理过程的刻画方式有何不同？",
+  "a": "一种研究通过保留保存中间结果的词元并随机干预其数值，观察到后续推理与最终答案随之改变，从而把 CoT 词元类比为程序变量来揭示局部依赖；另一种研究用词元嵌入的谱分析聚类出语义潜状态，并将步骤进展建模为马尔可夫链以刻画全局转移结构。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 958,
+    "doc_id": "arxiv:2603.27176",
+    "text": "rst, learnable anomaly-aware tokens (<Ano>) encourage the model to focus on abnormal regions and build more discriminative lesion centered representations. Second, inter image difference tokens (<Diff>) explicitly encode temporal changes between studies, allowing the model to distinguish worsening, improvement, and stability in disease burden. Finally, a dedicated explainability stage trains the m"
+   },
+   {
+    "cid": 103,
+    "doc_id": "arxiv:2606.06399",
+    "text": "ntain shared task understanding, balance individual and collective incentives, and repair misalignment as interaction unfolds. Decades of research in Computer-Supported Cooperative Work have characterized these requirements for human teams coordinating under constrained communication, yet existing MAS evaluations focus mainly on task outcomes or single-agent proficiency in reasoning, planning, and"
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 379,
+    "doc_id": "arxiv:2512.06520",
+    "text": "Molecular dynamics simulations can generate atomically detailed trajectories of complex systems, but analyzing these dynamics can be challenging when systems lack well-established quantitative descriptors (features). Graph neural networks (GNNs) in which messages are passed between nodes that represent atoms that are spatial neighbors promise to obviate manual feature engineering, but the use of G"
+   },
+   {
+    "cid": 2,
+    "doc_id": "arxiv:2506.21401",
+    "text": "optimization gap between disconnected stages. However, parametric curves inherently lack suitability for rendering-based multi-view optimization, necessitating a complementary representation that preserves their geometric properties while enabling differentiable rendering. We propose a novel bi-directional coupling mechanism between parametric curves and edge-oriented Gaussian components. This tig"
+   },
+   {
+    "cid": 980,
+    "doc_id": "arxiv:2511.13889",
+    "text": "1K question-answer pairs, and is built upon Hema-Former, a multimodal module that bridges visual and textual representations at the hierarchy level for the different tasks (detection, classification, segmentation, morphology, mask language modeling and visual question answer) at different granularity. Extensive experiments demonstrate that Uni-Hema achieves comparable or superior performance to tr"
+   },
+   {
+    "cid": 159,
+    "doc_id": "arxiv:2510.23217",
+    "text": "Automating radiology report generation with Large Vision-Language Models (LVLMs) holds great potential, yet these models often produce clinically critical hallucinations, posing serious risks. Existing hallucination detection methods frequently lack the necessary sentence-level granularity or robust generalization across different LVLM generators. We introduce a novel approach: a sentence-level Pr"
+   },
+   {
+    "cid": 1218,
+    "doc_id": "arxiv:2601.03577",
+    "text": "al sparse posterior approximation and prior regularization from a Bayesian perspective, while simultaneously framing them as mechanisms to minimize routing ambiguity and maximize channel capacity from an information-theoretic perspective. We also pinpoint the inherent combinatorial hardness of routing, defining it as the NP-hard sparse subset selection problem. We rigorously prove the existence of"
+   },
+   {
+    "cid": 702,
+    "doc_id": "arxiv:2509.26076",
+    "text": "IMProofBench: Benchmarking AI on Research-Level Mathematical Proof Generation"
+   },
+   {
+    "cid": 979,
+    "doc_id": "arxiv:2511.13889",
+    "text": "ed, multi-task, multi-modal reasoning across the complexities of digital hematopathology. To overcome these limitations, we propose Uni-Hema, a multi-task, unified model for digital hematopathology integrating detection, classification, segmentation, morphology prediction, and reasoning across multiple diseases. Uni-Hema leverages 46 publicly available datasets, encompassing over 700K images and 2"
+   }
+  ]
+ },
+ {
+  "idx": 1024,
+  "q": "这两套信息检索评测基准各自侧重考察哪类模型能力？",
+  "a": "一套基准由大模型自动生成覆盖多任务、多领域和多语言的数据并持续扩充，用于跨域通用检索模型评估；另一套聚焦多条件检索，系统考察检索与重排模型的多条件鲁棒性、相关性单调排序和查询格式敏感性。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 964,
+    "doc_id": "arxiv:2506.08900",
+    "text": "asks. The comparison with general and specialized FMs and segmentation methods shows the superiority of MIRAGE in both types of tasks, highlighting its suitability as a basis for the development of robust AI systems for retinal OCT image analysis. Both MIRAGE and the evaluation benchmark are publicly available: this https URL."
+   },
+   {
+    "cid": 1019,
+    "doc_id": "arxiv:2511.08884",
+    "text": "ir data suits TSFM approaches or whether simpler, cheaper models suffice. We demonstrate that \\Omega stratifies model performance predictably, offering a practical first-pass filter that reduces validation costs while highlighting the need for models that excel on genuinely difficult (low-\\Omega) problems rather than merely optimizing easy ones."
+   },
+   {
+    "cid": 714,
+    "doc_id": "arxiv:2604.23698",
+    "text": "ate that while state-of-the-art models achieve high compilation success, they perform significantly worse under our semantic metric. The best model, Claude-Sonnet-4.5, achieves only 38.9% Testing Accuracy on the full set, given both natural language proof and successor theorems as context, revealing a critical gap in current theorem generation capabilities."
+   },
+   {
+    "cid": 571,
+    "doc_id": "arxiv:2602.11244",
+    "text": "failures along both pathways, with most models falling below chance on the binary and six-way probes that humans solve at 78--100% accuracy. Under assertive prompts, a model's output distribution becomes nearly invariant to whether it is shown a real video or random noise, making visual evidence effectively causally inert. We further carry out mechanistic probes to identify where these failures ar"
+   },
+   {
+    "cid": 188,
+    "doc_id": "arxiv:2512.24562",
+    "text": "om one model generation. HaluNet jointly models token likelihood, predictive entropy, and hidden-state information, allowing probabilistic, distributional, and semantic evidence to inform an answer-level risk score. It is trained with LLM-as-a-Judge labels as scalable weak supervision and evaluated with independent human and multi-judge assessments. Experiments on SQuAD, TriviaQA, and Natural Ques"
+   },
+   {
+    "cid": 703,
+    "doc_id": "arxiv:2509.26076",
+    "text": "As the mathematical capabilities of large language models (LLMs) improve, it becomes increasingly important to evaluate their performance on research-level tasks at the frontier of mathematical knowledge. However, existing benchmarks are limited, as they focus solely on final-answer questions or high-school competition problems. To address this gap, we introduce IMProofBench, a private benchmark c"
+   },
+   {
+    "cid": 572,
+    "doc_id": "arxiv:2602.11244",
+    "text": "ise in the model pipeline and why visual evidence is lost. REVEAL provides a scalable, human-verified framework for moving beyond aggregate scores toward structured, reproducible evaluation of multimodal reliability."
+   },
+   {
+    "cid": 961,
+    "doc_id": "arxiv:2506.08900",
+    "text": "MIRAGE: Multimodal foundation model and benchmark for comprehensive retinal OCT image analysis"
+   },
+   {
+    "cid": 569,
+    "doc_id": "arxiv:2602.11244",
+    "text": "Video-Language Models (VidLMs) achieve strong benchmark scores, yet these scores often hide whether models use the video at all. We show that VidLM failures follow two pathways: some visual signals are never reliably encoded, while others are encoded but overridden by model priors. We introduce REVEAL, a diagnostic stress-test benchmark for quantifying when and why VidLMs under-use visual evidence"
+   },
+   {
+    "cid": 403,
+    "doc_id": "arxiv:2501.17901",
+    "text": "ntation aims to provide richer information than purely sequence-based models and better efficiency than structural ones. Across 132 datasets, including LRGB and five other peptide benchmarks, models using count-based ECFP, Topological Torsion, and RDKit fingerprints with LightGBM achieve state-of-the-art accuracy. Despite encoding only short-range molecular features, these models outperform GNNs a"
+   }
+  ]
+ },
+ {
+  "idx": 1025,
+  "q": "这两种推荐方法分别利用用户的哪类信息来引导推荐过程？",
+  "a": "一种方法从用户历史生成候选集合并在注入阶段把它转成偏好对齐的直觉嵌入，以初始化并引导潜空间推理；另一种方法在冻结推荐器的情况下用组合式请求读取器解析用户的自然语言偏好属性与约束数量，再借候选树前瞻让满足约束的条目保留下来。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 61,
+    "doc_id": "arxiv:2601.02102",
+    "text": "eometric regularization is introduced to couple rendered depth gradients with normal information, supervising Gaussian rotation, scale, and position to improve point cloud and surface accuracy. Experimental results show that the proposed method maintains high rendering quality while significantly improving geometric consistency, providing an effective solution for 3D reconstruction in spatial perc"
+   },
+   {
+    "cid": 209,
+    "doc_id": "arxiv:2512.05648",
+    "text": "asks selected gradients such that target domain examples only update their dedicated parameters. We test SGTM's effectiveness in two applications: removing knowledge of one language from a model trained on a bilingual synthetic dataset, and removing biology knowledge from a model trained on English Wikipedia. In both cases SGTM provides better retain/forget trade-off in the presence of labeling er"
+   },
+   {
+    "cid": 169,
+    "doc_id": "arxiv:2506.07309",
+    "text": "dmit \"I am unsure\". But there are two key factors that make the training highly effective. First, we introduce a dampening prompt \"answer only if you are confident\" to explicitly guide the behavior, without which hallucination remains high as 15%-25%. Second, we leverage simple factual statements, specifically attribute values from knowledge graphs, to help LLMs calibrate the confidence, resulting"
+   },
+   {
+    "cid": 799,
+    "doc_id": "arxiv:2602.07265",
+    "text": "different deployment settings. The proposed method, namely XShare, requires no retraining and dynamically adapts to each batch by maximizing the total gating score of selected experts. It reduces expert activation by up to 30% under standard batching, cuts peak GPU load by up to 3x in expert-parallel deployments, and achieves up to 14% throughput gains in speculative decoding via hierarchical, cor"
+   },
+   {
+    "cid": 476,
+    "doc_id": "arxiv:2507.23115",
+    "text": "Previous work on data privacy in federated learning systems focuses on privacy-preserving operations for data from users who have agreed to share their data for training. However, modern data privacy agreements also empower users to use the system while opting out of sharing their data as desired. When combined with stragglers that arise from heterogeneous device capabilities, the result is missin"
+   },
+   {
+    "cid": 832,
+    "doc_id": "arxiv:2501.05559",
+    "text": "ng methods, and L2-regression, we propose Sequential Fine-tuning with Averaging (SFA), a method that merges currently training models with earlier checkpoints during the course of training. SOTA approaches typically maintain a data buffer of past tasks or impose a penalty at each gradient step. In contrast, our method achieves comparable results without the need to store past data, or multiple cop"
+   },
+   {
+    "cid": 633,
+    "doc_id": "arxiv:2509.14297",
+    "text": "key concept, 2) exploratory transformation, 3) detail-oriented inquiry, and optionally 4) hypotheticality. Further, new metrics are introduced to thoroughly evaluate the efficiency and harmfulness of jailbreak methods. Experiments on the AdvBench dataset across a wide range of models demonstrate HILL's strong generalizability. It achieves top attack success rates on the majority of models and acro"
+   },
+   {
+    "cid": 1097,
+    "doc_id": "arxiv:2610.39180",
+    "text": "ation is that tasks often share subgoals whose completion can be assessed independently of overall task success. We therefore introduce an outcome-grounded subgoal experience that specifies a subgoal, applicability conditions, an adaptable policy, and a verifiable outcome. During execution, applicable experiences guide action generation, while verified outcomes can establish the conditions require"
+   },
+   {
+    "cid": 716,
+    "doc_id": "arxiv:2512.18196",
+    "text": "Although LLMs exhibit strong reasoning capabilities, existing training methods largely depend on outcome-based feedback, which can produce correct answers with flawed reasoning. Prior work introduces supervision on intermediate steps but still lacks guarantees of logical soundness, which is crucial in high-stakes scenarios where logical consistency is paramount. To address this, we propose LogicRe"
+   },
+   {
+    "cid": 472,
+    "doc_id": "arxiv:2503.03684",
+    "text": "central server to crop the gradients that have the l lowest norms and h highest norms. TNBS functions as a screening tool to filter out potential malicious participants whose gradients are far from the honest ones. To promote egalitarian fairness, we adopt the q-fair federated learning (q-FFL). Furthermore, we adopt a differential privacy-based scheme to prevent raw data at local clients from bein"
+   }
+  ]
+ },
+ {
+  "idx": 1026,
+  "q": "两类金融推理方法分别借助什么机制来引导模型的金融判断？",
+  "a": "一类方法通过提示策略并融入语义新闻信息，使 ChatGPT 在推理中给出更可解释的预测并克服行为偏差；另一类方法把经济预测映射到情绪、技术分析和时机等概念并比较重要性，还能在保持整体表现的同时调节模型的风险厌恶、乐观或悲观倾向，以纠正或模拟偏差。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 734,
+    "doc_id": "arxiv:2602.16052",
+    "text": "MoE-Spec: Expert Budgeting for Efficient Speculative Decoding"
+   },
+   {
+    "cid": 188,
+    "doc_id": "arxiv:2512.24562",
+    "text": "om one model generation. HaluNet jointly models token likelihood, predictive entropy, and hidden-state information, allowing probabilistic, distributional, and semantic evidence to inform an answer-level risk score. It is trained with LLM-as-a-Judge labels as scalable weak supervision and evaluated with independent human and multi-judge assessments. Experiments on SQuAD, TriviaQA, and Natural Ques"
+   },
+   {
+    "cid": 953,
+    "doc_id": "arxiv:2512.24013",
+    "text": "g curves into the scanning mechanism of the Mamba State Space Model (SSM) to maximize the preservation of spatial locality in 3D data, a property critical for medical image analysis. We also introduce a novel Hilbert-Mamba Cross-Attention (HMCA) mechanism and a scale-aware decoder to capture fine-grained details. Meanwhile, the prompt enhancement module unifies segmentation masks and their corresp"
+   },
+   {
+    "cid": 169,
+    "doc_id": "arxiv:2506.07309",
+    "text": "dmit \"I am unsure\". But there are two key factors that make the training highly effective. First, we introduce a dampening prompt \"answer only if you are confident\" to explicitly guide the behavior, without which hallucination remains high as 15%-25%. Second, we leverage simple factual statements, specifically attribute values from knowledge graphs, to help LLMs calibrate the confidence, resulting"
+   },
+   {
+    "cid": 261,
+    "doc_id": "arxiv:2511.19566",
+    "text": "s CNNs and well-trained Transformers (which, contrary to existing literature, we find exhibit Lipschitz continuity). This motivates using the locally reconstructive behavior of component subsets to quantify their global importance, via a metric that we term Subset Fidelity. In the uncorrelated features setting, selecting individual components via their Subset Fidelity scores is optimal, which we u"
+   },
+   {
+    "cid": 521,
+    "doc_id": "arxiv:2505.12094",
+    "text": "ing large language models. Theoretical verification shows that AP-Calculus not only extends but can also subsume traditional do-calculus for many practical applications, offering a more direct approach to causal inference in supervised learning contexts."
+   },
+   {
+    "cid": 357,
+    "doc_id": "arxiv:2510.13080",
+    "text": "tions in diffusion models and offer new insights into the investigation of hallucination phenomena in image generation."
+   },
+   {
+    "cid": 700,
+    "doc_id": "arxiv:2509.12603",
+    "text": "ntly reduce token usage and sample passes while maintaining the original performance. Specifically, we propose two complementary methods that can be integrated into a unified EconRL pipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching mechanism designed to mitigate unnecessary token consumption, and (2) Diverse parallel-scaled reinforcement learning (RL) with trainable p"
+   }
+  ]
+ },
+ {
+  "idx": 1027,
+  "q": "检索与重排在工具框架层面和单一嵌入模型层面的整合方式各侧重解决什么瓶颈？",
+  "a": "Rankify 在工具框架层面针对方案分散、缺少统一实现及难以在一致环境中比较评估的问题，把稠密与稀疏检索、先进重排模型、RAG 流程和预检索基准数据纳入同一套模块化工具；E²Rank 在单一嵌入模型层面针对嵌入检索保真度不足与专用重排器成本高的问题，通过列表式排序目标继续训练同一文本嵌入模型，使其同时完成检索与列表式重排并保持低延迟。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 657,
+    "doc_id": "arxiv:2509.08729",
+    "text": "o find a positive coupling between prompt length and score, motivating length-aware judging.\nOur results demonstrate that structure-level search is a reproducible route to stronger single-turn probes and underscore the importance of threshold calibration and cross-model evaluation. Code, configurations, and artifacts are available at this https URL."
+   },
+   {
+    "cid": 951,
+    "doc_id": "arxiv:2512.24013",
+    "text": "Recent studies suggest that Visual Language Models (VLMs) hold great potential for tasks such as automated medical diagnosis. However, processing complex three-dimensional (3D) multimodal medical images poses significant challenges - specifically, the effective integration of complementary information and the occasional oversight of subtle yet critical pathological features. To address these issue"
+   },
+   {
+    "cid": 71,
+    "doc_id": "arxiv:2509.23555",
+    "text": "h questions that explain why 3DGS is increasingly displacing NeRF-based approaches: What technical advantages drive its adoption? How does it adapt to different input modalities and domain-specific constraints? What limitations remain? By systematically comparing domain-specific pipelines, we show that 3DGS balances photorealism, geometric fidelity, and computational efficiency. The survey offers "
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 783,
+    "doc_id": "arxiv:2605.29727",
+    "text": "Bastion: Budget-Aware Speculative Decoding with Tree-structured Block Diffusion Drafting"
+   },
+   {
+    "cid": 193,
+    "doc_id": "arxiv:2611.06168",
+    "text": "ning, where the forget target is a designated visual-to-knowledge association: the model should suppress target-bearing behavior under the designated visual context while preserving access to the same knowledge in permitted contexts. We propose Visual-Keyed Counterfactual Rebinding (VKCR), a parameter-efficient framework for cross-modal association editing. VKCR first localizes the edit to a compa"
+   },
+   {
+    "cid": 981,
+    "doc_id": "arxiv:2511.13889",
+    "text": "ain on a single-task and single dataset models, across diverse hematological tasks, while providing interpretable, morphologically relevant insights at the single-cell level. Our framework establishes a new standard for multi-task and multi-modal digital hematopathology. The code will be made publicly available."
+   },
+   {
+    "cid": 277,
+    "doc_id": "arxiv:2511.09414",
+    "text": "te that PTE achieves an excellent balance between unlearning effectiveness and model utility across multiple general and industrial benchmarks such as CWRU and SCUT-FD."
+   },
+   {
+    "cid": 704,
+    "doc_id": "arxiv:2509.26076",
+    "text": "onsisting of 77 peer-reviewed problems developed by expert mathematicians. Each problem requires a detailed proof and is paired with subproblems that have final answers, supporting both an evaluation by human experts and a large-scale quantitative analysis through automated grading. Furthermore, unlike prior benchmarks, the evaluation setup simulates a realistic research environment: models operat"
+   },
+   {
+    "cid": 705,
+    "doc_id": "arxiv:2509.26076",
+    "text": "e in an agentic framework with tools like web search for literature review and mathematical software such as SageMath. Our results show that current LLMs can already solve a significant percentage of research-level questions. IMProofBench will continue to evolve as a dynamic benchmark in collaboration with the mathematical community, ensuring its relevance for evaluating the next generation of LLM"
+   }
+  ]
+ },
+ {
+  "idx": 1028,
+  "q": "多模块检索增强生成与检索后可信响应框架分别把什么信号作为决策依据？",
+  "a": "MMOA-RAG 把最终答案的 F1 分数等作为统一奖励，让查询改写、检索、文档过滤和答案生成等组件作为协同强化学习代理朝同一目标优化；BRIDGE 则用软偏置自适应加权知识收集与最大软偏置决策树，评估内外部知识并选择信任内部、信任外部或拒答等响应策略。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 110,
+    "doc_id": "arxiv:2511.14460",
+    "text": "ectiveness of our proposed methods and framework."
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   },
+   {
+    "cid": 1107,
+    "doc_id": "arxiv:2603.26177",
+    "text": "f pretraining knowledge, we introduce a random feedback control in which hit/miss labels are permuted. Under this control, the performance gain disappears, indicating that the observed improvement depends on the structure of the feedback signal ($+13.0$ hits, $p = 0.003$). We further examine how model capability affects feedback utilization. Upgrading from Claude Sonnet 4.5 to 4.6 reduces gene hal"
+   },
+   {
+    "cid": 572,
+    "doc_id": "arxiv:2602.11244",
+    "text": "ise in the model pipeline and why visual evidence is lost. REVEAL provides a scalable, human-verified framework for moving beyond aggregate scores toward structured, reproducible evaluation of multimodal reliability."
+   },
+   {
+    "cid": 31,
+    "doc_id": "arxiv:2507.14501",
+    "text": "Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey"
+   },
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 1144,
+    "doc_id": "arxiv:2509.25080",
+    "text": "ut but also the regression model's prediction, providing a task-aware reliability score. Across numerous scientific datasets, including PDE datasets, satellite imagery and brain tumor segmentation, we show that this likelihood strongly correlates with prediction error. Our work provides a foundational step towards building a verifiable 'certificate of trust', thereby offering a practical tool for "
+   },
+   {
+    "cid": 587,
+    "doc_id": "arxiv:2602.08607",
+    "text": "VocalNet-MDM: Accelerating Streaming Speech LLM via Self-Distilled Masked Diffusion Modeling"
+   },
+   {
+    "cid": 166,
+    "doc_id": "arxiv:2511.09539",
+    "text": "with predictions. Experiments across benchmarks show that long-context synthesis can improve verification in base instruction-tuned models, particularly when augmenting existing human-written datasets. Moreover, synthesis enhances explanation quality, even when verification scores do not improve, underscoring its potential to strengthen both performance and explainability."
+   }
+  ]
+ },
+ {
+  "idx": 1029,
+  "q": "长链思维成本控制中 token 作用机制与任务级推理模式选择分别提供什么着力点？",
+  "a": "在 token 层面，CoT 中只有保存中间结果的 token 对性能起关键作用，保留这些 token 即可达到相近表现，中间结果也可改用潜在形式存储，随机改动其值还会连带改变后续 CoT 与最终答案，因此可聚焦于承载中间结果的部分；在任务层面，可先用监督微调赋予长短链能力，再以结合题目复杂度的自适应组奖励和基于 logit 的模式切换损失进行强化学习，使模型自主选择短链或长链推理。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 803,
+    "doc_id": "arxiv:2612.32635",
+    "text": "ivation footprint}---how many distinct experts its tokens route to---because the grouped expert GEMM pays for every activated expert, not per token. A token-count model therefore mis-prices width and mis-ranks tree shapes under load. Measuring the footprint directly inside a production stack (SGLang), a single footprint term lifts within-operating-point cost-model \\Rsq from \nto  and collapses the "
+   },
+   {
+    "cid": 755,
+    "doc_id": "arxiv:2602.07223",
+    "text": "ation and computes attention only over these entries when drafting subsequent tokens. This not only improves the draft token acceptance rate but also incurs low KV selection overhead, thereby improving decoding throughput. Vegas achieves a 1.25\\times-2.81\\times speedup in decoding throughput over default vLLM and a 1.15\\times-1.29\\times speedup over state-of-the-art sparse attention-based self-spe"
+   },
+   {
+    "cid": 738,
+    "doc_id": "arxiv:2509.18362",
+    "text": "FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction"
+   },
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 140,
+    "doc_id": "arxiv:2610.33012",
+    "text": "nsistency in agent behavior across executions. Separately, agent behavior is analyzed either at the token level using probability distributions or at the single-response level using semantic clustering, but neither captures how inconsistency propagates across future turns of a trajectory. We introduce Recursive Semantic Divergence (RSD), a trajectory-level consistency metric adapted from bisimulat"
+   },
+   {
+    "cid": 1112,
+    "doc_id": "arxiv:2602.10576",
+    "text": "gorously enforces hierarchical physical validity while simultaneously applying fine-grained, token-level penalties to suppress redundant structures. Consequently, PiT-PO aligns LLM to produce equations that are both scientifically consistent and structurally parsimonious. Empirically, PiT-PO achieves state-of-the-art performance on standard benchmarks and successfully discovers novel turbulence mo"
+   },
+   {
+    "cid": 721,
+    "doc_id": "arxiv:2501.12162",
+    "text": "loys a speculation-and-selection scheme that first constructs candidate token trees for each request and then dynamically selects tokens to meet individual SLO constraints while optimizing throughput. Comprehensive evaluations demonstrate that AdaServe achieves up to 73% higher SLO attainment and 74% higher goodput compared to state-of-the-art systems. These results underscore AdaServe's potential"
+   },
+   {
+    "cid": 598,
+    "doc_id": "arxiv:2604.15383",
+    "text": "ing method for unified LALMs that mitigates this effect at inference time. TCD constructs a temporally blurred slow-path view by smoothing the input waveform and re-encoding it, then contrasts next-token logits from the original and slow-path views. The contrastive signal is applied as a token-level logit update restricted to a small candidate set. A self-normalized stability score sets the blur w"
+   },
+   {
+    "cid": 782,
+    "doc_id": "arxiv:2610.20865",
+    "text": "onal on the speculative cost per emitted token staying below the matched target-only cost."
+   },
+   {
+    "cid": 767,
+    "doc_id": "arxiv:2508.04462",
+    "text": "Speculative decoding (SD), where an extra draft model first provides multiple draft tokens and the original target model then verifies these tokens in parallel, has shown great power for LLM inference acceleration. However, existing SD methods must adhere to the 'draft-then-verify' paradigm, which forces drafting and verification processes to execute sequentially during SD, resulting in inefficien"
+   }
+  ]
+ },
+ {
+  "idx": 1030,
+  "q": "RAG应如何调整检索知识与模型内部知识的使用以保持有效性？",
+  "a": "应把检索用于模型单独难以处理的问题，同时识别并剪除模型已掌握问题所对应的冗余语料：前者可由RAG补足并带来增益，后者通过Mastery-Score剪枝后主要依靠模型内部知识，并借助Query Router与Noise-Tolerant Tuning减少无关文档干扰，从而在不损害性能的情况下降低检索负担。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 830,
+    "doc_id": "arxiv:2501.05559",
+    "text": "Soup to go: mitigating forgetting during continual learning with model averaging"
+   },
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 884,
+    "doc_id": "arxiv:2612.38495",
+    "text": "tinual learning should be compared at matched adaptation strength."
+   },
+   {
+    "cid": 904,
+    "doc_id": "arxiv:2507.12297",
+    "text": "favorable continual learning performance across multiple downstream datasets, validating its effectiveness in dynamic scenarios."
+   },
+   {
+    "cid": 477,
+    "doc_id": "arxiv:2507.23115",
+    "text": "g data from a variety of sources that introduces bias and degrades model performance. In this paper, we present FLOSS, a system that mitigates the impacts of such missing data on federated learning in the presence of stragglers and user opt-out, and empirically demonstrate its performance in simulations."
+   },
+   {
+    "cid": 571,
+    "doc_id": "arxiv:2602.11244",
+    "text": "failures along both pathways, with most models falling below chance on the binary and six-way probes that humans solve at 78--100% accuracy. Under assertive prompts, a model's output distribution becomes nearly invariant to whether it is shown a real video or random noise, making visual evidence effectively causally inert. We further carry out mechanistic probes to identify where these failures ar"
+   },
+   {
+    "cid": 166,
+    "doc_id": "arxiv:2511.09539",
+    "text": "with predictions. Experiments across benchmarks show that long-context synthesis can improve verification in base instruction-tuned models, particularly when augmenting existing human-written datasets. Moreover, synthesis enhances explanation quality, even when verification scores do not improve, underscoring its potential to strengthen both performance and explainability."
+   },
+   {
+    "cid": 856,
+    "doc_id": "arxiv:2509.13211",
+    "text": "Continual learning is an essential capability of human cognition, yet it poses significant challenges for current deep learning models. The primary issue is that new knowledge can interfere with previously learned information, causing the model to forget earlier knowledge in favor of the new, a phenomenon known as catastrophic forgetting. Although large pre-trained models can partially mitigate fo"
+   },
+   {
+    "cid": 308,
+    "doc_id": "arxiv:2505.03802",
+    "text": "el while maintaining the memory footprint of the 4-bit setting."
+   }
+  ]
+ },
+ {
+  "idx": 1031,
+  "q": "越狱提示研究与SACD在LLM偏见问题上分别发挥什么作用？",
+  "a": "越狱提示研究用于探查模型的隐藏偏见及对抗偏见诱导攻击的鲁棒性，实验显示模型仍可被操纵而生成有偏见或不适当的回答；SACD则针对决策中的单种和多种认知偏见，通过偏见判定、分析和去偏的迭代提示修正提高可靠性，二者体现暴露脆弱性与实施去偏的互补作用。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 649,
+    "doc_id": "arxiv:2605.13334",
+    "text": "LLM-Based Persuasion Enables Guardrail Override in Frontier LLMs"
+   },
+   {
+    "cid": 659,
+    "doc_id": "arxiv:2509.08000",
+    "text": "The release of open-weight large language models (LLMs) creates a tension between advancing accessible research and preventing misuse, such as malicious fine-tuning to elicit harmful content. Current safety measures struggle to preserve the general capabilities of the LLM while resisting a determined adversary with full access to the model's weights and architecture, who can use full-parameter fin"
+   },
+   {
+    "cid": 715,
+    "doc_id": "arxiv:2512.18196",
+    "text": "LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision"
+   },
+   {
+    "cid": 658,
+    "doc_id": "arxiv:2509.08000",
+    "text": "AntiDote: Bi-level Adversarial Training for Tamper-Resistant LLMs"
+   },
+   {
+    "cid": 640,
+    "doc_id": "arxiv:2505.13527",
+    "text": "Logic Jailbreak: Efficiently Unlocking LLM Safety Restrictions Through Formal Logical Expression"
+   },
+   {
+    "cid": 722,
+    "doc_id": "arxiv:2501.12162",
+    "text": "to enhance the efficiency and adaptability of LLM deployments across varied application scenarios."
+   },
+   {
+    "cid": 793,
+    "doc_id": "arxiv:2504.06419",
+    "text": "SPIRe: Boosting LLM Inference Throughput with Speculative Decoding"
+   },
+   {
+    "cid": 186,
+    "doc_id": "arxiv:2512.24562",
+    "text": "HaluNet: Learning Hallucination Risk from Internal Signals in LLM Question Answering"
+   },
+   {
+    "cid": 106,
+    "doc_id": "arxiv:2511.14460",
+    "text": "Agent-R1: Training Powerful LLM Agents with End-to-End Reinforcement Learning"
+   },
+   {
+    "cid": 1109,
+    "doc_id": "arxiv:2602.10576",
+    "text": "LLM-Based Scientific Equation Discovery via Physics-Informed Token-Regularized Policy Optimization"
+   }
+  ]
+ },
+ {
+  "idx": 1032,
+  "q": "激活空间 steering vector 注入与长短自适应组奖励结合 logit 推理模式切换损失的训练方法，在引导模型产生推理链的方式上有何不同？",
+  "a": "steering vector 注入是在推理阶段把由语言模型激活导出的向量注入模型，以激活空间干预诱导链式推理而无需自然语言提示；Adaptive Deep Reasoning 方法先通过监督微调赋予长短链能力，再用强化学习结合长短自适应组奖励与 logit 推理模式切换损失，使模型根据问题复杂度选择短链或长链。两者触发推理的机制不同：前者是推理时激活干预，后者是训练时奖励与模式切换损失驱动的自适应选择。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 795,
+    "doc_id": "arxiv:2504.06419",
+    "text": "ntroduce SPIRe, a draft model that combines static sparse attention, pruned initialization, and feedback memory to increase the modeled throughput of speculative decoding by over 100% compared to speculation with a much smaller draft model and by over 35% compared to the strong baseline of sparse self-speculation. Our approach is particularly effective when context lengths vary significantly acros"
+   },
+   {
+    "cid": 754,
+    "doc_id": "arxiv:2602.07223",
+    "text": "ossless manner. However, they rely on a standalone KV selection algorithm to select the KV entries used for drafting and overlook the fact that the criticality of each KV entry is inherently computed during verification. In this paper, we propose Vegas, a self-speculative decoding method with verification-guided sparse attention. Vegas identifies critical KV cache entries as a byproduct of verific"
+   },
+   {
+    "cid": 256,
+    "doc_id": "arxiv:2503.11127",
+    "text": "eventing developers from easily controlling model behavior and capabilities. The use of Sparse Autoencoders (SAEs) has recently emerged as a potential method of unraveling representations of concepts in LLMs internals, and has allowed developers to steer model outputs by directly modifying the hidden activations. In this paper, we use SAEs to identify unwanted concepts from the Weapons of Mass Des"
+   },
+   {
+    "cid": 739,
+    "doc_id": "arxiv:2509.18362",
+    "text": "As large language models (LLMs) become increasingly powerful, the sequential nature of autoregressive generation creates a fundamental throughput bottleneck that limits the practical deployment. While Multi-Token Prediction (MTP) has demonstrated remarkable benefits for model training efficiency and performance, its inherent potential for inference acceleration remains largely unexplored. This pap"
+   },
+   {
+    "cid": 582,
+    "doc_id": "arxiv:2601.23149",
+    "text": "that supervised fine-tuning reduces misleading susceptibility while decode-time steering reveals controllable hidden-state directions."
+   },
+   {
+    "cid": 598,
+    "doc_id": "arxiv:2604.15383",
+    "text": "ing method for unified LALMs that mitigates this effect at inference time. TCD constructs a temporally blurred slow-path view by smoothing the input waveform and re-encoding it, then contrasts next-token logits from the original and slow-path views. The contrastive signal is applied as a token-level logit update restricted to a small candidate set. A self-normalized stability score sets the blur w"
+   },
+   {
+    "cid": 257,
+    "doc_id": "arxiv:2503.11127",
+    "text": "truction Proxy (WMDP) dataset within gemma-2-2b internals and use feature steering to reduce the model's ability to answer harmful questions while retaining its performance on harmless queries. Our results bring back optimism to the viability of SAE-based explicit knowledge unlearning techniques."
+   },
+   {
+    "cid": 562,
+    "doc_id": "arxiv:2510.00705",
+    "text": "LM's intrinsic uncertainty as proactive guidance. Our core insight is that a model's uncertainty decreases when provided with relevant visual information. We introduce a unified mechanism that scores candidate visual inputs by response uncertainty, enabling the model to autonomously focus on the most informative data. We apply this simple principle to three challenging visual tasks: Visual Search,"
+   },
+   {
+    "cid": 700,
+    "doc_id": "arxiv:2509.12603",
+    "text": "ntly reduce token usage and sample passes while maintaining the original performance. Specifically, we propose two complementary methods that can be integrated into a unified EconRL pipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching mechanism designed to mitigate unnecessary token consumption, and (2) Diverse parallel-scaled reinforcement learning (RL) with trainable p"
+   }
+  ]
+ },
+ {
+  "idx": 1033,
+  "q": "CoT-RAG与CoT-Evo在利用检索知识改进思维链时分别作用于哪个环节？",
+  "a": "CoT-RAG在推理生成阶段用知识图谱调制思维链生成，并检索子案例和子描述；CoT-Evo则在构建和演化推理轨迹的数据阶段加入自动检索的领域知识，再用于微调小模型。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 556,
+    "doc_id": "arxiv:2506.13589",
+    "text": "Multimodal Large Language Models (MLLMs) perform well in video understanding but degrade on long videos due to fixed-length context and weak long-term dependency modeling. Retrieval-Augmented Generation (RAG) can expand knowledge dynamically, yet existing video RAG schemes adopt fixed retrieval paradigms that ignore query difficulty. This uniform design causes redundant computation and latency for"
+   },
+   {
+    "cid": 557,
+    "doc_id": "arxiv:2506.13589",
+    "text": "simple queries, while coarse retrieval for complex, multi-hop reasoning can miss key information. Such single-step retrieval severely limits the trade-off between efficiency and cognitive depth. We propose AdaVideoRAG, an adaptive RAG framework for long-video understanding. A lightweight intent classifier dynamically selects suitable retrieval schemes according to query complexity from the simples"
+   },
+   {
+    "cid": 700,
+    "doc_id": "arxiv:2509.12603",
+    "text": "ntly reduce token usage and sample passes while maintaining the original performance. Specifically, we propose two complementary methods that can be integrated into a unified EconRL pipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching mechanism designed to mitigate unnecessary token consumption, and (2) Diverse parallel-scaled reinforcement learning (RL) with trainable p"
+   },
+   {
+    "cid": 1081,
+    "doc_id": "arxiv:2602.08167",
+    "text": "Embodied Chain-of-Thought (CoT) reasoning has significantly enhanced Vision-Language-Action (VLA) models, yet current methods rely on rigid templates to specify reasoning primitives (e.g., objects in the scene, high-level plans, structural affordances). These templates can force policies to process irrelevant information that distracts from critical action-prediction signals. This creates a bottle"
+   },
+   {
+    "cid": 225,
+    "doc_id": "arxiv:2601.10810",
+    "text": "transition: the model achieves near-zero retention of targeted factual associations (Accuracy < 7%) while exhibiting changes consistent with an emergent \"structural crystallization\" effect. Empirical analysis on GSM8K reveals that the \"metabolized\" model spontaneously adopts chain-of-thought (CoT) scaffolding, which we interpret as compensating for the loss of direct associative recall (shifting f"
+   },
+   {
+    "cid": 698,
+    "doc_id": "arxiv:2509.12603",
+    "text": "Large Language Models (LLMs) have recently advanced the field of Automated Theorem Proving (ATP), attaining substantial performance gains through widely adopted test-time scaling strategies, notably reflective Chain-of-Thought (CoT) reasoning and increased sampling passes. However, they both introduce significant computational overhead for inference. Moreover, existing cost analyses typically regu"
+   },
+   {
+    "cid": 685,
+    "doc_id": "arxiv:2503.03205",
+    "text": "nd long-term coherence in proof generation, with which past methods struggle. We do this by leveraging emergent formal reasoning ability in Long CoT using our novel LoT-Transfer Learning training-inference pipeline. Extensive experiments show that our framework achieves a 61.07% accuracy rate on the Lean4 version of the MiniF2F-Test dataset, largely outperforming GPT-4 (22.95%), single-agent tree "
+   },
+   {
+    "cid": 893,
+    "doc_id": "arxiv:2502.17920",
+    "text": "without catastrophic forgetting, without requiring any module selection or fusion at inference. The core of C-LoRA is a learnable routing matrix R that explicitly controls how each rank-one subspace contributes to the weight update. This matrix is decomposed into a stability component (R_base), which preserves knowledge from prior tasks, and a plasticity component (R_delta), which drives adaptatio"
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 686,
+    "doc_id": "arxiv:2503.03205",
+    "text": "search (InternLM-Step-Prover, 50.70%), and whole-proof generation (Godel-Prover, 55.33%) baselines. Furthermore, our findings highlight the potential of combining Long CoT with formal verification for a more insightful generation in a broader perspective."
+   }
+  ]
+ },
+ {
+  "idx": 1034,
+  "q": "CoR与多位乘法和动态规划任务上的CoT token作用分析在推理过程的组织方式上有何不同？",
+  "a": "CoR把自然语言推理、算法推理和符号推理等多种范式整合到统一框架中，生成多个候选答案后综合；多位乘法和动态规划任务上的分析则发现CoT token可能类似计算机程序变量，保留中间结果token即可接近原性能，潜在形式存储也不影响结果。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 700,
+    "doc_id": "arxiv:2509.12603",
+    "text": "ntly reduce token usage and sample passes while maintaining the original performance. Specifically, we propose two complementary methods that can be integrated into a unified EconRL pipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching mechanism designed to mitigate unnecessary token consumption, and (2) Diverse parallel-scaled reinforcement learning (RL) with trainable p"
+   },
+   {
+    "cid": 225,
+    "doc_id": "arxiv:2601.10810",
+    "text": "transition: the model achieves near-zero retention of targeted factual associations (Accuracy < 7%) while exhibiting changes consistent with an emergent \"structural crystallization\" effect. Empirical analysis on GSM8K reveals that the \"metabolized\" model spontaneously adopts chain-of-thought (CoT) scaffolding, which we interpret as compensating for the loss of direct associative recall (shifting f"
+   },
+   {
+    "cid": 1081,
+    "doc_id": "arxiv:2602.08167",
+    "text": "Embodied Chain-of-Thought (CoT) reasoning has significantly enhanced Vision-Language-Action (VLA) models, yet current methods rely on rigid templates to specify reasoning primitives (e.g., objects in the scene, high-level plans, structural affordances). These templates can force policies to process irrelevant information that distracts from critical action-prediction signals. This creates a bottle"
+   },
+   {
+    "cid": 698,
+    "doc_id": "arxiv:2509.12603",
+    "text": "Large Language Models (LLMs) have recently advanced the field of Automated Theorem Proving (ATP), attaining substantial performance gains through widely adopted test-time scaling strategies, notably reflective Chain-of-Thought (CoT) reasoning and increased sampling passes. However, they both introduce significant computational overhead for inference. Moreover, existing cost analyses typically regu"
+   },
+   {
+    "cid": 749,
+    "doc_id": "arxiv:2606.03819",
+    "text": "One-shot block drafters for speculative decoding generate the full draft in a single forward pass, achieving strong throughput by eliminating sequential token generation. However, they predict each draft token conditioned only on the prefix context, with no dependence on previously drafted tokens. This non-autoregressive conditioning causes the drafter's distribution to diverge from the verifier's"
+   },
+   {
+    "cid": 741,
+    "doc_id": "arxiv:2509.18362",
+    "text": "across multiple recursive draft steps. By integrating language-aware dynamic vocabulary compression into the MTP head, we further reduce computational overhead in the drafting process. Experimental results across seven diverse benchmarks demonstrate that FastMTP achieves an average of 2.03x speedup compared to standard next token prediction with lossless output quality, outperforming vanilla MTP b"
+   },
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 759,
+    "doc_id": "arxiv:2612.38485",
+    "text": "optimal, since the ranking of candidates at each position remains the same regardless of the preceding token. We observe that recent block diffusion drafters include modules that score adjacent token pairs, and these scores can serve as a first-order approximate conditional probability that ranks candidates more accurately. Based on this observation, we propose PASTree, a training-free, pairwise-s"
+   },
+   {
+    "cid": 784,
+    "doc_id": "arxiv:2605.29727",
+    "text": "Block-diffusion drafters have recently shown strong potential for speculative decoding by predicting multiple future-token distributions in a single forward pass. To exploit these parallel predictions, tree-based verification can check multiple plausible continuations instead of committing to a single greedy draft path, often increasing the number of accepted tokens per decoding cycle. However, ex"
+   },
+   {
+    "cid": 598,
+    "doc_id": "arxiv:2604.15383",
+    "text": "ing method for unified LALMs that mitigates this effect at inference time. TCD constructs a temporally blurred slow-path view by smoothing the input waveform and re-encoding it, then contrasts next-token logits from the original and slow-path views. The contrastive signal is applied as a token-level logit update restricted to a small candidate set. A self-normalized stability score sets the blur w"
+   }
+  ]
+ },
+ {
+  "idx": 1035,
+  "q": "对基于 FOMC 文本的货币政策预测，模型评估应如何衡量 LLM 输出的重复一致性与结构化经济指标和文本信号的融合效果？",
+  "a": "金融与会计任务的重复运行显示，LLM 输出一致性随任务而变，复杂任务波动更大，而将多次运行结果简单聚合可显著提高一致性；基于 FOMC 文本的货币政策预测实验则表明，混合模型优于单模态基线，其中文本稀疏特征与经济指标结合表现最佳，同时需考虑可解释性。评估时应同时考察重复稳定性与多模态融合的效果及解释性。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 722,
+    "doc_id": "arxiv:2501.12162",
+    "text": "to enhance the efficiency and adaptability of LLM deployments across varied application scenarios."
+   },
+   {
+    "cid": 138,
+    "doc_id": "arxiv:2610.33012",
+    "text": "Recursive Semantic Divergence for LLM Agent Consistency"
+   },
+   {
+    "cid": 690,
+    "doc_id": "arxiv:2505.24264",
+    "text": ", this paper investigates strategies to (1) alleviate semantic loss during autoformalisation, (2) efficiently identify and correct syntactic errors in logical representations, (3) explicitly use logical expressions to guide LLMs in generating structured proof sketches, and (4) increase LLMs' capacity of interpreting TP's feedback for iterative refinement. Our empirical results on e-SNLI, QASC and "
+   },
+   {
+    "cid": 738,
+    "doc_id": "arxiv:2509.18362",
+    "text": "FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction"
+   },
+   {
+    "cid": 739,
+    "doc_id": "arxiv:2509.18362",
+    "text": "As large language models (LLMs) become increasingly powerful, the sequential nature of autoregressive generation creates a fundamental throughput bottleneck that limits the practical deployment. While Multi-Token Prediction (MTP) has demonstrated remarkable benefits for model training efficiency and performance, its inherent potential for inference acceleration remains largely unexplored. This pap"
+   },
+   {
+    "cid": 168,
+    "doc_id": "arxiv:2506.07309",
+    "text": "Can we teach Large Language Models (LLMs) to refrain from hallucinating factual statements? In this paper we present a fine-tuning strategy that we call ConfQA, which can reduce hallucination rate from 20-40% to under 5% across multiple factuality benchmarks. The core idea is simple: when the LLM answers a question correctly, it is trained to continue with the answer; otherwise, it is trained to a"
+   },
+   {
+    "cid": 169,
+    "doc_id": "arxiv:2506.07309",
+    "text": "dmit \"I am unsure\". But there are two key factors that make the training highly effective. First, we introduce a dampening prompt \"answer only if you are confident\" to explicitly guide the behavior, without which hallucination remains high as 15%-25%. Second, we leverage simple factual statements, specifically attribute values from knowledge graphs, to help LLMs calibrate the confidence, resulting"
+   },
+   {
+    "cid": 1110,
+    "doc_id": "arxiv:2602.10576",
+    "text": "Symbolic regression aims to distill mathematical equations from observational data. Recent approaches have successfully leveraged Large Language Models (LLMs) to generate equation hypotheses, capitalizing on their vast pre-trained scientific priors. However, existing frameworks predominantly treat the LLM as a static generator, relying on prompt-level guidance to steer exploration. This paradigm f"
+   },
+   {
+    "cid": 715,
+    "doc_id": "arxiv:2512.18196",
+    "text": "LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision"
+   },
+   {
+    "cid": 691,
+    "doc_id": "arxiv:2505.24264",
+    "text": "WorldTree using different LLMs demonstrate that the proposed strategies yield significant improvements in autoformalisation (+18.46%, +34.2%, +39.77%) and explanation refinement (+29.5%, +51.5%, +41.25%) over the state-of-the-art model. Moreover, we show that specific interventions on the hybrid LLM-TP architecture can substantially improve efficiency, drastically reducing the number of iterations"
+   }
+  ]
+ },
+ {
+  "idx": 1036,
+  "q": "LRanker与Constella分别通过什么计算机制应对大规模候选检索的开销？",
+  "a": "LRanker用K-means候选聚合编码器压缩候选表示并以缓存候选嵌入的内积评分处理海量候选，同时用图式测试时缩放把额外推理分配给分区条件查询嵌入；Constella保持已建的Stella索引，提供较小的Constella Nano和基于学习查找表且不运行神经网络的Constella Zero查询编码器，按请求选择以降低查询编码与搜索开销。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 118,
+    "doc_id": "arxiv:2611.03551",
+    "text": "st discover acceptance criteria, data permissions, and hardware constraints in the discovery phase, then plan and execute a post-training recipe in the delivery phase. Across 15 models, the strongest discover over 80% of withheld requirements and open-weight models discover 40-50%; in the delivery phase, only 25% of runs across eight coding-agent configurations pass all acceptance criteria. We ide"
+   },
+   {
+    "cid": 199,
+    "doc_id": "arxiv:2610.05401",
+    "text": "(AVCE), a framework that grounds erasure in the model's latent representations. AVCE audits the embedding neighborhood of each concept and condenses the discovered vulnerable directions into an anchor at the weakest geometric point. It edits cross-attention and self-attention projections in closed form at this anchor, then fine-tunes the two pathways with pathway-level auditing losses, using ortho"
+   },
+   {
+    "cid": 335,
+    "doc_id": "arxiv:2512.11464",
+    "text": "or narrowing the gap between multimodal understanding and generation."
+   },
+   {
+    "cid": 196,
+    "doc_id": "arxiv:2610.05401",
+    "text": "No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models"
+   },
+   {
+    "cid": 331,
+    "doc_id": "arxiv:2512.11464",
+    "text": "Exploring MLLM-Diffusion Information Transfer with MetaCanvas"
+   },
+   {
+    "cid": 247,
+    "doc_id": "arxiv:2512.07374",
+    "text": "ull retraining or access to internal parameters."
+   },
+   {
+    "cid": 500,
+    "doc_id": "arxiv:2505.14825",
+    "text": "lete datasets. Notably, ACI does not require observations of candidate causes, which is a key advantage since potential drivers are often unknown or unmeasured. The effectiveness of ACI is demonstrated by complex dynamical systems showcasing intermittency and extreme events."
+   },
+   {
+    "cid": 82,
+    "doc_id": "arxiv:2603.09968",
+    "text": "https URL ."
+   },
+   {
+    "cid": 116,
+    "doc_id": "arxiv:2611.03551",
+    "text": "Can LLM Agents Be Forward-Deployed Engineers? Requirement Discovery and Delivery for Enterprise Text-to-SQL"
+   },
+   {
+    "cid": 776,
+    "doc_id": "arxiv:2611.18963",
+    "text": "outer delivers 1.95x and 1.55x the throughput of the same baseline on SPROUT and OlympiadBench, respectively, while sending only 47% and 39% of the queries to the cloud."
+   }
+  ]
+ },
+ {
+  "idx": 1037,
+  "q": "MCBench与LexInstructEval分别通过什么机制实现细粒度指令遵循的客观评测？",
+  "a": "MCBench要求模型严格按步骤执行字符串匹配NLP指标，并用并行参考代码、三种指标和三种变体对输出进行确定性核验；LexInstructEval用形式化规则语法把复杂指令拆成<Procedure, Relation, Value>三元组，经多阶段人工参与管线生成数据并由透明程序化引擎验证。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 130,
+    "doc_id": "arxiv:2508.20453",
+    "text": "for complex objectives, ground responses in intermediate tool outputs, and orchestrate cross-domain workflows - capabilities not adequately evaluated by existing benchmarks that rely on explicit tool specifications, shallow few-step workflows, and isolated domain operations. We propose a multi-faceted evaluation framework covering tool-level schema understanding and usage, trajectory-level plannin"
+   },
+   {
+    "cid": 131,
+    "doc_id": "arxiv:2508.20453",
+    "text": "ng, and task completion. Experiments on 20 advanced LLMs reveal persistent challenges in MCP-Bench. Code and data: this https URL."
+   },
+   {
+    "cid": 129,
+    "doc_id": "arxiv:2508.20453",
+    "text": "ific computing, and academic search. Unlike prior API-based benchmarks, each MCP server provides a set of complementary tools designed to work together, enabling the construction of authentic, multi-step tasks with rich input-output coupling. Tasks in MCP-Bench test agents' ability to retrieve relevant tools from fuzzy instructions without explicit tool names, plan multi-hop execution trajectories"
+   },
+   {
+    "cid": 1129,
+    "doc_id": "arxiv:2511.10833",
+    "text": "diagnostic testbed that bridges symbolic reasoning with geometric reconstruction, enabling principled benchmarking of progress in compositional generalization, data-driven scientific induction, and geometry-aware reasoning with LLMs. We release the code here: this https URL"
+   },
+   {
+    "cid": 704,
+    "doc_id": "arxiv:2509.26076",
+    "text": "onsisting of 77 peer-reviewed problems developed by expert mathematicians. Each problem requires a detailed proof and is paired with subproblems that have final answers, supporting both an evaluation by human experts and a large-scale quantitative analysis through automated grading. Furthermore, unlike prior benchmarks, the evaluation setup simulates a realistic research environment: models operat"
+   },
+   {
+    "cid": 806,
+    "doc_id": "arxiv:2509.20416",
+    "text": "FastEagle: Cascaded Drafting for Accelerating Speculative Decoding"
+   },
+   {
+    "cid": 1134,
+    "doc_id": "arxiv:2605.30329",
+    "text": "Autonomous AI research agents aim to speed up scientific discovery by automating the research pipeline from hypothesis generation to peer review. However, existing benchmarks rarely test a fundamental bottleneck whether LLMs can judge the methodological viability of a research idea \ninvesting time and computational resources. Without a reliable ``first-gate'' filter, autonomous agents risk scaling"
+   },
+   {
+    "cid": 226,
+    "doc_id": "arxiv:2601.10810",
+    "text": "rom O(1) recall to O(N) reasoning). While the causal mechanism underlying this behavioral shift requires further investigation, our findings provide a dynamic weight-level counterpart to architectural innovations like DeepSeek's Engram, paving the way for modular \"Neural CPU + Symbolic RAM\" architectures."
+   },
+   {
+    "cid": 105,
+    "doc_id": "arxiv:2606.06399",
+    "text": "cts, separate model performance patterns, and reveal task-dependent effects of agent design."
+   },
+   {
+    "cid": 1127,
+    "doc_id": "arxiv:2511.10833",
+    "text": "tation forms. Each task includes ground-truth equations, variable semantics, and synthetically sampled three dimensional data. Unlike prior SR datasets, our tasks reflect surface-level structure, resist LLM memorization through novel symbolic compositions, and are grounded in scientific domains such as fluid dynamics, robotics, electromagnetics, and geometry. To evaluate equation discovery quality"
+   }
+  ]
+ },
+ {
+  "idx": 1038,
+  "q": "Token Democracy与Towards Alignment-Centric Paradigm综述对通过指令微调实现可靠对齐分别侧重什么？",
+  "a": "Token Democracy认为Transformer对所有token一视同仁，使安全指令没有特权地位并与对抗输入竞争，因而提示或微调只能形成偏好而非硬约束；Towards Alignment-Centric Paradigm综述把指令微调视为对齐的关键技术，汇总数据构建、全参及参数高效微调和评测路径，并主张融合数据、算法与人类反馈。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1112,
+    "doc_id": "arxiv:2602.10576",
+    "text": "gorously enforces hierarchical physical validity while simultaneously applying fine-grained, token-level penalties to suppress redundant structures. Consequently, PiT-PO aligns LLM to produce equations that are both scientifically consistent and structurally parsimonious. Empirically, PiT-PO achieves state-of-the-art performance on standard benchmarks and successfully discovers novel turbulence mo"
+   },
+   {
+    "cid": 767,
+    "doc_id": "arxiv:2508.04462",
+    "text": "Speculative decoding (SD), where an extra draft model first provides multiple draft tokens and the original target model then verifies these tokens in parallel, has shown great power for LLM inference acceleration. However, existing SD methods must adhere to the 'draft-then-verify' paradigm, which forces drafting and verification processes to execute sequentially during SD, resulting in inefficien"
+   },
+   {
+    "cid": 566,
+    "doc_id": "arxiv:2501.08326",
+    "text": "., boxes or masks) and simultaneously incorporated into the text prompt to specify the target, establishing a direct connection between visual and text tokens. To further support robust video understanding without requiring tracklets, we introduce an auxiliary task that guides Token Mark by leveraging the consistency of the tokens, enabling stable region interpretation across the video. Additional"
+   },
+   {
+    "cid": 958,
+    "doc_id": "arxiv:2603.27176",
+    "text": "rst, learnable anomaly-aware tokens (<Ano>) encourage the model to focus on abnormal regions and build more discriminative lesion centered representations. Second, inter image difference tokens (<Diff>) explicitly encode temporal changes between studies, allowing the model to distinguish worsening, improvement, and stability in disease burden. Finally, a dedicated explainability stage trains the m"
+   },
+   {
+    "cid": 1111,
+    "doc_id": "arxiv:2602.10576",
+    "text": "ails to update the model's internal representations based on search feedback, often yielding physically inconsistent or mathematically redundant expressions. In this work, we propose PiT-PO (Physics-informed Token-regularized Policy Optimization), a unified framework that evolves the LLM into an adaptive generator via reinforcement learning. Central to PiT-PO is a dual-constraint mechanism that ri"
+   },
+   {
+    "cid": 699,
+    "doc_id": "arxiv:2509.12603",
+    "text": "late only the number of sampling passes, while neglecting the substantial disparities in sampling costs introduced by different scaling strategies. In this paper, we systematically compare the efficiency of different test-time scaling strategies for ATP models and demonstrate the inefficiency of the current state-of-the-art (SOTA) open-source approaches. We then investigate approaches to significa"
+   },
+   {
+    "cid": 1146,
+    "doc_id": "arxiv:2511.07419",
+    "text": "Routing Manifold Alignment Improves Generalization of Mixture-of-Experts LLMs"
+   },
+   {
+    "cid": 564,
+    "doc_id": "arxiv:2501.08326",
+    "text": "Omni-RGPT: Unifying Image and Video Region-level Understanding via Token Marks"
+   },
+   {
+    "cid": 700,
+    "doc_id": "arxiv:2509.12603",
+    "text": "ntly reduce token usage and sample passes while maintaining the original performance. Specifically, we propose two complementary methods that can be integrated into a unified EconRL pipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching mechanism designed to mitigate unnecessary token consumption, and (2) Diverse parallel-scaled reinforcement learning (RL) with trainable p"
+   },
+   {
+    "cid": 738,
+    "doc_id": "arxiv:2509.18362",
+    "text": "FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction"
+   }
+  ]
+ },
+ {
+  "idx": 1039,
+  "q": "预训练Transformer句子嵌入的表示塑形技术与CASE分别采用什么具体技术来改造用于语义文本相似度的句子嵌入？",
+  "a": "预训练Transformer句子嵌入的表示塑形技术考察token聚合与表示后处理，并可借助Wikitext补充BERT嵌入以提升STS和聚类表现；CASE先用LLM构造条件嵌入，使句子在条件token池化时影响注意力分数，再学习有监督非线性投影降低LLM文本嵌入维度并改善条件语义文本相似度。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 1013,
+    "doc_id": "arxiv:2510.19710",
+    "text": "of pre-training data by modeling not only the high-energy frequency signals but also the low-energy yet informative frequency signals that are ignored in current methods; and 2) Mixture-of-PrOmpts enabled Transformer, that learns heterogeneous temporal patterns through small dataset-specific prompts and adaptively routes time series tokens to prompt-based experts for parameter-efficient model adap"
+   },
+   {
+    "cid": 1157,
+    "doc_id": "arxiv:2504.12463",
+    "text": "Mixture of Experts (MoE) pretraining is more scalable than dense Transformer pretraining, because MoEs learn to route inputs to a sparse set of their feedforward parameters. However, this means that MoEs only receive a sparse backward update, leading to training instability and suboptimal performance. We present a lightweight approximation method that gives the MoE router a dense gradient update w"
+   },
+   {
+    "cid": 228,
+    "doc_id": "arxiv:2510.24256",
+    "text": "We characterize how memorization is represented in transformer models and show that it can be disentangled in the weights of both language models (LMs) and vision transformers (ViTs) using a decomposition based on the loss landscape curvature. This insight is based on prior theoretical and empirical work showing that the curvature for memorized training points is much sharper than non memorized, m"
+   },
+   {
+    "cid": 894,
+    "doc_id": "arxiv:2502.17920",
+    "text": "on to the current task, providing direct control over the stability-plasticity trade-off. We analyze how R governs gradient flow during sequential training, and demonstrate competitive performance across multiple benchmarks."
+   },
+   {
+    "cid": 270,
+    "doc_id": "arxiv:2504.10957",
+    "text": ", the theoretical understanding of why task vectors can execute various conceptual operations remains limited, due to the highly non-convexity of training Transformer-based models. To the best of our knowledge, this paper provides the first theoretical characterization of the generalization guarantees of task vector methods on nonlinear Transformers. We consider a conceptual learning setting, wher"
+   },
+   {
+    "cid": 262,
+    "doc_id": "arxiv:2511.19566",
+    "text": "se to propose ModHiFi, an algorithm for model modification that requires no training data or loss function access. ModHiFi-P, for structured pruning, achieves an 11% speedup over the current state of the art on ImageNet models and competitive performance on language models. ModHiFi-U, for classwise unlearning, achieves complete unlearning on CIFAR-10 without fine-tuning and demonstrates competitiv"
+   },
+   {
+    "cid": 998,
+    "doc_id": "arxiv:2510.15042",
+    "text": "ain, we develop the Comprehensive Language-Image Pre-training (COLIPRI) encoder family. Our COLIPRI encoders achieve state-of-the-art performance in report generation, semantic segmentation, classification probing, and zero-shot classification.\nThe model weights and inference code are freely available at this https URL."
+   },
+   {
+    "cid": 368,
+    "doc_id": "arxiv:2602.18093",
+    "text": "Diffusion Transformers (DiT) have emerged as a widely adopted backbone for high-fidelity image and video generation, yet their iterative denoising process incurs high computational costs. Existing training-free acceleration methods rely on feature caching and reuse under the assumption of temporal stability. However, reusing features for multiple steps may lead to latent drift and visual degradati"
+   },
+   {
+    "cid": 890,
+    "doc_id": "arxiv:2502.17920",
+    "text": "C-LoRA: Continual Low-Rank Adaptation for Pre-trained Visual Models"
+   },
+   {
+    "cid": 90,
+    "doc_id": "arxiv:2506.05327",
+    "text": "ity -- a well-known limitation of depth-based representations. To tackle this issue, we introduce PM-Loss, a novel regularization loss based on a pointmap predicted by a pre-trained transformer. Although the pointmap itself may be less accurate than the depth map, it effectively enforces geometric smoothness, especially around object boundaries. With the improved depth map, our method significantl"
+   }
+  ]
+ },
+ {
+  "idx": 1040,
+  "q": "Rankify与BRIGHT基线工作分别通过什么工具组织方式来支持检索与重排实验？",
+  "a": "Rankify以模块化开源工具包统一稠密与稀疏检索、先进重排模型和预检索基准数据集，并提供文档、代码包与PyPI安装；BRIGHT工作把稀疏、稠密、融合检索及LLM列表式重排基线集成到Anserini、Pyserini和RankLLM并以两次点击复现，还集成了查询侧BM25以处理其与标准词袋查询向量的差异。",
+  "source": "full_missing",
+  "top10": [
+   {
+    "cid": 119,
+    "doc_id": "arxiv:2611.03551",
+    "text": "ntify four bottlenecks in this engagement: (1) incomplete discovery, with 40% of withheld requirements missing or misrepresented; (2) unreliable execution; (3) underused compute budgets and a lack of systematic comparisons across base models and post-training methods; and (4) benchmark accuracy does not guarantee production readiness. We suggest human review of discovered requirements, monitoring "
+   },
+   {
+    "cid": 110,
+    "doc_id": "arxiv:2511.14460",
+    "text": "ectiveness of our proposed methods and framework."
+   },
+   {
+    "cid": 475,
+    "doc_id": "arxiv:2507.23115",
+    "text": "FLOSS: Federated Learning with Opt-Out and Straggler Support"
+   },
+   {
+    "cid": 1134,
+    "doc_id": "arxiv:2605.30329",
+    "text": "Autonomous AI research agents aim to speed up scientific discovery by automating the research pipeline from hypothesis generation to peer review. However, existing benchmarks rarely test a fundamental bottleneck whether LLMs can judge the methodological viability of a research idea \ninvesting time and computational resources. Without a reliable ``first-gate'' filter, autonomous agents risk scaling"
+   },
+   {
+    "cid": 9,
+    "doc_id": "arxiv:2606.06685",
+    "text": "and spikes. Proximity attention point rendering (PAPR) instead carries no per-primitive shape; each pixel is recomposed at render time from the deformed primitives' positions, so the surface re-forms naturally with the articulation. We present RigPAPR, which auto-rigs a static PAPR cloud and drives it under direct LBS from a single fixed-viewpoint video, without mesh proxy, pose-dependent correcti"
+   },
+   {
+    "cid": 1053,
+    "doc_id": "arxiv:2601.11063",
+    "text": "roves the task success rate from 12% to 55% and goal condition recall from 32% to 72% over the LaMMA-P baseline."
+   },
+   {
+    "cid": 296,
+    "doc_id": "arxiv:2604.13328",
+    "text": "etastasis (TNM) staging, histologic grade, and biomarkers. We fine-tune a Llama-3-8B-Instruct encoder using Low-Rank Adaptation (LoRA) on a curated, expert-verified dataset of 10,677 reports. Unlike generative approaches, our architecture utilizes parallel classification heads to enforce consistent schema adherence. Experimental results demonstrate that the model achieves a Macro F1 score of 0.976"
+   },
+   {
+    "cid": 120,
+    "doc_id": "arxiv:2611.03551",
+    "text": "of the agent's plan during execution, and an explicit experiment-environment specification covering hardware, budget scope, and production checks."
+   },
+   {
+    "cid": 1106,
+    "doc_id": "arxiv:2603.26177",
+    "text": "tent screening. We compare an LLM agent that iteratively updates its hypotheses using experimental feedback to a zero-shot baseline that relies solely on pretraining knowledge retrieval. Access to feedback yields a $+53.4\\%$ increase in discoveries per feature on average ($p = 0.003$). To test whether this improvement arises from genuine feedback-driven learning rather than prompt-induced recall o"
+   },
+   {
+    "cid": 783,
+    "doc_id": "arxiv:2605.29727",
+    "text": "Bastion: Budget-Aware Speculative Decoding with Tree-structured Block Diffusion Drafting"
+   }
+  ]
+ }
+]

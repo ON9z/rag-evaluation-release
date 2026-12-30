@@ -1,0 +1,1864 @@
+{
+  "meta": {
+    "design_label": "new_snapshot_heading_reranker_prospective_check",
+    "post_hoc": true,
+    "confirmatory_supported": 0,
+    "inference_status": "exploratory_only",
+    "n": 9,
+    "pids": [
+      "P2R31C001",
+      "P2R31C002",
+      "P2R31C004",
+      "P2R31C005",
+      "P2R31C006",
+      "P2R31C009",
+      "P2R31C012",
+      "P2R31C013",
+      "P2R31C016"
+    ],
+    "model_hashes": {
+      "config.json": "289adf7ada1eb6b4afa7589a48a032d45a076cf2e46dcdb3b4cabc33be14f708",
+      "model.safetensors": "ced967c45fd1902eb92716c9ceeca7c95a936770ea9db611f5a841b926e33fbd",
+      "tokenizer.json": "9eb652ac4e40cc093272bbbe0f55d521cf67570060227109b5cdc20945a4489e"
+    },
+    "python": "3.11.9",
+    "torch": "2.6.0+cu124",
+    "device": "cuda",
+    "dtype": "float32",
+    "batch_size": 32,
+    "max_length": 512,
+    "notes": "new snapshot; primary all@10 RERANK_H vs RERANK; secondary all@5; positive control P2R-28 first query top5 passed; no p/CI/bootstrap"
+  },
+  "pos_control_p2r28_first": true,
+  "arm_summaries": {
+    "BASE": {
+      "n": 9,
+      "units": 18,
+      "all5": 5,
+      "all10": 7,
+      "micro5_pct": 77.78,
+      "any5": 9,
+      "docrep5": 6,
+      "cand_all": 9,
+      "title_top5": 3,
+      "title_top10": 11
+    },
+    "RERANK": {
+      "n": 9,
+      "units": 18,
+      "all5": 5,
+      "all10": 9,
+      "micro5_pct": 66.67,
+      "any5": 7,
+      "docrep5": 9,
+      "cand_all": 9,
+      "title_top5": 9,
+      "title_top10": 13
+    },
+    "RERANK_H": {
+      "n": 9,
+      "units": 18,
+      "all5": 6,
+      "all10": 9,
+      "micro5_pct": 83.33,
+      "any5": 9,
+      "docrep5": 8,
+      "cand_all": 9,
+      "title_top5": 3,
+      "title_top10": 10
+    },
+    "FUSE": {
+      "n": 9,
+      "units": 18,
+      "all5": 5,
+      "all10": 8,
+      "micro5_pct": 77.78,
+      "any5": 9,
+      "docrep5": 8,
+      "cand_all": 9,
+      "title_top5": 6,
+      "title_top10": 12
+    },
+    "FUSE_H": {
+      "n": 9,
+      "units": 18,
+      "all5": 6,
+      "all10": 7,
+      "micro5_pct": 83.33,
+      "any5": 9,
+      "docrep5": 8,
+      "cand_all": 9,
+      "title_top5": 2,
+      "title_top10": 12
+    }
+  },
+  "rows": {
+    "BASE": {
+      "P2R31C001": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "top5_ids": [
+          634,
+          654,
+          71,
+          635,
+          466
+        ],
+        "top10_ids": [
+          634,
+          654,
+          71,
+          635,
+          466,
+          655,
+          504,
+          180,
+          72,
+          133
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C002": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          537,
+          538,
+          536,
+          679,
+          680
+        ],
+        "top10_ids": [
+          537,
+          538,
+          536,
+          679,
+          680,
+          577,
+          539,
+          678,
+          681,
+          372
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C004": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 1,
+        "cov10": 1,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "top5_ids": [
+          17,
+          18,
+          15,
+          20,
+          16
+        ],
+        "top10_ids": [
+          17,
+          18,
+          15,
+          20,
+          16,
+          19,
+          439,
+          442,
+          438,
+          289
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C005": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 1,
+        "cov10": 1,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          665,
+          664,
+          262,
+          597,
+          590
+        ],
+        "top10_ids": [
+          665,
+          664,
+          262,
+          597,
+          590,
+          595,
+          596,
+          290,
+          516,
+          593
+        ],
+        "title_top5": 0,
+        "title_top10": 1
+      },
+      "P2R31C006": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          521,
+          522,
+          710,
+          711,
+          534
+        ],
+        "top10_ids": [
+          521,
+          522,
+          710,
+          711,
+          534,
+          708,
+          709,
+          706,
+          315,
+          704
+        ],
+        "title_top5": 0,
+        "title_top10": 1
+      },
+      "P2R31C009": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          294,
+          295,
+          296,
+          297,
+          268
+        ],
+        "top10_ids": [
+          294,
+          295,
+          296,
+          297,
+          268,
+          267,
+          298,
+          270,
+          293,
+          266
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C012": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          96,
+          365,
+          364,
+          95,
+          221
+        ],
+        "top10_ids": [
+          96,
+          365,
+          364,
+          95,
+          221,
+          97,
+          366,
+          441,
+          739,
+          738
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C013": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "top5_ids": [
+          197,
+          385,
+          259,
+          258,
+          504
+        ],
+        "top10_ids": [
+          197,
+          385,
+          259,
+          258,
+          504,
+          147,
+          257,
+          255,
+          468,
+          386
+        ],
+        "title_top5": 0,
+        "title_top10": 1
+      },
+      "P2R31C016": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          694,
+          693,
+          696,
+          525,
+          695
+        ],
+        "top10_ids": [
+          694,
+          693,
+          696,
+          525,
+          695,
+          524,
+          529,
+          738,
+          526,
+          359
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      }
+    },
+    "RERANK": {
+      "P2R31C001": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          180,
+          654,
+          317,
+          206,
+          70
+        ],
+        "top10_ids": [
+          180,
+          654,
+          317,
+          206,
+          70,
+          634,
+          466,
+          71,
+          363,
+          583
+        ],
+        "title_top5": 1,
+        "title_top10": 1
+      },
+      "P2R31C002": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 0,
+        "cov10": 2,
+        "micro5_pct": 0.0,
+        "any5": 0,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          679,
+          536,
+          678,
+          681,
+          577
+        ],
+        "top10_ids": [
+          679,
+          536,
+          678,
+          681,
+          577,
+          638,
+          215,
+          537,
+          616,
+          680
+        ],
+        "title_top5": 2,
+        "title_top10": 2
+      },
+      "P2R31C004": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          17,
+          16,
+          19,
+          15,
+          439
+        ],
+        "top10_ids": [
+          17,
+          16,
+          19,
+          15,
+          439,
+          18,
+          440,
+          438,
+          442,
+          317
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C005": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          664,
+          262,
+          665,
+          516,
+          263
+        ],
+        "top10_ids": [
+          664,
+          262,
+          665,
+          516,
+          263,
+          680,
+          588,
+          590,
+          300,
+          290
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C006": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 0,
+        "cov10": 2,
+        "micro5_pct": 0.0,
+        "any5": 0,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          521,
+          709,
+          520,
+          708,
+          621
+        ],
+        "top10_ids": [
+          521,
+          709,
+          520,
+          708,
+          621,
+          522,
+          206,
+          710,
+          635,
+          340
+        ],
+        "title_top5": 2,
+        "title_top10": 2
+      },
+      "P2R31C009": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          297,
+          294,
+          267,
+          295,
+          296
+        ],
+        "top10_ids": [
+          297,
+          294,
+          267,
+          295,
+          296,
+          268,
+          733,
+          293,
+          588,
+          266
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C012": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          95,
+          96,
+          365,
+          364,
+          658
+        ],
+        "top10_ids": [
+          95,
+          96,
+          365,
+          364,
+          658,
+          722,
+          98,
+          179,
+          153,
+          221
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C013": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          147,
+          146,
+          257,
+          145,
+          258
+        ],
+        "top10_ids": [
+          147,
+          146,
+          257,
+          145,
+          258,
+          148,
+          255,
+          259,
+          492,
+          387
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C016": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          694,
+          693,
+          525,
+          695,
+          524
+        ],
+        "top10_ids": [
+          694,
+          693,
+          525,
+          695,
+          524,
+          586,
+          469,
+          492,
+          573,
+          206
+        ],
+        "title_top5": 2,
+        "title_top10": 2
+      }
+    },
+    "RERANK_H": {
+      "P2R31C001": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          180,
+          654,
+          71,
+          73,
+          466
+        ],
+        "top10_ids": [
+          180,
+          654,
+          71,
+          73,
+          466,
+          70,
+          72,
+          363,
+          206,
+          656
+        ],
+        "title_top5": 0,
+        "title_top10": 1
+      },
+      "P2R31C002": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          679,
+          681,
+          680,
+          678,
+          537
+        ],
+        "top10_ids": [
+          679,
+          681,
+          680,
+          678,
+          537,
+          577,
+          539,
+          538,
+          536,
+          215
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C004": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "top5_ids": [
+          17,
+          16,
+          18,
+          15,
+          20
+        ],
+        "top10_ids": [
+          17,
+          16,
+          18,
+          15,
+          20,
+          442,
+          19,
+          441,
+          439,
+          440
+        ],
+        "title_top5": 1,
+        "title_top10": 1
+      },
+      "P2R31C005": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          664,
+          262,
+          665,
+          590,
+          573
+        ],
+        "top10_ids": [
+          664,
+          262,
+          665,
+          590,
+          573,
+          680,
+          65,
+          263,
+          516,
+          511
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C006": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          521,
+          709,
+          710,
+          711,
+          522
+        ],
+        "top10_ids": [
+          521,
+          709,
+          710,
+          711,
+          522,
+          708,
+          520,
+          689,
+          691,
+          690
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C009": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          297,
+          294,
+          267,
+          268,
+          296
+        ],
+        "top10_ids": [
+          297,
+          294,
+          267,
+          268,
+          296,
+          295,
+          298,
+          270,
+          733,
+          271
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C012": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          95,
+          96,
+          365,
+          364,
+          366
+        ],
+        "top10_ids": [
+          95,
+          96,
+          365,
+          364,
+          366,
+          98,
+          441,
+          94,
+          722,
+          153
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C013": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          258,
+          147,
+          148,
+          257,
+          146
+        ],
+        "top10_ids": [
+          258,
+          147,
+          148,
+          257,
+          146,
+          259,
+          149,
+          145,
+          255,
+          256
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C016": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          694,
+          695,
+          693,
+          525,
+          696
+        ],
+        "top10_ids": [
+          694,
+          695,
+          693,
+          525,
+          696,
+          529,
+          526,
+          524,
+          527,
+          528
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      }
+    },
+    "FUSE": {
+      "P2R31C001": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          654,
+          634,
+          180,
+          71,
+          466
+        ],
+        "top10_ids": [
+          654,
+          634,
+          180,
+          71,
+          466,
+          635,
+          317,
+          206,
+          583,
+          72
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C002": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          679,
+          536,
+          537,
+          678,
+          577
+        ],
+        "top10_ids": [
+          679,
+          536,
+          537,
+          678,
+          577,
+          681,
+          680,
+          215,
+          638,
+          539
+        ],
+        "title_top5": 2,
+        "title_top10": 2
+      },
+      "P2R31C004": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "top5_ids": [
+          17,
+          16,
+          15,
+          18,
+          19
+        ],
+        "top10_ids": [
+          17,
+          16,
+          15,
+          18,
+          19,
+          439,
+          438,
+          442,
+          20,
+          440
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C005": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 1,
+        "cov10": 1,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          664,
+          665,
+          262,
+          516,
+          590
+        ],
+        "top10_ids": [
+          664,
+          665,
+          262,
+          516,
+          590,
+          290,
+          597,
+          511,
+          736,
+          539
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C006": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          521,
+          522,
+          709,
+          708,
+          710
+        ],
+        "top10_ids": [
+          521,
+          522,
+          709,
+          708,
+          710,
+          315,
+          711,
+          621,
+          520,
+          704
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C009": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          294,
+          297,
+          295,
+          296,
+          267
+        ],
+        "top10_ids": [
+          294,
+          297,
+          295,
+          296,
+          267,
+          268,
+          293,
+          266,
+          247,
+          298
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C012": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          96,
+          95,
+          365,
+          364,
+          221
+        ],
+        "top10_ids": [
+          96,
+          95,
+          365,
+          364,
+          221,
+          366,
+          97,
+          722,
+          179,
+          737
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C013": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          147,
+          258,
+          257,
+          259,
+          385
+        ],
+        "top10_ids": [
+          147,
+          258,
+          257,
+          259,
+          385,
+          255,
+          145,
+          146,
+          416,
+          417
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C016": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          694,
+          693,
+          525,
+          695,
+          524
+        ],
+        "top10_ids": [
+          694,
+          693,
+          525,
+          695,
+          524,
+          290,
+          492,
+          739,
+          586,
+          526
+        ],
+        "title_top5": 2,
+        "title_top10": 2
+      }
+    },
+    "FUSE_H": {
+      "P2R31C001": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          654,
+          71,
+          180,
+          466,
+          634
+        ],
+        "top10_ids": [
+          654,
+          71,
+          180,
+          466,
+          634,
+          72,
+          655,
+          363,
+          656,
+          635
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C002": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          679,
+          537,
+          680,
+          538,
+          681
+        ],
+        "top10_ids": [
+          679,
+          537,
+          680,
+          538,
+          681,
+          536,
+          678,
+          577,
+          539,
+          215
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C004": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 1,
+        "cov10": 1,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 0,
+        "cand_all": 1,
+        "top5_ids": [
+          17,
+          18,
+          16,
+          15,
+          20
+        ],
+        "top10_ids": [
+          17,
+          18,
+          16,
+          15,
+          20,
+          19,
+          442,
+          439,
+          438,
+          441
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      },
+      "P2R31C005": {
+        "all5": 0,
+        "all10": 0,
+        "cov5": 1,
+        "cov10": 1,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          664,
+          665,
+          262,
+          590,
+          516
+        ],
+        "top10_ids": [
+          664,
+          665,
+          262,
+          590,
+          516,
+          511,
+          593,
+          518,
+          573,
+          595
+        ],
+        "title_top5": 0,
+        "title_top10": 1
+      },
+      "P2R31C006": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          521,
+          710,
+          522,
+          711,
+          709
+        ],
+        "top10_ids": [
+          521,
+          710,
+          522,
+          711,
+          709,
+          708,
+          690,
+          706,
+          315,
+          691
+        ],
+        "title_top5": 0,
+        "title_top10": 1
+      },
+      "P2R31C009": {
+        "all5": 0,
+        "all10": 1,
+        "cov5": 1,
+        "cov10": 2,
+        "micro5_pct": 50.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          294,
+          297,
+          295,
+          296,
+          267
+        ],
+        "top10_ids": [
+          294,
+          297,
+          295,
+          296,
+          267,
+          268,
+          298,
+          270,
+          293,
+          266
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C012": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          96,
+          95,
+          365,
+          364,
+          366
+        ],
+        "top10_ids": [
+          96,
+          95,
+          365,
+          364,
+          366,
+          441,
+          221,
+          97,
+          722,
+          98
+        ],
+        "title_top5": 0,
+        "title_top10": 0
+      },
+      "P2R31C013": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          258,
+          147,
+          259,
+          257,
+          385
+        ],
+        "top10_ids": [
+          258,
+          147,
+          259,
+          257,
+          385,
+          255,
+          145,
+          146,
+          256,
+          417
+        ],
+        "title_top5": 0,
+        "title_top10": 2
+      },
+      "P2R31C016": {
+        "all5": 1,
+        "all10": 1,
+        "cov5": 2,
+        "cov10": 2,
+        "micro5_pct": 100.0,
+        "any5": 1,
+        "docrep5": 1,
+        "cand_all": 1,
+        "top5_ids": [
+          694,
+          693,
+          695,
+          696,
+          525
+        ],
+        "top10_ids": [
+          694,
+          693,
+          695,
+          696,
+          525,
+          529,
+          524,
+          526,
+          527,
+          528
+        ],
+        "title_top5": 1,
+        "title_top10": 2
+      }
+    }
+  },
+  "contrasts_all5": {
+    "BASE_to_RERANK": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 3,
+      "same_n": 3,
+      "worse_n": 3,
+      "improved_pids": [
+        "P2R31C001",
+        "P2R31C005",
+        "P2R31C013"
+      ],
+      "same_pids": [
+        "P2R31C004",
+        "P2R31C012",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C002",
+        "P2R31C006",
+        "P2R31C009"
+      ]
+    },
+    "BASE_to_RERANK_H": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 2,
+      "same_n": 6,
+      "worse_n": 1,
+      "improved_pids": [
+        "P2R31C001",
+        "P2R31C013"
+      ],
+      "same_pids": [
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C012",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C009"
+      ]
+    },
+    "RERANK_to_RERANK_H": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 2,
+      "same_n": 6,
+      "worse_n": 1,
+      "improved_pids": [
+        "P2R31C002",
+        "P2R31C006"
+      ],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C004",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C005"
+      ]
+    },
+    "BASE_to_FUSE": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 2,
+      "same_n": 5,
+      "worse_n": 2,
+      "improved_pids": [
+        "P2R31C001",
+        "P2R31C013"
+      ],
+      "same_pids": [
+        "P2R31C004",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C012",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C002",
+        "P2R31C009"
+      ]
+    },
+    "BASE_to_FUSE_H": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 2,
+      "same_n": 6,
+      "worse_n": 1,
+      "improved_pids": [
+        "P2R31C001",
+        "P2R31C013"
+      ],
+      "same_pids": [
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C012",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C009"
+      ]
+    },
+    "RERANK_H_to_FUSE_H": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 0,
+      "same_n": 9,
+      "worse_n": 0,
+      "improved_pids": [],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": []
+    },
+    "RERANK_to_FUSE": {
+      "metric": "all5",
+      "n": 9,
+      "improved_n": 1,
+      "same_n": 7,
+      "worse_n": 1,
+      "improved_pids": [
+        "P2R31C006"
+      ],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C005"
+      ]
+    }
+  },
+  "contrasts_all10": {
+    "BASE_to_RERANK": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 2,
+      "same_n": 7,
+      "worse_n": 0,
+      "improved_pids": [
+        "P2R31C004",
+        "P2R31C005"
+      ],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": []
+    },
+    "BASE_to_RERANK_H": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 2,
+      "same_n": 7,
+      "worse_n": 0,
+      "improved_pids": [
+        "P2R31C004",
+        "P2R31C005"
+      ],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": []
+    },
+    "RERANK_to_RERANK_H": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 0,
+      "same_n": 9,
+      "worse_n": 0,
+      "improved_pids": [],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": []
+    },
+    "BASE_to_FUSE": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 1,
+      "same_n": 8,
+      "worse_n": 0,
+      "improved_pids": [
+        "P2R31C004"
+      ],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": []
+    },
+    "BASE_to_FUSE_H": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 0,
+      "same_n": 9,
+      "worse_n": 0,
+      "improved_pids": [],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C005",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": []
+    },
+    "RERANK_H_to_FUSE_H": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 0,
+      "same_n": 7,
+      "worse_n": 2,
+      "improved_pids": [],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C004",
+        "P2R31C005"
+      ]
+    },
+    "RERANK_to_FUSE": {
+      "metric": "all10",
+      "n": 9,
+      "improved_n": 0,
+      "same_n": 8,
+      "worse_n": 1,
+      "improved_pids": [],
+      "same_pids": [
+        "P2R31C001",
+        "P2R31C002",
+        "P2R31C004",
+        "P2R31C006",
+        "P2R31C009",
+        "P2R31C012",
+        "P2R31C013",
+        "P2R31C016"
+      ],
+      "worse_pids": [
+        "P2R31C005"
+      ]
+    }
+  },
+  "filtered_title": {
+    "BASE": {
+      "all5": 5,
+      "all10": 7
+    },
+    "RERANK": {
+      "all5": 5,
+      "all10": 9
+    },
+    "RERANK_H": {
+      "all5": 6,
+      "all10": 9
+    },
+    "FUSE": {
+      "all5": 6,
+      "all10": 8
+    },
+    "FUSE_H": {
+      "all5": 6,
+      "all10": 8
+    }
+  },
+  "candidate_stats": {
+    "n_pairs": 900,
+    "dscore": {
+      "min": -0.6281464397907257,
+      "median": -2.83429108094424e-06,
+      "p95": 0.00038270971126621434,
+      "max": 0.901892345140368,
+      "pos": 230,
+      "neg": 669,
+      "zero": 1
+    },
+    "drank": {
+      "min": -79,
+      "median": 0.0,
+      "p95": 38.0,
+      "max": 86,
+      "pos": 435,
+      "neg": 429,
+      "zero": 36
+    },
+    "top5_in_H": 16,
+    "top5_out_H": 16,
+    "top10_in_H": 27,
+    "top10_out_H": 27
+  },
+  "token": {
+    "body_max": 237,
+    "h_max": 248,
+    "body_gt512": 0,
+    "h_gt512": 0
+  },
+  "stability": {
+    "maxdiff_body": 9.5367431640625e-07,
+    "maxdiff_h": 6.402842700481415e-10,
+    "top5mis_body": [],
+    "top5mis_h": []
+  },
+  "title_only_chunks": 139,
+  "n_chunks": 744
+}

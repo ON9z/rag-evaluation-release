@@ -1,0 +1,698 @@
+{
+  "dense": {
+    "n": 28,
+    "extractive_answer_accuracy": 14.29,
+    "details": [
+      {
+        "id": "q01",
+        "extractive_answer": "FinAgent 是一个**单租户、只读、纸面研究**的 A 股研究工作台：量化投研、策略研究、",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q02",
+        "extractive_answer": "FinAgent 是一个**单租户、只读、纸面研究**的 A 股研究工作台：量化投研、策略研究、",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q03",
+        "extractive_answer": "这 28 个因子是什么",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q04",
+        "extractive_answer": "⚠️ **研究轨两脑互不相连**：盘中两账户都走 daemon（`_execute_trading_cycle` main_paper + portfolio_2），⚠ **但下单入口被 `FAST_TRACK_READ_ONLY` 闸死**；盘后鳄鱼由 orchestrator 深度分析",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q05",
+        "extractive_answer": "FinAgent 架构总图（从上至下 · 启动到结束）",
+        "evidence_ok": false,
+        "score": 0.667
+      },
+      {
+        "id": "q06",
+        "extractive_answer": "设计信息提取、候选生成、约束校验、反馈调度四类 Agent 与确定性 Chair；",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q07",
+        "extractive_answer": "开发集共 120 个任务/臂",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q08",
+        "extractive_answer": "1. `mc4_portfolio_v1`（确定性）2. `mc4_backtest_v1`（规则）3. `mc4_flow_v1`（本地数据）4. `mc4_compliance_v1`（i问财语料）5. `mc4_concept_v1` 6. `mc4_fund_v1` 7. `mc4_bond_v1` 8. `mc4_macro_v1` 9. `mc4_dialog_v1` 10. `mc4_security_v1`",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q09",
+        "extractive_answer": "MC-4 能力矩阵 · 轴 × {必须超 / 不许退化 / 不管} × 判据来源",
+        "evidence_ok": true,
+        "score": 0.4
+      },
+      {
+        "id": "q10",
+        "extractive_answer": "| 对比 | 双方都对 | 只在老师对 | 只在学生对 | 精确 McNemar 双侧 p |",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q11",
+        "extractive_answer": "2.239 extract 轴（60 题）拆到底：**键名 15/16 从未在训练语料出现**，0/60 题全键见过 —— 但学生缺字段**不能归因 OOD**（同长度的未见键 `record_date` 一次没漏）（2026-10-20 12:07 · 零 GPU）",
+        "evidence_ok": false,
+        "score": 0.0
+      },
+      {
+        "id": "q12",
+        "extractive_answer": "(1) 实测速率：**18–20 s/题**，⛔ 不是 §2.47 用的 8.2",
+        "evidence_ok": false,
+        "score": 0.0
+      },
+      {
+        "id": "q13",
+        "extractive_answer": "(2) 逐题错集：**并集 27 · 交集 18** · 六对两两重合是独立假设的 **8.9–12.0 倍**",
+        "evidence_ok": false,
+        "score": 0.0
+      },
+      {
+        "id": "q14",
+        "extractive_answer": "(3) ⭐⭐ 这 20 条：尺子接受的两个答案**都答不了题**，被判错的那个才**答得了**",
+        "evidence_ok": false,
+        "score": 0.143
+      },
+      {
+        "id": "q15",
+        "extractive_answer": "✅ 可声称：学生系统在**真实多步计算**上对 DeepSeek 代理的可复算超越（预注册：Δ≥0.10 且 McNemar p<0.05，vol 学生错 ≤1/30）",
+        "evidence_ok": false,
+        "score": 0.429
+      },
+      {
+        "id": "q16",
+        "extractive_answer": "基于 LLM 多智能体协作的商品期货 Alpha 挖掘：方法论贡献、边界条件与负结果稳健性",
+        "evidence_ok": false,
+        "score": 0.625
+      },
+      {
+        "id": "q17",
+        "extractive_answer": "基于 20 个商品期货品种、2016-01—2026-09 日频数据、8 个基础因子与 7 角色多智能体框架，本文在严格训练/验证/样本外划分下发现：单 LLM 基线样本外年化 8.49%（夏普 0.49，NW t=1.76），但加入 18bp 成本与涨跌停/极端行情约束后降至 1.58%；完整 7 角色版本仅 0.10%（夏普 0.006）；200 组随机权重下位于第 52 百分位；BH-FDR 校正后 0 个因子/策略显著",
+        "evidence_ok": true,
+        "score": 0.625
+      },
+      {
+        "id": "q18",
+        "extractive_answer": "Alpha 贡献不成立**：完整 7 角色样本外年化 0.10%、夏普 0.006；FDR 校正后 0 显著；bootstrap CI 跨 0；随机权重第 52 分位；成本盈亏平衡约 30bp；1% 参与率容量约 275 万元",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q19",
+        "extractive_answer": "⭐ **措辞（⭐ 照实 ✗）**：⭐ \"**E10 窗效应在 8 个流动品种族内：⭐ 三条判据全过 ＋ ⭐ 过族级校正（⭐ p=0.0072 ✗）；",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q20",
+        "extractive_answer": "(5) 到期可核的预测（核对日 = 段A③ 落地；不成立各意味着什么）",
+        "evidence_ok": false,
+        "score": 0.2
+      },
+      {
+        "id": "q21",
+        "extractive_answer": "相对量级 = 0.1868 / 4.1187   = 4.54%      ← 分母 = A（主口径 placebo Q5−Q1）= 效应基线",
+        "evidence_ok": false,
+        "score": 0.091
+      },
+      {
+        "id": "q22",
+        "extractive_answer": "| | 年化收益 | 夏普 | 最大回撤 |",
+        "evidence_ok": false,
+        "score": 0.222
+      },
+      {
+        "id": "q23",
+        "extractive_answer": "| 20 | 1,197.3 | — |",
+        "evidence_ok": false,
+        "score": 0.143
+      },
+      {
+        "id": "q24",
+        "extractive_answer": "验证矩阵**：14 个因子 × 持有期 h ∈ {5, 10, 20} 交易日 = 42 组（`analyst_rating` 因样本不足",
+        "evidence_ok": false,
+        "score": 0.3
+      },
+      {
+        "id": "q25",
+        "extractive_answer": "关键教训：成本模型**高估 2×** 会让「净显著」变成「净不显著」",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q26",
+        "extractive_answer": "LLM 全生命周期 · 马拉松式结构化运行方案（v1 · 2026-10-28）",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q27",
+        "extractive_answer": "LLM 全生命周期 · 马拉松式结构化运行方案（v1 · 2026-10-28）",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q28",
+        "extractive_answer": "完整闭环 multi_agent 的完成率为 1.0000、接受率 1.0000、平均迭代 1.02；单 Agent 为 1.0000，去反馈为 0.9556，去约束为 0.9444（接受率 1.0000），平铺为 0.9111，无约束为 0.9889（接受率 1.0000）",
+        "evidence_ok": false,
+        "score": 0.25
+      }
+    ]
+  },
+  "bm25": {
+    "n": 28,
+    "extractive_answer_accuracy": 35.71,
+    "details": [
+      {
+        "id": "q01",
+        "extractive_answer": "只读网关默认只绑 `127.0.0.1:8900`；不代理 `8888`",
+        "evidence_ok": true,
+        "score": 0.333
+      },
+      {
+        "id": "q02",
+        "extractive_answer": "网关页面/API 不链接、不代理 8888",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q03",
+        "extractive_answer": "`/factors`：61 个原子因子 + 63 条注册状态（如实显示 `live=0`）",
+        "evidence_ok": true,
+        "score": 0.667
+      },
+      {
+        "id": "q04",
+        "extractive_answer": "FinAgent 是一个**单租户、只读、纸面研究**的 A 股研究工作台：量化投研、策略研究、",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q05",
+        "extractive_answer": "FinAgent 架构总图（从上至下 · 启动到结束）",
+        "evidence_ok": false,
+        "score": 0.667
+      },
+      {
+        "id": "q06",
+        "extractive_answer": "框架把交易研究拆成四类职能：信息提取 Agent、候选生成 Agent、约束校验 Agent、反馈调度 Agent；由确定性 Chair 按“生成—校验—反馈—修正”的闭环调度，最多迭代三轮",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q07",
+        "extractive_answer": "按 `task_id` 配对，对 `multi_agent − baseline` 的完成率差与违反数差做 2000 次 bootstrap，95% 百分位区间；报告区间，不把“不跨 0”直接写成因果",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q08",
+        "extractive_answer": "金融面总登记册（authoritative · 2026-12-10）",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q09",
+        "extractive_answer": "| `docs/mc4-capability-matrix.md` | 2026-12-12 更正 | `5b85f84c98392e2ccef1132109937a684dd51f0f6659938f3becdd41929dee1c` | 能力矩阵 12 行；含「不管」清单与饱和面说明 |",
+        "evidence_ok": false,
+        "score": 0.6
+      },
+      {
+        "id": "q10",
+        "extractive_answer": "| **SFT/蒸馏** | T1 331/601 = 55.07%；L 334；老师 597 | ✅ **当前主路径** |",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q11",
+        "extractive_answer": "i问财 deep 多 horizon**：raw 58（旧 40+12-17 新 18）→ clean/audit **58/58 PASS**（修“唯一确定”语境误报；fast 禁入训）→ `v4_iw_deep_step_records` **665 step_records / 58 题（train 470 步/41 题、dev 195 步/17 题；stock overlap=0；max tokens 2976；S5 prose；规则层候选）**；数值/口径/人工抽检",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q12",
+        "extractive_answer": "修复**：trainer 新增 `--sdpa-no-gqa`（把 `transformers.integrations.sdpa_attention.use_gqa_in_sdpa` 强制 False ⇒ transformers 自己 repeat_kv、不传 enable_gqa ⇒ memory_efficient 内核 O(seq) 显存；默认关）",
+        "evidence_ok": false,
+        "score": 0.375
+      },
+      {
+        "id": "q13",
+        "extractive_answer": "3. trace 目标的 pilot **不退化**（7/10），answer-only **退化**（5/10）——蒸馏目标必须是推理，不是答案",
+        "evidence_ok": false,
+        "score": 0.286
+      },
+      {
+        "id": "q14",
+        "extractive_answer": "⇒ 答案只在 L26 出现；末层把首 token 从 5/12 降到 3/12；**trace 训练没改路径**",
+        "evidence_ok": true,
+        "score": 0.571
+      },
+      {
+        "id": "q15",
+        "extractive_answer": "确认性 150 题（DeepSeek 代理 + 预注册）见 §5",
+        "evidence_ok": false,
+        "score": 0.571
+      },
+      {
+        "id": "q16",
+        "extractive_answer": "基于 LLM 多智能体协作的商品期货 Alpha 挖掘：方法论贡献、边界条件与负结果稳健性",
+        "evidence_ok": false,
+        "score": 0.625
+      },
+      {
+        "id": "q17",
+        "extractive_answer": "基于 20 个商品期货品种、2016-01—2026-09 日频数据、8 个基础因子与 7 角色多智能体框架，本文在严格训练/验证/样本外划分下发现：单 LLM 基线样本外年化 8.49%（夏普 0.49，NW t=1.76），但加入 18bp 成本与涨跌停/极端行情约束后降至 1.58%；完整 7 角色版本仅 0.10%（夏普 0.006）；200 组随机权重下位于第 52 百分位；BH-FDR 校正后 0 个因子/策略显著",
+        "evidence_ok": true,
+        "score": 0.625
+      },
+      {
+        "id": "q18",
+        "extractive_answer": "Alpha 贡献不成立**：完整 7 角色样本外年化 0.10%、夏普 0.006；FDR 校正后 0 显著；bootstrap CI 跨 0；随机权重第 52 分位；成本盈亏平衡约 30bp；1% 参与率容量约 275 万元",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q19",
+        "extractive_answer": "⭐ **措辞（⭐ 照实 ✗）**：⭐ \"**E10 窗效应在 8 个流动品种族内：⭐ 三条判据全过 ＋ ⭐ 过族级校正（⭐ p=0.0072 ✗）；",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q20",
+        "extractive_answer": "⭐ ① ⭐ **波动可预测、⭐ 方向不可** ✗：⭐ 夜盘 RV ⇒ ⭐ 次日日盘 RV ✗（⭐ 7/7 品种 ✗ · ⭐ 子期稳 21／21 ✗ · ⭐ **外部复现 7／7** ✗）",
+        "evidence_ok": true,
+        "score": 0.8
+      },
+      {
+        "id": "q21",
+        "extractive_answer": "＋ ⭐ **实测时延** ✗（⭐ 挂单可见 **0.4 秒** ✗ · ⭐ 撤单清空 **1.0~1.1 秒** ✗ · ⭐ CLI **0.5~0.8 秒** ✗）",
+        "evidence_ok": false,
+        "score": 0.364
+      },
+      {
+        "id": "q22",
+        "extractive_answer": "| 区间 | 年化收益 | 年化波动 | 夏普 | 最大回撤 | 结束倍数 |",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q23",
+        "extractive_answer": "| horizon | V1 n | V1 价差 | V2 n | V2 价差 | V3（扣费可执行）价差 |",
+        "evidence_ok": false,
+        "score": 0.429
+      },
+      {
+        "id": "q24",
+        "extractive_answer": "A股（中国股市）横截面 alpha 因子的**证伪记录**：28 个候选因子，在最严的 10 道闸门验证标准下，",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q25",
+        "extractive_answer": "2. **验证标准比因子本身更值钱**：10 道闸门 + Deflated Sharpe + 动态成本 + 覆盖率哨兵，",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q26",
+        "extractive_answer": "触发 = 目标要求把马路松式的**可测结构**铺到整个 LLM 生命周期；且本轮留下了两条未核",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q27",
+        "extractive_answer": "触发 = 目标要求把马路松式的**可测结构**铺到整个 LLM 生命周期；且本轮留下了两条未核",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q28",
+        "extractive_answer": "2. 四角色闭环能否比单 Agent、无约束 LLM 提高任务完成率、降低约束违反率",
+        "evidence_ok": false,
+        "score": 0.5
+      }
+    ]
+  },
+  "hybrid_rrf": {
+    "n": 28,
+    "extractive_answer_accuracy": 32.14,
+    "details": [
+      {
+        "id": "q01",
+        "extractive_answer": "FinAgent 是一个**单租户、只读、纸面研究**的 A 股研究工作台：量化投研、策略研究、",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q02",
+        "extractive_answer": "FinAgent 是一个**单租户、只读、纸面研究**的 A 股研究工作台：量化投研、策略研究、",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q03",
+        "extractive_answer": "`/factors`：61 个原子因子 + 63 条注册状态（如实显示 `live=0`）",
+        "evidence_ok": true,
+        "score": 0.667
+      },
+      {
+        "id": "q04",
+        "extractive_answer": "⚠️ **研究轨两脑互不相连**：盘中两账户都走 daemon（`_execute_trading_cycle` main_paper + portfolio_2），⚠ **但下单入口被 `FAST_TRACK_READ_ONLY` 闸死**；盘后鳄鱼由 orchestrator 深度分析",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q05",
+        "extractive_answer": "FinAgent 架构总图（从上至下 · 启动到结束）",
+        "evidence_ok": false,
+        "score": 0.667
+      },
+      {
+        "id": "q06",
+        "extractive_answer": "设计信息提取、候选生成、约束校验、反馈调度四类 Agent 与确定性 Chair；",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q07",
+        "extractive_answer": "开发集共 120 个任务/臂",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q08",
+        "extractive_answer": "金融面总登记册（authoritative · 2026-12-10）",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q09",
+        "extractive_answer": "MC-4 能力矩阵 · 轴 × {必须超 / 不许退化 / 不管} × 判据来源",
+        "evidence_ok": true,
+        "score": 0.4
+      },
+      {
+        "id": "q10",
+        "extractive_answer": "③ ⭐ 真正刺眼的一行：底模还没训练就已经在这条轴上压过老师**",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q11",
+        "extractive_answer": "i问财 deep 58 条：clean/audit 58/58、adapt 665 step_records；数值/口径/人工抽检 pending（03_i问财58条抽检表.csv）",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q12",
+        "extractive_answer": "修复**：trainer 新增 `--sdpa-no-gqa`（把 `transformers.integrations.sdpa_attention.use_gqa_in_sdpa` 强制 False ⇒ transformers 自己 repeat_kv、不传 enable_gqa ⇒ memory_efficient 内核 O(seq) 显存；默认关）",
+        "evidence_ok": false,
+        "score": 0.375
+      },
+      {
+        "id": "q13",
+        "extractive_answer": "3. trace 目标的 pilot **不退化**（7/10），answer-only **退化**（5/10）——蒸馏目标必须是推理，不是答案",
+        "evidence_ok": false,
+        "score": 0.286
+      },
+      {
+        "id": "q14",
+        "extractive_answer": "⇒ 答案只在 L26 出现；末层把首 token 从 5/12 降到 3/12；**trace 训练没改路径**",
+        "evidence_ok": true,
+        "score": 0.571
+      },
+      {
+        "id": "q15",
+        "extractive_answer": "确认性 150 题（DeepSeek 代理 + 预注册）见 §5",
+        "evidence_ok": false,
+        "score": 0.571
+      },
+      {
+        "id": "q16",
+        "extractive_answer": "基于 LLM 多智能体协作的商品期货 Alpha 挖掘：方法论贡献、边界条件与负结果稳健性",
+        "evidence_ok": false,
+        "score": 0.625
+      },
+      {
+        "id": "q17",
+        "extractive_answer": "基于 20 个商品期货品种、2016-01—2026-09 日频数据、8 个基础因子与 7 角色多智能体框架，本文在严格训练/验证/样本外划分下发现：单 LLM 基线样本外年化 8.49%（夏普 0.49，NW t=1.76），但加入 18bp 成本与涨跌停/极端行情约束后降至 1.58%；完整 7 角色版本仅 0.10%（夏普 0.006）；200 组随机权重下位于第 52 百分位；BH-FDR 校正后 0 个因子/策略显著",
+        "evidence_ok": true,
+        "score": 0.625
+      },
+      {
+        "id": "q18",
+        "extractive_answer": "Alpha 贡献不成立**：完整 7 角色样本外年化 0.10%、夏普 0.006；FDR 校正后 0 显著；bootstrap CI 跨 0；随机权重第 52 分位；成本盈亏平衡约 30bp；1% 参与率容量约 275 万元",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q19",
+        "extractive_answer": "⭐ **措辞（⭐ 照实 ✗）**：⭐ \"**E10 窗效应在 8 个流动品种族内：⭐ 三条判据全过 ＋ ⭐ 过族级校正（⭐ p=0.0072 ✗）；",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q20",
+        "extractive_answer": "⭐ ① ⭐ **波动可预测、⭐ 方向不可** ✗：⭐ 夜盘 RV ⇒ ⭐ 次日日盘 RV ✗（⭐ 7/7 品种 ✗ · ⭐ 子期稳 21／21 ✗ · ⭐ **外部复现 7／7** ✗）",
+        "evidence_ok": true,
+        "score": 0.8
+      },
+      {
+        "id": "q21",
+        "extractive_answer": "＋ ⭐ **实测时延** ✗（⭐ 挂单可见 **0.4 秒** ✗ · ⭐ 撤单清空 **1.0~1.1 秒** ✗ · ⭐ CLI **0.5~0.8 秒** ✗）",
+        "evidence_ok": false,
+        "score": 0.364
+      },
+      {
+        "id": "q22",
+        "extractive_answer": "| 区间 | 年化收益 | 年化波动 | 夏普 | 最大回撤 | 结束倍数 |",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q23",
+        "extractive_answer": "| horizon | V1 n | V1 价差 | V2 n | V2 价差 | V3（扣费可执行）价差 |",
+        "evidence_ok": false,
+        "score": 0.429
+      },
+      {
+        "id": "q24",
+        "extractive_answer": "A股（中国股市）横截面 alpha 因子的**证伪记录**：28 个候选因子，在最严的 10 道闸门验证标准下，",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q25",
+        "extractive_answer": "关键教训：成本模型**高估 2×** 会让「净显著」变成「净不显著」",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q26",
+        "extractive_answer": "触发 = 目标要求把马路松式的**可测结构**铺到整个 LLM 生命周期；且本轮留下了两条未核",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q27",
+        "extractive_answer": "触发 = 目标要求把马路松式的**可测结构**铺到整个 LLM 生命周期；且本轮留下了两条未核",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q28",
+        "extractive_answer": "2. 四角色闭环能否比单 Agent、无约束 LLM 提高任务完成率、降低约束违反率",
+        "evidence_ok": false,
+        "score": 0.5
+      }
+    ]
+  },
+  "hybrid_rerank": {
+    "n": 28,
+    "extractive_answer_accuracy": 35.71,
+    "details": [
+      {
+        "id": "q01",
+        "extractive_answer": "只读网关默认只绑 `127.0.0.1:8900`；不代理 `8888`",
+        "evidence_ok": true,
+        "score": 0.333
+      },
+      {
+        "id": "q02",
+        "extractive_answer": "只读网关默认只绑 `127.0.0.1:8900`；不代理 `8888`",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q03",
+        "extractive_answer": "`/factors`：61 个原子因子 + 63 条注册状态（如实显示 `live=0`）",
+        "evidence_ok": true,
+        "score": 0.667
+      },
+      {
+        "id": "q04",
+        "extractive_answer": "⚠️ **研究轨两脑互不相连**：盘中两账户都走 daemon（`_execute_trading_cycle` main_paper + portfolio_2），⚠ **但下单入口被 `FAST_TRACK_READ_ONLY` 闸死**；盘后鳄鱼由 orchestrator 深度分析",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q05",
+        "extractive_answer": "逐条用途注释见 `.claude/skills/finagent.md`「Complete Module Reference」（2.0 版 = 模块逐条注释 + 研究定论）",
+        "evidence_ok": false,
+        "score": 0.667
+      },
+      {
+        "id": "q06",
+        "extractive_answer": "框架把交易研究拆成四类职能：信息提取 Agent、候选生成 Agent、约束校验 Agent、反馈调度 Agent；由确定性 Chair 按“生成—校验—反馈—修正”的闭环调度，最多迭代三轮",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q07",
+        "extractive_answer": "开发集共 120 个任务/臂",
+        "evidence_ok": false,
+        "score": 0.167
+      },
+      {
+        "id": "q08",
+        "extractive_answer": "金融面总登记册（authoritative · 2026-12-10）",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q09",
+        "extractive_answer": "缺口**：**能力矩阵没有写成表** —— 哪些轴要超、哪些轴只需不退化，散在多份文档里",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q10",
+        "extractive_answer": "| **SFT/蒸馏** | T1 331/601 = 55.07%；L 334；老师 597 | ✅ **当前主路径** |",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q11",
+        "extractive_answer": "2026-12-17 23:39：i问财 deep 58 已 clean 58/58 PASS 并 adapt 为 665 step_records（train470/dev195，候选仅规则层）；WorkBuddy 10 candidate 待人工；D16 修复/D17 grouped split 已落盘（见 e2e/defect register）",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q12",
+        "extractive_answer": "修复**：trainer 新增 `--sdpa-no-gqa`（把 `transformers.integrations.sdpa_attention.use_gqa_in_sdpa` 强制 False ⇒ transformers 自己 repeat_kv、不传 enable_gqa ⇒ memory_efficient 内核 O(seq) 显存；默认关）",
+        "evidence_ok": false,
+        "score": 0.375
+      },
+      {
+        "id": "q13",
+        "extractive_answer": "| 轨迹臂的原始输出 | 逐步累加 → `{\"fields\":{\"answer\":13.24}}`；答案臂 JSON 合法但算错（13.23） | 一手 | 机制不是格式：trace 学的是**执行** |",
+        "evidence_ok": false,
+        "score": 0.286
+      },
+      {
+        "id": "q14",
+        "extractive_answer": "⇒ 答案只在 L26 出现；末层把首 token 从 5/12 降到 3/12；**trace 训练没改路径**",
+        "evidence_ok": true,
+        "score": 0.571
+      },
+      {
+        "id": "q15",
+        "extractive_answer": "确认性 150 题（DeepSeek 代理 + 预注册）见 §5",
+        "evidence_ok": false,
+        "score": 0.571
+      },
+      {
+        "id": "q16",
+        "extractive_answer": "基于 LLM 多智能体协作的商品期货 Alpha 挖掘：方法论贡献、边界条件与负结果稳健性",
+        "evidence_ok": false,
+        "score": 0.625
+      },
+      {
+        "id": "q17",
+        "extractive_answer": "基于 20 个商品期货品种、2016-01—2026-09 日频数据、8 个基础因子与 7 角色多智能体框架，本文在严格训练/验证/样本外划分下发现：单 LLM 基线样本外年化 8.49%（夏普 0.49，NW t=1.76），但加入 18bp 成本与涨跌停/极端行情约束后降至 1.58%；完整 7 角色版本仅 0.10%（夏普 0.006）；200 组随机权重下位于第 52 百分位；BH-FDR 校正后 0 个因子/策略显著",
+        "evidence_ok": true,
+        "score": 0.625
+      },
+      {
+        "id": "q18",
+        "extractive_answer": "基于 20 个商品期货品种、2016-01—2026-09 日频数据、8 个基础因子与 7 角色多智能体框架，本文在严格训练/验证/样本外划分下发现：单 LLM 基线样本外年化 8.49%（夏普 0.49，NW t=1.76），但加入 18bp 成本与涨跌停/极端行情约束后降至 1.58%；完整 7 角色版本仅 0.10%（夏普 0.006）；200 组随机权重下位于第 52 百分位；BH-FDR 校正后 0 个因子/策略显著",
+        "evidence_ok": true,
+        "score": 0.75
+      },
+      {
+        "id": "q19",
+        "extractive_answer": "⭐ **措辞（⭐ 照实 ✗）**：⭐ \"**E10 窗效应在 8 个流动品种族内：⭐ 三条判据全过 ＋ ⭐ 过族级校正（⭐ p=0.0072 ✗）；",
+        "evidence_ok": true,
+        "score": 0.5
+      },
+      {
+        "id": "q20",
+        "extractive_answer": "⭐ ① ⭐ **波动可预测、⭐ 方向不可** ✗：⭐ 夜盘 RV ⇒ ⭐ 次日日盘 RV ✗（⭐ 7/7 品种 ✗ · ⭐ 子期稳 21／21 ✗ · ⭐ **外部复现 7／7** ✗）",
+        "evidence_ok": true,
+        "score": 0.8
+      },
+      {
+        "id": "q21",
+        "extractive_answer": "＋ ⭐ **实测时延** ✗（⭐ 挂单可见 **0.4 秒** ✗ · ⭐ 撤单清空 **1.0~1.1 秒** ✗ · ⭐ CLI **0.5~0.8 秒** ✗）",
+        "evidence_ok": false,
+        "score": 0.364
+      },
+      {
+        "id": "q22",
+        "extractive_answer": "术语与指标口径** 多智能体=多 Agent 协作流程（本文统一用“多智能体”）；Alpha（α）=成本后超额收益；样本外（OOS）=2023-01—2026-09，未用于调参；最大回撤（MDD）=净值峰值到谷值的最大跌幅；夏普=年化收益/年化波动；RankIC=月度 Spearman 截面相关；ICIR=RankIC 均值/标准差；NW t=Newey-West 调整 t 值；BH q=Benjamini-Hochberg 校正后 q 值；换手率=单边调仓名义/组合名义；盈",
+        "evidence_ok": false,
+        "score": 0.333
+      },
+      {
+        "id": "q23",
+        "extractive_answer": "脚本**：`scripts/pead_event_study.py`（独立事件研究脚本，⛔ 不碰因子框架加载层 —— §13.1）",
+        "evidence_ok": false,
+        "score": 0.429
+      },
+      {
+        "id": "q24",
+        "extractive_answer": "A股（中国股市）横截面 alpha 因子的**证伪记录**：28 个候选因子，在最严的 10 道闸门验证标准下，",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q25",
+        "extractive_answer": "2. **验证标准比因子本身更值钱**：10 道闸门 + Deflated Sharpe + 动态成本 + 覆盖率哨兵，",
+        "evidence_ok": false,
+        "score": 0.5
+      },
+      {
+        "id": "q26",
+        "extractive_answer": "触发 = 目标要求把马路松式的**可测结构**铺到整个 LLM 生命周期；且本轮留下了两条未核",
+        "evidence_ok": false,
+        "score": 0.4
+      },
+      {
+        "id": "q27",
+        "extractive_answer": "判据**不在散文里**，在量具里：`docs/llm-lifecycle-paper-20261029/section_status_20261031.py`",
+        "evidence_ok": false,
+        "score": 0.2
+      },
+      {
+        "id": "q28",
+        "extractive_answer": "调用”本身在 test/holdout 上没有超过单 Agent**；平铺臂最弱，说明把四角色",
+        "evidence_ok": false,
+        "score": 0.5
+      }
+    ]
+  }
+}

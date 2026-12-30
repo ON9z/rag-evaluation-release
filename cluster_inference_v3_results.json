@@ -1,0 +1,155 @@
+{
+  "n_queries": 39,
+  "n_unique_docs": 52,
+  "doc_reuse_max": 2,
+  "docs_reused_ge2": 26,
+  "top_reused": [
+    [
+      "finagent/docs/mc4-exam-v6-design-20261019.md",
+      2
+    ],
+    [
+      "finagent/docs/pead-robust-20261002.md",
+      2
+    ],
+    [
+      "finagent/docs/ARCHITECTURE.md",
+      2
+    ],
+    [
+      "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      2
+    ],
+    [
+      "finagent/docs/mc4-exam-v5-design-20261019.md",
+      2
+    ],
+    [
+      "finagent/docs/modelscope-docker.md",
+      2
+    ],
+    [
+      "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+      2
+    ],
+    [
+      "finagent/docs/mc4-selection-definition-audit-20261212.md",
+      2
+    ],
+    [
+      "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      2
+    ],
+    [
+      "finagent/docs/mc4-distill-e2e-20261215.md",
+      2
+    ]
+  ],
+  "definitions": {
+    "exact_mcnemar": "descriptive only; assumes independent discordant pairs; violated by shared docs",
+    "query_boot": "iid query bootstrap; ignores shared docs",
+    "pigeonhole": "resample endpoint A docs and endpoint B docs independently with replacement; weight=W_A*W_B; Owen 2007 / Davezies et al. 2021",
+    "leave_one_doc_out": "drop all queries incident to a doc"
+  },
+  "contrasts": {
+    "C_vs_baseline": {
+      "mean_diff_pp": 12.82,
+      "b": 5,
+      "c": 0,
+      "exact_mcnemar_p": 0.0625,
+      "query_bootstrap_ci95_pp": [
+        2.56,
+        23.08
+      ],
+      "pigeonhole_doc_bootstrap": {
+        "ci95_pp": [
+          0.0,
+          34.69
+        ],
+        "weighted_diff_pp": 12.88,
+        "frac_positive": 0.931,
+        "zero_weight_draws": 0
+      },
+      "leave_one_doc_out": {
+        "n_docs": 52,
+        "min": [
+          10.53,
+          38,
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "max": [
+          13.51,
+          37,
+          "futures_thesis/thesis_paper.md"
+        ],
+        "dropped_docs_changing_sign": []
+      }
+    },
+    "primary_vs_baseline": {
+      "mean_diff_pp": 10.26,
+      "b": 5,
+      "c": 1,
+      "exact_mcnemar_p": 0.2188,
+      "query_bootstrap_ci95_pp": [
+        0.0,
+        23.08
+      ],
+      "pigeonhole_doc_bootstrap": {
+        "ci95_pp": [
+          -8.57,
+          34.0
+        ],
+        "weighted_diff_pp": 10.25,
+        "frac_positive": 0.82,
+        "zero_weight_draws": 0
+      },
+      "leave_one_doc_out": {
+        "n_docs": 52,
+        "min": [
+          7.89,
+          38,
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "max": [
+          13.51,
+          37,
+          "finagent/docs/mc4-exam-v5-design-20261019.md"
+        ],
+        "dropped_docs_changing_sign": []
+      }
+    },
+    "C_vs_primary": {
+      "mean_diff_pp": 2.56,
+      "b": 1,
+      "c": 0,
+      "exact_mcnemar_p": 1.0,
+      "query_bootstrap_ci95_pp": [
+        0.0,
+        7.69
+      ],
+      "pigeonhole_doc_bootstrap": {
+        "ci95_pp": [
+          0.0,
+          15.15
+        ],
+        "weighted_diff_pp": 2.63,
+        "frac_positive": 0.407,
+        "zero_weight_draws": 0
+      },
+      "leave_one_doc_out": {
+        "n_docs": 52,
+        "min": [
+          0.0,
+          37,
+          "finagent/docs/mc4-exam-v5-design-20261019.md"
+        ],
+        "max": [
+          2.7,
+          37,
+          "futures_thesis/thesis_paper.md"
+        ],
+        "dropped_docs_changing_sign": []
+      }
+    }
+  }
+}

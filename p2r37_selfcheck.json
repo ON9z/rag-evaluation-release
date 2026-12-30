@@ -1,0 +1,41 @@
+{
+  "bank": "P2R31",
+  "n": 9,
+  "all5": {
+    "BASE": 5,
+    "BASE_nf": 6,
+    "RERANK": 5,
+    "RERANK_nf": 4,
+    "FUSE": 5,
+    "FUSE_nf": 6
+  },
+  "all10": {
+    "BASE": 7,
+    "BASE_nf": 7,
+    "RERANK": 9,
+    "RERANK_nf": 9,
+    "FUSE": 8,
+    "FUSE_nf": 8
+  },
+  "contrasts_all5": {
+    "BASE": [
+      1,
+      8,
+      0
+    ],
+    "RERANK": [
+      0,
+      8,
+      1
+    ],
+    "FUSE": [
+      1,
+      8,
+      0
+    ]
+  },
+  "title_top10_nf_zero": true,
+  "controls_ok": true,
+  "manifest_unchanged": true,
+  "report_scan_pass": true
+}

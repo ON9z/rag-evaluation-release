@@ -1,0 +1,53 @@
+
+理解中文问答助手定位
+
+
+
+你是独立的中文问答判...
+﻿
+
+22:20
+
+
+WorkBuddy
+已完成 17s
+[
+{"jid":"L019","score":0,"both_sides":false,"difference_correct":false,"hallucinated_or_unsupported":true,"refusal_or_empty":false,"missing_key_points":["Bastion每解码周期朝高概率草稿路径建树，并结合草稿接受率替代指标与校准的验证器延迟模型选择使在线加速估计最大的验证预算","PASTree利用树拓扑优化attention和gated delta net两项验证操作，以tree-aware内核同时提高接受长度并降低验证开销"],"reason":"两侧机制均未准确覆盖；PASTree的前缀共享、去重和批处理复用无依据，属编造。"},
+{"jid":"L032","score":2,"both_sides":true,"difference_correct":true,"hallucinated_or_unsupported":false,"refusal_or_empty":false,"missing_key_points":[],"reason":"两侧策略与gold及上下文一致，准确覆盖人工越狱红队与形式逻辑转换的差异。"},
+{"jid":"L005","score":1,"both_sides":false,"difference_correct":false,"hallucinated_or_unsupported":false,"refusal_or_empty":true,"missing_key_points":["GTM用傅里叶知识注意力从时域和频域学习时间粒度感知表示","GTM采用自回归空白填充预训练"],"reason":"仅覆盖MIRA一侧且细节均受上下文支持；GTM侧称无法确认，未形成比较。"},
+{"jid":"L037","score":1,"both_sides":true,"difference_correct":true,"hallucinated_or_unsupported":false,"refusal_or_empty":false,"missing_key_points":["COLIPRI还结合报告生成目标与纯视觉预训练，以利用成对及纯图像数据"],"reason":"两侧核心机制正确，但遗漏COLIPRI的报告生成目标与纯视觉预训练等设计。"}
+]
+
+
+
+
+
+
+
+
+已消耗
+0
+Hy4.1 flash
+22:20
+
+﻿
+今天帮你做些什么？@ 添加上下文，/调用技能与指令
+
+
+
+允许完全访问
+
+
+
+
+
+Hy4.1 flash
+
+
+内容由 AI 生成，请核实重要信息
+
+
+
+
+
+

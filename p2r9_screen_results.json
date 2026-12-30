@@ -1,0 +1,554 @@
+{
+  "n": 48,
+  "counts": {
+    "Not": 38,
+    "Partial": 10
+  },
+  "hits": [
+    [
+      "p2r3_RP18",
+      {
+        "qid": "p2r3_RP18",
+        "label": "Partial",
+        "evidence": "DYSCO通过检索头识别并加权任务相关词，属线索锚定；未提动态聚类压缩。",
+        "doc_ids": [
+          "arxiv:2602.22175"
+        ]
+      }
+    ],
+    [
+      "p2r3_RP20",
+      {
+        "qid": "p2r3_RP20",
+        "label": "Partial",
+        "evidence": "REFLECT显示开放智能体任务中评判者准确率不足55%、证据核验差；未涉测试时扩展流程。",
+        "doc_ids": [
+          "arxiv:2605.19196",
+          "arxiv:2609.13824"
+        ]
+      }
+    ],
+    [
+      "p2r3_RP25",
+      {
+        "qid": "p2r3_RP25",
+        "label": "Partial",
+        "evidence": "Wasserstein模糊集约束的min-max提供一种不确定性保守机制；未见两种强化学习机制对比。",
+        "doc_ids": [
+          "arxiv:2510.04842",
+          "arxiv:2511.08798"
+        ]
+      }
+    ],
+    [
+      "p2r3_RP26",
+      {
+        "qid": "p2r3_RP26",
+        "label": "Partial",
+        "evidence": "CLIPScore等对齐分数忽视视觉质量，仅支持图文对齐而非视觉质量；未涉句子表示。",
+        "doc_ids": [
+          "arxiv:2503.21721"
+        ]
+      }
+    ],
+    [
+      "p2r3_RP31",
+      {
+        "qid": "p2r3_RP31",
+        "label": "Partial",
+        "evidence": "低资源基准多由英语翻译构建且覆盖狭窄，提供数据路径背景；未比较两类MT方案。",
+        "doc_ids": [
+          "arxiv:2610.36990"
+        ]
+      }
+    ],
+    [
+      "p2r3_RP32",
+      {
+        "qid": "p2r3_RP32",
+        "label": "Partial",
+        "evidence": "动态评测指出污染可虚增Macro-F1达11.34点，评估意识亦影响安全基准；但非两项IR评估研究。",
+        "doc_ids": [
+          "arxiv:2607.23514",
+          "arxiv:2605.28591"
+        ]
+      }
+    ],
+    [
+      "p2r3_RP35",
+      {
+        "qid": "p2r3_RP35",
+        "label": "Partial",
+        "evidence": "时点证据研究区分预训练记忆与事后检索证据，补充时效评测；未提RealFactBench。",
+        "doc_ids": [
+          "arxiv:2610.04888"
+        ]
+      }
+    ],
+    [
+      "p2r6b_HP04",
+      {
+        "qid": "p2r6b_HP04",
+        "label": "Partial",
+        "evidence": "仅提供可验证代码指令及LLM评判等通用方式，未比较XIFBench与MCBench",
+        "doc_ids": [
+          "arxiv:2510.07315",
+          "arxiv:2506.04772",
+          "arxiv:2605.07461"
+        ]
+      }
+    ],
+    [
+      "p2r6b_HP07",
+      {
+        "qid": "p2r6b_HP07",
+        "label": "Partial",
+        "evidence": "仅提供多语种文本基准覆盖/代表性/严谨性审计，未涉VLM与MSTS",
+        "doc_ids": [
+          "arxiv:2610.36990"
+        ]
+      }
+    ],
+    [
+      "p2r6b_HP08",
+      {
+        "qid": "p2r6b_HP08",
+        "label": "Partial",
+        "evidence": "仅示零样本无上下文评判常最佳，未比较自适应RAG与Zero-RAG",
+        "doc_ids": [
+          "arxiv:2504.11972"
+        ]
+      }
+    ]
+  ],
+  "items": {
+    "p2r3_RP02": {
+      "qid": "p2r3_RP02",
+      "label": "Not",
+      "evidence": "候选仅涉评分规则、视觉意图瓶颈、T5Gemma与RoPE，未提结构化输入或压缩指令缩短思维链。",
+      "doc_ids": [
+        "arxiv:2605.07461",
+        "arxiv:2603.29844",
+        "arxiv:2512.14856",
+        "arxiv:2602.05258"
+      ]
+    },
+    "p2r3_RP03": {
+      "qid": "p2r3_RP03",
+      "label": "Not",
+      "evidence": "候选讨论时序链接预测、因果发现与GraCE-VAE，未涉及知识图谱基础模型或两类泛化机制。",
+      "doc_ids": [
+        "arxiv:2606.28225",
+        "arxiv:2507.23495",
+        "arxiv:2509.01916"
+      ]
+    },
+    "p2r3_RP04": {
+      "qid": "p2r3_RP04",
+      "label": "Not",
+      "evidence": "候选聚焦数据泄漏、评测污染、LLM判官与推荐线性注意力，无多维反馈训练或摘要自动评价维度。",
+      "doc_ids": [
+        "arxiv:2505.24263",
+        "arxiv:2605.28591",
+        "arxiv:2609.13824",
+        "arxiv:2506.13315"
+      ]
+    },
+    "p2r3_RP05": {
+      "qid": "p2r3_RP05",
+      "label": "Not",
+      "evidence": "候选涉及事实性、会话搜索立场与信息需求预测，未涉及股票新闻情绪或价格技术分析输入。",
+      "doc_ids": [
+        "arxiv:2612.23642",
+        "arxiv:2612.08838",
+        "arxiv:2501.02635",
+        "arxiv:2607.23514"
+      ]
+    },
+    "p2r3_RP06": {
+      "qid": "p2r3_RP06",
+      "label": "Not",
+      "evidence": "虽有跨语言基准覆盖分析，但未提提示工程+对比微调嵌入或跨语言最小对评测框架。",
+      "doc_ids": [
+        "arxiv:2610.36990",
+        "arxiv:2511.18740",
+        "arxiv:2501.05497"
+      ]
+    },
+    "p2r3_RP07": {
+      "qid": "p2r3_RP07",
+      "label": "Not",
+      "evidence": "候选为具身规划、序列推荐潜在推理及评分规则，未涉及推理时对比提示或双向量句嵌入。",
+      "doc_ids": [
+        "arxiv:2505.22050",
+        "arxiv:2505.16865",
+        "arxiv:2605.07461"
+      ]
+    },
+    "p2r3_RP08": {
+      "qid": "p2r3_RP08",
+      "label": "Not",
+      "evidence": "候选涉代码指令遵循、定理证明CLB等，但未回答对抗结构化提示及思维链扰动传播的鲁棒性。",
+      "doc_ids": [
+        "arxiv:2605.07461",
+        "arxiv:2512.02772",
+        "arxiv:2510.07315",
+        "arxiv:2605.28512",
+        "arxiv:2506.14087"
+      ]
+    },
+    "p2r3_RP09": {
+      "qid": "p2r3_RP09",
+      "label": "Not",
+      "evidence": "候选为推荐、会话检索与知识筛选，未出现ParamMute、FaithfulRAG或参数-检索冲突处理策略。",
+      "doc_ids": [
+        "arxiv:2606.16703",
+        "arxiv:2505.15776",
+        "arxiv:2602.08678",
+        "arxiv:2511.08798"
+      ]
+    },
+    "p2r3_RP13": {
+      "qid": "p2r3_RP13",
+      "label": "Not",
+      "evidence": "候选讨论输出可复现性、位置编码与LoRA训练，未评估重排序模型在指令遵循与位置变化上的一致性。",
+      "doc_ids": [
+        "arxiv:2610.21300",
+        "arxiv:2512.12167",
+        "arxiv:2510.24592",
+        "arxiv:2602.13073",
+        "arxiv:2601.09865"
+      ]
+    },
+    "p2r3_RP14": {
+      "qid": "p2r3_RP14",
+      "label": "Not",
+      "evidence": "候选涉及推荐去噪、图像指标、计划基准与引用评估，均未出现ClinIQLink或IMB及其数据/评估设计。",
+      "doc_ids": [
+        "arxiv:2505.22130",
+        "arxiv:2503.21721",
+        "arxiv:2606.04874",
+        "arxiv:2506.04772",
+        "arxiv:2601.05866"
+      ]
+    },
+    "p2r3_RP16": {
+      "qid": "p2r3_RP16",
+      "label": "Not",
+      "evidence": "候选仅涉因果不确定性、Épi代理与问题选择，未提及EPPO、ORAC或二者探索机制。",
+      "doc_ids": [
+        "arxiv:2601.22736",
+        "arxiv:2610.24944",
+        "arxiv:2511.08798"
+      ]
+    },
+    "p2r3_RP17": {
+      "qid": "p2r3_RP17",
+      "label": "Not",
+      "evidence": "候选涉及多语言评测、LLM效率、文化微调与版面生成，未分析多模态大模型视语整合不佳环节。",
+      "doc_ids": [
+        "arxiv:2610.36990",
+        "arxiv:2604.09034",
+        "arxiv:2604.19016",
+        "arxiv:2501.05497"
+      ]
+    },
+    "p2r3_RP18": {
+      "qid": "p2r3_RP18",
+      "label": "Partial",
+      "evidence": "DYSCO通过检索头识别并加权任务相关词，属线索锚定；未提动态聚类压缩。",
+      "doc_ids": [
+        "arxiv:2602.22175"
+      ]
+    },
+    "p2r3_RP19": {
+      "qid": "p2r3_RP19",
+      "label": "Not",
+      "evidence": "top5涉及评分规则、具身规划延迟等，未涉及长链思维分块压缩及二者互补关系。",
+      "doc_ids": []
+    },
+    "p2r3_RP20": {
+      "qid": "p2r3_RP20",
+      "label": "Partial",
+      "evidence": "REFLECT显示开放智能体任务中评判者准确率不足55%、证据核验差；未涉测试时扩展流程。",
+      "doc_ids": [
+        "arxiv:2605.19196",
+        "arxiv:2609.13824"
+      ]
+    },
+    "p2r3_RP25": {
+      "qid": "p2r3_RP25",
+      "label": "Partial",
+      "evidence": "Wasserstein模糊集约束的min-max提供一种不确定性保守机制；未见两种强化学习机制对比。",
+      "doc_ids": [
+        "arxiv:2510.04842",
+        "arxiv:2511.08798"
+      ]
+    },
+    "p2r3_RP26": {
+      "qid": "p2r3_RP26",
+      "label": "Partial",
+      "evidence": "CLIPScore等对齐分数忽视视觉质量，仅支持图文对齐而非视觉质量；未涉句子表示。",
+      "doc_ids": [
+        "arxiv:2503.21721"
+      ]
+    },
+    "p2r3_RP27": {
+      "qid": "p2r3_RP27",
+      "label": "Not",
+      "evidence": "仅有结构化不确定性与GRPO、因果效应边界等，未涉及两种安全强化学习降险机制。",
+      "doc_ids": []
+    },
+    "p2r3_RP28": {
+      "qid": "p2r3_RP28",
+      "label": "Not",
+      "evidence": "top5为文档布局、多模态推荐等，未涉及LLM文档重排及候选组织方式。",
+      "doc_ids": []
+    },
+    "p2r3_RP29": {
+      "qid": "p2r3_RP29",
+      "label": "Not",
+      "evidence": "top5涉及分布式或量化微调、知识图谱证明等，未涉及低资源翻译平行数据补足方案。",
+      "doc_ids": []
+    },
+    "p2r3_RP31": {
+      "qid": "p2r3_RP31",
+      "label": "Partial",
+      "evidence": "低资源基准多由英语翻译构建且覆盖狭窄，提供数据路径背景；未比较两类MT方案。",
+      "doc_ids": [
+        "arxiv:2610.36990"
+      ]
+    },
+    "p2r3_RP32": {
+      "qid": "p2r3_RP32",
+      "label": "Partial",
+      "evidence": "动态评测指出污染可虚增Macro-F1达11.34点，评估意识亦影响安全基准；但非两项IR评估研究。",
+      "doc_ids": [
+        "arxiv:2607.23514",
+        "arxiv:2605.28591"
+      ]
+    },
+    "p2r3_RP34": {
+      "qid": "p2r3_RP34",
+      "label": "Not",
+      "evidence": "top5涉及检索增强澄清、推理核验与知识筛选，未出现RPO或CompSelect及其技术路径。",
+      "doc_ids": []
+    },
+    "p2r3_RP35": {
+      "qid": "p2r3_RP35",
+      "label": "Partial",
+      "evidence": "时点证据研究区分预训练记忆与事后检索证据，补充时效评测；未提RealFactBench。",
+      "doc_ids": [
+        "arxiv:2610.04888"
+      ]
+    },
+    "p2r6b_HP02": {
+      "qid": "p2r6b_HP02",
+      "label": "Not",
+      "evidence": "top5未涉及基因疾病关联、链接预测/节点对分类或GCAT比较",
+      "doc_ids": []
+    },
+    "p2r6b_HP03": {
+      "qid": "p2r6b_HP03",
+      "label": "Not",
+      "evidence": "top5均为指令跟随评判或污染研究，未涉奖励塑形、链长或Think When You Need",
+      "doc_ids": []
+    },
+    "p2r6b_HP04": {
+      "qid": "p2r6b_HP04",
+      "label": "Partial",
+      "evidence": "仅提供可验证代码指令及LLM评判等通用方式，未比较XIFBench与MCBench",
+      "doc_ids": [
+        "arxiv:2510.07315",
+        "arxiv:2506.04772",
+        "arxiv:2605.07461"
+      ]
+    },
+    "p2r6b_HP06": {
+      "qid": "p2r6b_HP06",
+      "label": "Not",
+      "evidence": "top5仅通用LLM课程训练与多语评测，未涉LMT、HY-MT1.5或翻译训练策略",
+      "doc_ids": []
+    },
+    "p2r6b_HP07": {
+      "qid": "p2r6b_HP07",
+      "label": "Partial",
+      "evidence": "仅提供多语种文本基准覆盖/代表性/严谨性审计，未涉VLM与MSTS",
+      "doc_ids": [
+        "arxiv:2610.36990"
+      ]
+    },
+    "p2r6b_HP08": {
+      "qid": "p2r6b_HP08",
+      "label": "Partial",
+      "evidence": "仅示零样本无上下文评判常最佳，未比较自适应RAG与Zero-RAG",
+      "doc_ids": [
+        "arxiv:2504.11972"
+      ]
+    },
+    "p2r6b_HP09": {
+      "qid": "p2r6b_HP09",
+      "label": "Not",
+      "evidence": "top5未出现MULTITAT、m3TQA或多语言表格问答数据来源",
+      "doc_ids": []
+    },
+    "p2r6b_HP10": {
+      "qid": "p2r6b_HP10",
+      "label": "Not",
+      "evidence": "top5未涉及GRIT、BERT表示塑造或句子嵌入生成处理",
+      "doc_ids": []
+    },
+    "p2r6b_HP12": {
+      "qid": "p2r6b_HP12",
+      "label": "Not",
+      "evidence": "top5未涉及Think When You Need、CoT冗余或相应任务分析",
+      "doc_ids": []
+    },
+    "p2r6b_HP13": {
+      "qid": "p2r6b_HP13",
+      "label": "Not",
+      "evidence": "top5未涉及Imit-MNMT、灾难性遗忘条件或多语言翻译训练",
+      "doc_ids": []
+    },
+    "p2r6b_HP15": {
+      "qid": "p2r6b_HP15",
+      "label": "Not",
+      "evidence": "top5未涉及零样本长度可控摘要或Progress Ratio Embeddings",
+      "doc_ids": []
+    },
+    "p2r6b_HP17": {
+      "qid": "p2r6b_HP17",
+      "label": "Not",
+      "evidence": "top5未涉及TREC DL 2019重标注或NeuCLIRBench多语种集合",
+      "doc_ids": []
+    },
+    "p2r6b_HP18": {
+      "qid": "p2r6b_HP18",
+      "label": "Not",
+      "evidence": "top5未提及MMOA-RAG或Finetune-RAG，无法比较两者训练机制。",
+      "doc_ids": [
+        "arxiv:2601.09865",
+        "arxiv:2505.24263",
+        "arxiv:2501.18475",
+        "arxiv:2604.10917"
+      ]
+    },
+    "p2r6b_HP19": {
+      "qid": "p2r6b_HP19",
+      "label": "Not",
+      "evidence": "top5未涉及ZIP、心理学构念识别或五项提示策略评估。",
+      "doc_ids": [
+        "arxiv:2508.17618",
+        "arxiv:2605.28591",
+        "arxiv:2509.01916"
+      ]
+    },
+    "p2r6b_HP20": {
+      "qid": "p2r6b_HP20",
+      "label": "Not",
+      "evidence": "top5未涉及查询级扰动或不同LLM能力下RAG检索贡献分析。",
+      "doc_ids": [
+        "arxiv:2502.16268",
+        "arxiv:2609.13824",
+        "arxiv:2506.04772",
+        "arxiv:2504.11972"
+      ]
+    },
+    "p2r6b_HP21": {
+      "qid": "p2r6b_HP21",
+      "label": "Not",
+      "evidence": "top5仅涉引用幻觉等片段，未涉及长临床记录或长文档幻觉位置分布。",
+      "doc_ids": [
+        "arxiv:2612.23642",
+        "arxiv:2601.05866",
+        "arxiv:2506.13315",
+        "arxiv:2604.03173"
+      ]
+    },
+    "p2r6b_HP23": {
+      "qid": "p2r6b_HP23",
+      "label": "Not",
+      "evidence": "top5未提及GLoSS或IntuRec，无法比较其利用用户历史的核心机制。",
+      "doc_ids": [
+        "arxiv:2601.03259",
+        "arxiv:2602.06935",
+        "arxiv:2604.10917",
+        "arxiv:2606.16703"
+      ]
+    },
+    "p2r6b_HP25": {
+      "qid": "p2r6b_HP25",
+      "label": "Not",
+      "evidence": "top5未提及DualSpec或CVGR^2，无法比较物品压缩信息弥补差异。",
+      "doc_ids": [
+        "arxiv:2507.11866",
+        "arxiv:2503.06139",
+        "arxiv:2602.08678",
+        "arxiv:2503.01905"
+      ]
+    },
+    "p2r6b_HP26": {
+      "qid": "p2r6b_HP26",
+      "label": "Not",
+      "evidence": "top5未提及Argument-Based Comparative QA Benchmark或CUS-QA。",
+      "doc_ids": [
+        "arxiv:2606.10296",
+        "arxiv:2504.11972",
+        "arxiv:2505.21072",
+        "arxiv:2505.15776"
+      ]
+    },
+    "p2r6b_HP28": {
+      "qid": "p2r6b_HP28",
+      "label": "Not",
+      "evidence": "top5未提及TaciTree或Memory-T1，也无多会话历史定位机制。",
+      "doc_ids": [
+        "arxiv:2606.02991",
+        "arxiv:2512.14856",
+        "arxiv:2508.11576"
+      ]
+    },
+    "p2r6b_HP31": {
+      "qid": "p2r6b_HP31",
+      "label": "Not",
+      "evidence": "top5未提及DocBlocks或You Are What You Train及文档翻译训练路径。",
+      "doc_ids": [
+        "arxiv:2512.17260",
+        "arxiv:2507.08606",
+        "arxiv:2610.36990",
+        "arxiv:2512.24618"
+      ]
+    },
+    "p2r6b_HP32": {
+      "qid": "p2r6b_HP32",
+      "label": "Not",
+      "evidence": "top5未提及KEEP或基因表达知识图谱多数据集迁移学习方法。",
+      "doc_ids": [
+        "arxiv:2507.11866",
+        "arxiv:2509.01916",
+        "arxiv:2509.14603",
+        "arxiv:2508.12880"
+      ]
+    },
+    "p2r6b_HP37": {
+      "qid": "p2r6b_HP37",
+      "label": "Not",
+      "evidence": "top5未提及UniRec或UniMixer-V2，无法比较联合优化模型结构。",
+      "doc_ids": [
+        "arxiv:2606.07520",
+        "arxiv:2603.29844",
+        "arxiv:2510.15283"
+      ]
+    },
+    "p2r6b_HP39": {
+      "qid": "p2r6b_HP39",
+      "label": "Not",
+      "evidence": "top5未提及Demystifying Long Chain-of-Thought Reasoning或CoT-Evo处理流程。",
+      "doc_ids": [
+        "arxiv:2605.07461",
+        "arxiv:2512.12967",
+        "arxiv:2606.16703"
+      ]
+    }
+  }
+}

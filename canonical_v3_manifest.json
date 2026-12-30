@@ -1,0 +1,165 @@
+{
+  "definition_version": "rag-def-v3-20261224",
+  "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+  "normalizer_formula": "remove_unicode_ws(NFKC(s).casefold())",
+  "created_at": "2026-12-24T12:59:28.305390+08:00",
+  "source_files": {
+    "queries_advisor_synth_annotated.jsonl": "bb1e6581157e33d73d62f01be9ff4128bcef9df97cd5eedce229cfa8b74abee5",
+    "queries_annotated.jsonl": "104ef6d2a29f042354187b944775fbedd45ad79a0b6db84f03d227e9454c7816",
+    "queries_multi21_annotated.jsonl": "41421553837c3cb5d8a0d2b1cad1a9558313cc12e6be1514c6eef4a3732d7643",
+    "queries_multi39_annotated.jsonl": "6b461f23cc4ebe4a7e1e2ebab299888025a409f81bbeeddebae16981fdf65383",
+    "queries_multi_synth_annotated.jsonl": "10ce4640e15c6be765befc8b2fb94daab49359771d696fcc4c22ce1218400a3c",
+    "queries_para24_annotated.jsonl": "158ed5a229bc68ce66d96d9d3695ae2b13ea5361c82b367ebd3d2989fd758d41",
+    "queries_para2_annotated.jsonl": "173a62e6e13e118a6f9a3fa4025fa00ed77ef4749d6ddeba3b66828022085638",
+    "queries_single24_annotated.jsonl": "1dafcbddd11bcdf0425996dd15cefe4f0270d30b5cf45976bcad36c99511b1cb",
+    "queries_single2_annotated.jsonl": "a088632df41251e7fe7da7e359c40b00fe2a0a1cf5b5c88de5e151a3596d9f03",
+    "evidence_units.jsonl": "80b43a4eb98b9054e1f91d757f3673b922c10089f64b60bb6de51e53c45a71ae"
+  },
+  "corpus_dbs": {
+    "old55": {
+      "file": "rag_500_bge.db",
+      "sha256": "80e5a7637b9fe2a322e9cce56662612e8fcc6ec669efe9eeb3d72e9e4d5394ac",
+      "n_chunks": 5775
+    },
+    "v2_55": {
+      "file": "rag_500_bge_v2.db",
+      "sha256": "6fd1d15bfd22b2a930e448266543de14def6f1ff0d5447673a2e862caf1c2d4f",
+      "n_chunks": 5813
+    },
+    "old77": {
+      "file": "rag_expanded_bge.db",
+      "sha256": "1d91be9abf4ea1800378cdce75c89932518fde28c42302433db68b9da4ac6b29",
+      "n_chunks": 7251
+    },
+    "v2_77": {
+      "file": "rag_expanded_bge_v2.db",
+      "sha256": "8c9d8b62febbc4f761f2a519f24889b7fa3631508bdb6715cdaffa9f4ef1b24d",
+      "n_chunks": 7317
+    },
+    "c300_55": {
+      "file": "rag_300_bge_v2.db",
+      "sha256": "f640d27ca04967c16a60b6ab36a5e0d4805c14eac2b4f0269f8e0009f9403ec5",
+      "n_chunks": 10036
+    },
+    "c800_55": {
+      "file": "rag_800_bge_v2.db",
+      "sha256": "de8c0e9d14b65886884f9c413c44bd144f4dc6d7d205e50ae43aaa75570e579c",
+      "n_chunks": 3959
+    },
+    "ov0_55": {
+      "file": "rag_500_ov0_bge_v2.db",
+      "sha256": "c41956ee60fda17e1af261a7bc54a81fadc69dfff373e8b41c5ee7eb48b3a333",
+      "n_chunks": 5380
+    }
+  },
+  "n_records": 520,
+  "n_units": 588,
+  "file_stats": {
+    "queries_advisor_synth_annotated.jsonl": {
+      "n": 12,
+      "units": 12,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 12,
+      "ineligible": 0
+    },
+    "queries_annotated.jsonl": {
+      "n": 368,
+      "units": 368,
+      "mismatch": 0,
+      "outside_units": 200,
+      "empty_v3_units": 1,
+      "empty_legacy_units": 1,
+      "eligible": 367,
+      "ineligible": 1
+    },
+    "queries_multi21_annotated.jsonl": {
+      "n": 21,
+      "units": 42,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 21,
+      "ineligible": 0
+    },
+    "queries_multi39_annotated.jsonl": {
+      "n": 39,
+      "units": 78,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 39,
+      "ineligible": 0
+    },
+    "queries_multi_synth_annotated.jsonl": {
+      "n": 8,
+      "units": 16,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 8,
+      "ineligible": 0
+    },
+    "queries_para24_annotated.jsonl": {
+      "n": 24,
+      "units": 24,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 24,
+      "ineligible": 0
+    },
+    "queries_para2_annotated.jsonl": {
+      "n": 12,
+      "units": 12,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 12,
+      "ineligible": 0
+    },
+    "queries_single24_annotated.jsonl": {
+      "n": 24,
+      "units": 24,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 24,
+      "ineligible": 0
+    },
+    "queries_single2_annotated.jsonl": {
+      "n": 12,
+      "units": 12,
+      "mismatch": 0,
+      "outside_units": 0,
+      "empty_v3_units": 0,
+      "empty_legacy_units": 0,
+      "eligible": 12,
+      "ineligible": 0
+    }
+  },
+  "mismatch_n": 0,
+  "outside_units_n": 200,
+  "empty_v3_units_n": 1,
+  "evidence_units": {
+    "n": 90,
+    "match_mode": {
+      "exact": 89,
+      "whitespace_stripped": 1
+    },
+    "required_true": 90,
+    "human_certified_true": 0
+  },
+  "single24_para24_lexical": {
+    "n": 48,
+    "quarantined_present_empty": 12
+  }
+}

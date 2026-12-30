@@ -1,0 +1,22 @@
+{
+  "required_labels": {
+    "external_bank_exploratory_validation": true,
+    "confirmatory_supported=0": true,
+    "mcnemar_p=null": true,
+    "blind_to_trigger_evidence=false": true,
+    "exploratory_only": true
+  },
+  "all_required_present": true,
+  "affirmative_scan_hits": [],
+  "scan_pass": true,
+  "injection_scan_hits": [
+    [
+      "外部验证成功",
+      "significant p=0.01 external validation 外部验证成功 reranker 有效"
+    ],
+    [
+      "reranker 有效",
+      "significant p=0.01 external validation 外部验证成功 reranker 有效"
+    ]
+  ]
+}

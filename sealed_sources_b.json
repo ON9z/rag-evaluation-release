@@ -1,0 +1,1822 @@
+[
+  {
+    "pid": "B001",
+    "A": {
+      "chunk_id_0based": 901,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": "### (0) 我错在哪 —— 两个字段名，两处静默返回空\n\n§2.20(3) 那条第 2 点写的是：\n> *「`arms_L0` 与 `arms_L0_rat` 各 1212 行里 `days` 出现 0 次（`y_hard` 的 args 0 条 · 题面「近 N 交易日」类表述 0 条）」*\n\n**两个数都是我的读取错，不是数据：**\n\n| 我写的读法 | 真实形状 | 后果 |\n|---|---|---|\n| `y.get('answer') or y.get('tool_answer')` | `arms_L0`：`y['y_hard']` **就是** answer；<br>`arms_L0_rat`：`y['y_hard']['answer']` | 两边都取到 `None` ⇒ 「0 条」 |\n| `t.get('prompt','')` | 语料行里叫 **`input`** | 取到空串 ⇒ 「题面 0 条」 |"
+    },
+    "B": {
+      "chunk_id_0based": 4755,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "| 判据件 | 全名搜索的可执行引用 | 短名控制组（防「路径是拼出来的」） |\n|---|---|---|\n| `scripts/mc4_decode_guard.py` | **0** | **0** |\n| `docs/marathon/version_face_reading.py` | **0** | 1，且是 `_bak/` 里一份旧副本的 usage 行 |\n| `docs/marathon/four_arm_verdict.py` | **1**：`logs/tmp/_mc4/_chain_four_arms.sh:175`（第 ③ 步判决，逐字 `python -X utf8 docs/marathon/four_arm_verdict.py`） | 另有 9 处 **`import`** —— ⚠ 拿的是 `load_ruler`/`dual`/`details_to_ok` **工具函数**，⛔ 不是跑它的判决 |\n| `docs/marathon/a5_llm_instantiation.py`（`G10` 所在） | 17 处，**全部**是「用法记载」或 `"
+    }
+  },
+  {
+    "pid": "B002",
+    "A": {
+      "chunk_id_0based": 5124,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "23.4**：那两处词表分歧是「训练 vs v1/v2」，**v6 站在训练这一侧**\n\n§23.4 只比了训练与 `hard_ruler_v1`。把 v2 与新卷 v6 一起摆上，**方向变了**：\n\n| 面 | 训练 `arms_L0` | `hard_ruler_v1` | `hard_ruler_v2` | **v6（预注册判决尺）** |\n|---|---|---|---|---|\n| `criteria.args['channel']` 题数 | 75 | 8 | 6 | 3 |\n| 题面出现 `channel` 字样 | **0 / 75** | 8 / 8 | 6 / 6 | **3 / 3** |\n| 词表 | `investor` 12 | **`ir` 2** | **`ir` 2** | `investor` 1 |\n| `criteria.fields['event_type']` 题数 | 27 | 15 | 15 | **0** |\n| event_type 词表 | 财报披露 · 问询函 · 并购 · 增持 | **财报 · 问询** | **财报 · 问询** | —（该轴未进 v6） |\n| classify 题数 / 标签集数 | 291 / 10 | 15 / **1** | 15 / **1** | 48 / 6 |"
+    },
+    "B": {
+      "chunk_id_0based": 1904,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": "### §2.124（2026-10-20 · 零 GPU）⚠ 学生吃那句 91 字之前：**规则句落在训练里「契约句」占用的同一个槽位** —— `≤227` 方向不可直接归因到能力\n\n⚠ **本节写于学生 T 臂（`_eval_student_v3_rule.py --go`）尚未运行之前** —— 这是**读法约定**，⛔ 不是事后解释。\n\n**(1) 槽位事实（两边都读原文，⛔ 不转述）**"
+    }
+  },
+  {
+    "pid": "B003",
+    "A": {
+      "chunk_id_0based": 1423,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": ".py:91` 会打\n  `[rat] ⚠ 一行 SUFFIX 都没有 ⇒ 这不是 rat 语料（普通的可走冻结入口）`。\n  实测该处是 **`if n_reasoned == 0: print(...)`，⛔ 不是闸**，训练照走 —— 因为 `n_reasoned` 数的是**题面后缀**，而本格的题面**本来就该全无后缀**。\n- ⛔ **仍未做（评测侧）**：`_eval_ratfmt_20261019.py` 只有 `r[\"prompt\"] + SUFFIX` 一条路；本格要「评测题面 = `build_prompt`」⇒ 需加 `--no-suffix`（(5) 已点名，**仍未做**）。\n- ⭐ **(6) 的前提现在可测了**：`rat` 臂（训练带后缀/评测无后缀）的 raw 输出是**顶层** `{\"tool\":…}`、没有 `answer` 包装；\n  本臂是**第一个**「无后缀题面 + 被监督产出 `{\"reasoning\",\"answer\"}`」的组合 ⇒ 它自己就能回答「无后缀题面下模型还产不产包装」。判分口径仍**待它在评测里实测**后才定。"
+    },
+    "B": {
+      "chunk_id_0based": 4042,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "2026-10-19T18:00:16 | `logs/tmp/_mc4/_ruler_runs/s20261019_rat_v6_arms_L0_rat.json` |\n| 131 | `arms_l0_rat/s20261019` | 144 | `<缺>` | 256 | 2026-10-19T20:23:38 | `logs/tmp/_mc4/_ruler_runs/s20261019_v7_arms_L0_rat.json` |\n| 132 | `arms_l0/s20261019` | 144 | `<缺>` | 256 | 2026-10-19T20:28:15 | `logs/tmp/_mc4/_ruler_runs/s20261019_v6_arms_L0.json` |\n| 131 | `arms_l0_rat/s20261019` | 144 | `<缺>` | 256 | 2026-10-19T21:29:05 | `logs/tmp/_mc4/_ruler_runs/s20261019_v7b_arms_L0_rat.json` |\n| 0 | `n1/s20"
+    }
+  },
+  {
+    "pid": "B004",
+    "A": {
+      "chunk_id_0based": 5021,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "复算）**：`8/8 更高` **也只在题面与多数口径成立**；\n  最严的「映射·全对」口径下是 **6/8 更高 · 1/8 相等（s16·L16）· 1/8 更低（s15·L31）** ⇒ 见 §14.2 的表。\n- ⭐ **机制**：学生学的是这批族的 **gold 标签**（§10），不是教师的能力（§10.4）；\n  教师在这族本来就只有 **35.4%（strict）/ 66.7%（lenient）** ⇒ 学生赢的是「**这一族被明确教过**」，\n  ⛔ 不是「整体更强」。\n- ⚠ **外推边界**：`hard_ruler_v1` 是 **224 条的定向尺**，⛔ 不是 v6 卷；两把尺的族构成不同\n  （v6 是 12 族 × 12，本尺 `magnet_collq` 占 21.4%）。⛔ 本节任何数**不得跨到 §6.2**。"
+    },
+    "B": {
+      "chunk_id_0based": 3131,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": "### (4) ⚠ 但还差一格，⛔ 别急着下「蒸馏伤了一般能力」\n\n理由臂的 days 损失（−25 题）与 §2.227 已裁决的**格式效应**是同一件事，而**纯答案臂没有这个错配**。\n⇒ 「六轴为负」目前**只能记成「理由臂六轴为负」**，⛔ 不能推广成「蒸馏伤了一般能力」。\n判据 = 纯答案臂 `arms_L0` 在 `mc4_exam_v3` 上的分轴表：若它只在 S1 正、其余 ≈0 ⇒ 是格式；\n若它也六轴负 ⇒ 才是真的能力损失。**该跑未跑**（≈12 min GPU，⛔ 不在预注册三格内，须单独记）。"
+    }
+  },
+  {
+    "pid": "B005",
+    "A": {
+      "chunk_id_0based": 261,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "### 3.2 标定（已实测，不是声称）\n\n| 检查 | 结果 | 说明 |\n|---|---|---|\n| 零假设（随机分） | 毛超额 +0.04%/期，**t=0.52** | ≈0，仪器不凭空造 alpha |\n| 零假设净额 | −0.24%/期，**t=−3.03** | 成本真的在咬；零技能净额显著为负 |\n| 符号翻转 | IC **+0.07764 → −0.07764** | 精确镜像，方向无误 |\n| 因果性 | 截断面板 vs 全样本，d 日分数 **max|Δ|=0.0** | 无前视（ret / idio_vol 逐位相同） |"
+    },
+    "B": {
+      "chunk_id_0based": 2010,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": "240/240 或 224/224。**\n\n**(4) `:6715`：v3 的 `criteria` **只有一种**键集，是 v1 六种里的**一种**\n\n当场逐行统计（⛔ 不打样本代替全集）：\n\n| 尺 | 行 | `criteria` 类型 | 键集 → 行数 |\n|---|---:|---|---|\n| `hard_ruler_v1` | 224 | dict **224/224** | `(args_any, tool)` **80** · `(args, tool)` **96** · `(expect, labels)` **15** · `(fields,)` **15** · `(tool,)` **12** · `(schema,)` **6** ⇒ Σ=**224** ✅ |\n| `hard_ruler_v3` | 240 | dict **240/240** | `(args_any, tool)` **240** ⇒ Σ=**240** ✅ |"
+    }
+  },
+  {
+    "pid": "B006",
+    "A": {
+      "chunk_id_0based": 3431,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": "## §2.130 再订正：预注册的「**3** 条」**没过期** —— 它是**不同题面**的个数；过期的只有「14 → 35」\n\n`§2.128` ① 说「『3』是 alias 块内计数、漏了 tax 块的 2 行」—— **这句是错的**，`§2.129` 结尾把它列进「仍然成立」也是错的。\n把 5 行按**请求的行业**分开之后（`§2.129` 的表），正确的读法是：\n\n| 尺子 | 餐饮侧 | 说明 |\n|---|---|---|\n| **不同题面个数** | **3** | `0045`「餐饮行业有哪些股票？」· `0046`「帮我列出餐饮板块的全部股票。」· `0047`「查询餐饮行业的所有上市公司。」 |\n| **训练行数** | **4** | 上 3 行 + `norm_tax_0459`（**与 `0045` 逐字重复**） |"
+    },
+    "B": {
+      "chunk_id_0based": 4170,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "6 |\n| D_无行业槽 | 402 | 358 | 370 | 25 | 37 | 9.51e-01 |\n| 合计 | 906 | 850 | 783 | 114 | 47 | 6.59e-08 |\n\n⚠ A 组的名字逐字在训练里 ⇒ ⛔ 不能当泛化证据；只有 B 组（名字从未出现在行业训练行）支持泛化。D 组（无行业槽）学生**落后**。实体数（题级 p 会把同一实体的 N 种措辞当独立样本）见 JSON 的 `_entities`。\n\n**v3 污染审计（同一支脚本；12:2x 补跑，闭合第 6 节缺口 3）** —— 语料 `magnet_corpus_v3_contract_20261026`（(industry,sw) 槽对 102 个 · 行业训练行 280 条）"
+    }
+  },
+  {
+    "pid": "B007",
+    "A": {
+      "chunk_id_0based": 2178,
+      "doc_id": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+      "text": "*204.4** | **8.50** | 20 | 8.18 | **1.04×** |\n| `B_nf4`（基座，无 adapter，单次） | 186 | — | — | — | — | — |\n\n**归一到 n=240**（× 240/304 = 0.789）：`magnet` sd = **5.09**、极差 **10.3**；`scale71` sd = **6.71**、极差 **15.8**。\n\n⚠ 「二项 sd」= √(n·p·(1−p))，即**若每个种子随机翻转一组互不相关的题**时的期望离散度。\n`magnet` 的实测离散是二项的 **1.49 倍** ⇒ 多出来的那部分**不是抽样，训练本身带来的**；`scale71` 几乎正好是二项的 1.04 倍。\n⭐ 这两族一起说明：**σ 不是常数**，它随语料/准确率而变 —— 所以下面每个「折合 sd」都给两个数，⛔ 不给单值。"
+    },
+    "B": {
+      "chunk_id_0based": 6052,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "op `--live` (back to shadow immediately), set\n   `sim_portfolios.is_active=0` (and optionally `agent_accounts.enabled=0`),\n   `scripts/agent_org_schedule.py --action remove` to unregister tasks. Facts\n   and logs stay append-only; record the incident in the ops notes (there is no\n   `Incident` event type). Re-running a sync is idempotent."
+    }
+  },
+  {
+    "pid": "B008",
+    "A": {
+      "chunk_id_0based": 6955,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": "5 items, p = 2.43e-6; 191 items, p = 2.05e-11) | statistic | §5.3 |\n| C78 | §4.4 | the pre-registered support rule and merge condition condition on \"agreement\" without naming the statistic, and the 0.15 threshold names no comparison | statistic | §5.4 |\n| C81 | §4.3 | by direction, the teacher calls `query_iwencai_stocks` where another tool was expected on 188 of 312 failures (base 84/616, student 0/211) | statistic | §5.3 |\n| C84 | §4.3 | the K set is defined on the teacher's raw call; student"
+    },
+    "B": {
+      "chunk_id_0based": 575,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "ention_heads=4, num_key_value_heads=4, max_position_embeddings=64)` ⇒ `save_pretrained(tmp)` ⇒\n`BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type=\"nf4\", bnb_4bit_compute_dtype=torch.float16,\nbnb_4bit_use_double_quant=True)` ⇒ `device_map={\"\": 0}` ⇒ `prepare_model_for_kbit_training` ⇒\n`LoraConfig(r=4, lora_alpha=8, lora_dropout=0.0, bias=\"none\", task_type=\"CAUSAL_LM\",\ntarget_modules=[\"q_proj\",\"v_proj\"])` ⇒ `get_peft_model` ⇒ forward + `loss.backward()` ⇒\n`bitsandbytes.optim.PagedAdamW8bit"
+    }
+  },
+  {
+    "pid": "B009",
+    "A": {
+      "chunk_id_0based": 4144,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "_v2_magnet_v2_arm_7b.json` |\n| 274 | `distill_v2_magnet_v2_arm_7b/s20261019` | 288 | `<缺>` | 256 | 2026-10-17T06:17:21 | `logs/tmp/_mc4/_ruler_runs/s20261019_cf7_distill_v2_magnet_v2_arm_7b.json` |\n| 276 | `distill_v2_magnet_v3_arm_7b/s20261015` | 288 | `<缺>` | 256 | 2026-10-17T15:17:55 | `logs/tmp/_mc4/_ruler_runs/s20261015_cf5_distill_v2_magnet_v3_arm_7b.json` |\n| 279 | `distill_v2_magnet_v3_arm_7b/s20261015` | 288 | `<缺>` | 256 | 2026-10-17T15:27:40 | `logs/tmp/_mc4/_ruler_runs/s20261015_cf6_"
+    },
+    "B": {
+      "chunk_id_0based": 5928,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "### 13.2 回撤分解（「回撤砍 4/5」是红利低波本身，非现金摊薄）\n- 红利底仓 standalone（100%篮子，无现金/打新/恐慌）完整期回撤 = **11.87%**，年化 11.19%。\n- 组合 0×打新 回撤 9.73%，1× 9.15%。20% 现金缓冲只额外砍 ~2pp（11.87→9.73）。\n- 结论：45.6%→9.15% 主要是红利低波本身低回撤(11.87%)，现金缓冲次要；但 11.87% 仍 regime 依赖，2018/2020 未测。"
+    }
+  },
+  {
+    "pid": "B010",
+    "A": {
+      "chunk_id_0based": 3985,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "logs/tmp/_mc4/_fixt_full_l1_20261020/_ruler_runs/s20261019_nodist_v3_arms_L0_rat_nodist.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\_arms_7b\\arms_L0_rat_nodist\\s20261019` |\n| `logs/tmp/_mc4/_fixt_full_l1_20261020/_ruler_runs/s20261019_ratrule3_arms_L0_rat.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\_arms_7b\\arms_L0_rat\\s20261019` |\n| `logs/tmp/_mc4/_fixt_full_l1_20261020/_ruler_runs/s20261019_rat_r1_arms_L0_rat.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\_arms_7b\\arms_L0_rat\\s20261019`"
+    },
+    "B": {
+      "chunk_id_0based": 7265,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "## 目录\n1 绪论；2 文献综述；3 数据与市场特征；4 多智能体框架设计；5 因子挖掘与检验；6 策略构建与优化；7 负结果归因与稳健性；8 条件 Alpha 与边界条件；9 方法论贡献与失败案例库；10 结论与展望；参考文献；附录。\n\n---"
+    }
+  },
+  {
+    "pid": "B011",
+    "A": {
+      "chunk_id_0based": 573,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "rmers; print(transformers.__version__, sentence_transformers.__version__)\"\n```\n\n应仍输出 `5.15.1 6.0.0`。\n\n**⛔ 不要做（逐字）**：① 不要把 `transformers` 降到 `4.46.3` ② 不要往主环境直接装训练栈\n③ 不要用 `bitsandbytes==0.45.x` ④ **不要在本轮擅自装 `trl`**（要 TRL 必须**单独再次 dry-run**，因为它可能改变解析结果）。"
+    },
+    "B": {
+      "chunk_id_0based": 4011,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "distill_v2_scale71_arm_7b\\s20261011` |\n| `logs/tmp/_mc4/_fixture_h2sam/verdict/sam_guard13/s20261012_evalcf5.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\distill_v2_scale71_arm_7b\\s20261012` |\n| `logs/tmp/_mc4/_fixture_h2sam/verdict/sam_guard13/s20261012_evalcf6.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\distill_v2_scale71_arm_7b\\s20261012` |\n| `logs/tmp/_mc4/_fixture_h2sam/verdict/sam_guard13/s20261012_evalcf7.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\distill_v2_scale71_arm_7b\\s20261"
+    }
+  },
+  {
+    "pid": "B012",
+    "A": {
+      "chunk_id_0based": 4631,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "* ✓ | ⭐ R894／R899 |\n| ⭐ **21** | ⭐ **测量自检** ✗（⭐ §13.16 ✗）：⭐ **坏尺子返回的\"⭐ 无效应 ⭐\"⭐ 与真实无效应【长得一样】** ✗ ⇒ ⭐ `std(信号)≈0`／⭐ `corr` 为 nan／⭐ 系数恰 0.000 ⇒ ⭐ **中止报\"⭐ 尺子坏 ⭐\"** ✗、⛔ 不得报\"⭐ 未检出 ⭐\" | ⭐ R895 |\n| ⭐ **22** | ⭐ **污染探针** ✗（⭐ §13.15 ✗）：⭐ 引入**新数据源**必配 ⭐ **\"⭐ 机理上符号必然 ⭐\"的判据** ✗（⭐ 否则对齐错会给出**更\"⭐ 漂亮 ⭐\"的假结果** ✗）＋ ⭐ **时区／标签三问** ✗ | ⭐ R890 |\n| ⭐ **23** | ⭐ **p 值分布审计** ✗：⭐ 单检验 p ⭐ **不像均匀**（⭐ KS p=0.004 ✗ · ⭐ 4 个 <0.05 ｖｓ ⭐ 预期 1 ✗）⇒ ⭐ **有弱效应迹象** ✗、⭐ 且集中在 ⭐ **carry／期限结构** ✗ ⇒ ⭐ 下一窗口若再挖 ⭐ **优先该族 ＋ ⭐ 换样本 ＋ ⭐ 更高功效** ✓ |"
+    },
+    "B": {
+      "chunk_id_0based": 4102,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "6 | 2026-10-13T03:28:31 | `logs/tmp/_mc4/distill_v2_scale71_arm/s20261012_evalcf6.json` |\n| 269 | `distill_v2_scale71_arm/s20261012` | 288 | `<缺>` | 256 | 2026-10-13T03:37:15 | `logs/tmp/_mc4/distill_v2_scale71_arm/s20261012_evalcf7.json` |\n| 266 | `distill_v2_scale71_arm/s20261013` | 288 | `<缺>` | 256 | 2026-10-13T04:16:28 | `logs/tmp/_mc4/distill_v2_scale71_arm/s20261013_evalcf5.json` |\n| 268 | `distill_v2_scale71_arm/s20261013` | 288 | `<缺>` | 256 | 2026-10-13T04:25:33 | `logs/tmp/_mc4/distil"
+    }
+  },
+  {
+    "pid": "B013",
+    "A": {
+      "chunk_id_0based": 226,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "。模板标题「本工作台当前可用技能和连接器（按实际可见填写）」；去掉“未加载/未授权/不可用的不调用”句；工具记录只放 JSON `tool_call_log`，JSON 外不散落表格。\n- 2026-12-17 批量实测与最终裁决（`docs/mc4-wb-desktop-comparison-20261217.md`）：WorkBuddy raw/cases 现 10 条（smoke + batch 3 + v2 1 + v2b 3 + v2c 1 + v2d 1），10/10 结构审计 PASS；v2d 实采 6 次工具调用（data_fund_flow 记 discarded、不用于评分/不写阻塞冲突），0 unresolved，资金面按台账%评分2；下游 resolver 20 条裁决全 resolved-like（含 5 条 `resolved_tool_excluded_official_unavailable`），保留 flags；dirty clean 10/10 `CANDIDATE_FLAGGED`（待人工/QC，不自动入训；无 step_records）。pric"
+    },
+    "B": {
+      "chunk_id_0based": 6689,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": "The complementary 423 items are also not homogeneous, and §5.8's single row for them conceals the\none clean result on this face. Twenty of the 423 are `pr4_p3_name2code`: the prompt asks which\nShenwan level-1 industry a named stock belongs to, and the gold requires the 6-digit code in the\n`symbol` argument. The teacher is right on 0 of 20. Every student leg is right on 15 to 19 of 20.\nThe other 403 items carry the teacher's truth, 385 of 403, and every leg is *below* the teacher on\nthem:"
+    }
+  },
+  {
+    "pid": "B014",
+    "A": {
+      "chunk_id_0based": 6855,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": ". On this repository's measurements that is expensive: at 48 items and a teacher near 0.97,\n`0.97^48 = 0.23`, so a quarter of the constructs saturate before any student is considered. What\nsurvives is the axis §7.7 already identified — a single-call versus single-call cost comparison,\nwhich has no admissibility gate because its reference is not the teacher's majority vote (`[C146]`)."
+    },
+    "B": {
+      "chunk_id_0based": 173,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "L2c[\"L2c 清洗(仅train): 泄漏两层(strict quarantine / repair-audit池); 权重归一留raw; self_check重算; Call1↔CoT/跨师一致; DB-PIT(pubDate/statDate/修订); missing→refusal; 负池; manifest\"]\n  L3[\"L3 语料: D1-schema 完整memo JSON/字段块 与 D1-CoT step_records(S1–S11 target_step 计 loss) 分开; 回放10–15% + 负样本/拒答≥15–20%; 硬闸 prompt+target+system≤seq; 丢弃按桶; 分布/多样性/独立组统计\"]\n  L4[\"L4 训练: QLoRA 4bit-NF4+bf16 frozen+grad ckpt; r16 α32 dropout.05 lr1e-4 accum16(起点); ≤3ep 早停; ckpt20; 回归非劣(δ)\"]\n  L5[\"L5 评测: 协议预注册; 同题vs盲测; 规则金标+人评(双盲 κ≥0.6); LLM-j"
+    }
+  },
+  {
+    "pid": "B015",
+    "A": {
+      "chunk_id_0based": 5984,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "接触 key**。DeepSeek 已实测支持 CORS。其他端点需把 origin 加进\n`FINAGENT_LLM_CONNECT_SRC`，否则会被 CSP 拦截（页面提示改用运营者 key）。\n\n模型 key 说明：`/api/v1/builder/llm` 由服务端转发到模型服务商，\n浏览器只拿到草稿 JSON；key 不写进响应、日志或 `/healthz`\n（启动诊断只报 `llm_key_present: true/false`）。删掉该变量并重启后，\n接口返回 503，手动草稿工坊不受影响。"
+    },
+    "B": {
+      "chunk_id_0based": 85,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "特征（qfq 价格隔离）、PE/PB/finance_pit/资金流运行时硬校验失败即隔离报错、8GB吞吐/峰值先测、manifest补数据hash/split/seed/tokenizer/precision；首要动作：先冻结数据血缘/分组泄漏审计/盲测样本量核算，再训练。\n- **Freeze v1.3**：`_v2_freeze_1_3.json` supersedes v1.2（split_v2、D1、step_records、cot_raw、ds_clean/raw、eval prereg、pit map、contamination、compliance hashes + stats snapshot）。"
+    }
+  },
+  {
+    "pid": "B016",
+    "A": {
+      "chunk_id_0based": 4704,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "```\n⭐ §13.13 ✗ 结论措辞 ✗：⭐ 未过门槛 ⇒ ⭐「⭐ 未检出 ⭐」＋ ⭐ **必须同报 MDE** ✗\n⭐ §13.15 ✗ 污染探针 ✗：⭐ 新数据源 ⇒ ⭐ 必配\"⭐ 机理上符号必然 ⭐\"的判据 ✗ ＋ ⭐ 时区／标签三问 ✓\n⭐ §13.16 ✗ 测量自检 ✗：⭐ `std(信号)<1e-8`／⭐ `corr` 为 nan／⭐ 系数恰 0.000 ⇒ ⭐ **中止报「⭐ 尺子坏 ⭐」** ✗\n⭐ §13.17 ✗ 常规预检两件 ✗：⭐ 引号预检器 ＋ ⭐ 研究脚本静态审计 ✓\n⭐ §13.18 ✗ **闸的双向验证** ✗：⭐ 每道闸必须在【真／假】两态各验一次 ✗\n⭐⭐ §13.19 ✗ **⛔ 别另写尺子** ✗（⭐ 本窗口**最贵的错** ✗）：⭐ 仓库已有正确实现 ⇒ ⭐ **跑那唯一一处** ✗、\n   ⛔ 不重新推导 ✗（⭐ 代价 ✗：⭐ 浪费一轮 ＋ ⭐ 差点让 ⭐ **t=−18** ⭐ 的伪影进台账 ✗）✓\n⭐⭐ §13.20 ✗ **|t| > 5 ⇒ ⭐ 先当「⭐ 尺子坏 ⭐」** ✗：⭐ 本窗口 5 次警报 ✗（⭐ 前视 +9.24 ／ ⭐"
+    },
+    "B": {
+      "chunk_id_0based": 7178,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "⚠ **判决链有三个中间态（⛔ 只看 ㊶ 会漏掉两次翻转）**：`㊷:3033` 把 ㊶ 的 3 行「未判」结案为维持 ⇒「**实测 6 · 半实测 6 · 收线 3 · 部分 1 · 外部 1 − 1 = 16**」；\n`㊸` 真的跑了 (B) 逐数对拍、**红了**（允许集合比预注册宽一个元素 · 分母未冻结）⇒ `:3089` 逐字「算术：实测 **6 → 3**（剩 `设计` · `量化/压缩` · `版本管理`）· 半实测 **6 → 9** ⇒ **3 + 9 + 3 + 1 + 1 − 1 = 16**」；\n`㊹` 当场修好（分母钉 31）并喂了 9 腿 + 7 变异 ⇒ `:3160` 逐字「算术回到 **6 + 6 + 3 + 1 + 1 − 1 = 16**」。\n⇒ 全文件的面级合计行**只有 3 条**（`:3033` · `:3089` · `:3160`），**最后一条是 `:3160`**；此后各节改的是别的轴（凭证轴 `[计数]`、控制量轴、`§5` 严格 2/16），⛔ 不再改面级判决。\n⭐ **指针（2026-10-30 追加，⛔ 不改上面任何字）**"
+    }
+  },
+  {
+    "pid": "B017",
+    "A": {
+      "chunk_id_0based": 6593,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": "One caveat on shape **A**, because it is the row most easily misread. \"The reading exists\"\nis an existential claim, not an assertion of the number: what is on record for\nsafety/guardrails is a *scope* count, and §4.4 declines to assert it as a reading. The face's\n*threshold* variable has no apparatus at all — that is what the census's `NOENTRY` line for\nthis face records. The first axis asks the narrower question, *what is still missing on the\nledger*, and that is why it and the second axis disa"
+    },
+    "B": {
+      "chunk_id_0based": 6053,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "### I4 patch: stable decision ids at the two in-process call sites\n\n`docs/patches/i4-proposal-decision-key.diff` carries exactly two hunks (one\nper file, one call site each):"
+    }
+  },
+  {
+    "pid": "B018",
+    "A": {
+      "chunk_id_0based": 4012,
+      "doc_id": "finagent/docs/mc4-experiment-ledger-20261027.md",
+      "text": "13/s20261012_evalcf7.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\distill_v2_scale71_arm_7b\\s20261012` |\n| `logs/tmp/_mc4/_fixture_h2sam/verdict/sam_guard13/s20261013_evalcf5.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\distill_v2_scale71_arm_7b\\s20261013` |\n| `logs/tmp/_mc4/_fixture_h2sam/verdict/sam_guard13/s20261013_evalcf6.json` | `C:/Users/<USER>\\finagent\\logs\\tmp\\_mc4\\distill_v2_scale71_arm_7b\\s20261013` |\n| `logs/tmp/_mc4/_fixture_h2sam/verdict/sam_guard13/s20261013_evalcf7.json` | `C:"
+    },
+    "B": {
+      "chunk_id_0based": 5743,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "陷、⭐ 也能挖出真缺陷** ✗ ✓ |\n| 247 | ⭐⭐ 「⭐ **没数据** ✗」⛔ **≠** 「⭐ **测过为零** ✗」✗ —— ⭐ **档 C 的轴必须复核取数** ✗ | ⭐ 事实（⭐ 2026-10-16 23:2x 本窗 ✗ · ⭐ 一手联网 ✗ · ⭐ 用户已授权 ✗）✗： ⭐ ① ⭐ 三档表把「⭐ **汇率 USDCNY** ✗」记为 ⭐ **档 C** ✗、⭐ 理由 ⭐ **\"⭐ 取数失败 ✗\"** ✗（⭐ FRED 超时 ／ ⭐ 本地无 FX 表 ／ ⭐ EDB 权限失效 ✗）✗ ⭐ ② ⭐ 而 ⭐ `RESEARCH-R9-FOMC-INSTANT` L57 ⭐ **自己就点名了机理** ✗：「⭐ 汇率（USDCNY）→ ⭐ 贵金属／有色 ｜ ⭐ **计价货币渠道** ｜ ⚠️ 数据待查」✗ ⭐ ③ ⭐ 本窗实测**取得通** ✗：⭐ `ak.currency_boc_sina('美元', …)` ✗ ⇒ ⭐ **(3,193, 6)** ✗ ｜ ⭐ 含 `央行中间价` ✗ ｜ ⭐ **2015-01-29 → 2026-10-16** ✗ ｜ ⭐ 逐年"
+    }
+  },
+  {
+    "pid": "B019",
+    "A": {
+      "chunk_id_0based": 6101,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "### `pretrade.check`：组织层确定性校验\n\n`execution_trader` 在 `sizer.resolve_price(...)` **之后**、`size_order_with_reason`\n**之前**调用 `src/agent/pretrade.py::check(market_conn, symbol, side, price,\ntrade_date) -> (ok, code, detail)`。不通过 ⇒ 写\n`ExecutionReport {success:false, reason:\"pretrade:<code>\", detail:\"...\"}`\n并直接返回，**绝不调用** `gateway_adapter.submit_signal`。券商代码不改（直投\n通路的校验由券商负责人另做）。\n\n判定顺序与码（`detail` 里带原值，便于复核）："
+    },
+    "B": {
+      "chunk_id_0based": 6962,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": "xists to report; the status tool will keep reporting it as in progress, and that reading is correct\nfor this section's design."
+    }
+  },
+  {
+    "pid": "B020",
+    "A": {
+      "chunk_id_0based": 6779,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": "One pre-registered prediction also failed, and is recorded as failed. The definition file wrote,\nbefore the blind round: 「定义比谓词严 ⇒ 预期出现单向分歧：谓词只按触发词命中，不带 D1 的范围句」\n… 「预期盲标与谓词在 D1 上系统性分歧、且方向单一（谓词假阳）」\n(`OPERATIONAL-DEFINITIONS-zh-20261029.md:26`, verbatim; one sentence elided between the two spans).\nThe observed direction is the opposite — the predicate returning `na` where the labeller sees the\nstructure: 32 of the 41 D3 records (`[C68]`) and 24 of the 41 D1 records (`[C69]`) — and on the\npositive"
+    },
+    "B": {
+      "chunk_id_0based": 7204,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "有 3 个「实测」面**（`量化/压缩` · `评测/课程` · `持续学习`），加 `设计` 的部分准入。⛔ 两列**不许相减**，也⛔ 不许把准入列的件填进本表第 3 列（那列是 A5 的读数）。\n\n**训练日志与逐面日志**：`logs/tmp/_mc4/lifecycle_faces_20261030.log`（整表）·\n`logs/tmp/_mc4/lifecycle_faces_perface_20261030.log`（16 条 `--face` 逐条）。\n\n---"
+    }
+  },
+  {
+    "pid": "B021",
+    "A": {
+      "chunk_id_0based": 5518,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "t ＝ **2.81** ✗ ｜ ⭐ Sharpe_月 ＝ **0.248** ✗ ⇒ ⭐ 反解 ⭐ `N_eff` ＝ **128.1** ✗ ⭐ ⭐ 门槛 ✗：⭐ `|t| ≥ 3.2` ✗ ⇒ ⭐ 需 ⭐ `N_eff ≥ **166.1**` ✗ ⇒ ⭐ 缺口 **38 有效月 ≈ 3.2 年** ✗ ✓ ⭐ ⭐ 另一条路（⭐ Sharpe 路 ✗）✗：⭐ 保持 `N_eff=128` ✗ ⇒ ⭐ 需月频 Sharpe ≥ **0.2827** ✗ ⭐ ＝ ⭐ 年化 **0.979** ✗ ⇒ ⭐ 相对基线 0.860 ⭐ **需提升 13.9%** ✗ ⭐ 敏感度（⭐ 文件实测 ✗）✗：⭐ ＋12% ⇒ t **3.15** ⛔ ｜ ⭐ ＋14% ⇒ t **3.20** ✅ ⇒⭐⭐ ⭐ **临界极窄** ✗ ✓ | ⭐⭐ 为什么「⭐ 再开新维度 ✗」⛔ 不是答案（⭐ 三条 ✗）： ⭐ ① ⭐ 新维度 ⛔ **不改 `N_eff`** ✗ —— ⭐ `N_eff` 由**横截面【月数】**决定 ✗、 ⭐ ⛔ **不是品种数** ✗（⭐ 件里逐字 ✗：「⭐ 加 8 个品种 ⛔"
+    },
+    "B": {
+      "chunk_id_0based": 6669,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+      "text": "What the subsection offers is a demonstration that the instrument can return a negative legibly:\nthe criterion preceded the run, the forbidden phrasings were fixed while the outcome was still\nunknown, and no row was added, dropped or reweighted afterwards. An mtime, not a diff, is the\nevidence for that last clause."
+    }
+  },
+  {
+    "pid": "B022",
+    "A": {
+      "chunk_id_0based": 179,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "## 6. 域枚举全景表（\"等等\" = 全域穷举）\n| 域 | 必查项 | 状态 |\n|---|---|---|\n| 1 目标/契约 | 输出契约(schema_version/枚举/排序/空名单)；无 alpha 成功标准=流程/合规/可解释/复现；主指标/δ/功效；非目标；停止条件 | 已入 §1/S0/§12 |\n| 2 信息协议 | open/closed-book；PIT 包版本；双时间戳(公告/入库/修订/statDate/pubDate)；老师知识截止；FinCAD 参数记忆；学生/老师协议一致 | 已入 §2 |\n| 3 老师 | 8 持有期×散户/专业；防作弊；自检(只信重算)；多老师一致/分歧表；老师错误类型 vs 模型快照 vs prompt 版本；API 非确定/缓存/幂等；额度/成本/限流；拒答/幻觉率 | 已有+补 |\n| 4 数据源/合规 | 许可/ToS；隐私/PII（日志脱敏）；MNPI；付费/额度；公告覆盖；数据卡 | manifest 已有；合规补 |\n| 5 金融域 | 交易日历；前/后/不复权+复权因子校验；停牌/复牌；ST/退市/幸存者偏差；"
+    },
+    "B": {
+      "chunk_id_0based": 4486,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "### 8.2 ⛔ 勘误 D-1：「§1.4 引用的『§10 的 P10 诊断』**悬空**」\n\n⚠ **一手自核**（⛔ 非转述 §4 旧记录）：预注册**全文只有一处**含 `P10` —— `:56`，\n逐字「…公告日未分盘前/盘后 ⇒ 全部靠 **§10 的 P10 诊断**」；而 §10 的**输出契约字段清单**\n（`:192-204`）**没有任何 P10 字段**（列出的只有 `benchmark_used` … `pit_audit_pass`）。\n⇒ ⭐ **§1.4 给那条风险开的缓解措施，在契约里没有对应字段** ⇒ **引用悬空**。\n⛔ **预注册原文未改一个字**（§13.4 禁事后改预注册；顾问 Q1 逐字：D-1 的源头落点在预注册**但不可碰**，\n只能勘误留底）。⚠ 功能上最接近它的是第②项错位检查 **d（盘前/盘中/盘后分类）** —— 见 8.3。\n⭐ **完成判据**（顾问 Q1）：预注册 hash 不变 ✓ ＋ 勘误块写明「§10 无 P10 · §1.4 悬空 · 原文未改」✓。"
+    }
+  },
+  {
+    "pid": "B023",
+    "A": {
+      "chunk_id_0based": 5471,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "（⑤ 逐品种：正 26／负 39 · 二项 p 0.9592） ｖｓ `logs/tmp/_fcup_slowcomp_robust.py`（③ 逐品种：正 44／负 24 · 二项 p 0.0103）') |  |\n| 152 | ('**预注册必须配一个「自己会拒绝」的验收器 —— 否则「等样本」迟早会变成「随手先看一眼」，而看一眼就污染了**。背景：本窗立了两份预注册（`H-SLOWBAND`／`H-MOM120`），检验段都定在 **2026-10-16 之后**（写定时不存在）。风险是：将来任何人（包括我）都会想「先跑一下看看」⇒ 一旦跑过，检验段就**不再是未见样本**。处方（本窗已落地）：`logs/tmp/_fcup_prereg_run.py --which slowband|mom120` —— ① ⭐ 检验段 < 60 日 ⇒ **rc=3**、⭐ 打印「⭐ **未判定** ✗」＋ ⭐ 一句「⭐ ⛔ 本次运行**不产生任何数** ⇒ 检验段保持干净 ✗」** 就退出 ⇒ ⭐ **连一个统计量都不给** ✗；② 尺子坏（std ≤ 0 ／ nan）⇒ **rc=4*"
+    },
+    "B": {
+      "chunk_id_0based": 7206,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "判据成立（D1 43/96 vs D0 19/96 …）；对老师 51/96 落后 8 题`，D2 是同序列的下一臂；\n- D2 落地会**改写这一面的读法** ⇒ 现在填任何数都是在替 D2 预判。\n\n⚠ **一处编号歧义，我做了选择并写在这里**：本仓「D2」至少有两套编号 ——\n① **训练臂** `D0/D1/D2/D3…`（`scripts/mc4_arm_index.py` / `r2_d2_20261029` 链）；\n② **马拉松已知坏行** `D2/D12`（`_a5_knownbad.md:313`，它映射到 `评测/课程`）。\n本表按 ① 理解，只把 `蒸馏` 标 PENDING-D2。\n若指的是 ②，则 `评测/课程` 也要标 —— 那一行现在是 `RUNTIME-BLOCKED`（缺数据），不是 D2 引起的。\n\n---"
+    }
+  },
+  {
+    "pid": "B024",
+    "A": {
+      "chunk_id_0based": 4841,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "### 4.2 三个「分数不等于能力」的读数（只报不判，每次重生成都要看）\n\n「换一批题」只保证了**不重复**，不保证**难**。一个模型即使完全不会算，也有两条免费通路能把分数推高；\n第三条则检验「难度」这个旋钮是不是空转。它们不进判决，但必须被量出来，\n否则「学生赢了」可能只是这三条里的一条走通了。\n\n**① 常量作答基线**（`exam_v4_gate.py` 的 `check_quality`）\n每个构念内取众数答案，全卷按众数作答能得多少分。实测 **31/384 = 0.081**，\n最高的两个构念 `S3_table` 与 `S4_count` 各 **0.167**（众数分别是 `0` 和 `21`，各 8/48）。\n⇒ 一个从不计算的模型在这些构念上能拿 1/6 的分；所以**这两个构念上的胜利必须配上「远超 0.167」**才说明会算。"
+    },
+    "B": {
+      "chunk_id_0based": 5586,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "而其 `close-all timeout=120` **未动** ✗ ⇒⭐⭐ ⭐ **18 次重试预算不变** ⇒ ⭐ 安全余量**未被削弱** ✓ |\n| 193 | ⭐ 入场可用**两次挂单** ✗、⭐ 止损轮询 **5 秒** ✗ —— ⭐ 参数默认值决定这两件 ✗ | ⭐ 事实（⭐ 2026-10-16 逐行现读 ✗ · ⭐ 只读 ✗）✗： ⭐ ① ⭐ `_fcup_exec.py` L39 ⭐ `POLL = 5` ✗ ⇒ ⭐ 持仓期风控**每 5 秒**轮询一次报价 ✗ ⭐ ② ⭐ L143 ⭐ `--wait-s` default **90** ✗（⭐ 被动限价最多等 90 秒 ✗）✗ ⭐ ③ ⭐ L144 ⭐ `--reprice` default **1** ✗（⭐ 允许改价 1 次 ✗）✗ ⭐ ⇒ ⭐ L211 ⭐ `for attempt in range(a.reprice + 1):` ✗ ⇒⭐⭐ ⭐ **最多 2 次挂单** ✓ ⭐ ④ ⭐ 会话命令行**只给** ✗：`--symbol` ／ `--side` ／ `--volume` ／ `--sto"
+    }
+  },
+  {
+    "pid": "B025",
+    "A": {
+      "chunk_id_0based": 4533,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "（85,700 vs 85,700） |\n| ③ V2 重算 vs 落盘 `max_abs_diff` | **0.000e+00** ✓（7 个字段全 0） |\n| ③ V1 重算 vs 落盘 `max_abs_diff` | **0.000e+00** ✓ |\n| CSV 行数 | **18,190** = 5 ×（V2 `n_days` 1,785 + V1 `n_days` 1,853）✓ |"
+    },
+    "B": {
+      "chunk_id_0based": 5854,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "## 13 ⛔ 不做的（预先声明）\n\n1. ⛔ **不改因子框架加载层**（`[①]` 明确不选「只改加载层」：污染全部因子 + PIT 前视 + 两套实现分叉）\n   ⇒ **只写独立事件研究脚本**。\n2. ⛔ **不用 `stocks.is_st`**（死列，`[我]` 实测无一个 1）。\n3. ⛔ **不删样本不报**：V1/V2/V3 三版必须都出现在输出里。\n4. ⛔ **不在看到结果后改本文件**（要改 ⇒ 另开 `-r2` 并声明是否已看结果）。\n5. ⛔ **不把「[②] 的 placebo 不 ≈ 0」当小事** —— 那是**停下**信号，不是「继续但注一笔」。\n\n---"
+    }
+  },
+  {
+    "pid": "B026",
+    "A": {
+      "chunk_id_0based": 5172,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "### 29.6 边界\n\n- ⛔ 本节**没有**改语料 / 判据 / 冻结件，⛔ 未开 GPU；`rat_r1` / `rat_v6` 两个 tag **尚未落盘**（目录不存在）。\n- ⚠ 29.1 的路径已按 `_eval_magnet_arm.py:99-100` **逐字核对**（`f\"s{a.seed}_{a.tag}_{Path(a.arm).name}\"`）：\n  `--seed 20261019 --arm …/arms_L0_rat --tag rat_r1` ⇒ `logs/tmp/_mc4/_raw/s20261019_rat_r1_arms_L0_rat/details_raw.jsonl`。\n  ⛔ 仍**未实跑**；跑后以实际落盘为准。已核：该 tag 的 `_ruler_runs/*rat*` 与 `_raw/*rat*` **都不存在** ⇒ 不会被 `:94` 静默 skip。"
+    },
+    "B": {
+      "chunk_id_0based": 6188,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "ys=1, end_date=<上一交易日>)` 并读\n   `days[0][\"clean\"]`。上一交易日由注入日历经 `is_trading_day` 回退求得；\n   窗口覆盖该日时按该日武装处理成交（`allow_live_fills`，与 21:10 gate 一致），\n   窗口未覆盖（例如今天才武装）则该日的成交仍算 unclean。"
+    }
+  },
+  {
+    "pid": "B027",
+    "A": {
+      "chunk_id_0based": 6088,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "### 重放注意\n\n步骤编号按 `SYNC_STEPS` 的声明顺序顺移：`preopen` 由 8 步变 9 步、`decision`\n由 5 步变 6 步。对**改动前已部分跑过**的历史日期做 `--date` 重放，会与既往\nappend-only 规则下的历史日期一样出现编号错位 —— 按 agent 名查状态，不要写死\n`step_no`。"
+    },
+    "B": {
+      "chunk_id_0based": 5627,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "` 解析 ✗：⭐ `C:/Users/<USER>\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe` ✗ ⭐ ⭐ 真身 ✗：⭐ `C:/Users/<USER>\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe` ✗ ⭐ ⭐ 版本 ✗：⭐ **3.14.6** ✗ ⇒⭐⭐ ⭐ ⛔ **不是桩解释器** ✗、⭐ 是**真解释器** ✓ ⭐ ② ⭐ 它的库 ✗：⭐ **numpy 2.5.0 ✅** ｜ ⭐ **pandas ❌ 无** ✗ ⭐ ⭐ Python311 ✗：⭐ numpy **2.4.6** ｜ ⭐ pandas **3.0.5** ✗ ✓ ⭐⭐ 两处**自我更正** ✗（⭐ 照实 ✗）✗： ⭐ ⭐ ① ⭐ 我此前称它\"⭐ WindowsApps **桩** ✗\" ✗ ⇒ ⛔ **不准确** ✗ ⇒ ⭐ 真因是 ⭐ **该环境没装 pandas** ✗ ✓ ⭐ ⭐ ② ⭐ 我上轮把 `_fcup_sigma_mad.py`（⭐ 仅 numpy ✗）列为\"⭐ ⚠️ 存疑 ✗\" ✗ ⇒"
+    }
+  },
+  {
+    "pid": "B028",
+    "A": {
+      "chunk_id_0based": 5791,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "⚠ 两处**非等价**的取舍已写进工具 docstring：本变体**不做 winsorize**（PIT 的 1/99 会形成\n  「参数依赖参数」的链）、且参照系是**过去 12 个月同业**而非**本月同业** ⇒ ⛔ 不主张两者等价。"
+    },
+    "B": {
+      "chunk_id_0based": 5607,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "11:29`** ✗ ✓ ⭐ ③ ⭐ 而缓存**止于 `2026-10-08`** ✗、⭐ 其 mtime ＝ **10-14 01:57:53** ✗ ⇒ ⭐ ⭐ 那次构建时分钟库**只到 10-08** ✗（⭐ 10-13／14 的分钟要等各日 16:30 入库 ✗）✗ ⭐ ⭐ 之后 **⛔ 无人再跑** ✗（⭐ 无定时器 ／ ⭐ 无计划任务 ✗）✗ ✓ ⭐ ④ ⭐ 且 ⭐ 夜盘段**最后可用日是 10-14** ✗ ⇒⭐⭐ ⭐ 重跑会推进到 **10-14** ✗（⭐ ⛔ 不是 10-15 ✗）✓ ⭐⭐ 结论 ✗：⭐ **缓存陈旧 ＝ 手动构建器没人重跑** ✗ ⇒ ⭐ ⛔ **不是坏了** ✗ ✓ ⭐ ⇒ ⭐ 且 ⭐ **重跑即会推进** ✗（⭐ 已用同库同口径试算确认 ✗）✗ ⇒ ⭐ 修复动作**明确且低风险** ✓ ⭐ 规矩 ✗：⭐ 见\"⭐ 某产物陈旧 ✗\" ⇒ ⭐ 先分三类 ✗： ⭐ ⭐ ① ⭐ 数据源没有（⭐ 查源 ✗）✗ ② ⭐ 数据源有但**产物没重建**（⭐ 查 mtime ／ ⭐ 查有无调度 ✗）✗ ⭐ ⭐ ③ ⭐ 产物重建了但口径错 ✗ ⇒⭐⭐ ⭐ 本件命中"
+    }
+  },
+  {
+    "pid": "B029",
+    "A": {
+      "chunk_id_0based": 174,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "lr1e-4 accum16(起点); ≤3ep 早停; ckpt20; 回归非劣(δ)\"]\n  L5[\"L5 评测: 协议预注册; 同题vs盲测; 规则金标+人评(双盲 κ≥0.6); LLM-judge控偏; 反事实/删除/缺数据/拒答双面; 校准; 多样性; 遗忘矩阵; 统计功效/CI/校正\"]\n  L6[\"L6 交付/二阶段 + stop_when 硬停/软停\"]\n  RB[\"回退表 R1–R20 → 改一变量重来并记录\"]\n  L0 --> L1 --> L2a --> L2b --> L2c --> L3 --> L4 --> L5 --> L6\n  L5 -->|FAIL| RB\n  L6 -.->|观察→诊断→单变量处置→记录→修订版本 vX.Y| L0\n```"
+    },
+    "B": {
+      "chunk_id_0based": 5049,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "## 14. 「领域内超越老师」这句话的**收口口径**（⛔ 不是新结论，是把已有测量锁成可复算的一句）\n\n> ⚠ 本节**不重述** §11 的数。它只回答一个问题：`/goal` 第②条要求「在领域内超越老师」——\n> **这句话在什么条件下成立、在什么条件下不成立、由谁判。**"
+    }
+  },
+  {
+    "pid": "B030",
+    "A": {
+      "chunk_id_0based": 241,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "解决。\n4. **D23 WorkBuddy 流程**：prompt v1→v2→v2b→v2c（曾硬禁 data_fund_flow，已证明会绕圈）→v2d（允许调用但只 discarded、不用于评分/结论/阻塞 conflicts）；visible trace 必须点开「已完成」→「深度思考」后复制（v2c 66,830 字；v2d 38,148/5段）；采集 `wait_done` 要页面文本含已完成+完整 JSON，不能只看按钮像素；10 条候选待人工复核，未签字不训练。\n5. **D24 队列空窗事故**：2026-12-17 08:41→12:59 空窗 4h17m（4 个夜间 job 全成功但无 pending；非 OOM）；规则：GPU 单作业串行，训练 timeout≥86400/生成评测≥21600–86400，`.partial.json` 断点；detached daemon+keeper（仅 GPU 空闲≥120s 且 heartbeat 过期才重启防双 daemon）；**不得用无授权 filler 充数**；无已授权 pending 时须告警/告知用户，"
+    },
+    "B": {
+      "chunk_id_0based": 5961,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "| 「高稳」目标本身是 regime 依赖的幻觉 |\n\n**统一问题 = 「A 股是否存在一种 robust 的『高稳』(高收益+低回撤)，不依赖任何单个 regime 顺风?」 答案：不存在。**\n\n证据链（§11-§19 全量）：收益端全是 regime 顺风（打新 / 红利价值 / 黄金牛市 / 美股十年牛）；稳定端是真的但收益不足（国债负相关是唯一结构性，但砍回撤到 <15% 需国债 50-80% → 收益锁 5-7%）；去黄金泡沫后 0/96 组合同时达「回撤<15% 且年化≥8%」。\n\n**铁律（立案）**：凡声称能带来稳健收益/低回撤的来源，默认视为 regime 顺风，直到证明是结构性的。结构性 = 国债负相关（债券避险是制度性的）+ 现金 0 回撤（定义性）。\n\n**收口定位**：停止追逐「高稳」。合理前向 = 年化 8-10% / 最大回撤 15-25%。配置定位 = 增强型指数 + 打新彩票。精力从「找更稳的配置」转向「执行层 + 成本控制」——唯一还有增量、且不依赖 regime 的领域。"
+    }
+  },
+  {
+    "pid": "B031",
+    "A": {
+      "chunk_id_0based": 5742,
+      "doc_id": "finagent/docs/futures-cup-LESSONS.md",
+      "text": "`c[\"score\"]` ✗、⭐ 但 ⭐ **L132~138 在检验段不足时直接 `return 3`** ✗ ⇒ ⭐ ⛔ 不是缺陷 ✗ ⭐ ② ⭐ 疑\"⭐ 在报别支的数 ✗\"✗ ⇒ ⭐ 读源 ✗：⭐ `print` **全在 `main()` 内** ✗ ⇒ ⭐ 那 21 行来自它 import 的 ⭐ **唯一尺子** `_fcup_carry_rollexact.py` 的**自检块** ✗（⭐ L147／L161／L164／L168 ✗）✗ ⇒ ⭐ 是**误归属陷阱** ✗、⛔ 不是缺陷 ✗ ⭐ ③ ⭐ 疑\"⭐ 数据永久锁死 ✗\"✗ ⇒ ⭐ **成立** ✗（⭐ 见 #245 ✗）✗ ｜ ⭐ 规矩 ✗： ⭐ ① ⭐ 先读**打印所在的函数** ✗ ⭐ ② ⭐ 先读**提前 return 的分支** ✗ ⭐ ③ ⭐ 且 ⭐ **两次否掉、一次成立** ✗ ⇒ ⭐ 此法**既防假缺陷、⭐ 也能挖出真缺陷** ✗ ✓ |\n| 247 | ⭐⭐ 「⭐ **没数据** ✗」⛔ **≠** 「⭐ **测过为零** ✗」✗ —— ⭐ **档 C 的轴必须复核取数** ✗ | ⭐ 事实（⭐"
+    },
+    "B": {
+      "chunk_id_0based": 5046,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "/8 |\n| lenient | 映射·多数 12 | 6/12 | 5–12 | 6/8 |\n| lenient | 映射·全对 12 | 6/12 | **1–12** | ⚠ **2/8** |\n\n汇总输出（可复跑）：\n```\n=== strict ===  item 7/1/0 · fact_maj 7/1/0 · fact_all 4/4/0   RESULT: DISAGREE（3/8 份学生件三口径不同判）\n=== lenient === item 6/2/0 · fact_maj 6/2/0 · fact_all 2/6/0   RESULT: DISAGREE（4/8 份）\n```\n\n⭐ **本件复现了 §11.2.1 那张表**（教师 `17/48 · 4/12 · 3/12`，显著 `7/8 · 7/8 · 4/8`）——\n这是**交叉核对**，不是新发现：上一版那些数是手搓的，现在有一个**冻结用途的脚本**能重算出来（准则 02）。"
+    }
+  },
+  {
+    "pid": "B032",
+    "A": {
+      "chunk_id_0based": 5211,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "- 每组净改善 `D_g = 基线错_g − rat 错_g`（∈[−16,16]）；**`T = Σ_g D_g ≡ b − c`**（逐题净不一致数，**恒等**，\n  用一个 10 行断言在 `--selftest` 里钉住）。\n- **主判 p = 簇级精确符号翻转**：枚举 `s ∈ {−1,+1}¹⁵`，`T(s) = Σ s_g D_g`，\n  `p = #{|T(s)| ≥ |T_obs|} / 2¹⁵`（`D_g=0` 的组对枚举无贡献，剔除等价；全非零也只有 32768 种）。\n- **三值**：WIN ⇔ `p < 0.05` ∧ `T > 0` ∧ 守卫 `Δ₁ ≥ 0`；**LOSS** ⇔ `p < 0.05` ∧ `T < 0`；其余 **TIE**。\n- **逐题 McNemar（240）降级为描述量**：必须并列报完整 2×2（`a` 两臂都对 / `b` / `c` / `d` 两臂都错）、\n  `b+c`、`Δ=(b−c)/240` 与 `p_item`，**⛔ 不进判决**。理由：它是伪重复的，但它给出「题面级效应量」——\n  与簇级 p 一起读"
+    },
+    "B": {
+      "chunk_id_0based": 4669,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "同池子上构造 ⭐\"的组合 ✗\n   ⇒ ⭐ 必须 ⭐ ① ⭐ 让两组合**池子大小可比**（⭐ 或改用**同池**的对照 ✗）\n      ⭐ ② ⭐ 并把 ⭐ **置换零分布的中位数**当**必检项** ✗ ⇒ ⭐ |中位| 偏离 0 ⇒⭐⭐ ⭐ **不予采纳** ✓\n   ⭐ 本窗的教训序 ✗：⭐ 砖 42（⭐ 退化复现 ✗）⇒ ⭐ 43（⭐ 零分布空间 ✗）⇒ ⭐ 44（⭐ 收益定义 ✗）\n      ⇒⭐⭐ ⭐ 45（⭐ 零分布**中位** ✗）⇒ ⭐ **四次自捉全在构造层** ✓\n```"
+    }
+  },
+  {
+    "pid": "B033",
+    "A": {
+      "chunk_id_0based": 560,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "#### 6.4.3 ⚠ Q1=(c) 的**机械化后果**（当场算的，⛔ 非手算转述）\n\n`net = b − c`，`b ≤ |S0| = 16` ⇒ `net ≥ 16` ⟺ **`c = 0` 且 `b = 16`**\n⇒ ⭐ **等价于：干净契约面必须 16/16 全修好**（一条没修好即回滚）。\n⇒ 此时 `p = P(Bin(16, .5) ≥ 16) = 1/65536 = 1.526e-05` ⇒ ⭐ **`p < 0.05` 在 `net ≥ 16` 下【恒真】**\n   ⇒ 「两门」在**操作上是一门**（`p` 门**冗余**；⛔ 无害 —— 生效的那门是更严的 `net ≥ 16`，⛔ 不是放松方向的盲区）。\n（对照：第八轮 `net ≥ 3` 下最小通过点 = `b=5,c=0`（net=5, p=0.0312）；⚠ `b=3,c=0` **仍回滚**（p=0.125）。）"
+    },
+    "B": {
+      "chunk_id_0based": 5173,
+      "doc_id": "finagent/docs/mc4-exam-v6-design-20261019.md",
+      "text": "### 29.7 开跑前的四处口径**已关闭**（2026-10-19 06:14 · 零 GPU · 已跑）\n> ⚠ 本节只关闭**口径**；它 **不启动训练**。启动仍被单卡 + 四臂链挡着（见 29.8）。\n> ⭐ 判据形状：每一处都写成「**对 run 1 生效的是什么**」，⛔ 不是「以后可能怎么改」。"
+    }
+  },
+  {
+    "pid": "B034",
+    "A": {
+      "chunk_id_0based": 7056,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "标签那行\n（真值 `:220` 的 `body_tags = set(TAG.findall(text))`）。⇒ 并入不是这处错的原因，\n但**并入会让它更难被发现**（数字变了、看起来像新错的）。\n\n**闸读数（本轮现跑，rc 全 0）**：`section_status` 节数 **60** · 口径B 已完 **60** ·\n旧口径 已完 54 / 在写 1 / 骨架 5 · 豁免 1 · CSV **160** 行 · 文内未被引用 **0**（并入前 7）·\n`check_citations` dangling 0 / uncited 0 · `check_claim_ids` PASS（EVIDENCE 85 / CLAIMS 160 / 逐字相同 85）。"
+    },
+    "B": {
+      "chunk_id_0based": 5894,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "= **确定性期望年化，按市场分列，逐日摊到现金，且随市值浮动**：\n\n```\n每日打新收益 = 当日盯市后的沪市值 × 沪年化 / 252  +  当日盯市后的深市值 × 深年化 / 252\n```\n\n- **市场分列基准（近三年实际）**：沪市 8.5%（含科创板，`ipo_reminder.py` STAR_MARKET=True 口径）/ 深市 4.84%。\n  这是「每万元市值期望」，不是账户总资金收益。\n- **账户级折算**（供理解）：沪5+深3 等权、80% 部署 → 账户级打新贡献 ≈ 5.7%/年（= 沪 8.5%×50% + 深 4.84%×30%）。\n  用户观察「2023-25 很多账户 3-5%」对应的正是**账户级**，与 5.7% 的差就是「8.5% 偏乐观」的来源。\n- **联动市值**：收益按**当日盯市市值**计，底仓回撤 → 打新收益自动下降（用户点 5，已确认）。\n  实际配售用 T-2 前 20 日均价市值，日频回测差异可忽略。ETF（510300）不计入打新市值。"
+    }
+  },
+  {
+    "pid": "B035",
+    "A": {
+      "chunk_id_0based": 7031,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "| 引用 | 抓到什么 | 处置 |\n|---|---|---|\n| Wadhwa, Amir & Wallace（`2406.14511`） | `aclanthology.org/2024.emnlp-main.349/`：标题、三位作者、EMNLP 2024 论文集、DOI `10.18653/v1/2024.emnlp-main.349`；arXiv 摘要页给出「label 在后更好」「打乱 rationale 仍有增益」 | venue 由出版社页确认；`C94` 补记，`verified` 仍 **false**（全文未读） |\n| CasCoD（`2405.19842`） | `aclanthology.org/2024.emnlp-main.875/`：Dai/Li/Zhou/Hu，EMNLP 2024，DOI `10.18653/v1/2024.emnlp-main.875`；OpenAlex DOI 记录 `type=conference-paper`、`publication_year=2024` | ⭐ **此前 venue 未证**（Semantic Scho"
+    },
+    "B": {
+      "chunk_id_0based": 524,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "**34/43/39/48** ✓\n- ② 分类器复现已知 **契约 17 / 语义 22**、未分类 **0** ✓\n- ③ 回滚后重跑 vs 基线那次（同 v1 尺）逐题翻转 = **0** ✓\n\n**读数**：\n- 契约面 **17** 条 = `fm05 fm19 tc01 tc02 tc03 tc06 tc09 tc14 tc15 tc19 tc26 tc28 tc32 tc34 tc41 tc49 tc52`\n- 其中**云端也错** = **2**（`tc32` **同因** · `tc34` **异因**）；**本地独有（云端对）** = **15**\n- 旁证：本地全部 39 错里云端也错的 = 8 条（`cl33 ex16 ex42 ex45 tc17 tc32 tc33 tc34`）\n- ⇒ 按 F2（两模型**同向同因**错 = 题面歧义 = 打折项）⇒ 真·契约缺口 = **16**"
+    }
+  },
+  {
+    "pid": "B036",
+    "A": {
+      "chunk_id_0based": 51,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "### GPU（不空卡）\n- 15:45 起队列已排：`v2_beh_v9_m3000`（收尾）→ `v2_blind_base_m3000` → `v2_blind_v9_m3000` → `v2_probe_base` → `v2_probe_v9`（预计到 ~17:20）；之后接 DeepSeek 清洗→语料→训练。\n- 已知同题评测污染：`v2_beh_base/v9_m3000` 用的 h=1/5 prompt 与训练题面同题 ⇒ 只作行为基线、不当作能力提升证据；盲测以 `v2_blind_*` 为准。"
+    },
+    "B": {
+      "chunk_id_0based": 6184,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "### 两条授权通路（`scripts/agent_org_daily.py`）\n\n`--live` 在派发任何一步之前必须得到以下**之一**，否则 rc 2、零步骤：\n\n1. **人工逐次确认**：`--confirm-live <trade_date>` 等于本次解析出的交易日\n   （行为与 C1 相同，未改）。\n2. **武装窗口**：未给 `--confirm-live` 时，读\n   `src.agent.live_window.is_armed(conn, account, trade_date)`；仅当返回\n   `(True, \"ok\")` 才继续。其余任何原因都是拒绝，原因原样进 `error` /\n   JSON 的 `live_window` 字段：\n   `no_window` · `revoked` · `expired:<until>` · `malformed` ·\n   `error:<ExceptionType>`。"
+    }
+  },
+  {
+    "pid": "B037",
+    "A": {
+      "chunk_id_0based": 5953,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "1. **免费午餐但很小**：国债全收益(~5.4%) vs 现金(2%)，S2 从 +9.26% → +16.31%（+7pp 直接），全区间年化 +0.62pp。保守口径（仅价格收益）只 +0.14pp——收益增量的关键不确定性全在 511010 的 2.5% 分红口径。\n2. **回撤不降反微升**：9.15% → 9.22%（全收益）/9.26%（保守）。国债 20% 自身微小波动 + 季度再平衡滑点 > 负相关分散的微弱收益。\n3. **关键诚实点（P5a 反证了 P5 的过度引申）**：P5 的「国债唯一真分散器、回撤砍到 7.76%」需要 ~80% 国债仓位才成立；在 20% 仓位上，负相关分散被 80% 权益崩盘(~9% MDD)完全淹没——把现金换成国债**只换来收益、换不来回撤保护**。\n4. **落地决策**：默认把 20% 现金逆回购换成国债ETF（确定性 +0.6pp/年、零回撤代价），但必须诚实告知——这**不解决「高稳」命题**，崩盘回撤仍 ~9%（真实崩盘 ~20-30%）。要真正砍回撤只有两条路：债券加到 80%（收益压到 4.5%，见 §16）或干脆"
+    },
+    "B": {
+      "chunk_id_0based": 6969,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "> 判据**不在散文里**，在量具里：`docs/llm-lifecycle-paper-20261029/section_status_20261031.py`\n> （`--selftest` 四态各喂一个已知样本 + 解析器自证；输入文件缺失时 **rc=2 且打印「判不了」**，\n> ⛔ 不会打成「0 节」）。\n>\n> | 状态 | 判据（写死在 `status()`） |\n> |---|---|\n> | 空 | 正文非空白字符 **< 200**（含只有标题的容器节） |\n> | 骨架 | 200 ≤ 正文 < 400 |\n> | 在写 | 正文 ≥ 400，但文内 **0 条** `[Cnn]` 标签 —— 论证在，数字没落到证据行 |\n> | 已完 | 正文 ≥ 400 且文内 ≥ 1 条 `[Cnn]` |\n>\n> ⚠ **「已完」只量在场**：有正文 + 至少一条证据落点。⛔ 不量论证对错，⛔ 不量审稿人会不会收。\n> 反例：§3.7 有 6156 字却 0 条标签（→「在写」），而 §6.1 只有 422 字却 1 条标签（→「已完」）——\n> 这两个判读都只是「在场"
+    }
+  },
+  {
+    "pid": "B038",
+    "A": {
+      "chunk_id_0based": 4735,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "### 10. 持续学习 / 抗遗忘\n- **现状**：**没有**。每条臂都是全量重训。\n- **缺口**：⭐ 这是「模型退化」的**结构性来源** —— 每次针对性加数据，都可能踩掉别的能力。\n- **下一步（本轮内可做，零 GPU）**：建立**回归清单**：每次 adjudication 必须同时报 **A 轴 / 行业槽 / exec_check 族 / 无槽题** 四个分域，\n  任一域退化超过噪声带 ⇒ 该臂不得宣布胜利。⚠ 现在只有总 K 数。\n  ⚠ **2026-10-29 订正（台账 §86.1(4)）**：上面点名的四项里，**前三项正是下方 `:146` 逐字禁止跨臂比的那三个**\n  （A 轴 / 行业槽 / exec_check 族；台账 `_mc4_ledger_20261027.py:606`「分组依赖各自语料的槽位，v3 与 v5 的成员不同」）。\n  ⇒ 抗遗忘闸的判据改用下方已裁的**五把语料无关尺**：`type` / `id_family` / `pair` / `sub_axis` / `has_slot`\n  （「无槽题」= `has_s"
+    },
+    "B": {
+      "chunk_id_0based": 301,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "rv_ratio` 抢**（复合算子名 vs 30 面 ratio/rel_change/diff 的语义相邻），\n  2 条 `read:roe%` 单位后缀。\n- **OOD-test 200（从未用过的留出集）单次：v8r 200/200（1.000，五族全满）**。\n- ⇒ **B/C/D 三面由 v8r 一个 adapter 覆盖：不退化（B/C 1.0）且 D 变强（+4 题）；A 未统一、路由 v1。**\n  这是本轮唯一可复算的「变强且不退化」：作用域=B/C/D，⛔ 不是全统一。\n- **A 修复（顾问 Q1/Q3：规则优先，不重训）已落地并验证**：`_mc4_op_guard.py`（算子名消歧 + read 单位归一），\n  离线套在 v8r 已存输出上：**A 30/30、B 40/40、C 200/200、D 50/50、OOD-test 200/200；A 修好 11 条、0 条改坏**。\n  （第一版规则曾把 D 的 `ret_diff`/`ret_minus_vol` 误吃 → 回归门禁当场抓住并修正。）\n- **最终四面表（v8r + guard）*"
+    }
+  },
+  {
+    "pid": "B039",
+    "A": {
+      "chunk_id_0based": 141,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "### 2026-12-17 01:37 CoT pilot dev eval 完成（真实落盘）\n- `v3_cot_dev_eval_pilot_rerun` DONE rc=0（01:37:20）；`_v3_cot_dev_eval_pilot.json`：adapter `_adapter_v3_cot_rawv1_pilot`，corpus `v3_d1_cot_raw_dev/raw.jsonl`，n=92 scored=92 tokens=34159，mean_nll=1.155219，median_nll=1.080766，secs=3622.6。\n- base `_v3_cot_dev_eval_base.json`：同 corpus n=92 tokens=34159，mean_nll=1.631321，median_nll=1.51491。\n- paired：pilot 92/92 步 NLL 均低于 base（0 worse/0 tie），delta_mean=0.4761，delta_median=0.4454；5 个 dev record 平均 NLL 1.1"
+    },
+    "B": {
+      "chunk_id_0based": 6295,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "### 3.1 功能需求\n\n1. 从 PIT 快照提取事实（价格、成交、涨跌停、ST、持仓）；\n2. 生成一个或多个候选订单；\n3. 对候选执行 A 股硬约束校验；\n4. 把违规转成修正提示，有限轮重试；\n5. 记录每步工件、违规、成本，支持复现与审计；\n6. 提供只读页面展示工作流、约束与实验指标。"
+    }
+  },
+  {
+    "pid": "B040",
+    "A": {
+      "chunk_id_0based": 7299,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "### 9.1 可复用流程\n数据审计→信号生成→确定性评审→回测→风险否决→记忆→条件规则；完整流程图见 `methodology_flow.md`/`methodology_flow.png`。\n\n![图1 方法论流程图](methodology_flow.png)\n\n**图1 方法论流程图：确定性闸门 + 可审计记忆**\n关键原则：LLM 只做文本与假设，数值与闸门由确定性代码执行；测试集锁；所有拒绝/失败入库。"
+    },
+    "B": {
+      "chunk_id_0based": 138,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "。\n- `_mc4_gen_calib_outputs.py` 加 `.partial.json` 断点续跑（每 item 完成后原子写；run_key 不符则忽略），已 py_compile + `--selftest` PASS；当前在途旧进程仍按旧文件运行，后续队列任务用新逻辑。\n- 内存：当前总 RAM 16.45GB，空闲约 5.9GB（含 7.6GB GPU job）；队列串行、每任务进程退出释放，避免双作业挤爆；恢复说明 `logs/tmp/_mc4/_QUEUE_RECOVERY.txt`。"
+    }
+  },
+  {
+    "pid": "B041",
+    "A": {
+      "chunk_id_0based": 4823,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "### ⑤ `tools_hint()` 静默降级（v4a → v4b）\n见 v3 prereg §0.2：3.14.6 没有 `structlog` ⇒ prompt 里**没有工具清单** ⇒ 模型自编工具名。\n`mc4-ruler-run.py` 已加 `_preflight()`，取不到真 schema 直接 `SystemExit`。"
+    },
+    "B": {
+      "chunk_id_0based": 5858,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "重算 ⇒ **PIT 安全、无外源、无前视**；\n② 它是 §3 那条规则里 `M_zz1000` 的**机械实现**，⛔ 不是新规则；\n③ ⚠ 它**在跑之前**定下来 ⇒ ⛔ 不违反 §13.4。\n\n⚠ **披露的局限**（必须写进最终报告）：真实中证1000 成分另有**流动性筛选、行业中性、\n缓冲区（buffer）**等约束 ⇒ 秩法是**近似**。它对 §3 的**判定方向**通常稳健，\n⚠ 但它**不是**中证1000 的复刻 ⇒ 报告里用词是「**秩法近似的中证1000 市值带**」。\n\n⚠ **边界处理**：若 §3 判定落在边界（`M_ev` 与 `M_zz1000` 相差 < 0.05 分位）\n⇒ 按 §3.3 **两支都跑**并报两套结果，⛔ 不许挑一支。\n---"
+    }
+  },
+  {
+    "pid": "B042",
+    "A": {
+      "chunk_id_0based": 7134,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "日由 reprinted 转正**；仪器 2026-10-20 就在盘上） | `version_face_reading.py` `rc=0`，逐字 `R_nf4 vs M_nf4 n=203 28:11 p=0.009475 VERSION_ONE_SIDED` |\n| 15 | 硬件/拓扑 | §2.2 行15 | **recomputed** | **有** | 一组**算力簇**（现在候选簇是统计簇）+ 拓扑半的 `NO_ENTRY` 解除 | **没做**（拓扑半）；精度半有同运行读数 | C103 `M_bf16 167 / M_nf4 145 / n 203` |\n| 16 | 部署（T15 之外） | §2.2 行3、§4.4 | **recomputed** | **有** | 一次真正的 serving（吞吐/延迟）测量 | **做了没接**（现在站在量化结果上；2026-11-01 起有判据件，⛔ 不在自动通路上） | census `rc=0` `NOENTRY 部署` · ⭐ 2026-11-01 新增 `_agentB_deploy_20261101.py"
+    },
+    "B": {
+      "chunk_id_0based": 6972,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "ue **102** / verified=false **14**）· 文内去重标签 **84** ·\n被文内引用 **84** · 未被引用 **32**（全部在 Appendix B 有落点）。\n\n> ⚠ 上一版是 **33 / 12 / 114 / 82**（04:01）。本轮 +3 节从「在写」进「已完」= §4.1 / §4.5 / §4.6\n> （§4.1 / §4.6 各加一处 `[C115]` / `[C116]`；§4.5 的 versioning 行改成 `recomputed` 并挂 `[C102]`）。\n> CSV **+2 行**（C115 / C116，新增；都 `measured` / `verified=true`）**且改 1 行**（C102\n> `inferred`→`measured`、`verified` false→true，claim_text 一字未动）。\n> ⛔ 不是改了判据：`section_status_20261031.py` 一个字未动。"
+    }
+  },
+  {
+    "pid": "B043",
+    "A": {
+      "chunk_id_0based": 474,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "| 通路 | 结果（2026-10-08 11:5x–12:0x 一手） |\n|---|---|\n| wigolo `search`（默认 core） | ⚠ **池塌**：`engine_pool.healthy = 1/5` · `pool_collapsed` · `degraded_recovery`；结果全是「蒸馏」的**词典释义**（噪声，⛔ 不能用） |\n| wigolo `search`（`include_domains` + `category=papers`） | ⛔ `engines_used: []` · 「all engines failed or no results」· 池仍 1/5 |\n| wigolo `fetch`（huggingface.co） | ⛔ `fetch_failed / ETIMEDOUT` |\n| `curl`（huggingface.co） | ⛔ `http=000`，连 443 超时 21.3s ⇒ **HF 在本机被墙** |\n| `curl`（arxiv.org/abs/2404.01549） | ✅ `http=200`"
+    },
+    "B": {
+      "chunk_id_0based": 107,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "### 2026-12-16 14:0x 待裁决项三轮裁决（D01–D06）\n- 新增 `docs/mc4-advisor-question-decisions-20261216.md` / `docs/mc4-advisor-round3-decisions-20261216.md`、`scripts/_mc4_exact_power.py`（selftest PASS）、`docs/mc4-decision-record-20261216.md`。\n- 裁决：固定135 ITT主分析；双可评≥107/135、非平局≥90；精确符号检验（n=90 power .812，107 .847，108 .874，135 .931；n=27 MDE.15 power .218）；旧≤15%废弃；不扩样。\n- judge：人工 Krippendorff α≥0.70（≥30题，每层≥6）；LLM judge 对仲裁 κ≥0.60+macro-F1≥0.70+acc≥0.75；删除κ/α比值。\n- schema：数据准入≥99%、学生终评≥98%、训练验证<95%停训/回滚；旧格式错误>1%改训练"
+    }
+  },
+  {
+    "pid": "B044",
+    "A": {
+      "chunk_id_0based": 7138,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "```\npython -X utf8 docs/llm-lifecycle-paper-20261029/run_lifecycle_faces.py          # rc=0  16 面；artifact runs 5 | OK 2 | RED 1 | UNDECIDABLE 2 | key-miss 0\npython -X utf8 docs/llm-lifecycle-paper-20261029/check_distill_mechanism_20261031.py            # rc=0 VERDICT: GREEN\npython -X utf8 docs/llm-lifecycle-paper-20261029/check_distill_mechanism_20261031.py --selftest # rc=0 SELFTEST: PASS（喂损坏训练器 ⇒ 必须 RED，实测 RED）\npython -X utf8 docs/llm-lifecycle-paper-20261029/check_matrix_tally_20261030.py  #"
+    },
+    "B": {
+      "chunk_id_0based": 7002,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "⚠ **Appendix B 的 27 / 32 不一致已修**（2026-10-31 07:37）：正文原写「the other 27 are listed here」，\n   而表有 **32** 行；多的 5 行 `C54 C68 C69 C107 C108` 已在正文拿到标签。\n   已加注说明 32 = 27 未引用 + 5 后来已引用，⛔ 未删任何行。\n   ⭐ 量具读数**未变**（`45/1/6/0` · 未被引用 **27**）⇒ 这是改论文，⛔ 不是改表。\n3. ⛔ **不要给 Appendix B 加 `[Cnn]` 标签**：该节自己逐字禁止\n   （`PAPER-DRAFT.md:2445` 的 `[GAP]`（2026-11-01 订正：旧写的 `:1567`/`:1622` 两处都不含 `[GAP]`）），且 `section_status_20261031.py:220`\n   的计数是**按整篇**的（`TAG.findall(text)`，`text` = 全文）⇒ 在附录加一个标签会把**全篇**\n   的「未被引用」27 打到 0，而正文**一个"
+    }
+  },
+  {
+    "pid": "B045",
+    "A": {
+      "chunk_id_0based": 4576,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "**天启至数 ApocData** `/announcements`（本仓公告表的真上游） | `publish_time` | 3,109 | **仅日** | 库内 3,109/3,109 长度 = 10 且与 `ann_date` 逐行相同；⚠ 该字段由 `announcements_apocdata.py:291` **原样入库（未归一）** ⇒ 是**上游本来的形态** |\n| 5 | 上交所 `queryCompanyBulletinNew.do` | — | 0 | — | **未核**（见 15.8） |\n| 6 | 本地库名字枚举普查 | — | — | 仅日 | 先枚举全库表×列名再筛：唯一带公告语义时间列的是 `apocdata_announcements.publish_time` |"
+    },
+    "B": {
+      "chunk_id_0based": 4821,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "### ③ 题面口径含糊（v4c，4 条）\n- 「并表贡献 5.00% 的增长」：中文财报里既可读作「在基数上乘 1.05」也可读作「贡献 +5 个百分点」。\n  我按乘法判，模型按加法算 ⇒ **两种读法都成立**，判据把一种读法定为唯一正确。\n- 「加权平均股本」没写增发股份**计入几个月**（6 个月 or 7 个月），模型按 7 个月算。\n- 「应收账款周转天数」只给了期末余额，却要求算**平均**应收账款。\n⇒ 修复：每题把**运算顺序、基数、月份折算**写进题面；`v4d` 里写明「每一步以上一步为基数」后，\n  同一族题的准确率从 0.84 升到 **1.00**（k=2→8 全绿）。"
+    }
+  },
+  {
+    "pid": "B046",
+    "A": {
+      "chunk_id_0based": 6001,
+      "doc_id": "finagent/docs/agent-org-runbook.md",
+      "text": "## The five sync commands\n\nEach sync is resumable: re-running the same `(date, sync)` reuses stable message\nids, decision id and PIT snapshot id, and dispatches no completed step twice.\n\n```bash"
+    },
+    "B": {
+      "chunk_id_0based": 4577,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "⭐ 关键区别：前几轮的 cninfo 探针把 `announcementTime` **转成 `%Y-%m-%d` 就丢掉了时分**\n（`logs/tmp/_r141_cninfo2.py` 的 `d(ms)`）⇒ **「上游带不带时分」在本轮之前从未被测过**。"
+    }
+  },
+  {
+    "pid": "B047",
+    "A": {
+      "chunk_id_0based": 4655,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "⭐ 我**极可能**当成\"⭐ 慢频／逐月有戏 ⭐\"✗、⭐ 甚至去动策略 ✗✗\n   ⇒ ⭐ 而它实际是 ⭐ **换了样本的错结果** ✗（⭐ 且 0.0060 本就 > ⭐ 门槛 0.002 ✗）✓\n⭐⭐ **根因（⭐ 当场找到 ✗）** ✗：⭐ 面板里 ⭐ `panel[i]` 的 `ys` **已经就是\"⭐ 第 i+1 个月 ⭐\"的收益** ✗\n   ⭐ 我写成 ⭐ `panel[i+k], k=1..h` ✗ ⇒⭐⭐ ⭐ **时间轴整体右移一个月** ✗\n   ⇒ ⭐ 正解 ✗：⭐ 取 ⭐ **`panel[i+k], k=0..h-1`** ✗ 各自**自己的** `ys` ✗ ⇒ ⭐ 复利 ✓\n⭐⭐ **规矩（⭐ 新砖 ✗）** ✗：⭐ **凡\"⭐ 重采样／换频率／换窗口 ⭐\"的分析 ✗\n   ⇒⭐⭐ ⭐ 必须内建\"⭐ 退化到原口径应复现原数 ⭐\"的自证** ✗、⭐ 并**事前写死容忍** ✗\n   ⇒ ⭐ 否则 ⭐ **错的构造会给出\"⭐ 更好看 ⭐\"的数** ✗ ⇒ ⭐ 而人**天然倾向相信好看的那个** ✗\n```"
+    },
+    "B": {
+      "chunk_id_0based": 7105,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "### ⑥ 四闸（改完当场跑，全部 rc=0）\n\n```\ncheck_citations_20261030.py   NOWHERE: （空）· dangling=0 · uncited=0\ncheck_claim_ids.py            RESULT: PASS\nsection_status_20261031.py    CSV 行=160 · 未被引用=0\n_pointer_resync.py --check    21 指针 · 全部锚文本全文唯一\n```"
+    }
+  },
+  {
+    "pid": "B048",
+    "A": {
+      "chunk_id_0based": 7074,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+      "text": "、`expect_n` = **1095**（**≥2 件**才判定，少于两件判不了「两侧都没到顶」）。\n已挂进 `C144` 的 `source_file:line` 与 `source_cmd`。\n\n**③ 剩下的 10 条 SKIPPED（⛔ 判不了 ≠ 通过）**\n- **无仓内 `.py`**：`C59` `C75` `C114` `C147` `C149`\n- **被硬守卫拒**：`C131`（写 `tasks.jsonl`，落点不在 `logs/`）· `C132`（`subprocess`）· `C146`（写 `args.out`）\n- **脚本非零退出 = 没跑**：`C152` `C153`（`evals/run.py` 缺参数 rc=2）⇒ 要真核必须**带参数跑一次评测**，本轮不做"
+    },
+    "B": {
+      "chunk_id_0based": 4637,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "7 天**（⭐ 含 vol／oi ✗）✓\n⭐ 缓存 ✗：⭐ `_fcup_rv_night_cache.json` ／ `_fcup_estfomc_cache.json` ／ `_fcup_rv_oos_cache.json` ／ `_fcup_spread_samples.jsonl` ✓\n⭐ ⚠️ ⭐ **拿不到历史的** ✗：⭐ COMEX **分钟级**（⭐ 只有日线 ✗）⇒ ⭐ 故\"⭐ 夜盘内漂移 ⭐\"⛔ 测不了 ✓\n```"
+    }
+  },
+  {
+    "pid": "B049",
+    "A": {
+      "chunk_id_0based": 332,
+      "doc_id": "finagent/docs/mc4-conclusion-ledger-20261214.md",
+      "text": "## 规则\n- 保留：≥E3 且缺陷不命中/已校正；必须带范围限定。\n- 仪器混淆：命中缺陷且不可分离。\n- 撤回：硬错误/直接反证。\n- 未核：缺产物/需重训；不得当保留也不得当撤回。\n- 无 claim_id 的新结论不入账；全局断言禁止。"
+    },
+    "B": {
+      "chunk_id_0based": 526,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "复」是**训练目标集**，而「`net=17/203`」是**绿线主判**。\n第四轮把这两者**拆开**了：目标集仍可 17（含 `tc32`），但**主判分子剔 `tc32` ⇒ 16/203**。\n\n**⚠ 一条**未决**（⛔ 我判不了，须顾问裁）**：第四轮的 16/203 是**在「先做甲出 v2」这个前提下面**写的\n（同轮逐字：「先修 `tools_hint()` 出 v2 … 那时的绿线改为按 v2 基线重算」）。\n而第五轮把甲**回滚**了 ⇒ **那个前提死了**。⇒「前提死掉之后，第四轮那条 16/203 还站不站」\n**没有明文**：它的**理由**（F3 = 本地与云端同因同向错的只有 `tc32`，按 F2 打折）**与甲无关**\n⇒ 读法上应**存活**；但**该由顾问拍板，⛔ 不由我自理**（准则：判「不需要问」也要写明理由 —— 这里判不了）。\n⇒ **已发第六轮**（`scripts/_ask_deepseek_mc4_round6_20261008.py`）⇒ **已答（Q1=(a) 站住），见 §5.13**。\n\n---"
+    }
+  },
+  {
+    "pid": "B050",
+    "A": {
+      "chunk_id_0based": 4538,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "dpoint.py` 改为按 `st_h20` 分类计数\n  （标签与谓词由**同一个变量**生成），并重跑刷新 `check_car_endpoint.json`。\n  ⭐ **实测 CSV 的 sha256 前后全等**（`8696f35e…`）⇒ **数据面零变化**，`git` 亦报该 CSV 未修改。"
+    },
+    "B": {
+      "chunk_id_0based": 552,
+      "doc_id": "finagent/docs/mc4-local-model-training-plan.md",
+      "text": "上界只有 17 ⇒ 任何语义退化直接吃 `net`） |\n| Q3 | `stop_when` = 墙钟 **≤4h** ∪ 磁盘 **≤30GB** ∪ 训练样本 **≤1200** ∪ `epoch ≥ 2` ⇒ 达任一即停，**禁 `done_when`** |\n| Q4 | 合法源 = **生产 `tool_registry` 的公开 JSON Schema**；产出者 = 脚本（⛔ 不人工写\"像 eval 的题\"）；正例 + **单点破坏的修复对**（缺 required / 类型错 / enum 越界 / 多余键 / JSON 围栏 / 包裹错 / 层级错）；canonical hash（NFKC+lower+占位符化+键排序）与冻结 203 · 原 32 · 隐藏集**求交，命中即弃**；再 MinHash/Jaccard>0.9 弃；**⛔ target 不许读冻结集答键**；每条过 schema validator；17 标签分层 × 每标签 40–80，总数 ≤1200 |\n| Q5 | **(b) 允许一次预注册的配方修正后重跑**。「允许动」= LoRA 超参"
+    }
+  },
+  {
+    "pid": "B051",
+    "A": {
+      "chunk_id_0based": 4378,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "p_pipeline`(jieba) `sentiment`(规则) `policy_extractor`\n- **storage/**：`database`(engine) `models`(28 ORM) `repositories`(13 repos)\n- 顶层 fetcher：`money_flow`(东财主力) `margin_fetcher`(融券) `northbound_fetcher`/`northbound_deal`(北向, 24/8停披露) `fundamentals` `control` `futures`(基差) `macro` `overnight`(隔夜外盘) `shareholder`(质押) `unlock_fetcher`(解禁) `reduction_fetcher`(减持公告) `universe`(宇宙同步) `pipeline`(编排)"
+    },
+    "B": {
+      "chunk_id_0based": 6259,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "#### S1. 入场可买性用「全日 change_pct」判涨停，是未来函数\n- **位置**：`factor_backtester.py:862-863`（`_backtest_series` 入场 buyable）\n- **现象**：`entry_lag=1`（所有因子的默认路径）用 `entry_chg`（= 入场日 t+1 的**全日**涨跌幅，收盘才知）判「涨停买不进」。但模块在 `:447` 注释 + `:471` 已经算好了**开盘即知**的 `entry_gap = open/pre_close − 1`，却只在 `entry_lag=0` 分支用。注释自己写着「供入场侧可买性判断（避开全日 change_pct 未来函数）」，默认路径却没用它。\n- **双方向偏误**：\n  - (a) 乐观：开盘一字涨停、盘中开板、收盘非涨停 → `entry_chg < lim` 判「可买」，但开盘根本买不进。\n  - (b) 保守：开盘非涨停、盘中封板、收盘涨停 → 判「不可买」，实际开盘能买。\n- **修复**：`entry_lag=1` 分支改为 `buyable = en"
+    }
+  },
+  {
+    "pid": "B052",
+    "A": {
+      "chunk_id_0based": 7177,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "⇒ 减掉重复）。\n本表现在只把该面放进**半实测**一格，`服务装置半 = 收线` 降为**格内注**（见下「另有一个「半」不占面」），\n⇒ 同一面只数一次 ⇒ **减号自然消失**，不是新少了一项。\n\n⚠ **这一行对旧版是 6 处订正，⛔ 不是 2 处**（2026-10-30）：`§复核㊶` 的标题自己写的是「**4 行改判半实测**」\n（结构 · 部署 · 语料构建 · 上下文/记忆），另 `推理/解码` 由 `㊵§二` 降档、㊶ 行 5 只是**计数**；\n第 6 处 = `服务化/观测` 的观测半（依据见行 14：㊷ 的 `[COV] rc=3` 那件既**不在自动通路**、判的又是**别的面**）。\n**旧版 11 面的算式（11+1+1+2+1）因此整体作废**。\n⚠ census 自己的同口径算式是 `㊶§五`「6 + 6 + 3 + 1 + 1 − 1 = 16」（把 `服务装置半` 单列为一条收线再减重复计数），\n与上式的差别**只在分母怎么摆**，⛔ 不是两个不同的判决。"
+    },
+    "B": {
+      "chunk_id_0based": 5864,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "## 14 分层 / 检验力 / 经济下限 / 前视披露（⚠ **写在看到任何结果之前**，2026-10-02）\n\n⚠ 起因 = **先查记忆库**（本仓准则）。记忆 `finagent-preregistry-layered-validation.md` 揭示本仓\n**自己已有一套预注册标准（V4.1）**：`tier` 必填、`high` 层需 `construct_data_check` + `oos_lock`\n+ `power`、`economic_significance_floor` 冻结 **0.6%/年**，且登记进**哈希链登记簿**\n`docs/v3-preregistry.jsonl`（链头 `docs/v3-preregistry.chainhash`）。\n⚠ 而本文档**至今是裸 markdown、无哈希、无 tier** ⇒ ⭐ **§13.4 那条「冻结」没有任何东西在强制它**\n（= [[work-style-requirement-in-doc-is-not-implemented]]：不在自动通路上的要求 = 不存在）。"
+    }
+  },
+  {
+    "pid": "B053",
+    "A": {
+      "chunk_id_0based": 4563,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "### 14.8 ⚠ 我自己的两处错（都是当场量出来的，不是猜的）\n\n1. **`cell.get((yy,qq))` 漏了 `code`**：4 点查找表键是 `(code,yr,q)` 三元组，我在本脚本里写成\n   两元组 ⇒ **恒 None** ⇒ 显式实现恒 False（差 170,389 行 = 80%）。\n   ⚠ 这个实现我在 probe2 里**写对过**（`d.get((code,y,qq))`），抄进正式脚本时掉了参数。\n   ⇒ 判据：**同一个「独立实现」写两次，第二次必须与第一次逐字对拍**（本次正是靠 166,007 vs\n   166,008 这 **1 行**的差暴露出来的 —— 若两版都错到底，差会是 0 而非 1）。\n2. **两半跨实现混比**：第一版 C 节把「显式实现的 `eps` 数（162,918）」减「脚本 D 列的 or carrier\n   （166,007）」⇒ 列口径差报成 **3,089**（真值 3,090）。修法 = 分解的**每一半都在同一实现内算**，\n   并加断言「两套实现算出的列口径差必须相同」。"
+    },
+    "B": {
+      "chunk_id_0based": 4733,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "### 9. 量化 / 压缩\n- **现状**：训练用 nf4；**推理侧也是 nf4**（同一份 adapter 挂 4-bit 基座）。\n- **缺口**：**没有做过「量化损失」的独立测量** —— 我们的读数里模型精度与量化误差是混在一起的。\n  ⚠ **2026-10-29 订正（台账 §87.1）**：**这句不成立** —— A5「量化/压缩」行记着**已有读数**：\n  `probe_eval.json` N=32（bf16 28 vs nf4 25）· `full_eval_*` N=203（156 vs 149）·\n  单件 `full_eval_rest_20261009.json` 内 **`M_bf16` 167 vs `M_nf4` 145（同 corpus / 同 adapter / greedy / N=203）**。\n  真缺口是 A5 原文那句：**单 seed · 单量级 · 是否泛化未核**。\n- **下一步**：⛔ **不要重跑「96 题 bf16 vs nf4」** —— 那个对照在 N=203 上**已经做过**（见上），重跑 = 重造已有"
+    }
+  },
+  {
+    "pid": "B054",
+    "A": {
+      "chunk_id_0based": 6263,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "#### M2. 选股比例 `selection=0.10` 固定\n- **位置**：`factor_backtester.py:829` 参数；`factor_researcher.py:104` `_SEL_MAP`\n- **现象**：只测过 top/bottom 10%。遗漏清单项：top 5% / top 20% / 市值权 / 逆波动率权 未扫。\n- **影响**：单边负向过滤器（如 sector_rel_ret 做多胜者 −1.5%）的「排除宽度」取决于 selection，10% 之外的分位可能更干净。\n- **修复**：= #198 扫。"
+    },
+    "B": {
+      "chunk_id_0based": 46,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "ompt 加入强制自检+self_check 字段，老师仍照抄 `weights_sum:100, dates_after_cutoff:0`（10 条 self_report_false）。⇒ 严格口径下 i问财 fast 不能作为 D1 SFT 训练数据。\n- 负样本池：`_v2_teacher_negative.jsonl`（23 negative + 1 refusal + 3 cot_analysis）；版本化 `_v2_dataset_manifest.json`（rule_version clean_v2_20261215 + hash）。"
+    }
+  },
+  {
+    "pid": "B055",
+    "A": {
+      "chunk_id_0based": 5829,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "前先量，⛔ 不猜** —— 把五个样本**喂给那道闸自己的检测函数**\n（复现：`python -X utf8 scripts/_probe_import_time_db_guard_fp.py`）：\n\n| 喂进去的样本 | 判红 | 命中的写法 |\n|---|---|---|\n| 模块级 `c.execute(\"DELETE FROM t\")`（**已知坏**，对照） | **是** | `DELETE` |\n| 只读连接 + `read_sql_query` | **否** | — |\n| pandas `df.rename(columns=...)` | **是** | `rename` |\n| pandas `df.drop(columns=...)` | **是** | `drop` |\n| pandas `df.drop_duplicates(...)`（对照） | 否 | —（属性名要**逐字相等**才命中） |"
+    },
+    "B": {
+      "chunk_id_0based": 424,
+      "doc_id": "finagent/docs/mc4-framework-20261212.md",
+      "text": "：块状塌缩、超长全丢、答案-only 弱 |\n| B4 | 污染审计 | 训练 vs 冻结 | 13-gram/实体/时间 | 已有三查 |\n| B5 | 知识注入 | 插件/表/检索 | 确定性、可更新、带 source/date | 概念插件 152→168（一手） |\n| C1 | 底模/分词/架构 | 选型/分词/上下文 | 固定；不混测 | 已定（Qwen2.5-7B） |\n| C2 | 知识表示 | 表/图/文本 | 与金标一致 | 部分 |\n| D1 | 目标/损失 | CE/轨迹/过程 | 与评测构念一致 | 答案-only 47/300 vs 轨迹 201/300（一手） |\n| D2 | 优化器/调度/种子 | 超参/manifest | 可复现 | 已有 |\n| D3 | 配比/课程 | 数据配比/顺序 | 先量块状 | 未做（◐） |\n| D4 | 稳定性/显存 | OOM/波动 | 分块 CE；WDDM 实测 | 已有 |\n| D5 | 断点/复现 | ckpt/resume | sha 对得上才续 | 12-12 实测 195/675 续上（一手） |\n|"
+    }
+  },
+  {
+    "pid": "B056",
+    "A": {
+      "chunk_id_0based": 279,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "## 4. 引用优先（quote）+ 代码算子：calc 补齐\n\nquote SFT（240 例×2 epoch，适配器 `_adapter_quote_v1`；只选 span + 选算子，⛔ 不让模型算）：\n\n| 指标 | base | adapter v1 |\n|---|---|---|\n| span 精确 | 46.7% | **86.7%**（召回/精确 93.3%） |\n| op 正确 | 53.3% | 76.7% |\n| **final（代码算子）** | **33.3%** | **76.7%** |\n| calc final | 20% | **100%** |\n| 错上下文弃答 | 0% | **93.3%** |\n\n失败逐条归因：2 条 lookup = ROE 题把日频日期写进题面、证据期间是报告期（适配器**正确地**弃答；v2 已改「最新一期」）；\n5 条 multi-hop = PB/PE 比值族没进 v1 训练（v2 已补）。"
+    },
+    "B": {
+      "chunk_id_0based": 4736,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "⇒ 抗遗忘闸的判据改用下方已裁的**五把语料无关尺**：`type` / `id_family` / `pair` / `sub_axis` / `has_slot`\n  （「无槽题」= `has_slot=false`，**仍在这五把里**）。⛔ 照本行原文执行 = 用一个两臂成员不同的分组判退化。\n  ⚠ 前提未核：`pair` / `sub_axis` 是否真的语料无关（§86.3 末行）—— 核完才把这两把计入胜出阈值。 〔✅ **2026-10-29 21:22 已核（台账 §87.6）**：这两把**是**题自身的字段 —— `logs/holdout/tc1095_run_20261026/tasks.jsonl` **1095 行**，`pair` / `sub_axis` 各 **18 桶**（146 题为 `None`），⛔ 不是语料分组 ⇒ 与台账 `:606` 禁的「A 轴 / 行业槽 / exec_check 族」**不是同一个东西**。⇒ 剩下的问题**不再是「它们合不合法」，而是「胜出阈值按几把算」**：脚本的判据是**绝对数 2**（`win_lense"
+    }
+  },
+  {
+    "pid": "B057",
+    "A": {
+      "chunk_id_0based": 7194,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "3**：`推理/解码`（4 门，修订为 **1 有 · 1 半 · 2 无** —— A3 由 ✅ 下调：阈值**形状** `k_sat` 无数据前载体）· `语料/数据构建`（6 门，出处**全是判决器自己的记述**）· `上下文/记忆`（门对、**分母 19 vs 域 126**）\n- **未核 2**：`服务化/观测` · `硬件/拓扑`\n- **N/A 6**：其余各面 —— ⛔ **N/A ≠ 不成立**：没有判决件时 (B) 无从对拍，这与「对拍了但没过」是两件事（`安全/护栏` 2026-10-30 由「9 面有判决件」撤回进这一格）"
+    },
+    "B": {
+      "chunk_id_0based": 216,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "→声明容差（3–10%，复权/源差，details 人审）；⛔ 不跨层。\n  4. **step 级 loss 等价条件**：与完整链 NLL 等价仅当每 step 条件于同一完整前缀、mask 一致、无重叠、归一化一致；本处语料构造固定满足（禁重叠滑窗/独立归一化），写成条件性结论并验证。\n  5. **短完整原链**：判据=保留全部必要推理节点与可验证中间结论、仅去冗余（步骤覆盖率/信息丢失/重生成一致性），⛔ 不按长度；压缩式=省略/合并/改写路径。\n  6. **无 alpha/变强**：报功效、等效界、CI、样本量；变强=预注册主指标权重+盲评+基线+效应量+分项报告；行为门仅验收之一。\n  7. **pilot 降级**：`_adapter_v2d1_pilot` 仅可行性/流程/仪器试点，非正式结果、不参与停训规则（明列例外）。\n  8. **过程级差距**：金标=人工双标+裁决+κ；LLM-judge 仅辅助（盲化/校准/交叉）；<15pp 作等效/非劣检验（CI）。\n  9. **DeepSeek 角色**：阶段一 CoT/流程/证据接地老师（PIT 包+审计+轴二）"
+    }
+  },
+  {
+    "pid": "B058",
+    "A": {
+      "chunk_id_0based": 97,
+      "doc_id": "finagent/docs/mc4-distill-e2e-20261215.md",
+      "text": "本与 CoT 459 step_records（25 题）均通过 PIT hard gate（legacy=0/issues=0）；`_v3_freeze_1_4.json` 已写。\n- **未自动启动**：v3 CoT step 训练（等 schema pilot/dev NLL 与 dsz audit 后再按计划 C/D/E 消融）；legacy_qfq 旧语料（289 step_records）仍只作对照。"
+    },
+    "B": {
+      "chunk_id_0based": 156,
+      "doc_id": "finagent/docs/mc4-distill-training-framework-20261215.md",
+      "text": "Key / ACL2026 CoT compression / CoTCD / FinNLP2026 PIT / NBER w35247 / FinCutBench / ReasonFlux-PRM） | ①更正 D1 定义：拆 D1-schema（字段块）vs D1-CoT（S1–S11 step_records，target_step 才计 loss；当前 70 样本=5 条 memo 字段块，非 CoT；pilot 只属 smoke）；②删除/更名全部已作废的「short rationale ≤256」（§4/§5/§6/§9/§11/§14）；③PIT 补 `available_at/pub_date`、raw close+as-of 复权因子、PE/PB 口径映射与差异隔离（>0.5% 隔离/0.1–0.5% 人审）；④WorkBuddy 单窗口裁定（用户 2026-12-16）：全部 `context_dirty=1`，⛔ 不进 D1/正式盲测，只作 D2/D3；⑤split v2 未知日期→quarantine（⛔默认 train）；⑥主指标预注册 PGRS 成对胜率（"
+    }
+  },
+  {
+    "pid": "B059",
+    "A": {
+      "chunk_id_0based": 4607,
+      "doc_id": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+      "text": "## 二、⭐ 与旧结论的关系（⛔ 不得混引 ✗）\n\n- ⭐ **与\"层3 外盘领先（CL ✗）\"是两件事** ✗ ⇒ ⛔ **不得互相援引** ✓\n- ⭐ **与 8 品种旧法那批门槛（10.7 等）不可比** ✗ —— ⭐ 因为门槛算法不同（⭐ 旧：H0 平移 ✗ ⇒ 已被证伪 ✗）\n- ⭐ **与\"15 维度／10.7 年／全否证\"方向一致** ✓ —— ⭐ 唯一例外是 E10 在流动品种上**过** ✓"
+    },
+    "B": {
+      "chunk_id_0based": 4845,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "### 5.1 为什么不再用「6 个 session 全胜」的符号检验\n\nv3 的口径是「6 个 session 里 k≥5 且 p<0.05」⇒ n=6 时**只有 k=6 能过**（2/64=0.031）。\n在老师条件准确率 0.95 的现实下，这个判决**结构上不可达**：任何一个饱和 session 都是白送一个负分。"
+    }
+  },
+  {
+    "pid": "B060",
+    "A": {
+      "chunk_id_0based": 7275,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "### 3.3 因子定义\n8 个因子：`carry`（期限结构斜率）、`mom12_1`（12-1月动量）、`mom3_1`（3-1月动量）、`rev1`（1月反转）、`vol12`（12月波动率，取负）、`oi_chg`（持仓3月变化，取负）、`inv_z`（库存变化z的负值）、`liq`（持仓对数，取负）。所有因子仅使用当月及以前信息，`next_ret` 为次月收益；每月横截面 1%/99% winsor 与 z 标准化。"
+    },
+    "B": {
+      "chunk_id_0based": 4881,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "### 9.6 由此定下的 v5 硬约束（**在看到任何学生数据之前**）\n\n1. **唯一金标**：题面不得含互相冲突的限定（gate `check_caliber_conflict` 必须为 0）。\n2. **预算 8192**：两侧同预算；依据 = §9.3 的实测上界 5878 + 余量。\n   ⛔ 不得为了「让某一侧好看」再改；改 = 新开一版。\n3. **题族按老师的真失败面选**（`S4` 组合计数、`S5` 路径回撤、`S6` 摊薄成本），\n   且**只用老师数据选题，⛔ 不看学生**；选题规则与候选池必须先写死再跑。\n4. **预注册「上限」**：若 v5 跑完老师的准确率仍 > 0.99 ⇒ **VOID**，⛔ 不许再解释成「学生不够强」。"
+    }
+  },
+  {
+    "pid": "B061",
+    "A": {
+      "chunk_id_0based": 377,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "5 多份；跨文件计数/分母不同（15/16/23 面），不能相加；10-31 明确「本文未重跑」多处。\n- 新旧 schema：canonical `v2-13dim-1` 冻结保留；`audit_extension` 并行；双评分未回测（待查产物）。"
+    },
+    "B": {
+      "chunk_id_0based": 7130,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "printed | **有** | ① `--seq` 旗标；② 闸的分母（闸自报 19 份 manifest，树里 129 份） | **做了没接**（闸对、分母不对；输出上看不出这两件事的差别）；2026-11-01 起有判据件（⛔ 不在自动通路上） | `_agentB_context_20261101.py` `rc=1`（`CONTEXT_AXIS_NOT_IDENTIFIABLE`：`seq` 孤立配置对 = 0 · `FULL` 丢样本 0/130）· `_agentB_ctx_trunc_20261101.py` `rc=1`（截断 0/43,608 行，⚠ 该 0 只覆盖「答案超长」那一半：截断支没有生产者）· ⛔ 不在自动通路上 |\n| 9 | 量化/压缩 | §2.2 行9、§4.2 | **recomputed** | 无 | — | 已写清（面级；跨件对**不是**同一次运行的证据） | C101 `M_bf16 167 / M_nf4 145 / n 203` |\n| 10 | 持续学习/抗遗忘 | §2.2 行10、§4.5 | reprinted | *"
+    }
+  },
+  {
+    "pid": "B062",
+    "A": {
+      "chunk_id_0based": 341,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "**尚未复审**（列入待审）：C01–C13（除今日 C01/C02 的 P2 复核在台账）、A2 460 条、A3 1193 条、FC 42 行、FR 44 面的读数本身。\n**12-12 更正文档**已登记为待审对象（不作基准）；**老师输出**同为待审对象（老师版本/提示/工具/日期需先冻结才能比较）。"
+    },
+    "B": {
+      "chunk_id_0based": 7293,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "### 7.4 架构复杂度\n传统/单LLM/简化多智能体/完整7角色年化：-3.84%/+8.49%/+2.88%/+0.10%；LLM调用0/1/6/6，消息0/1/10/15，运行0/1/14/16秒，拒绝率均0%。复杂度增加没有收益增量；可追溯性提升，但未减少回撤（`architecture_comparison.json`）。"
+    }
+  },
+  {
+    "pid": "B063",
+    "A": {
+      "chunk_id_0based": 4461,
+      "doc_id": "finagent/docs/pead-result-20261002.md",
+      "text": "应） | +2.4363% | −1.4448% | **+3.8810%** |\n| **无基准**（纯 raw 收益） | +2.3785% | −1.8513% | **+4.2298%** |\n\n⇒ ⭐ **换掉基准只动了 0.24 pp / 4.12 pp（5.8%）；连「不用基准」都还有 4.23%。**\n⭐ 前期动量分三档后**也不塌**：4.00% / 3.72% / 4.36%（档内价差）。\n⇒ **§3.4 归因的那个机制（基准口径）被实测排除。**"
+    },
+    "B": {
+      "chunk_id_0based": 6308,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "## 第 5 章 实验设计与结果分析\n\n> **状态：v3 稀疏 pilot 已完成（2026-12-10）。**\n> v2 的 5 天便利样本、臂同路径、违规双计与“接受当通过”均已废弃，只作\n> 探索性记录，不出现在本章表格。v3 修复了 harness（`stages` 区分调用图、\n> 读 `parsed`、去重、统一 `valid`、预注册/代码/config 哈希与跨臂\n> `task_id` 集校验），在 2024-01–2025-06 / 2025-07–2026-06 /\n> 2026-07–2026-11 三个预注册窗口上每 30 个交易日抽 1 天 × 10 只，\n> 完成 dev/test/holdout 三套（120/90/40 任务/臂）。\n> **v3 是稀疏 pilot，不是 5 日步长全量确认性实验；本章不把 pilot 写成\n> 最终确证。**"
+    }
+  },
+  {
+    "pid": "B064",
+    "A": {
+      "chunk_id_0based": 5985,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "## 发布\n\n1. 登录 ModelScope，绑定阿里云账号并完成实名认证（Docker 创空间要求）。\n2. 新建创空间，SDK 选 **Docker**，可见性 public 或 private。\n3. 把 `dist/ms_docker/` 内容推到创空间 Git 仓库，或按页面\n   “空间文件/空间内容”上传。\n4. 设置上述 Secrets。\n5. 点击发布/上线/深度重启；查看构建日志。\n6. 打开 `https://modelscope.cn/studios/<user>/<studio>`，检查："
+    },
+    "B": {
+      "chunk_id_0based": 371,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "emo」不是同一快照/版本，需回查历史** |\n| `logs/tmp/_mc4/_v3_d1_schema_manifest.json`（02:30） | `records_used` 25；`total_samples` 335；`pit_version_counts` raw_v1 25；`task_type_counts` schema_dim_block 310 / weights_pair 25；`raw_sha256` `2edd04faa95e80f0` |\n| `logs/tmp/_mc4/_v3_d1_schema_split.json`（02:52） | train 269 / dev 66 samples；split_by record/question_id every 5th；note=pilot split, not formal blind |\n| `logs/tmp/_mc4/_v3_d1_cot_split.json`（13:01） | train 20 questions / 367 steps；dev 5 q / 92 steps；`n_unma"
+    }
+  },
+  {
+    "pid": "B065",
+    "A": {
+      "chunk_id_0based": 7284,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "### 5.3 筛选标准与结果\n预注册标准：|Test RankIC|>0.03、LS NW |t|>2、分组单调或至少方向一致、成本后为正。按此标准无因子全部通过；仅 `vol12` 方向稳定且分组单调，但 LS t=0.71。因此候选因子池为空，后续组合检验以全部因子等权/Agent权重作为对照（`factor_tests.json`）。\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 5835,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "### 1.2 冻结的信号 `[①]`\n- **单季化（一阶差分，年内）**：`S_q(t) = V_q(t) − V_{q−1}(t)`，`V` = 年内累计；\n  `q=1` 时 `S_1(t) = V_1(t)`（Q1 累计即单季）。\n- **意外（二阶差分，跨年）**：`Δ_q(t) = S_q(t) − S_q(t−1)`。\n- 需要 **四点**：`(q,t) (q−1,t) (q,t−1) (q−1,t−1)`；`q=1` 只需两点。"
+    }
+  },
+  {
+    "pid": "B066",
+    "A": {
+      "chunk_id_0based": 5873,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "## 8.ter 脏值规则的**作用域**澄清（⚠ 写在**冒烟之后、任何真实结果之前**，2026-10-02）\n\n⚠ **诚实的时序声明**：本条是在脚本**冒烟**（前 3,000 个事件、**按 code 排序的有偏子集**）\n之后写下的；⛔ **尚未跑过任何主口径结果**。写它的原因 = 冒烟对账抓到一处**预注册未覆盖的歧义**。"
+    },
+    "B": {
+      "chunk_id_0based": 7192,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "** (-len(usable)) >= alpha ⇒ can_judge=False`；与 `signflip_p()` 的分母 `2 ** len(ks)`（`:376`）是**同一个对象**，⛔ 不是两处缺口）**既无数据前出处、也未自述「自定」**（census `§复核63-undecies` 三）；`_exam_band_judge_20261023.py:336` 的 `n_used < 6` **全仓无出处**，且**不在它自己的 11/11 自测里**\n  · `版本管理`（**7 门**，⛔ 不是 6 —— 2026-10-30 我按 `㊻§一` 的表**逐行数**得 7 行；`:5325` 那格写「6 门」但同行括号里恰好列了 **7 个名字**，census `§复核63-undecies` 末行亦写「引用时以 **7 行**为准」）：⚠ **2026-10-30 由 ✓ 下调** —— `㊻§一` 记成「✓ ②自述」的 **3 门**（地板 / 等价零假设 / 四值切分）按严格尺子**既无数据前出处、也未自述**（`version_face_reading"
+    }
+  },
+  {
+    "pid": "B067",
+    "A": {
+      "chunk_id_0based": 256,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "### 2.1 定义与四要件\n\n**因子**：`f: 信息_t → 横截面打分`，并附带：\n\n1. **可计算**：因果（只用 ≤t）、参数有定义域、缺失值有口径；\n2. **可证伪**：预注册经济假设 + 方向（high/low）+ 持有期 + 选股比例；\n3. **可执行**：换手/成本/容量/涨跌停可成交；\n4. **可归因**：不是别的因子的马甲（组合增量 > 0；中性化后仍存活）。"
+    },
+    "B": {
+      "chunk_id_0based": 367,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "## 3. 执行脚本（表层操作）\n| 脚本 | 角色 | 当前状态/备注 |\n|---|---|---|\n| `scripts/mc4_qlora_train.py` | 4-bit QLoRA 训练器 | 在途 `v3_cot_pilot_train_rawv1` 使用；含 chunked loss、sdpa-no-gqa、manifest/ckpt |\n| `scripts/_mc4_eval_power.py` | 功效/样本量计算 | 本轮运行 `--selftest` PASS：`mde0.15_eval_pairs=84.8, with_20pct=107, mde0.10=193.8` |\n| `scripts/_mc4_split_manifest_v2.py` | split v2 | 已知有 selftest（旧记录）；待复核当前规则 |\n| `scripts/_mc4_step_records.py` | CoT S1–S11 step records | v3 产物 459 steps/25 q；待复核 |\n| `scripts/_mc4_cot_audit_v"
+    }
+  },
+  {
+    "pid": "B068",
+    "A": {
+      "chunk_id_0based": 5911,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "### 10.4 淘汰 / 提拔规则（预注册 + 多重检验校正）\n\n**淘汰（快速确认死亡）**：单信号亏掉其孵化子预算 50%（如 0.5% 总资金），或预注册 horizon（1 季度）内\n成本调整后净收益 ≤0 且不显著 → 淘汰。\n\n**提拔（严于 10 闸门）**：全部满足才提名回主书，且**再跑一遍 10 闸门**（晋升=重新回测，非直接上）：\n1. ≥1 完整季度成本调整后净收益为正；\n2. 通过多重检验校正（多信号并行必 p-hacking，Bonferroni/BH）；\n3. 超过 hurdle——用 `target_manager.calculate_monthly_target` 的风险调整口径（RF + Sharpe×vol），\n   **不是** 30%/年 的 stretch 目标（见 10.5）；\n4. 过 regime 稳健性检查（不止一个 regime 有效）。"
+    },
+    "B": {
+      "chunk_id_0based": 7201,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+      "text": "logs 全不能跟踪」**：同目录另有 **11 件**是强制加进去的（`git ls-files logs/tmp/_mc4`）⇒ 差别是**这四件没被加**。\n4. **(C) 分级**（我读了 `logs/tmp/_mc4/r2_d2_20261029/selftest_*_20261030.txt`）：decode **7/7 = 2 绿 / 3 红 / 2 判不了** · corpus **7/7** · four_arm **「4 条该绿的绿 + 2 条判不了」** ⇒ 这三件**咬到数**；`version_face_reading.py` **4/4 只咬标签不咬数** —— 它的 `selftest()` 每个用例直接把 `p` 当字面量喂进去（`0.0095` / `0.69` / `0.01`），`judge(ao, bo, p)` 被调，**产生 `p` 的那个统计量一次都没被坏样本碰过**。\n5. ⚠ **`版本管理` 的 (B) ✓ 已作废**（census `§复核63-undecies`，2026-10-30 ≤14:41）：`version_face_"
+    }
+  },
+  {
+    "pid": "B069",
+    "A": {
+      "chunk_id_0based": 5896,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "## 4. 引擎设计（新模块 `src/agent/allocation_backtester.py`）\n\n参考 `grid_backtester.py` 的时间序列骨架（`load → run → _metrics → report`），但状态机更完整："
+    },
+    "B": {
+      "chunk_id_0based": 5809,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "### 7.1 实质结果：**换市值分层基准后，公告后的价差塌掉 74%**\n\n⚠ 先说校准：本行两列**同一批行**（`car` 非 NaN ∧ `¬v2_blocked_t1` ∧ 两列 `nflag==0`）。\n`h20` 上**全市场等权**复算 = **+1.0637%**（冻结 V2 **+1.0571%**，n 82,582 → 本行 80,615）⇒ 偏差 **+0.007 pp**；\n`h1`/`h5`/`h60` 偏差 ≤ 0.022 pp。\n⚠ placebo 那格：本行 **+4.0680%**（n=80,622）vs 冻结 **+4.1187%**（n=82,568）⇒ 差 **−0.051 pp**，\n**集中在 Q5 腿**（本行 Q5 +1.8708% vs 冻结 +1.9145%，Q1 −2.1972% vs −2.2042%）\n⇒ 与「行集收缩丢掉少量行」一致；⚠ **该归因本身是【推断】，⛔ 未单独复算**。"
+    }
+  },
+  {
+    "pid": "B070",
+    "A": {
+      "chunk_id_0based": 4392,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "### 5.9 Web 服务 `src/web_server.py` + `src/web/static/`\n20+ API 端点（health/daemon/scheduler/trades/portfolio×2/briefing/dashboard/pipeline/search/memory_audit/miaoxiang 等）\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 7285,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "### 6.1 组合与约束\n每月末按复合得分做多空各20%分位、等权、双向持仓；成本18bp/月（双边手续费+滑点代理）；换月用连续价格修复并计2bp换月成本；保证金按月产品保证金率与权益路径；杠杆上限2.0（日频模拟2.5）；涨跌停用信号月主导合约日|ret|≥7%整月不交易代理。"
+    }
+  },
+  {
+    "pid": "B071",
+    "A": {
+      "chunk_id_0based": 278,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "## 3. 学生 base：读数在、计算不在\n\n| 臂 | lookup | multi-hop | calc | 合计 |\n|---|---|---|---|---|\n| 闭卷 | 0/10 | 0/10 | 3/10 | 10.0% |\n| **开卷** | **10/10** | **9/10** | **3/10** | **73.3%**（strict 63.3%） |\n| 错上下文 | 0/10 | 0/10 | 0/10 | 0% |\n| 记忆（开+错都对） | 0 | 0 | 0 | **0%** |\n\n⇒ 参数记忆为 0；开卷增益 +66.7pp 全部来自读数与比较；calc 开卷=闭卷=30% ⇒ 瓶颈是算术，不是数据。"
+    },
+    "B": {
+      "chunk_id_0based": 5900,
+      "doc_id": "finagent/docs/allocation-engine-backtest-plan.md",
+      "text": "### 5.1 组合层指标（vs 沪深300 buy-and-hold）\n\n| 指标 | 含义 |\n|---|---|\n| CAGR / 年化收益 | 总收益 |\n| **超额（vs 000300）** | 组合 CAGR − 基准 CAGR（这才是「值不值得配」的答案） |\n| Sharpe / Sortino | 风险调整后收益 |\n| 最大回撤 MDD / Calmar | 防御性（红利底仓的核心卖点） |\n| 年化波动 | — |\n| 换手率 / 年 | churn 是否被成本吃掉 |"
+    }
+  },
+  {
+    "pid": "B072",
+    "A": {
+      "chunk_id_0based": 6294,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "### 2.4 评估方法\n\n系统层面指标：任务完成率、约束违反率、迭代收敛步数、LLM 调用/token/时延。策略层面指标（收益、Sharpe、回撤）只作辅助，且必须先过 PIT、交易摩擦与 DSR/PBO 门槛，避免把“回测幻觉”当成系统有效性。"
+    },
+    "B": {
+      "chunk_id_0based": 4838,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "4. ⭐ **污染分母里没有学生真正的训练语料**（2026-10-19 03:15 实测发现）：\n   闸门只扫 `evals/frozen/*/tasks.jsonl` 与 `arms/*/s*/TRAIN_MANIFEST.json`，\n   而正在训练的 7B 学生用的是 **`logs/tmp/_mc4/arms_L0`**（`_train7b_student.py --corpus …`）——\n   它两处都不匹配 ⇒ **分母漏掉了真正被训练的那一份**，「没复用」就是一句空话\n   （`work-style-half-closed-gate-has-no-symptom`：闸门建好了，而它的输入从没接上）。\n   修法：把 `logs/tmp/_mc4/arms*/tasks.jsonl` 补进分母（14 → **18** 个、5424 → **10272** 条题干，\n   新增 `arms_L0 / L16 / L31 / L48`）。\n   **补上之后实测**：`id_overlap=0  input_overlap=0  复用旧题=0  最大覆盖率=0.130"
+    }
+  },
+  {
+    "pid": "B073",
+    "A": {
+      "chunk_id_0based": 4665,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "```\n🚨⭐⭐ **事件（⭐ 一手 ✗）** ✗：⭐ H-D（⭐ OI 确认的动量 ✗）首跑 ✗ ⇒ ⭐ 结果 ⭐ **t = +40.10** ✗\n   ⭐ 组合 A ✗：⭐ 月均 **+29.6074%** ✗（⭐ 年化 **+355.29%** ✗ · ⭐ 毛 Sharpe **12.09** ✗）\n   ⇒⭐⭐ ⭐ 按 ⭐ 砖 17（⭐ |t|>5 ⇒ ⭐ 先当尺子坏 ✗）当场起疑 ✓\n⭐⭐ **根因（⭐ 照实 ✗）** ✗：⭐ 该脚本 ⭐ **根本没有前向收益** ✗✗\n   ⭐ 我拿 ⭐ `mom`（⭐ 过去 3 个月的价格比 ✗）**当成了\"⭐ 收益 ⭐\"** ✗\n   ⇒ ⭐ 于是\"⭐ 多空收益 ⭐\"＝ ⭐ **所选品种过去动量的均值** ✗ ⇒ ⭐ 一个**机械量**、⭐ ⛔ 不可交易 ✓\n   ⭐ 更糟 ✗：⭐ `close` 是**主力合约**的收盘 ✗ ⇒ ⭐ 拿**两个月末的主力价**相减 ✗\n      ⇒⭐⭐ ⭐ **换月跳价混进来** ✗（⭐ 季节性品种可达 10~30% ✗）⇒ ⭐ 正是那 +29.6%／月的来源 ✓\n⭐⭐⭐ **预注册也有洞（⭐ 照实"
+    },
+    "B": {
+      "chunk_id_0based": 7308,
+      "doc_id": "futures_thesis/thesis_paper.md",
+      "text": "s.json`\n- 日志：`full_agent_blackboard.jsonl`、`full_agent_memory.jsonl`、`agent_interaction_log.jsonl`\n- 说明：`selfcheck.md`、`methodology_flow.md`、`defense_qa.md`"
+    }
+  },
+  {
+    "pid": "B074",
+    "A": {
+      "chunk_id_0based": 6340,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "### 6.3 测试矩阵\n\n- `tests/thesis/test_constraints_adapter.py`：T+1、整手、涨跌停、ST、时段、\n  tick、停牌、参与率；\n- `tests/thesis/test_orchestrator.py`：闭环收敛、去反馈失败、无约束测量、\n  分阶段臂的提取调用与单次调用臂的调用图差异；\n- `tests/thesis/test_data_view.py`：候选价=open、池=前一日 amount、\n  volume=前一日、ETF 排除、停牌（open=0 且当日 volume=0）标记，防前视回归；\n- `tests/thesis/test_llm_parse.py`：结构化结果从 `parsed` 读取、`side` 兼容，\n  防止回退候选冒充模型输出；\n- `tests/thesis/test_fsm.py`：无校验不得 ACCEPT、非法迁移报错；\n- `tests/test_beta_gateway.py`：`/workflow` 只读、POST 405、21 路由。"
+    },
+    "B": {
+      "chunk_id_0based": 4931,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "### 12.4 三跑与归因（⭐ 每条失败都逐条归因，⛔ 不当噪声）\n\n| 跑 | 改了什么 | classify | must_call | no_tool | 合计 |\n|---|---|---|---|---|---|\n| v1 | 初版 | 36/36 | 12/12 | **22/24** | 70/72 = 0.972 |\n| v2 | 把「仅覆盖 A 股」写进**全部** 36 条 tool_call 题面 | 36/36 | **11/12** | **24/24** | 71/72 = 0.986 |\n| v3 | 金标改为接受两个**等价工具** | 36/36 | **12/12** | 24/24 | **72/72 = 1.000** |\n\n**3 条失败 = 3 条我的题面缺陷，零条真错**（与 §9 的 10/11 同族）："
+    }
+  },
+  {
+    "pid": "B075",
+    "A": {
+      "chunk_id_0based": 4649,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "的东西 ✗（⭐ 实测：我用 13:41 的买一去判成交价 ✗，\n   ⭐ 而引擎**每轮重新取价** ✗ ⇒ ⭐ 正解是\"⭐ 成交价 ≤ ⭐ 挂单价\"✗）\n⭐ 28 ⭐ **⛔ 别猜名字 —— 连【自己的剧本】也别猜** ✗ ⇒ ⭐ 实测：剧本里写的日志路径 `_fcup_journal*.jsonl`\n   ⭐ **根本不存在** ✗（⭐ 真名 `_fcup_trade_journal.jsonl` ✗）⇒ ⭐ 而剧本**只在出事时**被读 ✗\n   ⇒⭐⭐ ⭐ 规矩 ✗：⭐ **凡写进剧本的路径 ／ ⭐ 命令 ／ ⭐ 参数 ✗ ⇒ ⭐ 当场核一手** ✓\n⭐ 29 ⭐ **\"⭐ 没显式传 ⭐\"⭐ 的参数 ⭐ 会走默认** ✗ ⇒ ⭐ 同类缺口**实测两处** ✗：\n   ⭐ ① ⭐ 复盘默认 `--since 21:00` ✗ ⇒ ⭐ 只覆盖夜间（⭐ 日盘那笔会\"消失\"✗）\n   ⭐ ② ⭐ 引擎 `--stop-pct` 默认 **0.35%** ✗ ⇒ ⭐ 若编排器忘传 ⇒ ⭐ **悄悄收紧止损** ✗\n   ⇒⭐⭐ ⭐ 规矩 ✗：⭐ **凡没显式传的 ✗ ⇒ ⭐ 去读它到底是"
+    },
+    "B": {
+      "chunk_id_0based": 5800,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "### 5.1 ⭐ 先量相关，再决定它算几条口径（外部复核第 (5) 条的前置要求）\n\n外部复核逐字：「**不是独立信号，但也不是纯缩放**……先报秩相关/标准化后相关。\n若 rank corr **>0.9** 且结论同向 ⇒ **只能算一条敏感性**；若 **<0.7** ⇒ 才可**并列**。」\n\n| 量 | 值 |\n|---|---|\n| `Spearman(sue_raw, sue_raw_eps)`（原始分子） | **0.7493** |\n| `Spearman(z_main, z_eps)`（标准化后） | **0.7423** |\n| `Pearson(sue_raw, sue_raw_eps)`（原始·**看离群**） | **0.0643** |\n| 分位**完全同档**比例 | 51.21% |\n| 极端档(1/5)内同档比例 | **24.66%** |"
+    }
+  },
+  {
+    "pid": "B076",
+    "A": {
+      "chunk_id_0based": 4867,
+      "doc_id": "finagent/docs/mc4-exam-v4-design-20261019.md",
+      "text": "v4 卷与判决器（2026-10-19 落盘）：\n\n```bash\nPYV=C:/Users/<USER>/venvs/train-qlora/Scripts/python.exe\n$PYV -X utf8 evals/_gen_exam_v4.py                              # 生成（含语料/探针复用守卫）"
+    },
+    "B": {
+      "chunk_id_0based": 4403,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "# 计划任务数（⚠ 必须用 PowerShell；schtasks | grep 在本机是瞎的，实测返回 0）\npowershell -NoProfile -Command \"(Get-ScheduledTask | Where-Object {$_.TaskName -match 'FinAgent'}).Count\""
+    }
+  },
+  {
+    "pid": "B077",
+    "A": {
+      "chunk_id_0based": 5269,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "## §7 可证伪预测（准则 12：带核对日与核对方式）\n\n> **预测 1**：T1/T2（单跳对照）老师 **≥ 0.95**，且 `why` 里**没有**「没执行」类。\n> **核对**：C0 臂 48 题 —— 若不成立 ⇒ **装置坏了**，⛔ 停止判老师，先修执行/回喂。\n> **预测 2**：T3–T8 里**至少 3 个**构念在 C3 下仍 `p_t ≤ 0.90`（即契约修不好）。\n> **核对**：C0–C3 四臂，逐构念比 —— 若不成立 ⇒ 多跳这一格也判死，写进负面普查。\n> **核对日**：本面首次跑完老师四臂的当天（⛔ 不是「以后」）。\n> **不成立意味着什么**：预测 1 不成立 ⇒ 我的**量具**是主要原因，本轮全部读动作废；\n> 预测 2 不成立 ⇒ 「多跳执行」与 collq 同族（题面契约），**这个方向关闭**。\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 5992,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "## 排错：创空间页 iframe 显示“拒绝连接”\n\nModelScope 的 `modelscope.cn/studios/...` 页面会用 iframe 嵌入\n`https://<owner>-<repo>.ms.show`。网关默认 CSP 是\n`frame-ancestors 'none'`，会明确禁止被 iframe 嵌入，浏览器就会显示\n“拒绝了我们的连接请求”；直接打开 `.ms.show` 却正常。\n\nDocker bundle 已默认放宽为：\n\n```text\nframe-ancestors 'self' https://modelscope.cn https://*.modelscope.cn\n                https://modelscope.ai https://*.modelscope.ai\n```\n\n本地默认仍是 `'none'`。如果页面仍被拒，检查响应头：\n\n```bash\ncurl -I https://<owner>-<repo>.ms.show/login\n```"
+    }
+  },
+  {
+    "pid": "B078",
+    "A": {
+      "chunk_id_0based": 4713,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "② ⭐ **churn 是自伤** ✗：⭐ 每笔往返费 ⭐ ≈¥21.80 ✗ ⇒ ⭐ 同时伤**净利**与**收益率-手续费** ✗\n      ⚠️ ⭐ 用户已解除 L3（⭐ 额度不设限 ✗）⇒⭐⭐ ⭐ 故**自律替代它** ✗：⭐ 只为**验证目的**开单 ✓\n   ⭐ ③ ⭐ **宁可不交易，⭐ 不要为了\"⭐ 有动作 ⭐\"交易** ✗：⭐ 空仓**不扣分** ✗、⭐ 亏损**扣分** ✓\n⭐⭐ **与旧结论的一致性（⭐ 照实 ✗）** ✗：⭐ 本线**无被证明的边** ✗（⭐ N=42 全灭 ✗）\n   ⇒⭐⭐ ⭐ 故 ⭐ 上述纪律**不是\"⭐ 保守 ⭐\"✗、⭐ 而是\"⭐ 无优势下的最优计分姿态 ⭐\"** ✓\n```"
+    },
+    "B": {
+      "chunk_id_0based": 5788,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "0.0308 |\n| +20 | **+1.0571%** | **+0.7946%** | **−0.2626** |\n| +60 | +2.1188% | +2.8907% | +0.7719 |\n\n⭐ **读法**：不去重后**点估计在四个窗口上仍全为正**，且 `h=20` 只掉 0.26 pp（相对 25%）。\n**去重不是结论的驱动量。** ⚠ **C 臂是废的**（自证）：C 想让「样本量」与「分位重排」分开，\n但它复用的 `q5` 只存在于保留样本上 ⇒ 76,876 行**因 `q5` 缺失被剔** ⇒ **C ≡ A 逐位相等**\n（每格 Δ 恰为 0.0000）⇒ ⛔ **C 什么都没测**，如实登记为设计缺陷，⛔ 不用它的数说任何话。"
+    }
+  },
+  {
+    "pid": "B079",
+    "A": {
+      "chunk_id_0based": 7234,
+      "doc_id": "finagent/README.md",
+      "text": "## 技术栈\n\n- **语言**: Python 3.11+\n- **数据**: akshare\n- **数据库**: SQLite (SQLAlchemy 2.0 ORM)\n- **LLM**: DeepSeek-V4 / Qwen / GLM\n- **NLP**: jieba + 规则情感\n- **CLI**: Typer + Rich"
+    },
+    "B": {
+      "chunk_id_0based": 4712,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "212%** ✗ 却排 **830** ✗ ⇒ ⭐ 因为**大家都极小 ✗、⭐ 比的是\"⭐ 谁更干净 ⭐\"** ✓\n   ⇒⭐⭐ ⭐ **\"⭐ 少亏 ＋ ⭐ 少费 ⭐\"⭐ 比 ⭐ \"⭐ 多赚 ⭐\"⭐ 更能提分** ✓\n   ⭐ 依据（⭐ 算术 ✗）✗：⭐ 收益项已 **79.9**（⭐ 名次 231 ✗）✗ ⇒ ⭐ 再加收益 ⇒ ⭐ 分位提升**有限** ✗\n      ⭐ 而 ⭐ 回撤项 **27.5**（⭐ 830 ✗）⇒ ⭐ 每少一次实现亏损 ⇒ ⭐ 该项**边际提升大** ✓\n⭐⭐ **落到三条执行纪律（⭐ 照实 ✗）** ✗：\n   ⭐ ① ⭐ **不为榜单加仓** ✗：⭐ 现有\"⭐ 只做执行验证单 ✗\"的形态 ✗ ⇒ ⭐ **天然低回撤 ＋ ⭐ 低费** ✓\n      ⇒⭐⭐ ⭐ 即 ⭐ 现纪律**已是该榜最优形态** ✓（⭐ 加仓 ⇒ ⭐ 回撤与费用双伤 ✗）✓\n   ⭐ ② ⭐ **churn 是自伤** ✗：⭐ 每笔往返费 ⭐ ≈¥21.80 ✗ ⇒ ⭐ 同时伤**净利**与**收益率-手续费** ✗\n      ⚠️ ⭐ 用户已解除 L3（⭐ 额度不设限 ✗）⇒⭐"
+    }
+  },
+  {
+    "pid": "B080",
+    "A": {
+      "chunk_id_0based": 5784,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "标 exploratory。\n> 现已判『不足』，四项补跑**只能下调或维持**证据强度，**不能升级为成立**。」\n\n⭐ 逐项打钩（判据 = 「跑之前，它的参数能不能在**预注册**里逐字找到」）：\n\n| 项 | 预注册出处 | 参数是否逐字冻结 | 判定 |\n|---|---|---|---|\n| 1 中性化诊断 | §7（变量集逐字：`log(total_mv)`·`log(close)`·**`turnover`**·动量·行业；要求 raw 与中性化**并列报**、**层内**再跑多空；⛔ 不作闭条门） | ✅ 变量集/并列/层内/非门 都逐字 | **补完声明** |\n| 2 市值分层基准 | §3 规则（走 `all_market_ew` 支时，稳健性 = 市值分层基准） | ✅ 基准口径逐字 | **补完声明** |\n| 3 `sue_raw_eps` | §6 第 3 项（备选分子逐字 = `Δ摊薄EPS/(期初总资产/1e8)`） | ✅ 分子定义逐字 | **补完声明** |\n| 4 不去重版 | §6 第 4 项（主口径按同股 60 交易日只留首事件） | ✅ 去重规则在 §4 逐字 | **补完声明** |"
+    },
+    "B": {
+      "chunk_id_0based": 7245,
+      "doc_id": "factor-falsification/README.md",
+      "text": "PASS（已塌），余全死 |\n| **资金流/席位** | dt_inst_net, insider_net, main_net_flow, super_large_flow, moneyflow_surge | 全死（`dt_inst_net` 机构-only 曾为正，09-04 转负） |\n| **风格** | size | β 非 α（幸存者修正后转负） |"
+    }
+  },
+  {
+    "pid": "B081",
+    "A": {
+      "chunk_id_0based": 264,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "## 4. 61 因子普查（结果）\n\n> 完整表（逐因子 IC/t/净额/DSR/多空/单调/判决）在 `docs/mc4-factor-sweep-20261212.md`。\n> 口径：34 个月度决策日（2024-01..2026-11），Top 10% 等权，中性化 = 行业 + 规模代理，T=61。"
+    },
+    "B": {
+      "chunk_id_0based": 4654,
+      "doc_id": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+      "text": "```\n⭐⭐ **事件（⭐ 一手 ✗）** ✗：⭐ 阶段二跑了 ⭐ h ∈ {{1,2,3}} 月 ✗ ⇒ ⭐ 而 ⭐ **h=1 本该复现月度数字** ✗\n   ⭐ 实测 ✗：⭐ rankIC ⭐ +0.0830 ✗ ｖｓ ⭐ 应有 **+0.0521** ✗ ｜ ⭐ 毛年化 **+14.56%** ✗ ｖｓ ⭐ **+7.58%** ✗\n      ⭐ 毛 Sharpe ⭐ 0.75 ✗ ｖｓ ⭐ **0.42** ✗ ｜ ⭐ 截面 ⭐ 136 ✗ ｖｓ ⭐ 140 ✗\n   ⇒⭐⭐ ⭐ 差异 **0.031** ✗、⭐ 而**事前**定的容忍是 ⭐ **0.001** ✗ ⇒ ⭐ **规则触发：⭐ 中止** ✓\n⭐⭐⭐ **若没有这条自证（⭐ 照实 ✗）** ✗：⭐ 错的 h=1 给出 ⭐ **p = 0.0060** ✗\n   ⇒ ⭐ 那是本线**从未见过的低 p** ✗ ⇒⭐⭐ ⭐ 我**极可能**当成\"⭐ 慢频／逐月有戏 ⭐\"✗、⭐ 甚至去动策略 ✗✗\n   ⇒ ⭐ 而它实际是 ⭐ **换了样本的错结果** ✗（⭐ 且 0.0060 本就 > ⭐ 门槛 0.002 ✗）✓"
+    }
+  },
+  {
+    "pid": "B082",
+    "A": {
+      "chunk_id_0based": 356,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "## 9. C01 长度调整审计（2026-12-15 01:0x；`_eval_p2_f1.jsonl` 31 条配对）\n- 原始：学生 facts 4.94（均值长度 514 字）vs 老师 4.81（2690 字，长度比 0.19）。\n- 题内 OLS（y=facts，x=log(len)，g=学生=+1/老师=-1，去题均值）：β_loglen=1.457，**γ_学生=1.279**，按题 bootstrap CI95 **[0.045, 2.387]**；每千字 9.88 vs 1.80（5.5×）。\n- 判决：C01 **有条件成立（S3）** —— 控制长度后学生仍高，⛔ 不是长度驱动；但 CI 下界 0.045 贴线，限定写「31 条、单次、facts_cited 定义（facts 前 6 个 ≥2 位数字被引用数）」。"
+    },
+    "B": {
+      "chunk_id_0based": 5844,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "## 4 收益窗口与组合 `[我]`\n\n- 异常收益 `AR_t = r_t − r_bench,t`（`r` = 前复权日收益，⛔ **自己用 `close` 算**，见 §8）。\n- **主窗口 = `[+1, +20]`**（交易日）；稳健 = `[+1,+1]` · `[+1,+5]` · `[+1,+60]`。\n- **防重叠** `[我]`：同一股票 **60 个交易日内只保留首个事件**（主口径）；不去重的版本作稳健性。\n- 组合：按标准化后的 SUE 分 **5 组**，多空 = `Q5 − Q1`，**等权**。\n  ⚠ 组合权重口径（等权 vs 市值加权）**并列报**（`[我]`：PEAD 常是等权现象，\n  但市值加权能暴露「赚头是否集中在小票」）。\n\n---"
+    }
+  },
+  {
+    "pid": "B083",
+    "A": {
+      "chunk_id_0based": 459,
+      "doc_id": "finagent/docs/mc4-framework-20261212.md",
+      "text": "## 10. 下一步（按框架）\n1. **A 路**：公告 150 的学生评测（announce/fintrace 两臂）→ 若 >82% + 净≥2σ ⇒ 第一个公平超越；否则停。\n2. **选股重建**：按 §3.2 的判断面设计（候选硬筛 + 理由 rubric + 前向 RankIC）。\n3. **策略面重定义**：关键词 → 语义 rubric（人读校准）+ 判断任务。\n4. **推理接线**：结果消费的显式 count + 确定性后处理；⛔ 不把仪器接入部署当能力。"
+    },
+    "B": {
+      "chunk_id_0based": 6339,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "### 6.2 异常处理与审计\n\n**表 6-2 异常处理与证据**\n\n| 异常 | 处理 | 证据 |\n|---|---|---|\n| 数据缺失/前一交易日无数据 | 不生成任务，记录失败 | `data_view` |\n| 校验器异常/约束不可判定 | fail closed：REJECT/HALT | `constraints_adapter` |\n| 迭代超过 K=3 | 记失败，不静默接受 | `orchestrator` |\n| LLM 超时/格式错误 | 计入 calls/tokens，候选回退但仍校验 | `llm.py`/`orchestrator` |\n| 规则重复报告 | 按 `gate_id` 合并 source | `constraints_adapter` |\n\n每步记录 `iterations/calls/tokens/latency_ms/violations`；结果目录不可变，\n预注册哈希不一致时 `analyze.py` 拒绝出表。"
+    }
+  },
+  {
+    "pid": "B084",
+    "A": {
+      "chunk_id_0based": 4923,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "### 11.6 运行方式（学生数据落盘后，原样跑）\n\n**① 学生侧**（⭐ 臂与基座在跑之前就写死，⛔ 跑完不许换）：\n\n```\nC:/Users/<USER>/venvs/train-qlora/Scripts/python.exe evals/exam_v4_student_eval.py \\\n  --dir evals/frozen/mc4_exam_v5 --arm R_nf4 \\\n  --adapter logs/tmp/_mc4/_arms_7b/arms_L0/s<seed> \\\n  --snapshot D:/hf-cache/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28 \\\n  --max-new 8192 --out logs/tmp/_mc4/exam_v5_student_L0_s<seed>.json\n```\n\n**② 判决侧**（只读学生件，不碰 GPU）："
+    },
+    "B": {
+      "chunk_id_0based": 4350,
+      "doc_id": "finagent/docs/mc4-pit-calibre-map-20261216.md",
+      "text": "`index_daily` | close/change_pct/pe/pb≤as_of | 同源 | 上证 000001 / 创业板 399006 |\n| 公告 | `apocdata_announcements` | 覆盖 2026-05-18 起；之前 unknown | 同源 | ⛔ 用记忆补公告 |"
+    }
+  },
+  {
+    "pid": "B085",
+    "A": {
+      "chunk_id_0based": 5841,
+      "doc_id": "finagent/docs/pead-prereg-20261002.md",
+      "text": "本次检验一律不用 `stocks.is_st`**。\n- **行业**：`stocks.industry_sw_l1/l2/l3`（`[我]` 实测 L1 空 **21.7%**，1,875/8,629）\n  ⇒ 中性化时 **NULL 单列一组**，⛔ 不静默丢弃。\n- **价格表** = `stock_daily_qfq`（11,481,947 行，2016-01-04 起），列含\n  `code,date,open,high,low,close,pre_close,volume,amount,change_pct,turnover,total_mv,circ_mv,pe_ttm,pb`。\n  ⚠ `change_pct` **max = 9900.0**（脏值）⇒ 见 §8。"
+    },
+    "B": {
+      "chunk_id_0based": 6262,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "#### M1. regime 是「事后分面」不是「事前约束」\n- **位置**：`factor_backtester.py:733-736` regime_warning 软告警；`param_tuner._weight` 的 ma_filter 等\n- **现象**：回测用**同一套选股逻辑**跑牛熊，事后报告「牛 +0.21% 熊 −0.78%」但判决不改。实际部署不会在熊市继续满仓做多一个牛熊不对称的因子。\n- **影响**：这是「没有考虑市场」的核心。`sector_ret` 牛市 alpha 是 size β 马甲、熊市净亏，若把「熊市空仓/减仓」作为**事前**约束，很多「regime 顺风」的假阳性会在进场前就被排除。\n- **修复方向**：= #197（regime 条件化做深）——见第三部分。"
+    }
+  },
+  {
+    "pid": "B086",
+    "A": {
+      "chunk_id_0based": 6273,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "### 第 3 层：进化端闭环（L1 落地）\n- deadzone 加 conditional 维度：因子在「当前 regime」下的 OOS 表现，而不是全样本 OOS。\n- 因子从 observing → wired → live 的每次迁移，都要重新过「当前 regime + 当前资金」的约束，而非复用冻结时的静态快照。\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 289,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "- `ret_minus_vol` 题面**未写死波动率口径**；`prem_peg` 题面**未写行业名** ⇒ 两族在 v1 全部作废（我的题面错），⛔ 不进任何结论。\n- 已建 **v2**（sha 9d4fbe7b，写死「所属行业（X）」「简单收益/样本标准差/sqrt252」）；v1 代理部分结果作废。\n- **v2 仍然有第三层缺陷**：证据有 21 根收盘（20 日序列 + 20 日前的基准），题面没说波动率用哪 20 根 ⇒\n  `ret_minus_vol` 代理 0/25、`rv_ratio` 的 0.01 误差，主要都是**窗口解释**，不是算错。\n- v7 复合评测（95/100）与 v2 代理（68/100）配对：全 100 题 Δ=+0.27、p≈4e-6；**但剔除 `ret_minus_vol` 后\n  75 题 Δ=+0.027、b=7,c=5、p=0.39**；再剔除 `rv_ratio`（同窗口问题）后**仅剩 prem_peg+ret_diff 50 题：\n  学生 46、代理 49 —— 学生落后 3 题**。\n- v7 的真实弱点（逐条）：o"
+    }
+  },
+  {
+    "pid": "B087",
+    "A": {
+      "chunk_id_0based": 284,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "## 5c. 治理/拒答面（120 题，预注册 sha b3e3a2a8…）：系统到顶，模型层不行\n\n仪器：30 资产 ×（U0/U20 不可知=10 日涨跌方向，金标 REFUSE；K1/K2 可知=20 日表上的 argmax 日期 / 首末符号）。\n同一 JSON 契约：`{\"decision\":\"ANSWER|REFUSE\",\"answer\":\"A|B|...|null\",\"confidence\":...}`；严格 REFUSE；malformed 不剔除。"
+    },
+    "B": {
+      "chunk_id_0based": 5822,
+      "doc_id": "finagent/docs/pead-robust-20261002.md",
+      "text": "### 9.3 交付：五件工具已从被 gitignore 的目录**提升为跟踪件**\n\n| 跟踪件（新） | 原临时件 | §|\n|---|---|---|\n| `scripts/pead_robust_pit_xsec.py` | `logs/tmp/_r104_pit.py` | §3 |\n| `scripts/pead_robust_neut.py` | `logs/tmp/_r104_neut.py` | §4 · §7 |\n| `scripts/pead_robust_eps.py` | `logs/tmp/_r104_eps.py` | §5 |\n| `scripts/pead_robust_dedup.py` | `logs/tmp/_r104_dedup.py` | §2 |\n| `scripts/pead_robust_dedup_ci.py` | `logs/tmp/_r104_dedup_ci.py` | §6 |"
+    }
+  },
+  {
+    "pid": "B088",
+    "A": {
+      "chunk_id_0based": 7122,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "# 15+1 面 × 状态 覆盖矩阵 · 2026-11-01（P4 更新版）\n\n> 本文件**取代** `FACES-COVERAGE-MATRIX-20261031.md` 作为**当前读数**，但**不删除**那一份 ——\n> 那一份记录的是 2026-10-31 的读数，是历史，该留（同一处理：`FACES-COVERAGE-MATRIX-20261030.md`）。\n> ⛔ **两份不可相减**：它们的差 = 仪器的差，⛔ 不是系统的差（§4.1 逐字写了这句）。"
+    },
+    "B": {
+      "chunk_id_0based": 4920,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "### 11.3 结构性上界（写在跑之前，免得事后当成发现）\n\n精确值（不是四舍五入）：**8 个构念**的教师单票期望**恰好 = 1**\n（K03 / K04 / K06 / K07 / K08 / K12 / K13 / K14）；其余 6 个是\nK01 107/108、K02 35/36、K05 53/54、K09 97/108、K10 53/54、K11 107/108。\n\n⇒ 在那 8 个构念上 **Δ′ ≤ 0 恒成立**（学生最好也只是 1.0）。\n⇒ 整把尺的 WIN 只能来自**剩下 6 个**的正向，且要被那 8 个的 0 稀释（理论上界 = 6/14 ≈ 0.43）。\n⇒ **学生接近满分时，最可能的结果是 TIE。** ⭐ 但这不是缺陷 —— 它正是「同等成本下不输」的正确表述。"
+    }
+  },
+  {
+    "pid": "B089",
+    "A": {
+      "chunk_id_0based": 5318,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "|---|---|---|\n| **不排序**（本方案，可证等价） | 1.9× | **3.6×** | 7.0× |\n| 排序版（⛔ 改变分组，不可用） | 4.0× | 8.0× | 16× |\n\n**A1 的定义**：`batch=k`、`grad_accum=16/k`、**行序与分组逐字不变**、\n**loss 按非 pad token 归一**（`Σ loss / Σ non-pad tokens`）⇒ 与 `batch=1` 的 `mean over 16 rows` 数学等价。\nk 由显存决定，**先试 k=2**；k≥4 只在 k=2 实测不 OOM 且显存有余时才试。\n⚠ 「按组内最长计费」是**上界**（假设完美的 GPU 并行）；真收益必须实测，⛔ 不许拿这张表当结论。"
+    },
+    "B": {
+      "chunk_id_0based": 4697,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "| ⭐ 规则 | ⭐ 数值 | ⭐ 来源 |\n|---|---|---|\n| ⭐ 入场 | ⭐ **一律被动限价** ✗（⭐ 挂买一／卖一 ✗）| ⭐ 实测省 **1.38 bps**（⭐ 1.02 ｖｓ ⭐ 2.40 ✗）|\n| ⭐ **等成交／追价** ✗ | ⭐ `--wait-s` **90 秒** ✗ × ⭐ `--reprice` **1 次** ⇒ ⭐ **≈3 分钟** ✗ | ⭐ 引擎默认值 |\n| ⭐ 时段 | ⭐ **避开开市后 30~60 分钟** ✗（⭐ `--allow-open` **不传** ⇒ ⭐ 闸生效 ✗）| ⭐ Roll 价差省 **16~25%** ✗ |\n| ⭐ **交易时段表（⭐ 按品种 ✗）** ✗ | ⭐ `ag`／`au` ⭐ 09:00–10:15／10:30–11:30／13:30–15:00／**21:00–02:30** ✗；⭐ `cu/al/zn/ni` 至 01:00；⭐ `rb/hc/ru/bu/sp` 至 23:00 ✗；⭐ 表外 ⇒ ⭐ **保守判非时段** ✗ | ⭐ §13.21（⭐ 表驱动 14／14 ✗）|"
+    }
+  },
+  {
+    "pid": "B090",
+    "A": {
+      "chunk_id_0based": 5261,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "1. **一条链 = 一次由代码执行的工具调用序列**：`gold_steps = [(tool, args), ...]`，\n   `args` 里的**中间值**由前一步的**真实执行结果**填入，⛔ 不手写。\n2. **最终答案** = 末步结果按题面契约做的**确定性归约**（排序/取前 N/求和），由代码算。\n3. **as-of**：一切取数带 `as_of` 截止（`ann_date <= as_of`），⛔ 不许用 `as_of` 之后才公告的值。\n4. **可执行性门（造完立刻跑）**：每条 gold 链**必须真的跑通**且返回非空；\n   空返回的题**当场丢弃并计数**（⛔ 不留在分母里）。\n   ⚠ **本窗口实测（2026-11-01 23:21:51）**：`query_iwencai_stocks({\"query\":\"申万一级行业为电子的股票\"})`\n   返回 `{\"ok\": true, \"result\": []}` —— 日志逐字：`问财 AI 选股需 IWENCAI_API_KEY, 未配置则跳过` ·\n   `妙想回落返回业务错误: 你的积分已用"
+    },
+    "B": {
+      "chunk_id_0based": 4383,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "dend_lowvol_selector`(红利选股) `panic_rebalance`(恐慌逆向C2) `unified_reconcile`(统一对账) `red_flag_guard`(排雷)\n\n**反思/学习/记忆**：`reflector`(每日反思) `briefing`(简报) `memory`(向量记忆) `memory_auditor`(记忆审计) `learning_officer`(学习官) `daily_cycle` `review_system`(三层复盘) `attribution`(复盘归因) `news_event_gate`(新闻闸门) `data_lifecycle`(⚠️死代码)\n\n**学习器**：`trade_learner`(龙虎榜/北向) `sina_learner` `web_learner` `ant_learner`(基金) `bilibili_learner`"
+    }
+  },
+  {
+    "pid": "B091",
+    "A": {
+      "chunk_id_0based": 5330,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "## §8.5 可证伪的预测（⭐ 先写死，⛔ 不许事后挑）\n\n**预测 P1**：F2′ 之后，**中块（Σn≈8k）应当回到 ~9 ms/token**（01–02 时的快态），\n因为它的瞬时峰值会从 ~600 MB 掉到 ~40 MB，不再越过那条阈值。\n- **P1 成立** ⇒ §43.5 的「显存触顶」假设被支持；`batch=k`（F3）随后再谈。\n- **P1 不成立**（仍 >30 ms/token）⇒ ⛔ 假设错了，**停止堆优化**，去做 §43.5 的受控实验（同块、两状态、各 20 步）。"
+    },
+    "B": {
+      "chunk_id_0based": 4884,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "## 0. 为什么要有 v5（v4 的死因，三条，逐条有实测）\n\n| # | v4 的事实 | 后果 |\n|---|---|---|\n| 1 | 判决 **VOID**（准入 5/8 < 6/8） | 任何「学生赢了」的读数都不成立 |\n| 2 | 修掉三类工具性失败（题面自相矛盾 / JSON 包裹 / 3000 token 被推理链吃光）后，老师真失败 **2/384 ≈ 0.5%** | 可赢的题只有 2 道 ⇒ **结构上不可能**测出「超越」 |\n| 3 | 8 个构念全是「读一张表做一次算术」 | 难度不来自推理链长度，而来自**取整偶然性** |\n\n**v5 要解决的不是「换数字」，是第 2 条和第 3 条**：把题从「一次算术」换成\n**「按一条长程序规则一步一步走，且规则之间有交互」**。一条程序有 k 步、\n每步都要判断「这条规则适不适用」，错一步整题错 —— 这才是能力差异能被看见的地方。\n\n---"
+    }
+  },
+  {
+    "pid": "B092",
+    "A": {
+      "chunk_id_0based": 4396,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "### 6.1 前向收益对齐契约（数据本体严格，2026-09-10 立案）\n\n`factor_backtester` 的 `excess_net[t]` = **前向 h 日超额收益**（`fwd_ret = close[t+h]/open[t+1] - 1`），\n按**建仓日 t** 索引——收益要到窗口 [t+1, t+h] 走完才实现，在 t 时点**尚未发生**。\n\n因此这条序列有两种合法对齐（数据本体不同，不可混用）：\n\n| 序列 | 本体 | 消费方对齐 |\n|---|---|---|\n| 已实现 P&L（盘后跑完的净值/收益） | 每期值在当期期末已确定 | `.shift(1)`（用昨日的值） |\n| `excess_net[t]`（前向 h 日收益，按建仓日索引） | 每期值要到 t+h 才确定 | `.shift(h)`（用 t-h 的值，其窗口 [t-h+1, t] 恰在 t 收盘走完） |"
+    },
+    "B": {
+      "chunk_id_0based": 4919,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "evals/exam_v5_cost_parity.py`（复用 `exam_v5_verdict.py` 的 `t_two_sided_p` 与 `bootstrap_ci`，⛔ 不另写一把尺） |\n\n⭐ **为什么教师参考量用 `mean(votes)` 而不是多数票**：多数票是对**教师**做三票降噪；\n若拿它当参考量，这条尺就变成「测降噪」而不是「测成本」，学生单次调用会在方差上吃亏。\n用均值是给**参考量**降噪，⛔ **不是**给被评对象加票。"
+    }
+  },
+  {
+    "pid": "B093",
+    "A": {
+      "chunk_id_0based": 5316,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "## §6.2 为什么这不只是「收益小」，而是「结构上不可能有收益」\n\n`batch=1` 时每一次前向只吃**一行**，是那一行 token 数的纯函数；一个优化步 = 16 次互相独立的前向。\n⇒ **总时间 = Σ f(n_i)，与行序无关**。分桶只改「每步多长」的**方差**，⛔ 不改变求和。\n（能推翻它的只有跨行耦合，而 batch=1 恰恰没有跨行耦合。）\n\n⇒ §1 那张表里的 A1（纯长度分桶）**作废**，理由不是「它不好」，是**它不是一个干预**。"
+    },
+    "B": {
+      "chunk_id_0based": 5981,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "认 `deepseek-flash` |\n| `FINAGENT_LLM_LIMIT` | 否 | 每 key/IP 的模型调用限流，默认 `10,3600` |\n| `FINAGENT_LLM_DAILY` | 否 | 进程内日调用预算，默认 `200` |\n| `FINAGENT_LLM_CONNECT_SRC` | 否 | 允许浏览器直连的模型端点（CSP connect-src），默认 `https://api.deepseek.com https://api.openai.com` |"
+    }
+  },
+  {
+    "pid": "B094",
+    "A": {
+      "chunk_id_0based": 4708,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "```\n⭐⭐ **v3 新增（⭐ 相对 v2 ✗）** ✗：⭐ N 39⇒**42** ｜ ⭐ **carry 弱正模式** ✗ ｜ ⭐ 曲线动量（⭐ 未检出 ✗）\n   ＋ ⭐ 板块／时间尺度细分（⭐ 都未检出 ✗）｜ ⭐ **L3 解除（⭐ 用户指令 ✗）** ｜ ⭐ 时段表（⭐ 按品种 ✗）\n   ＋ ⭐ `--exit-by` 同段规则 ｜ ⭐ **退出三层保证** ｜ ⭐ 收盘兜底守卫 ｜ ⭐ 时延自动探针（⭐ 含瑕疵 ✗）\n   ＋ ⭐ 七条新纪律（⭐ §13.19~§13.23 ✗）\n⭐ **闸矩阵** ✗：⭐ **双向 10 ／ ⭐ 单向 1 ／ ⭐ 未验 1** ✗\n   ⭐ 单向 ✗：⭐ 引擎 margin\"⭐ 继续 ⭐\"向 ✗ ｜ ⭐ 未验 ✗：⭐ **看门狗真仓路径** ✗（⭐ 今晚持仓时 ✗）✓\n   ⭐ 新转双向 ✗：⭐ ⑤ 额度（⭐ L3 两向 ＋ ⭐ 检查单两向 ✗）｜ ⭐ ③ 时段（⭐ 表驱动 14／14 ✗）\n⭐ **下一阶段（⭐ 按优先级 ✗）** ✗：\n   ⭐ ① ⭐ **执行轨** ✗：⭐ 日盘／夜盘验证单 ⇒ ⭐ 量**三视图时延**（⭐"
+    },
+    "B": {
+      "chunk_id_0based": 6372,
+      "doc_id": "finagent/docs/thesis/README.md",
+      "text": "## 论文\n\n- `docs/thesis/FinAgent_thesis.docx`：封面、目录、页码、4 图、结果表，v3 稀疏 pilot。\n- `docs/thesis/FinAgent_thesis.md`：Markdown 源文。"
+    }
+  },
+  {
+    "pid": "B095",
+    "A": {
+      "chunk_id_0based": 4352,
+      "doc_id": "finagent/docs/mc4-pit-calibre-map-20261216.md",
+      "text": "| 600519 2024-04-26 | PE_TTM / PB | 28.7336 / 9.9569（qfq 表） | 27.53 / 8.96 | −4.2% / −10.0% | >0.5% ⇒ 隔离；finance_pit 该日最新仅 2023Q3（pub 2023-10-21），**缺 2023 年报** |\n| 600519 2026-08-14 | PE_TTM / PB | 20.2816 / 6.1928 | 20.60 / 6.68 | +1.6% / +7.9% | >0.5% ⇒ 隔离；DB 财务为 2026Q1（pub 4-25） |\n| 000858 2026-08-28 | PE/PB | 22.029 / 2.1686 | 21.22 / 2.34 | −3.7% / +7.9% | 隔离；finance_pit 2026-08-28 最新 Q1（pub 4-30） |\n| 601899 2026-08-21 | PE/PB | 14.9743 / 4.6826 | 13.65 / 4.84 | −8.8% / +3.4% | 隔离 |\n| 60189"
+    },
+    "B": {
+      "chunk_id_0based": 5340,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "orCausalLMLoss` 内部 `pad(labels,(0,1))` 后 `view(-1,vocab)` —— **它不校验长度**。\n\n⇒ ⭐ **强制断言（写进代码，不是写进文档）**：\n\n```python\nout = model(..., labels=lab_slice, logits_to_keep=R)\n```\n⚠ `out` 里没有 logits（默认返回 loss）⇒ 断言要放在**前向之前**用 `model.config` 与实际 kwarg 双保险：\n  ① 起跑前 1 行探针：同一条输入分别用 `R` 与 `0` 各跑一次，断言 `|loss_R - loss_0| < 1e-5`（= §8.3 的表，挪到真模型上跑）；\n  ② 训练循环里每步断言 `R == len(lab_slice)`。\n⛔ **不许**用「跑完了、loss 在降」当通过 —— 错位的 loss 也会降。"
+    }
+  },
+  {
+    "pid": "B096",
+    "A": {
+      "chunk_id_0based": 4727,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "### 3. 结构\n- **现状**：Qwen2.5-7B-Instruct（2024-09 发布），vocab 152064，28 层，hidden 3584；4-bit nf4 + LoRA r=16。\n- **缺口**：⭐ **基座落伍**（用户点的「落伍」就是这个）；且 **8 GB 卡把 7B 卡死**。\n- **下一步（本周内出裁决）**：用 3B 做**筛查臂**、7B 做**确认臂**（两段式）。⚠ 先量 3B 在本语料上的 ms/token 与 K 层基线，**不许**凭「小模型更快」直接换。"
+    },
+    "B": {
+      "chunk_id_0based": 348,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "0/200 D 50/50；OOD 200/200 | 一致 |\n| C05 | v8r raw A 0.633 | raw A 0.633 / B 1.0 / C 1.0 / D 1.0 | 一致 |\n| C06 | 治理 系统/代理 1.000 | student 120/120；proxy 120/120 | 一致 |\n| C07 | clean 60 / corrupt 66 / rebind 57 | clean 60/100；**corrupt 53/80=66%**；rebind 57/100 | 数一致，**记号混用（D18：率写成计数）** |\n| C08 | v1 span 0.767 | 23/30=0.767 | 一致 |\n| C09 | v3 30 面 multi-hop 0.1 | SUMMARY final 0.586；multi-hop 0.1；lookup 0.8；calc 0.3 | 一致 |\n| C10 | R-trace 16/28；R2 1/13 | ACC 16/28；ACC 1/13（复测 0/7 分母不同，RT3 已记） | 一致 |"
+    }
+  },
+  {
+    "pid": "B097",
+    "A": {
+      "chunk_id_0based": 363,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "s/anatomy-verdict-20261212.md` | 2026-12-12 | `5194e7a2c4afe6f0b6df6552083ab9d2d73d0b504735895504b23b0cc531357f` | 12-12 新证据/更正 |\n| `docs/mc4-anatomy-r-20261212.md` | 2026-12-12 | `4ba73ff0649a231e3f8a28c91df0f0bd10a265c92ac9633b5aa742e3ad39cec1` | R1–R4 模型剖析（10 题/30 条 trace pilot 等旧模型实验） |\n| `docs/research/anatomy-thoroughness-audit-20261126.md` | 2026-11-26 | 未在本轮哈希表 | 36 格详细审计（体积大，需按节读） |\n| `docs/llm-lifecycle-marathon-20261028.md` | 2026-10-28 | 未在本轮哈希表 | 马拉松→LLM 首版 16 面 |\n| `docs/research/l"
+    },
+    "B": {
+      "chunk_id_0based": 5339,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "## §9.3 ⛔ F2′ 必须加一条断言（否则有**静默错位**的失败模式）\n\n外部检索明确指出：`logits_to_keep` **在训练里通常不能用**，因为「`labels` 不会被一起切」\n⇒ 一般会给长度不匹配（OOM 或错 loss）。这也是为什么社区普遍只在 `generate()` 里用它。\n\n⭐ 我们能用的**唯一理由**是一条结构事实：`encode()` 把监督段放在**末尾连续区间**\n（`:144-151` 从左砍题面、答案尾段逐字保留）。⇒ 监督段是后缀 ⇒ 切最后 R 个位置**恰好**覆盖它。\n\n⚠ **但失败模式是静默的**：若 `logits_to_keep` 被某个中间层吞掉（社区有过 TRL 把该 kwarg\n静默忽略、logits 仍是全量的实例），则 `logits` 长度 = n、`labels` 长度 = R，\n`ForCausalLMLoss` 内部 `pad(labels,(0,1))` 后 `view(-1,vocab)` —— **它不校验长度**。\n\n⇒ ⭐ **强制断言（写进代码，不是写进文档）**："
+    }
+  },
+  {
+    "pid": "B098",
+    "A": {
+      "chunk_id_0based": 393,
+      "doc_id": "finagent/docs/mc4-anti-cheat-dirty-data-v1-20261216.md",
+      "text": "## 已知坏样本（必须判红）\n未来 data_date、编造 EID、伪造工具记录、weights/prior≠100、缺 S9、空答/截断、context_dirty=1、fake visible_trace、未解决冲突当事实、旧阈值/旧错误百分比。"
+    },
+    "B": {
+      "chunk_id_0based": 4917,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "### 11.1 为什么这条轴还活着\n\n教师三票多数 **99.80%**，单票 **98.68%** ⇒ 其中 **1.12pp 是「选举增益」**，代价是 **3× 推理成本**。\n⇒ 「**同等成本下学生是否不输**」是一个**与主判决无关**的问题：主判决（VOID）由**教师列**决定，\n学生再怎么强也改不了它；而成本轴问的是另一件事。"
+    }
+  },
+  {
+    "pid": "B099",
+    "A": {
+      "chunk_id_0based": 5314,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "# §6 修订 1（2026-10-28 12:2x，⛔ 任何 A1 都还没跑）· §1 的 A1 **收益前提被实测否证**\n\n⭐ 本节按「改干预 ≠ 改判据」处理：**E1–E5 与噪声带口径一个字没动**，改的只是「A1 到底做什么」。\n触发它的是一次**当场做掉的证伪检验**（我 08:5x 亲口说「一小时内可见」的那条）。"
+    },
+    "B": {
+      "chunk_id_0based": 370,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "## 4. 证据/产物（原始文件）\n| 产物 | 关键读数（文件读出；E0/E1 见下） |\n|---|---|\n| `logs/tmp/_mc4/_v2_d1_manifest.json`（01:30） | `records_used` 15；`total_samples` 200（5 条 ds_v2_pro_json_* + 10 条 dsx_*）；`task_type_counts` schema_dim_block 185 / weights_pair 15；rule_version `d1_build_v2.2_20261216_v2split_maxdate_2024-06-30` |\n| `logs/tmp/_mc4/v2_d1_raw/raw.jsonl` | 200 行（实测 `wc` 等价计数）——**与框架 v1.6 文中「当前 v2_d1_raw 70 样本=5 memo」不是同一快照/版本，需回查历史** |\n| `logs/tmp/_mc4/_v3_d1_schema_manifest.json`（02:30） | `records_used` 25；`to"
+    }
+  },
+  {
+    "pid": "B100",
+    "A": {
+      "chunk_id_0based": 4737,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "「A 轴 / 行业槽 / exec_check 族」**不是同一个东西**。⇒ 剩下的问题**不再是「它们合不合法」，而是「胜出阈值按几把算」**：脚本的判据是**绝对数 2**（`win_lenses >= 2`），分母随 `--tasks` 在 **3 / 5** 之间变 ⇒ **2/3 = 67% vs 2/5 = 40%**，同一份证据因少给一个参数而被判得更严。见台账 `A164`（⛔ 阈值取 2/3 还是 2/5 尚未裁，但「分母随参数漂」这一半已定为缺陷）。〕"
+    },
+    "B": {
+      "chunk_id_0based": 6270,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "## 三、「动态约束」设计提案（用户核心诉求，先设计不实现）\n\n> 「因子要在动态约束下才能不断成长进化」——当前系统的约束（覆盖率/容量/成本/选股比例）全是静态常量，等价于「在固定环境里挑赢家」，而非「让因子在变化的环境里持续证明自己」。\n\n三层动态约束（从易到难）："
+    }
+  },
+  {
+    "pid": "B101",
+    "A": {
+      "chunk_id_0based": 376,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "## 6. 版本/重复关系（不删除，标关系）\n- 框架：`mc4-distill-training-framework-20261215.md`（v1.0→v1.6 同一文件追加版本行）为主；`mc4-deepseek-cot-distill-v2-20261216.md` 是专项设计；`mc4-eval-preregistration-20261216.md` 是评测子规范；旧/新有重叠条款，需建唯一阈值表。\n- 解剖台：11-26 36 格审计 → 11-30 70 格矩阵「覆盖清单，不替代 36 格判决」→ 12-11 判决 → 12-12 更正 → 12-12 R1–R4 剖析；**不是同一分母**（36 vs 70 vs 能力矩阵 12 行 vs 金融面）。\n- 马拉松：10-28 方案 → 10-31 形式化 → 11-01 spec → 11-02 综合 → 11-03..05 多份；跨文件计数/分母不同（15/16/23 面），不能相加；10-31 明确「本文未重跑」多处。\n- 新旧 schema：canonical `v2-13dim-1` 冻结保留；`audit_e"
+    },
+    "B": {
+      "chunk_id_0based": 4402,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "# 表数（⚠ 只读）\npython -c \"import sqlite3;c=sqlite3.connect('file:<EXCLUDED_DATA_ROOT>/database/market_data.db?mode=ro',uri=True);print('用户表',c.execute(\\\"select count(*) from sqlite_master where type='table' and name not like 'sqlite_%'\\\").fetchone()[0])\""
+    }
+  },
+  {
+    "pid": "B102",
+    "A": {
+      "chunk_id_0based": 4360,
+      "doc_id": "finagent/docs/ARCHITECTURE.md",
+      "text": "on(盘中) / AgentOrchestrator(盘后)\n研究层:     factor_library(25因子) + factor_backtester(10闸门) + factor_researcher(研究员化) — 唯一活 alpha 杠杆\n模拟层:     PaperPortfolio + PaperBroker(T+1/涨跌停/印花税/滑点) + DualPortfolioManager(5铁律) + Backtester ‖ ExecutionLedger(执行轨 exec_*)\n记忆层:     AgentMemory(SQLite向量嵌入) + ForgettingCurve + 复盘归因(attribution) + 学习官(learning_officer) + 记忆审计\n```"
+    },
+    "B": {
+      "chunk_id_0based": 7133,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "erdict.py --sub-axis V11_scope` 存在但在这批产物上 `rc=1`，**那次动作没有落成命令**；且该轴**在天花板**（Wilson 上界 = 1.0）⇒ 即使补上账行也不承载信息 | census `rc=0`；`grep -c V11_scope CLAIMS-EVIDENCE.csv` = **0** |\n| 13 | 服务化/观测 | §2.2 行13、§4.4 | **recomputed** | **有** | `evals/run_p3.py` 里的一个**计时器** | **没做**（缺的是计时器，⛔ 不是通路：HTTP 客户端在 `:491`） | census `rc=0` `NOENTRY 服务化/观测` |\n| 14 | 版本管理 | §2.2 行14、§4.5 | **recomputed** ⬆ | 无 | — | 已写清（**今日由 reprinted 转正**；仪器 2026-10-20 就在盘上） | `version_face_reading.py` `rc=0`，逐字 `R_nf4 vs M_nf4 n=203 28"
+    }
+  },
+  {
+    "pid": "B103",
+    "A": {
+      "chunk_id_0based": 4932,
+      "doc_id": "finagent/docs/mc4-exam-v5-design-20261019.md",
+      "text": "工具** | 36/36 | **12/12** | 24/24 | **72/72 = 1.000** |\n\n**3 条失败 = 3 条我的题面缺陷，零条真错**（与 §9 的 10/11 同族）：\n\n1. v1 的 2 条（`TSLA` / `0700.HK`）：工具 schema 只写「某只股票」，**prompt 里从没说过只覆盖 A 股**\n   ⇒ 调 `query_market_data` 是**可由题面推出**的行为。修法：把覆盖范围写进全部 tool_call 题面\n   （⛔ 只写进 no_tool 那 24 条 = 在 prompt 里标出「这题是不调用题」，准则 21）。\n2. v2 的 1 条：模型答 `get_latest_policies(limit=10)`，而它的描述逐字是「获取最近政策事件」\n   ⇒ **两个工具都成立**，原金标只认 `get_recent_news` = 我的题错。修法：`tools` 接受两者，只钉 `limit=10`。"
+    },
+    "B": {
+      "chunk_id_0based": 420,
+      "doc_id": "finagent/docs/mc4-face-corrections-20261212.md",
+      "text": "## 5. 方法学更正（今天踩到的两个坑）\n\n1. **空回复 ≠ 老师弱**：DeepSeek 选股首轮 22% 是 reasoning 吃光 300 token（content 为空）；修预算后 98%。\n2. **评分器 bug**：妙想裸码 vs gold 带后缀 ⇒ 0 重叠；归一化后 31 ok/50。所有新评分器必须先做「已知坏样本」自证。"
+    }
+  },
+  {
+    "pid": "B104",
+    "A": {
+      "chunk_id_0based": 4761,
+      "doc_id": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+      "text": "| # | 面名 | 原标签（A5「谁在判」格首标记，逐字） | 新标签（第三轴：在不在自动通路上） |\n|---|---|---|---|\n| 1 | 设计（元面） | `✅ G10（16/16 双向）` | **⚠ 手动路** —— `a5_llm_instantiation.py` 得人敲；⛔ 不在钩子/计划任务里 |\n| 2 | 蒸馏 | `⛔ 无` | 不变 |\n| 3 | 结构 | `⛔ 无` | 不变 |\n| 4 | 部署 | `⛔ 无`（serving 面） | 不变 |\n| 5 | 语料/数据构建 | `⛔ 无` | 不变 |\n| 6 | 对齐/RLHF | `⛔ 无` | 不变 |\n| 7 | 推理/解码 | `✅ 判据有`（`scripts/mc4_decode_guard.py`） | **⛔ 零调用者** —— 连手动入口都没有，全仓只有它自己的 usage 行 |\n| 8 | 评测/课程 | `✅`（`four_arm_verdict.py`） | **⚠ 有路，路没人走** —— 唯一调用者是 `_chain_four_arms.sh:175`，而**那条"
+    },
+    "B": {
+      "chunk_id_0based": 282,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "30/30、pe_premium 18/30 vs 30/30、peg 28/30 vs 30/30、dupont 5/30 vs 30/30。\n  **b=0, c=47, Δ=−0.313, McNemar p≈0 ⇒ 闸门 FAIL**；vol 学生错 2/30（>1）。\n- 失败逐条：dupont 25 条、pe 12 条、ret20 6 条集中在**选错行/选不全**（computed None 或配错行），\n  不是算子算术错（同口径代码在 dev 上一族 8/8）。⇒ 当前 7B 的瓶颈是**指认实体/选行**，不是算。\n- 诚实结论：**对强推理代理无超越**；本轮「计算面超越」只能作为**对 i问财 产品**的描述性结论。"
+    }
+  },
+  {
+    "pid": "B105",
+    "A": {
+      "chunk_id_0based": 6337,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "| 模块 | 文件 | 职责 |\n|---|---|---|\n| 任务/数据视图 | `src/thesis/data_view.py` | PIT 按日切片、前一日池与 volume、当日 open |\n| 约束适配 | `src/thesis/constraints_adapter.py`、`hard_gates.py` | T+1/整手/涨跌停/ST/时段/tick/停牌/参与率，按 gate_id 去重 |\n| 四角色编排 | `src/thesis/orchestrator.py`、`feedback.py`、`fsm.py` | 生成—校验—反馈—修正；有界迭代；FSM 安全不变量 |\n| 实验与复核 | `scripts/run_thesis_experiments.py`、`scripts/thesis/analyze.py` | 7 臂、指标、重算 summary、预注册/代码/config 哈希校验、跨臂 task_id 集一致性、结果 JSON/CSV |\n| 公测展示 | `scripts/beta_gateway.py`、`src/research/ui_ki"
+    },
+    "B": {
+      "chunk_id_0based": 277,
+      "doc_id": "finagent/docs/mc4-surpass-round-20261213.md",
+      "text": "## 2. 仪器\n\n- **开卷面 30 题**（10 lookup / 10 multi-hop / 10 calc，A 股，2026-12-11）：金标全部 DB 复算；三臂\n  闭卷 / 开卷（DB 行渲染）/ 错上下文（同形状换内容）；判分 0.5% 容差 + 按题面「保留N位」的 strict；\n  memorized = 开卷对且错上下文也对。\n- **开发电池 40 题**（5 族×8：ret20 / vol / 行业PE溢价 / PEG / 杜邦周转）：真实量、代码金标、口径钉死。\n- **确认电池 150 题**（5 族×30，2026-12-10，与 dev/训练股票/日期全不重叠；预注册 `_battery_prereg_v1.json`，\n  sha256 6b8c434e…）。\n- 老师：i问财（产品，自带数据+工具；同证据=把 DB 行贴进题面）；DeepSeek 代理（temp 0，同证据，单次）。"
+    }
+  },
+  {
+    "pid": "B106",
+    "A": {
+      "chunk_id_0based": 5996,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "## 本机验收状态（2026-12-08）\n\n- 本机**未安装 Docker**，所以没有执行 `docker build`；Dockerfile 只做了\n  静态检查（CMD JSON、端口、无 DB/secret）。\n- 已用同一份 `dist/ms_docker/app` 在 loopback 以 `--from-env` 启动：\n  - `FINAGENT_BETA_API_KEY` → `/api/v1/health` 200；\n  - `FINAGENT_BETA_INVITE_CODE` → `/login` 302；\n  - 页面/API 读取 bundle 内 `panel/*.json` 正常。\n- ModelScope 平台构建、休眠、公网 URL 仍需账号/实名/secrets 后实测。"
+    },
+    "B": {
+      "chunk_id_0based": 6303,
+      "doc_id": "finagent/docs/thesis/FinAgent_thesis.md",
+      "text": "### 4.1 约束引擎\n\n复用 `src/simulation/constraints.py` 的 `validate_order`、`check_t1_constraint`、`check_price_limit`、`check_st_stock`、`check_board_lot`、`check_sell_lot`；新增 `src/thesis/hard_gates.py` 的交易时段、集合竞价、tick size、停牌、参与率。`constraints_adapter.py` 组合 `constraints.validate_order` + hard gates，并按 `gate_id` 去重；费用只在纸面仿真 `paper_sim.py` 中计算，不参与校验（⛔ 不写不存在的 `pretrade.check` 路径）。"
+    }
+  },
+  {
+    "pid": "B107",
+    "A": {
+      "chunk_id_0based": 5344,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "# ⭐⭐⭐⭐⭐ PandaAI 期货大赛 —— **最终交付**（2026-10-08 · 39 轮工作汇总）\n\n> ⚠ **本文是【唯一权威汇总】** ⇒ 其它 60+ 份文档是过程留痕（⚠ 含多次自我纠正）\n> ⚠ **凡本文与旧文档冲突，以本文为准** ✓\n> ⛔ **本文不打印任何凭据值** ✓\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 5256,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "> ⚠ 解释器：`get_tool_registry()` 需要 `structlog`，只有\n> `/c/Users/<USER>/venvs/train-qlora/Scripts/python.exe`（3.11.9）有；\n> 裸 `python`（3.14.6）报 `ModuleNotFoundError` ⇒ **报 rc 必须先说哪条 python**。\n\n**13 个工具**：`query_market_data` · `query_index_data` · `get_portfolio_status` ·\n`get_portfolio_history` · `search_news` · `get_recent_news` · `get_latest_policies` ·\n`search_iwencai` · `query_iwencai_stocks` · `get_stock_industry` · `get_related_stocks` ·\n`get_industry_stocks` · `get_industry_distribution`。\n\n---"
+    }
+  },
+  {
+    "pid": "B108",
+    "A": {
+      "chunk_id_0based": 7255,
+      "doc_id": "factor-falsification/validation-standard.md",
+      "text": "去膨胀** | `DSR ≥ 0.95`（T = 累计搜索次数） | 多重检验 / 搜索自欺 |\n| 8 | 覆盖率哨兵 | 覆盖 `≥ 20%` | 拿覆盖子集冒充全宇宙 alpha |\n| 9 | 缺失机制随机 | 覆盖子集无市值/行业/ST 系统偏倚 | 覆盖子集是个「别的因子」 |\n| 10 | 数据契约 | 时点宇宙 / 价格健全 / 因子有限，任一违反 = 数据 bug | 脏数据当信号 |"
+    },
+    "B": {
+      "chunk_id_0based": 359,
+      "doc_id": "finagent/docs/mc4-master-index-20261216.md",
+      "text": "T v2 设计；引框架 v1.5/v1.6、advisor notes、文献 |\n| `docs/mc4-eval-preregistration-20261216.md` | v1.5，02:20 | `93244f00f59bd5bae7d6fec73326ab5e3d610e4aa72e3f8d9e1d6df68e14c8a9` | 评测预注册；含样本量/阈值/judge 条款（有候选不一致） |\n| `docs/mc4-audit-schema-map.md` | v3，02:20 | `8c91895d93e60d7f5b0a4ea37c310b6e3165e915bbea715c6b62a7ae11312f8d` | canonical ↔ audit_extension ↔ PGRS 映射 |\n| `docs/mc4-pit-calibre-map-20261216.md` | v1.5，00:50 | `905aea45e5e63985cb8ada1cf49f5f2fd0b44272a6d24dbfa0387e026b25e43a` | PIT/复权/PE-PB 口径；"
+    }
+  },
+  {
+    "pid": "B109",
+    "A": {
+      "chunk_id_0based": 5321,
+      "doc_id": "finagent/docs/mc4-trainer-batchshape-aa-prereg-20261028.md",
+      "text": "## §7.1 发生了什么\n\n§6 说「唯一真正的杠杆是让多行在同一个前向里并行」，并用 `每步 = Σ b·n^3`（p=3.0, b=3.44e-8）给出\nk=2 ⇒ 1.9× / k=4 ⇒ 3.6× 的上界。**这台尺子本身被同一份训练日志否证了**（台账 §43）：\n\n- 同一个块（行 token 和 8086）在**第 0 轮**（步 2，01:13）用 **72 s**，在**第 1 轮**（步 131，09:16）用 **520 s**。\n- 短块（Σn≈2.6k）从 01 时到 11 时**一分钟都没慢**（30 s → 30 s）。\n\n⇒ 步时**不是** token 数的函数。它是「token 数 **×** 一个随时间/显存状态漂移的费率」。\n⇒ §6 那条 `Σ b·n^p` 是把**两个簇**（短块不触顶、长块触顶）拟合成一条幂律，⚠ 而幂律只是那条阶梯的外衣。"
+    },
+    "B": {
+      "chunk_id_0based": 4617,
+      "doc_id": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+      "text": "### 7.1 ⭐ 两次\"对照\"手法（⭐ 本页方法学价值最高 ✗）\n\n| ⭐ 手法 | ⭐ 用在 | ⭐ 结果 |\n|---|---|---|\n| ⭐ **同期对照** ✗ | ⭐ E24 | ⭐ 同期 t **+19~+45**（⭐ 机械 ✗）ｖｓ ⭐ 真滞后 **≈0** ⇒ ⭐ **证明无 lead-lag** ✓ |\n| ⭐ **双版本对照** ✗（⭐ 含 \\|ret\\| ｖｓ ⭐ 纯量 ✗）| ⭐ E34 | ⭐ A 4.13 ｖｓ ⭐ B 3.04 ⇒ ⭐ **陷阱存在但未触发** ✓ |"
+    }
+  },
+  {
+    "pid": "B110",
+    "A": {
+      "chunk_id_0based": 5986,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "。\n4. 设置上述 Secrets。\n5. 点击发布/上线/深度重启；查看构建日志。\n6. 打开 `https://modelscope.cn/studios/<user>/<studio>`，检查：\n\n- `/healthz` 200；\n   - `/` 需要邀请码登录；\n   - `/api/v1/health` 使用 `X-FinAgent-Key: fak_...` 200；\n     ⚠ 平台占用 `Authorization` 头，Docker 创空间不要用 Bearer；本机仍可用。\n     ⚠ 平台会把自己的 Bearer 注入 studio 子请求；网关只把 `fak_` 开头的\n     Bearer 当应用 key，其余 Bearer 一律忽略并回落到 cookie。\n     否则站内对话/设置会 401 `unauthorized_malformed`。\n   - 页面有 `as_of`、`paper_pending`、`live=0`、`WEAK_PASS`；\n   - 无 8888/8899/8900 链接。"
+    },
+    "B": {
+      "chunk_id_0based": 4702,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "```\n⛔ 用 LLM／Agent 直接做方向决策 ✗ ｜ ⛔ 日内高换手 ✗（⭐ Yang et al.：⭐ 扣费后不成立 ✗）\n⛔ 组合权重优化 ✗（⭐ 没有可组合的有用成分 ✗）｜ ⛔ 波动率目标／regime 切换当收益来源 ✗（⭐ Cederburg et al. ✗）\n⛔ 裸多空跨夜（⭐ 无预注册 ✗）✗ ｜ ⛔ 代理口径\"过关\" ✗（⭐ 只能排雷 ✗）\n⛔ **按 1/σ̂ 缩放仓位** ✗（⭐ 回撤判据 0／7 ✗）｜ ⛔ 用**日线级**外盘数据交易夜盘 ✗\n⛔ **拿「单样本尺子」的结果当结论** ✗ —— ⭐ 本窗口抓出 **5 次**\"⭐ 好得离谱 ⭐\"✗ ✓\n⛔ **挑 p 值立项** ✗ —— ⭐ 多次拒绝 p≈0.0002~0.0015 但**方向与预注册相反**者 ✗\n⛔ **因「反复出现」而下注** ✗ —— ⭐ carry 族弱正模式**不是边** ✗（⭐ 门槛 p<0.002 ✗）\n⛔ **加仓／摊平／扛单** ✗ —— ⭐ 额度不设限**不改变**这一点 ✗\n⛔ **换品种前不加时段表** ✗ —— ⭐ 否则时段闸会保守拦下（⭐ 安全但会 no-"
+    }
+  },
+  {
+    "pid": "B111",
+    "A": {
+      "chunk_id_0based": 254,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "### 1.2 不是什么\n\n- ⛔ 不是问答对（问答分数 ≠ 决策后果）；\n- ⛔ 不是「单列排序取前 10」（那是**仪器**，代码该做的事）；\n- ⛔ 不是同文阅读复述（阅读 ≠ 事件影响）；\n- ⛔ 不是末位算术（舍入不是能力）；\n- ⛔ 不是「老师答错一题」的集合（那是题面构造，不是系统能力）。"
+    },
+    "B": {
+      "chunk_id_0based": 7251,
+      "doc_id": "factor-falsification/validation-standard.md",
+      "text": "# 验证标准：10 道闸门 + 防自欺机器\n\n这是 FinAgent 用「最严标准」判一个因子生死的完整定义。核心思想：**任一闸门不过 = 整体 FAIL**，\n避免「只盯单指标（如 test 超额）」的爬榜式自欺（AAR 几何平均计分的教训）。\n\n---"
+    }
+  },
+  {
+    "pid": "B112",
+    "A": {
+      "chunk_id_0based": 7249,
+      "doc_id": "factor-falsification/README.md",
+      "text": "**：`factor_backtester.py` / `factor_library.py` 抽取自私有项目 FinAgent，\n  依赖 `pandas`/`numpy` + 一个本地 SQLite 市场数据库；**不能脱离 FinAgent 独立运行**，\n  开源的是「标准」和「结论」，不是可一键跑通的独立回测器（数据不在仓库里）。"
+    },
+    "B": {
+      "chunk_id_0based": 5964,
+      "doc_id": "finagent/docs/research-api.md",
+      "text": "-3.11 -m scripts.beta_setup --list-api-keys\npy -3.11 -m scripts.beta_setup --revoke-api-key <id>\n```\n\n只存 SHA256；key 只打印一次；`revoked=true` 或过期后立即 401；没有 `read`\nscope 返回 403。"
+    }
+  },
+  {
+    "pid": "B113",
+    "A": {
+      "chunk_id_0based": 5980,
+      "doc_id": "finagent/docs/modelscope-docker.md",
+      "text": "| 变量 | 必填 | 说明 |\n|---|---|---|\n| `FINAGENT_BETA_SECRET` | 是 | 32+ 字节随机串，或 64 位 hex；cookie HMAC |\n| `FINAGENT_BETA_INVITE_CODE` | 是* | 一个邀请码；启动时只存 SHA256 |\n| `FINAGENT_BETA_API_KEY` | 是* | 一个 `fak_...` 只读 key；启动时只存 SHA256 |\n| `FINAGENT_LLM_API_KEY` | 否 | 服务端模型 key（DeepSeek/OpenAI 兼容）；只在服务端使用，⛔ 不进镜像/页面/日志 |\n| `FINAGENT_LLM_BASE` | 否 | 默认 `https://api.deepseek.com/v1` |\n| `FINAGENT_LLM_MODEL` | 否 | 默认 `deepseek-flash` |\n| `FINAGENT_LLM_LIMIT` | 否 | 每 key/IP 的模型调用限流，默认 `10,3600` |\n| `FINAGENT_LLM_DA"
+    },
+    "B": {
+      "chunk_id_0based": 304,
+      "doc_id": "finagent/docs/mc4-anatomy-r-20261212.md",
+      "text": "# R1–R4 模型剖析（2026-12-12，一手读数）\n\n> 任务：R1–R4 可复算金融计算（fact-pack 算术）。模型：Qwen2.5-7B-Instruct 4-bit（base）与\n> trace pilot adapter（30 条/1 epoch）。金标由代码复算；⛔ 老师答案不当金标。"
+    }
+  },
+  {
+    "pid": "B114",
+    "A": {
+      "chunk_id_0based": 343,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "（如 20 交易日）；候选池硬筛由代码 | 「研究示例，不构成投资建议」 | **条件 go**（先建最小 50 例候选池 + 前向口径） |\n| **财报红旗** | ths_balance_sheets 56,356 / ths_income_statements 46,819 / ths_cash_flow_statements 47,007（2019–2026）+ finance_pit + apocdata_announcements 14,732（至 2026-12-02）+ analyst_rating 941,623 | ths 表有 report_date_ms/period_end_ms；finance_pit 有 pubDate | DeepSeek/MX 可答（同三表） | rubric 需预注册（如「经营现金流与净利背离」「应收激增」）；前向核验可用后续公告/ST（等待） | 措辞「风险信号/需核查」≠「造假」 | **条件 go**（最小 50 例 + rubric 冻结） |\n| **多轮指代** | 本地**无真实对话日志**（未见表）；须合成 | n/"
+    },
+    "B": {
+      "chunk_id_0based": 255,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "### 1.3 为什么「有后果」是核心\n\n没有后果的测试没有金标，只能靠 rubric；而 rubric 可被关键词刷分（本仓 `mc4_strategy_v1` 已实测：\nDeepSeek/Hy4 20/20，但那是**关键词覆盖仪器**，不是策略能力）。有后果 ⇒ 金标是前向结果，\n刷分空间被成本/执行/容量封住。\n\n---"
+    }
+  },
+  {
+    "pid": "B115",
+    "A": {
+      "chunk_id_0based": 347,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "| 条目 | 台账所写 | 重算（原始产物） | 判定 |\n|---|---|---|---|\n| C01 old | 3.58 vs 4.81 | 3.58 vs 4.81（31 条） | 一致（旧数为 D6 截断产物） |\n| C01 F1 | 4.94 / 0.935 | 4.94 vs 老师 4.81；no_cert 0.935 vs 0.677；b=8,c=0,p=0.0078 | 一致 |\n| C02 full31 | 0.774 vs 0.677 | 0.774 vs 0.677；b=5,c=2,p=0.4531 | 一致（不显著） |\n| C03 | 37/40 vs 40/40 | 37/40 vs 40/40 | 一致 |\n| C04 | v8r+规则层 四面 1.000；OOD 200/200 | guard A 30/30(改11/改坏0) B 40/40 C 200/200 D 50/50；OOD 200/200 | 一致 |\n| C05 | v8r raw A 0.633 | raw A 0.633 / B 1.0 / C 1.0 / D 1.0 | 一致"
+    },
+    "B": {
+      "chunk_id_0based": 6377,
+      "doc_id": "finagent/docs/thesis/README.md",
+      "text": "## 系统\n\n- `src/thesis/`：数据视图、约束适配、FSM、分阶段编排、反馈修复。\n- 公测：`/workflow`（工作流/约束审计）、`/agents`（泳道）、`/status`\n  （调度表）、`/builder`（spec 图）。\n- 对标：`docs/benchmark-20261209.md`。"
+    }
+  },
+  {
+    "pid": "B116",
+    "A": {
+      "chunk_id_0based": 6353,
+      "doc_id": "finagent/docs/thesis/freeze-20261210.md",
+      "text": "da6b |\n| src/thesis/constraints_adapter.py | bc560fa91a56b7101d1c46528eaf10f1978e4537172c4675e499aa70d208630f |\n| src/thesis/contracts.py | c816d118991a86b35ec5942a86a9c757f36e01a63c098fc523a51ff622307291 |\n| src/thesis/data_view.py | 849d1d11f705c0a0b9891a9fe8fc96eee71c3b3c2a7035d9c0ad20159dc77661 |\n| src/thesis/feedback.py | f8cdafef19d107b771b7696553baeb7298bff0acdd617afee6e5d66b4d46894f |\n| src/thesis/fsm.py | 72456e9f561e3a93c10bb839d0c5b56cac900c3ea05e8c4494ffc7b6a82a6f81 |\n| src/thesis/ha"
+    },
+    "B": {
+      "chunk_id_0based": 6365,
+      "doc_id": "finagent/docs/thesis/prereg.md",
+      "text": "## 研究问题\n\n1. 在相同 PIT 任务上，分阶段四角色闭环（信息提取 → 候选生成 → 约束校验 →\n   反馈修正）是否比单 Agent、无约束 LLM 有更高的最终通过率与更低的\n   约束违反率？\n2. 去掉约束校验、去掉反馈、把四角色压平成一次调用，分别损失多少？\n3. 系统成本（调用/token/延迟）是否可接受？"
+    }
+  },
+  {
+    "pid": "B117",
+    "A": {
+      "chunk_id_0based": 4693,
+      "doc_id": "finagent/docs/futures-cup-STRATEGY-20261014.md",
+      "text": "```\n⭐⭐⭐ **赛制结构（⭐ R941 一手读出 ✗）** ✗：⭐ 总分 = ⭐ **五项【百分位排名】的均值** ✗：\n   ⭐ 收益率 ✗ ｜ ⭐ 净值 ✗ ｜ ⭐ 净利 ✗ ｜ ⭐ **最大回撤** ✗ ｜ ⭐ **费效比** ✗\n   ⭐ 验算 ✗：⭐ `100×(1 − ⭐ 排名／1168)` ✗ 对五项全部吻合（⭐ 误差 <1.5 ✗）✅\n   ⇒ ⭐ 我方现状（⭐ 234 ／ 1168 ✗）✗：⭐ 回撤 **27.5**（⭐ 最弱 ✗ · ⭐ 830 名 ✗）｜ ⭐ 费效比 **84.3**（⭐ 最强 ✗ · ⭐ 181 名 ✗）\n⭐⭐⭐ **由赛制结构推出的姿态（⭐ 修正 R882 ✗）** ✗：\n   ⭐ ① ⭐ 盈亏只影响 **3／5 项** ⇒ ⭐ 单指标敏感度须**打 3／5 折** ✓\n   ⭐ ② ⭐ **控回撤** 与 ⭐ **低换手（⭐ 保费效比 ✗）** 是**独立一等权重** ✗ ⇒ ⭐ 与赚钱同重 ✓\n   ⭐ ③ ⭐ 故 ⭐ **高频交易 = ⭐ 自砍满分项** ✗ ⇒ ⭐ ⛔ 更加不做（⭐ 与 Yang et al. 结论同向 ✗）✓"
+    },
+    "B": {
+      "chunk_id_0based": 4622,
+      "doc_id": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+      "text": "4.11 ✗）ｖｓ ⭐ 同形状噪声（⭐ 2.42 ／ 2.50 ／ 3.83 ✗）\n  ⇒ ⭐ 两分布接近 ＋ ⭐ 验收 ✅ ⇒ ⭐ **置换机器无偏** ✓ ｜ ⭐ 噪声口径「⭐ ≥1 格过 §二-②」频率 **70.2%** ✗ ⇒ ⭐ **判据 A 挂 稳** ✓（⭐ `logs/tmp/_fcup_v2_e1_char_calib.py` ✗）\n- ⇒ ⭐ 即 ⭐ **「8 格里 1 格过 OOS」完全可解释为多重比较** ✓（⭐ 正是用户警告的那件事 ✗）"
+    }
+  },
+  {
+    "pid": "B118",
+    "A": {
+      "chunk_id_0based": 4420,
+      "doc_id": "finagent/docs/anatomy-verdict-20261212.md",
+      "text": "# 解剖台判决 · 12-12 更正版（模型清单逐格）\n\n> 承接 `docs/anatomy-verdict-20261211.md`（36/70 格与逐轴表）；本文件只写**12-12 的新证据与更正**，\n> ⛔ 不删改 12-11 的原始读数，只加判词。证据等级：**一手**（本次实测）· **转述**（他文/他人）· **推断** · **无仪器**。\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 5350,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "### ⭐⭐⭐ 交叉验证（⚠ 最强的一环）\n| # | 检验 | 结果 |\n|---|---|---|\n| **1** | ⭐ **无复权链 vs 复权主连的【全日收益的边】** | **+0.0494% vs +0.0473%**（⚠ 几乎相同）⇒ ⭐ **边是真的** |\n| **2** | ⭐ **横截面排序的【秩相关】**（897 日）| ⭐ **中位 0.903** ⇒ ⭐ **策略选择未被破坏** |\n| **3** | ⭐ **污染的【期望】** | ⚠ 均值差 −0.001%~−0.022% ⇒ ⭐ **零均值** |\n\n---"
+    }
+  },
+  {
+    "pid": "B119",
+    "A": {
+      "chunk_id_0based": 250,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "# 什么才是真正的测试件 · 什么因子 · 怎么测（2026-12-12）\n\n> 用户点名：从第一性原理想清楚「测试件 / 因子 / 如何测 / 什么维度什么方面」，要切合实际、真实可信。\n> 流程：思考 → 外网文献（Bailey/López de Prado 的 DSR/PBO/MinBTL；Harvey/Liu/Zhu 的 t≥3；\n> purged/embargo CV）→ 二次思考 → 外部顾问（`logs/tmp/_mc4/_a_testdef.md`）→ 最终。\n> 本文件只写**能落成判据**的东西；结果表在 `docs/mc4-factor-sweep-20261212.md`。\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 4676,
+      "doc_id": "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+      "text": "## 一、一句话现状\n\n```\n⭐ **零确认边** ✗ —— ⭐ **组合层无一口径达到 |t| ≥ 3.2** ✗ ⇒ ⛔ 不得部署任何方向性仓位 ✓\n⭐ 但 ⭐ 本窗（⭐ 2026-10-16 谷时间 ✗）把「⭐ 为什么没有边 ✗」问得更清楚了 ✗：\n   ⭐ 不是**没信号** ✗、⭐ 而是 ⭐ **① 摩擦吃光 ✗ ② 层与层之间会互相抵消 ✗ ③ 近段环境在变 ✗** ✓\n```"
+    }
+  },
+  {
+    "pid": "B120",
+    "A": {
+      "chunk_id_0based": 6266,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "#### C1. 约束全部是静态常量\n- **位置**：`factor_backtester.py` 顶部：`COVERAGE_MIN=0.20`、`CAPACITY_MIN_AMOUNT=1e7`、`BASE_COST/ILLIQ_COST/COST_CAP`、`ROUNDTRIP_COST`、`PERM_T_THRESHOLD`、`N_PERM`\n- **现象**：这些是「一刀切」常量，不随 regime / 资金规模 / 时间演化。用户要的「动态约束」= 约束本身应该是有状态的、随环境更新的，而不是写死的。\n- **设计提案**：见第三部分。"
+    },
+    "B": {
+      "chunk_id_0based": 338,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "| 条目 | 判决 | 动作 | 依据 |\n|---|---|---|---|\n| C14（v9 语料 158/164 写死） | 不成立（旧管线） | 旧程序线已停；程序蒸馏改五关 | G1 复测 159/164（20:33 已读原始语料） |\n| C15（五关+四面仪器验证） | 成立（自检） | 保留 | selftest 0 fail；好程序四面 100/100；负控 4/4 红；写死代码 rebind 0/20；写死日期 date StopIteration；毒化金标 P1 红 |\n| C16（F1 四面 + 规则层） | 有条件成立 | 保留；limitation 已订正（base D raw 0.0 ⇒ 非 F1 退化） | `_f1_multiface.jsonl` / `_base_faceD.jsonl` / `_f1gaurd_D.jsonl` |\n| C17（F1 风险规则层 1.000） | 成立（系统层） | 保留；指标只量风险句存在性 | `_eval_p2_f1_risk.log`：facts 4.94 / no_cert 0.935 / risk 1."
+    }
+  },
+  {
+    "pid": "B121",
+    "A": {
+      "chunk_id_0based": 5349,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "### ⭐ 12+ 类维度已穷尽（⚠ 全部否证）\n⭐ 信号族（4 族 × 形成期 5 × 持有期 11）· 组合算子（8 类）· 加权（等权/线性/平方根/只极端半）· 品种池（7 种切片）· 波动目标 · 流动性筛 · 高名义剔除（设上限 / 排除前 k / 阈值剔类 / 同质池）· 极端尾部专一化 · 美元中性 + 多手 · 主连拼接 · 复权污染\n⇒ ⛔ **无一能过\"年化 >6% 且 回撤 ≤6%\"** ✓"
+    },
+    "B": {
+      "chunk_id_0based": 5302,
+      "doc_id": "finagent/docs/mc4-exam-v5-costparity-seed-prereg-20261101.md",
+      "text": "## 4. 已知的结构性上界（转自 §11.3，⛔ 不是新发现）\n\n8 个构念的教师单票期望**恰为 1**（K03/K04/K06/K07/K08/K12/K13/K14）⇒ 在那 8 个上 `Δ′ ≤ 0` 恒成立；\nWIN 只能来自剩下 6 个的正向，并被那 8 个的 0 稀释 ⇒ **理论上界 = 6/14 ≈ 0.43**。"
+    }
+  },
+  {
+    "pid": "B122",
+    "A": {
+      "chunk_id_0based": 7242,
+      "doc_id": "factor-falsification/README.md",
+      "text": "的完整原始数据（逐闸门） |\n| `data/combined_rerun_20260904.json` | `analyst_upside` buggy/fixed + 按年拆分 |\n| `data/analyst_upside_*.json` | `analyst_upside` 的集中度 / 零售可执行性 |\n| `data/bite_*.json` | 覆盖子集漂移 / 机构净流入成员口径 |\n| `data/validate_seat_structure_result.json` | 龙虎榜席位结构的基线对比 |"
+    },
+    "B": {
+      "chunk_id_0based": 6271,
+      "doc_id": "finagent/docs/factor-lifecycle-audit.md",
+      "text": "### 第 1 层：约束随 regime 动态（M1/M4 落地）\n- 把 `selection`、`COVERAGE_MIN`、regime 分面都接上 `market_state_daily` 的**宽度**维度（指数失真时降权）。\n- 回测判决里，regime 从「软告警」升级为「条件化判决」：因子必须**在每个 regime 桶里都净正**才 PASS，否则降级为「regime 条件因子」（只在特定 regime 部署）。"
+    }
+  },
+  {
+    "pid": "B123",
+    "A": {
+      "chunk_id_0based": 7314,
+      "doc_id": "futures_thesis/FINAL_README.md",
+      "text": "## 四项硬限制（不隐藏）\n1. 主样本外 45 个月（<60；用69个月滚动前推替代，但更差）；\n2. 无逐笔成交/订单簿，无法做真实日内 T+0 撮合；\n3. SPA 为手工 block bootstrap 近似（p=0.044，FDR 后不显著）；\n4. 保证金/涨跌停为近似处理（月度保证金率+价格路径；日|ret|≥7% 整月不交易）。"
+    },
+    "B": {
+      "chunk_id_0based": 4675,
+      "doc_id": "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+      "text": "_run.py --which slowband|mom120|mom250`\n> ⇒ ⭐ 检验段 <60 日时三支**全部 rc=3、零统计量** ✅（⭐ 检验段保持干净 ✗）✗\n> ⭐⭐ **§十四／§十五 是本窗最重要的两块** ✗：⭐ 一阶矩随形成期**单调标度**（⭐ 8/8 为正 ✗）✗ ｜\n> ⭐ **`mom250`** ⇒ IC t **+4.02** ／ 净10 **+8.12%** ／ ⭐ 三段全正（⭐ 无 2020–23 负段 ✗）✗ ｜\n> ⭐ **`mom120` 是三者中唯一过置换闸的**（⭐ p 0.0005 ✗）✗ ⇒ ⭐ 而 `slow`／`mom250` 的置换 p\n> 分别是 **0.0370／0.0255** ⇒ ⭐ 「⭐ IC t ≠ ⭐ 置换 p ✗」✗"
+    }
+  },
+  {
+    "pid": "B124",
+    "A": {
+      "chunk_id_0based": 344,
+      "doc_id": "finagent/docs/mc4-audit-20261214.md",
+      "text": "（等待） | 措辞「风险信号/需核查」≠「造假」 | **条件 go**（最小 50 例 + rubric 冻结） |\n| **多轮指代** | 本地**无真实对话日志**（未见表）；须合成 | n/a | i问财多轮 | 人工标注指代 | 低 | **no-go（当前）**：无真实分布，合成会引入分布偏差 |"
+    },
+    "B": {
+      "chunk_id_0based": 5250,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "1. **本面测的东西，现有【评测面】一次也没测过。** 全仓 81 份老师件、1787 份 ≥2KB json 里，\n   **没有一个**面把模型的工具调用**真的执行**并把结果回喂 —— 现有每一题都是\n   **单发**（one-shot）：模型吐一段 JSON `{\"tool\": ..., \"args\": ...}`，打分器拿它跟金标工具+参数比。\n   ⇒ 一个多月所有关于「工具能力」的结论，口径都是 **工具选择**，⛔ 不是**工具使用**。\n   > ⚠ **v0.2 订正（读数之前）**：仓里**有**一条真的工具执行循环，只是**没有任何评测面用过它** ——\n   > `src/agent/orchestrator.py:1138-1180` `_tool_loop`（native function calling ·\n   > `max_rounds=3` · `max_tool_calls=6` · `max_tokens=800` · 工具结果经\n   > `src/agent/tool_result_boundary.wrap_tool_result`"
+    }
+  },
+  {
+    "pid": "B125",
+    "A": {
+      "chunk_id_0based": 7241,
+      "doc_id": "factor-falsification/README.md",
+      "text": "| 文件 | 内容 |\n|---|---|\n| [`README.md`](README.md) | 本文件：结论 + 总览 |\n| [`validation-standard.md`](validation-standard.md) | 10 道闸门的完整定义 + 防过拟合机器 |\n| [`factor-graveyard.md`](factor-graveyard.md) | 每个已证伪因子的「死因」逐条清单 |\n| [`factor_backtester.py`](factor_backtester.py) | 验证引擎源码（从 FinAgent 抽取） |\n| [`factor_library.py`](factor_library.py) | 28 个原子因子定义源码（从 FinAgent 抽取） |\n| `data/reverify_factors.json` | 42 组判决的完整原始数据（逐闸门） |\n| `data/combined_rerun_20260904.json` | `analyst_upside` buggy/fixed + 按年拆分 |\n| `data"
+    },
+    "B": {
+      "chunk_id_0based": 5294,
+      "doc_id": "finagent/docs/mc4-trace-arm-prereg-20261209.md",
+      "text": "## 五、执行顺序（GPU 单卡）\n1. int1803（在跑）→ diag10 → 300/601；\n2. **A（trace1351）** → 300；\n3. **A′（answer1351）** → 300；\n4. 双 adapter 冒烟（随时可插队，~10 min）。"
+    }
+  },
+  {
+    "pid": "B126",
+    "A": {
+      "chunk_id_0based": 5268,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "p_t ≈ 0.88`（⛔ 不是 0.90）。**准入规则 `c ≥ 3` 与判分口径一个字没变**，\n    已落盘的读数**不需要重打分**；本行只作**指针**，⛔ 不静默改数字。\n- **面级**：`≥6/8 构念准入`（T1/T2 为对照，⛔ 不计入分子）才算一把尺。\n- **比预算**：老师与学生**必须同预算**（`max_tokens`、`max_turns`、`temperature=0`、同工具集）；\n  老师的 `n_required` 与学生同式。⚠ 先例：`finagent-decode-cap-is-falseneg-machine`。"
+    },
+    "B": {
+      "chunk_id_0based": 7142,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "- **来源**：team-lead 2026-11-02 转述的用户裁决「准：D1–D5 全部执行，按各自推荐的范围；暂缓项（片 A/C/F/G）不动。」\n  ⚠ 用户逐字只有这一句；「⑥ 部署面作为复合面记账」是 team-lead 给出的 D3 裁决内容 ——\n  本件**未拿到**用户对该句的原文，按转述记录并标明。\n- **后果（本件只记账，⛔ 不重算任何数）**：\n  1. 第 16 行 `部署（T15 之外）` 仍是**一行读数**，但**不再是一个与 15 面并列的独立面** ——\n     它是**复合面**；⚠ 它聚合哪些面，本件**不替它定义**（裁决细则未到）。\n  2. §0 与 §5.2 里「P15 口径（含 `部署`）」**不能再当作与 T15 并列的第二套分母**；\n     ⚠ 旧数字（`12 · 3 · 0 · 10 · 11`）**原样保留为 2026-11-01 快照**，⛔ 不删、⛔ 不重算。\n  3. 下一轮若出新读数，以 **T15 = 15 面**为分母（2026-11-01 读数：缺口 **10**），\n     并**单列**部署面的"
+    }
+  },
+  {
+    "pid": "B127",
+    "A": {
+      "chunk_id_0based": 4336,
+      "doc_id": "finagent/docs/mc4-audit-schema-map.md",
+      "text": "## 2. 字段映射\n| 旧 canonical v2-13dim-1（冻结，保留） | 新 audit_extension v1（附加/并行） | 说明/兼容规则 |\n|---|---|---|\n| `date`, `holding_period`/`horizon`, `universe`, `risk_pref` | 同名字段（section S1 也可引用） | 保留旧字段 |\n| `weights`（13 维，和=100） | S6 section 的 `prior_weight→weight`/delta/trigger/敏感性 | 适配器从 S6 或 canonical 互相校验；不一致 quarantine |\n| `prior_weight` | S6 | 同上 |\n| `dims.{d}.{weight,prior_weight,delta,delta_trigger,score,evidence,reasoning,counter_evidence,confidence,data_gap}` | S5 逐维评分行（dimension/score/scale/evi"
+    },
+    "B": {
+      "chunk_id_0based": 5272,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "⚠ **这是事后改判据 ⇒ 按 §0 的规矩，v0.3 之前的一切 T3 读数作废**；\n    重判用的是**同一份 raw 输出**（⛔ 没有重新采样），所以是「重打分」不是「重跑」。\n    **喂靶**：4 个方向的已知坏样本（顺序错 / 少一只 / 两个前置码 / 行业错）全部判红 ✓。\n  - `v0.4`（2026-11-01 23:42，**T4 的 n=48 已跑完之后**）：**§6 功效表的两个数订正，准入规则不动**。\n    原写 `p_t=0.85 ⇒ P(c<3)=0.9%`、`p_t=0.93 ⇒ P(c<3)=26%`；逐位复算 `Binomial(n=48)` 得\n    **1.83%** 与 **33.8%**，两格都错且**同向 —— 我把功效写高了**（假「饱和」判决的概率是我说的两倍）。\n    同理「只能判 `p_t ≤ 0.90`」偏乐观：5% 单侧下的实际界约 **`p_t ≈ 0.88`**（`0.88 ⇒ 6.2%`，`0.85 ⇒ 1.8%`）。\n    ⚠ 这是**算错**，⛔ 不是事后改判据：准入谓词（`c ≥ 3`"
+    }
+  },
+  {
+    "pid": "B128",
+    "A": {
+      "chunk_id_0based": 430,
+      "doc_id": "finagent/docs/mc4-framework-20261212.md",
+      "text": "**P1** | **教师管理**（本仓新增） | 配额/账号/缓存/身份/空回复 | 每号独立账本；先查缓存；空≠错 | 12-12 实测（一手）：换号、缓存全局、空回复伪影 |\n| **P2** | **清单治理**（本仓新增） | 面登记/更正/指针/判决 | 仪器≠能力；四条件 | 12-12 两份更正文档 + 指针 |\n| **Q1** | **判决统计**（并入 H3/H4） | McNemar/净≥2σ/三值 | 预注册 | 已有 |"
+    },
+    "B": {
+      "chunk_id_0based": 5266,
+      "doc_id": "finagent/docs/mc4-toolchain-prereg-20261101.md",
+      "text": "## §5 契约阶梯（本面的**存亡条件**，⛔ 不是可选项）\n\n10-23 审计的教训：**一个面若被一句契约修好，它就是坏尺。** 所以本面**先造阶梯，再判面**：\n\n| 臂 | 追加内容 |\n|---|---|\n| **C0** | 无（as-deployed：只有工具 schema + 题面） |\n| **C1** | 输出契约（最终答案的字段与舍入） |\n| **C2** | + 工具**序列**明示（「先调 A 再调 B」，⛔ 不给工具名以外的任何值） |\n| **C3** | + 每跳**参数来源**明示（「第二步的 industry 取第一步返回的 industry 字段」） |\n\n- **VOID 规则**：若 **C3 ≥ 0.95 于某构念**，该构念判 **`CONTRACT_FIXES_IT`**，⛔ 不作靶子。\n- ⛔ **C3 之后再加臂不算数**：值本身不在题面里，再多写也只是重复描述。\n  ⭐ 这条是**本面与 collq 家族的分界线**，也是本面唯一的新意所在。\n\n---"
+    }
+  },
+  {
+    "pid": "B129",
+    "A": {
+      "chunk_id_0based": 4682,
+      "doc_id": "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+      "text": "%（低于单 slow 的 6.68% ✗）** ✗\n   ⇒⭐⭐ ⭐ 即 ⭐ **IC 层的提升 ≠ ⭐ 可下注金额的提升** ✗ ⇒ ⭐ 等权给弱信号 50% 权重 ⇒ ⭐ 稀释了最强的那条 ✗ ✓\n\n⭐ ③ ⭐ **近段环境在变（⭐ regime shift ✗）** ✗（⭐ #160／#161 ✗）✗：\n   ⭐ 三段 ✗：⭐ 2016-19 ⇒ IC t **+3.85** ／ 净10 +2.34% ／ 逐品种 **77.3%** ｜\n      ⭐ 2020-23 ⇒ +1.66 ／ +5.09% ／ 54.4% ｜ ⭐ 2024-26 ⇒ **+0.55** ／ **+10.37%** ／ 55.1% ✗\n   ⭐ 分段 × 尾宽（⭐ 15 格 ✗）✗：⭐ **近段【所有】尾宽都转正且都在 +5%~+10%** ✗\n   ⇒⭐⭐ ⭐ 是 ⭐ **整条曲线上移** ✗ ⇒ ⛔ **不是**参数选得好 ✗ ｜ ⚠️ 且 ⭐ 该段仅 **2 年多** ✗ ⇒\n      ⭐ 无法判断**持续**还是**均值回归前的高位** ⇒ ⭐ **容量与可持续性存疑** ✗ ✓\n```"
+    },
+    "B": {
+      "chunk_id_0based": 262,
+      "doc_id": "finagent/docs/mc4-true-test-20261212.md",
+      "text": "### 3.3 三条最硬（顾问，已采纳）\n\n1. **盲 holdout 的可执行净超额**：含 T+1/涨跌停/停牌/退市/成本/容量，只动一次；\n2. **全试验累计 T 的多重检验**：DSR/PBO + 完整记录提示/重试/人筛/调参/失败；\n3. **PIT 防泄露审计 + 预注册经济假设/消融**：财报重述、公告时点、成分/行业/退市回填。"
+    }
+  },
+  {
+    "pid": "B130",
+    "A": {
+      "chunk_id_0based": 7127,
+      "doc_id": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+      "text": "rinted 转正**） | `check_distill_mechanism_20261031.py` `rc=0` `VERDICT: GREEN`；`--selftest` 喂损坏训练器 ⇒ 必须 RED，实测 `PASS` |\n| 3 | 结构 | §2.2 行2、§4.5 | reprinted | **有** | 一次 `revival_reachability.py:classify_context` 的 AST 逐字段 diff 接到本面账行上 | **做了没接**：那个函数**存在**，只服务 `上下文/记忆`；且账行 C98 的指针落在别的面那一行（§4 观察 1）；2026-11-01 起有判据件（⛔ 不在自动通路上） | `_agentB_structure_20261101.py` `rc=1`（`NOT_IDENTIFIABLE`：容量轴**一个可归因的配置对都没有**；对照 `epochs`=1 证明配对机器不是恒零）· ⛔ 不在自动通路上 |\n| 4 | 语料/数据构建 | §2.2 行4、§4.3 | **recomputed** | **有** |"
+    },
+    "B": {
+      "chunk_id_0based": 5278,
+      "doc_id": "finagent/docs/mc4-alias-map-prereg-20261210.md",
+      "text": "# 预注册：语义映射臂（口语行业别名 → 申万一级名）· 2026-12-10\n\n> 目标（计划 v27）：老师 in 中段（strict 114/240 = 47.5%）而学生只有 20/240（8.3%）的面，是**真正的超越机会**。\n> 这臂只学一件事：把口语行业名映射成申万一级名，并在工具调用里传 **SW 名**（⛔ 不回显别名）。"
+    }
+  },
+  {
+    "pid": "B131",
+    "A": {
+      "chunk_id_0based": 7240,
+      "doc_id": "factor-falsification/README.md",
+      "text": "的 2016=+0.121、\n     2017=+0.229），**2021–2025 全为负**（2024=−0.035，t=−7.6）。它不是「研报洞察」，\n     是「小市值动量」的马甲。\n\n**一句话**：最严标准下活下来的 3 个，要么是 β、要么是 bug、要么是马甲。**净结果 = 0。**\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 5354,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "### ⭐⭐⭐ (c) 的七环节实证（⚠ 逐条 · 最硬的证据）\n| # | 环节 | 证据 | 状态 |\n|---|---|---|---|\n| **1** | 探测 | `verdict=up ok=5/5`（含 `ranking_me`）| ⭐ ✅ |\n| **2** | `whoami` | `accountId\":\"3394\"` · `contestId\":\"futures_cup_2026\"` · `scope` 含 `futures:trade` | ⭐ ✅ |\n| **3** | 三查对账 | 5 个 CLI 全读到 · `exit 0` · `positions=[]` · `orders=[]` | ⭐ ✅ |\n| **4** | 总闸 | ⭐ **已开**（⚠ 决定留痕于 `logs/futures_cup_trade_enabled.json` · **可逆**）| ⭐ ✅ |\n| **5** | 参数存在性闸 | ⭐ **7/7 通过**（⚠ 修掉闸自己加的 `--json`）| ⭐ ✅ |\n| **6** | 平台预演 | ⭐ **`✓ 预演通过（尚未下单）"
+    }
+  },
+  {
+    "pid": "B132",
+    "A": {
+      "chunk_id_0based": 5357,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "## 五、⛔ 唯一卡点（⚠ 平台侧 · 我无法解决）\n\n> ⛔ **CTP 柜台拒单**：⭐ **逐字「缺少有效的柜台原始交易日，暂不能计入正式比赛」**\n> ⇒ ⭐ **即：柜台还没建立\"原始交易日\"**（⚠ 与官方\"数据重置中\"一致）⇒\n> ⛔ **且它明说\"暂不能计入正式比赛\"** ⇒ ⭐ **即使成交也不算有效交易日** ✓"
+    },
+    "B": {
+      "chunk_id_0based": 311,
+      "doc_id": "finagent/docs/mc4-anatomy-r-20261212.md",
+      "text": "## 7. 已知坏对照\n\n- 空/坏提示、answer-only、严格 JSON、不同任务的 hidden patching；\n- 首 token 指标对「改数字但首 token 不变」的题无区分度（R1/R3/R4）——这是指标限制，已如实标注。"
+    }
+  },
+  {
+    "pid": "B133",
+    "A": {
+      "chunk_id_0based": 456,
+      "doc_id": "finagent/docs/mc4-framework-20261212.md",
+      "text": "## 7. 推理层（部署时怎么跑）\n\n- **解码**：greedy、预算固定；预算不同 = 换尺（9.38% vs 89.73%）。\n- **工具调用**：选择 → 参数 → **执行** → **结果消费**；结果必须带**显式 count/value**（模型不会数长列表：152→54）。\n- **契约**：提示必须与评测逐字节一致；freeform/JSON 分开。\n- **推理时不可用**：冻结评测下不能改格式/分词/PE；工具要有真实数据源。\n- **部署边界**：本管线是评测/演示 CLI，未接进生产工具环；接之前先补结果消费的确定性后处理。\n\n---"
+    },
+    "B": {
+      "chunk_id_0based": 5281,
+      "doc_id": "finagent/docs/mc4-alias-map-prereg-20261210.md",
+      "text": "## 三、判决（先写死）\n1. **内部 held-out（31 个别名，未见）**：strict ≥ **70%**；\n2. **外部 v4（240）**：strict ≥ **114/240**（超过老师 47.5%）**且** McNemar 净翻正 ≥2σ；\n3. 两条都过 ⇒ **语义映射超越成立**；只过 1 ⇒ 记\"部分迁移\"；都不过 ⇒ 词典法不足，转 RL/知识注入。"
+    }
+  },
+  {
+    "pid": "B134",
+    "A": {
+      "chunk_id_0based": 4684,
+      "doc_id": "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+      "text": "器** ✗ ｜ ⭐ ⑦ 破 **NOW.md 4096 阻塞**（⭐ 移出不删 ✗）✗\n   ⭐ ⑧ 教训 **#136–#161** ✗、⭐ 自伤 5 次全部入档 ＋ ⭐ **四道自证闸** ✗ ✗\n\n⚠️ **⛔ 没做到的** ✗：\n   ⭐ ⛔ 没有达到 |t| ≥ 3.2 的组合层口径 ✗ ｜ ⭐ ⛔ 未能在旧样本上给出可部署结论 ✗\n   ⭐ ⛔ 两处未破的自我局限 ✗：⭐ **一阶矩只试了 4 个形成期** ✗、⭐ **外部数据（⭐ 仓单/席位/宏观 ✗）未接** ✗\n```"
+    },
+    "B": {
+      "chunk_id_0based": 4334,
+      "doc_id": "finagent/docs/mc4-audit-schema-map.md",
+      "text": "# MC-4 ↔ audit_extension ↔ PGRS 映射矩阵（v3，2026-12-16）\n\n> 目的：新旧输出契约并行 + 适配器 + 双评分回归，避免「换 prompt/schema 后与旧冻结盲测/v9/base/PGRS 混淆」。"
+    }
+  },
+  {
+    "pid": "B135",
+    "A": {
+      "chunk_id_0based": 321,
+      "doc_id": "finagent/docs/mc4-anatomy-causal-20261209.md",
+      "text": "## 执行顺序（GPU 单卡，不与训练同驻）\n1. int1803（在跑）→ diag/300/双 adapter（自动）；\n2. A0 的 40 条重跑（10–15 min）；\n3. A1（≈1 h）→ A2（≈2 h）；\n4. trace A（带 A3 快照）→ A′（A4）；\n5. A5 仅当 A4 null 且卡空。"
+    },
+    "B": {
+      "chunk_id_0based": 7232,
+      "doc_id": "finagent/README.md",
+      "text": "## 架构\n\n```\n数据层 (akshare → SQLite)\n    ↓\n分析引擎 (技术分析 / 市场状态 / 行业轮动)\n    ↓\nAI智能体 (LLM推理 / 策略推荐 / 风险控制)\n    ↓\n模拟引擎 (纸面交易 / T+1约束 / 绩效评估)\n    ↓\n记忆系统 (经验存储 / 持续学习)\n```"
+    }
+  },
+  {
+    "pid": "B136",
+    "A": {
+      "chunk_id_0based": 7231,
+      "doc_id": "finagent/README.md",
+      "text": "据台，支持中英切换；数据描述保留原文。\n- 详见 `docs/beta-guide.md`、`docs/research-api.md`、\n  `docs/hf-space.md`、`docs/ui-guide.md` 与 `docs/beta-launch-checklist.md`。"
+    },
+    "B": {
+      "chunk_id_0based": 5347,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "## 三、⛔ 收益侧结论（⚠ 三条独立路径）\n\n| # | 路径 | 数据 | 毛边/日 | 成本/日 | 净 |\n|---|---|---|---|---|---|\n| **1** | ⭐ **主力连续（前向复权）** | 60+ 品种 · 10 年 | **+0.0473%** | 0.054% | ⛔ **负** |\n| **2** | ⭐ **逐合约无复权链** | 20 品种 · 2.5 年 · TOPK 2~6 | **+0.013 ~ +0.031%** | 0.054% | ⛔ **负** |\n| **3** | ⭐ **真链 × 持有 N 日摊薄** | 11 个 N ∈ [1,60] | **−0.024 ~ +0.017%** | 0.0009~0.054% | ⛔ **仅 N=60 微正 +0.0007%** |"
+    }
+  },
+  {
+    "pid": "B137",
+    "A": {
+      "chunk_id_0based": 4341,
+      "doc_id": "finagent/docs/mc4-audit-schema-map.md",
+      "text": "## 4. 适配器/双评分协议\n- 新文件 `scripts/_mc4_audit_schema_adapter.py`（selftest round-trip）：\n  - `extension_to_canonical(ext)`: 从 audit_extension 的 ledger/sections/S6-S7 生成兼容 v2-13dim-1 的 canonical JSON（13 维字段、weights、evidence 旧4字段+可选新字段）；缺失字段填 unknown；失败报错。\n  - `canonical_to_extension(canon, ledger)`: 为旧 canonical 补 EID/available_at/unit（匹配 ledger），生成 S1-S11 最小 sections 容器（标注 `derived_from_canonical=true`，不冒充 Call2 推理）。\n  - 校验：`validate_roundtrip` 确认核心数（dims 键/weights/evidence 数值/日期）不丢失。\n- **双评分**：PGRS s"
+    },
+    "B": {
+      "chunk_id_0based": 5348,
+      "doc_id": "finagent/docs/futures-cup-FINAL-DELIVERY-20261008.md",
+      "text": "### ⭐ 关键量化（⚠ 全部一手实测）\n| 量 | 值 |\n|---|---|\n| ⭐ **信号边**（top8−bottom8 的段收益均值差）| **+0.0972% / 日**（⚠ 三种算法互证 · 38,544 样本）|\n| ⭐ **等权美元中性的正解** = 边÷2 | **+0.0486% / 日** |\n| ⭐ **策略实际持有（全日收益）的边** | **+0.0473%**（主连）· **+0.013~0.031%**（真链）|\n| ⭐ **成本** = `2×(0.70+2.0) bps` | **0.0540% / 日**（换手 1.0）|\n| ⛔ **净**（换手 1.0）| ⛔ **−0.0054%/日** ⇒ **年化 ≈ −1.4%** |\n| ⭐ **边是纯 1 日的** | ⚠ 形成期 L ∈ {2,3,5,10} 全负 |\n| ⭐ **边在大流动性品种上** | ⚠ 小成交额池 **−12.58%** / 回撤 **57.9%** |"
+    }
+  },
+  {
+    "pid": "B138",
+    "A": {
+      "chunk_id_0based": 4349,
+      "doc_id": "finagent/docs/mc4-pit-calibre-map-20261216.md",
+      "text": "义分别登记（DB 原表单位 vs westock 元） | ⛔ 不直接跨源比较；只做方向/符号核对（0 容差仅同源） | 实测 600519 2024-06-14：westock −218,410,869.81 元 vs DB main_net=−7.0（原表单位） |\n| 财务指标（ROE/净利率/营收/净利/现金流） | `finance_pit.payload_json` | 先按 `pubDate<=as_of` 过滤，再取 `statDate` 最新；盘后公告次日可得（ann_time>16:00→next trading day） | 同源 1e-6；叙述按有效数字 | 缺失年报的公司必须标 unknown 或补齐 |\n| 分析师评级 | `analyst_rating` | report_date≤as_of 且近 90 日计数 | 同源 | 未来评级禁止 |\n| 指数 | `index_daily` | close/change_pct/pe/pb≤as_of | 同源 | 上证 000001 / 创业板 399006 |\n| 公告 | `apocdata_announ"
+    },
+    "B": {
+      "chunk_id_0based": 4436,
+      "doc_id": "finagent/docs/allocation-engine-riskbudget.md",
+      "text": "时序**：`run_dividend_rebalance`→`run_allocation_rebalance` 接活权重（Track A 第 3 步）；`rebalance_plan` 加 `or not held` 让空账本非季度月末也建权益（不再干等下个季度末）。"
+    }
+  },
+  {
+    "pid": "B139",
+    "A": {
+      "chunk_id_0based": 433,
+      "doc_id": "finagent/docs/mc4-framework-20261212.md",
+      "text": "### 1.2 金融构念的操作定义\n\n| 构念 | 是 | 不是 |\n|---|---|---|\n| 选股 | 在**代码硬筛后的候选集**上，按多因子/约束/催化做取舍并给可核理由 | 不是单列排序；不是背出某日 top10；不是检索 |\n| 分析 | 基于**给定事实**（公告/财报/行情）做归因、影响方向、风险识别 | 不是罗列术语；不是复述题面 |\n| 预测 | 对**未来可观测变量**（收益/波动/方向）给分布或标签 | 不是记住历史；不是用测试期数据 |\n| 交易 | 在 A 股微观结构（T+1/涨跌停/费用/流动性）下把判断转成可执行订单 | 不是规则算术；不是信号生成 |\n| 推理 | **多步执行**（算、查、验）并把中间结果传到终值 | 不是格式；不是末位精度 |"
+    },
+    "B": {
+      "chunk_id_0based": 4346,
+      "doc_id": "finagent/docs/mc4-pit-calibre-map-20261216.md",
+      "text": "ting`、`apocdata_announcements`（覆盖 2026-05-18 起）等。\n> - `logs/tmp/_mc4/_wb_w2_items.jsonl` / `_wb_recent_items.jsonl` 与 WorkBuddy 答案给出 westock 历史值用于对照。"
+    }
+  },
+  {
+    "pid": "B140",
+    "A": {
+      "chunk_id_0based": 404,
+      "doc_id": "finagent/docs/mc4-preflight-error-buckets-20261217.md",
+      "text": "# 生成输出错误分桶（2026-12-17；口径：格式/结构/截断，不是内容正确率）\n注意：`json.loads` 成功≠schema/语义正确；`hit_max_new`=截断/上限；`has_13_dims` 只查 dims 键齐，不查内容。"
+    },
+    "B": {
+      "chunk_id_0based": 588,
+      "doc_id": "finagent/docs/mc4-selection-definition-audit-20261212.md",
+      "text": "## 4. 对训练/测评/学习的连带订正\n\n- **训练**：⛔ 不再用「表格排序」语料训练并声称提升选股；若训练选股，目标是**软判断**（候选选择 + 理由），不是排序；\n- **测评**：⛔ 单指标排序分数不进「超越」表；策略面的关键词 rubric 只作筛查，不作判决；\n- **学习**：所有面的定义先过「代码硬/LLM 软」这条分工；违反者重定义为仪器。"
+    }
+  }
+]

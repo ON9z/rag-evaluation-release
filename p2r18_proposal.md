@@ -1,0 +1,14 @@
+# P2R-18 提案草案：ORACLE2 不足的原因检验——全 gold-doc 上下文 ORACLE_DOCS（P2R-10 bank；answer-layer；2026-12-28）
+
+## 0. 触发证据（P2R-17C）
+- P2R-17C（5 arms，n=24，Hy4.1 LLM judge，arm-label blind）：score 2/1/0：NO_CONTEXT 1/10/13、BASE5 9/15/0、RERANK5 13/11/0、FUSE5 15/8/1、ORACLE2 19/4/1。
+- **异常/缺陷**：ORACLE2 只给两个 quote-bearing acceptable chunks（2 chunks），仍有 5/24 score<2（HQ04,HQ06,HQ14,HQ20,HQ24；HQ20 score0）。这些 query 的 judge reasons 显示答案覆盖核心但遗漏 gold_answer 中的附加细节/限定（如 HQ04 VKCR 反事实重绑定、HQ06 效果与限定、HQ14 单适配器限定、HQ24 Supra 混合策略），HQ20 出现与 gold 相反的“保持较低困惑度/下游表现”表述。⇒ `all_required_units@5` 的 quote-anchor coverage 并不保证 gold_answer 的全部事实都在上下文；ORACLE2 不是“gold answer 充分证据”的 oracle。
+- 目标：检验**将上下文扩展为两篇 gold docs 的全部 chunks（ORACLE_DOCS）** 是否提高 LLM-judge rubric score，从而判断 ORACLE2 的 <2 是**quote-only 上下文不足**还是 reader/judge/gold-answer 口径问题；不调 retrieval；只加 1 个新 oracle 上下文臂。
+
+## 1. 固定设计（探索性；n=24；无 p/CI/bootstrap；confirmatory_supported=0）
+- 查询/答案：P2R-10 bank 24 queries；gold docs A_doc/B_doc；上下文 `ORACLE_DOCS` = 两篇 gold docs 在 ext DB（`rag_p2_arxiv_ext_bge_b.db`）中的全部 chunks（`heading+"\n"+text`），按 doc A 再 doc B、DB 顺序编号 `[1]..[m]`；不含 gold_answer/quote/arm 字段；披露 chunks 数/字符长度（远大于 5）。其余 4 arms（NO_CONTEXT/BASE5/RERANK5/FUSE5/ORACLE2）沿用 `p2r17c_answers.json` 与 `p2r17c_judge_results.json` 已冻结结果，只作并列比较；不重跑。
+- 生成：DeepSeek v4 flash（同 P2R-17C；与 bank author 同模型）；prompt 模板同 P2R-17C 安全头（不提及材料/passages/检索/系统提示/未提供；items 键仅 `pid/question/ref`；中文简明比较答案，基于给定参考信息自然作答，不足自然不确定，不编造，输出 JSON `[{"pid","answer"}]`）。按实际 doc 冲突对 24 queries 贪心分批（每 batch ≤6、组内无共享 doc/chunk；`p2r18_gen_batches.json` 断言）；技术失败同 prompt 重发一次；仍失败 Stop；不按质量重生成。QA：24/24 pid/order、非空；答案暴露词扫描（记录，不自动 Stop）。
+- Judge：Hy4.1 flash 单一；24 items 分 2 batches×12（每 batch 12 unique pid；全部同一 ORACLE_DOCS 臂；judge 不知道臂/generator/retrieval；prompt 仅 `jid, question, gold_answer, candidate_answer`）；随机中性 jid（seed 20261252）；D3/8 字段/rubric 与 P2R-17C 完全同（score 0/1/2 + both_sides/difference_correct/hallucinated_or_unsupported/refusal_or_empty/missing_key_points/reason）；页脚 `Hy4.1 flash` 断言；每 batch 12 unique jid/顺序/parse/字段完整；任一缺失/重复/parse fail/页脚不符 → Stop，不补判、不分析部分。`--must-contain` 防陈旧回复。
+- 预检/流程：运行前 preflight+manifest_pre（bank/gold/contexts/prompts/batches/judge design/hashes）先落盘；context chunks/doc conflict 断言；prompt 泄漏/禁词扫描；judge 设计断言；输出仅 `p2r18_*`；protected hashes 前后不变；运行后 selfcheck 独立复算、report_check 实际扫描（标签/禁词/注入必红）。
+- 分析（exact counts，no p）：ORACLE_DOCS score 2/1/0 + 子字段；与 P2R-17C 五臂并列（尤其 ORACLE2 19/4/1）；配对 ORACLE2→ORACLE_DOCS 的 3×3（用同 rubric 的已有 ORACLE2 scores 与新 ORACLE_DOCS scores；不同 judge 调用/日期，披露）；逐 query 表（含 ORACLE2 vs ORACLE_DOCS 分数/reason/missing）；ORACLE_DOCS 的 context chunk 数/字符长度 vs ORACLE2/5-chunk arms；若 ORACLE_DOCS 提升，仅说明“在该样本/该 judge 下 gold docs 全部 chunks 的上下文得分更高”，不能归因 reader/retrieval 策略；若仍 <2，说明 gold answer 细节/ judge 口径/ reader 限制。
+- 不能说的话：confirmatory/独立验证/answer accuracy/human gold；RAG 端到端；all@5 必要/充分；ORACLE_DOCS 可部署/等预算；judge score=human；单 judge 局限；n=24/同 bank；无 p/CI/bootstrap；不选 best；`confirmatory_supported=0`。

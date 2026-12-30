@@ -1,0 +1,16 @@
+{
+  "model": "models\\bge-small-zh-v1.5",
+  "ndocs": 148,
+  "nchunks": 1897,
+  "dim": 512,
+  "db": "rag_p2_ext_bge.db",
+  "max_chars": 500,
+  "min_chars": 10,
+  "overlap_chars": 100,
+  "emb_max_seq_length": 512,
+  "skipped_heading_only": 87,
+  "old_quote_leak_chunks": 0,
+  "device": "cuda",
+  "sources_sha256": "4b48cf0a6df3f1871486de9ff445e89b424e1d6ba1279806afae78bceea52dc6",
+  "created_at": "2026-12-24T21:26:40"
+}

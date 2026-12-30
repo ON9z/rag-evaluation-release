@@ -1,0 +1,86 @@
+{
+  "n": 9,
+  "answers": {
+    "P2R36C005": {
+      "pid": "P2R36C005",
+      "usable": true,
+      "query": "DualGate与SourceKV在利用KV cache降低推理开销的机制上有何不同？",
+      "answer": "DualGate通过选择性探测KV cache来提前终止推理：先由第一门监测冗余迹象，再由第二门用只读探针查询全注意力层的KV cache以判断停止是否仍能得到正确答案，只有两门同意才停止；SourceKV则通过离线校准选择源KV头和路由，使各KV头复用源头的token级索引，只有源头对完整历史评分，从而降低长上下文解码延迟。",
+      "quote1": "a learned, read-only probe that queries the KV cache of full-attention layers",
+      "quote2": "each KV head can reuse token indices from one of a few source KV heads",
+      "note": ""
+    },
+    "P2R36C004": {
+      "pid": "P2R36C004",
+      "usable": true,
+      "query": "BenchSage与EvolvingResearch在揭示智能体失败所依托的评测设置上有何不同？",
+      "answer": "BenchSage通过四角色流水线在构建前审查计划，并以执行验证已完成任务，在Coding和Scientific Discovery的可执行智能体基准上考察求解模型；EvolvingResearch则依据预定义的需求更新规则构造多轮研究任务，沿持续需求满足、新增需求满足和范围合规三个维度逐轮评测深度研究智能体的适应情况。",
+      "quote1": "a four-role pipeline where independent agents review the plan before construction",
+      "quote2": "a multi-turn benchmark that supports fair, turn-by-turn comparisons",
+      "note": ""
+    },
+    "P2R36C008": {
+      "pid": "P2R36C008",
+      "usable": true,
+      "query": "AVLecSumm与Seen2Known在衡量视频模型对视频内容的覆盖时侧重的信息类型有何不同？",
+      "answer": "AVLecSumm以仅凭摘要作答的问题考察摘要保留内容，并按答案属于口头说出的、屏幕显示的或两者兼有来标注，侧重语音与屏幕信息；Seen2Known通过SENSE把参考知识覆盖、准确性和识别特异性与粗粒度视觉覆盖分开评估，侧重像素之外的知识性内容。",
+      "quote1": "labeled by whether the answer was said, shown, or both",
+      "quote2": "reference knowledge coverage, accuracy, and identification specificity",
+      "note": ""
+    },
+    "P2R36C001": {
+      "pid": "P2R36C001",
+      "usable": true,
+      "query": "DSCS+SAQR与NBV在SID生成检索中干预的环节有何不同？",
+      "answer": "DSCS+SAQR在RQ-VAE训练阶段把共享同一SID的物品编码推开，并让码本随各自残差学习，以减少SID碰撞并改善重建与召回；NBV则在生成后对冻结生成器产生的N-best候选池进行轻量后训练，利用历史状态、候选SID嵌入和序列分数提高相关候选的聚合概率，同时保持生成、搜索和接地不变。",
+      "quote1": "an RQ-VAE training objective that pushes apart the encodings of items sharing an SID",
+      "quote2": "increase the aggregate probability assigned to relevant in-pool items",
+      "note": ""
+    },
+    "P2R36C002": {
+      "pid": "P2R36C002",
+      "usable": true,
+      "query": "SurgiMatch 与 HAMR 在控制检索计算开销上分别依赖什么策略？",
+      "answer": "SurgiMatch 用基础视频编码器提取语义表征，并通过 FAISS 相似度搜索进行高效最近邻检索，从而无需任务特定训练即可实时查询；HAMR 则支持 CPU 和 GPU 配置，并可选择启用视觉-语言重排，以适配时间和硬件约束下的效果与延迟权衡。",
+      "quote1": "enabling real-time querying without task-specific model training",
+      "quote2": "supports CPU and GPU configurations with optional vision-language reranking",
+      "note": ""
+    },
+    "P2R36C003": {
+      "pid": "P2R36C003",
+      "usable": true,
+      "query": "Gemma 3 零样本情感标注与 Etsy 搜索相关性多模态 LLM 标注器在人工监督环节上有何差异？",
+      "answer": "Gemma 3 以零样本方式产生情感标注，并与人工专家标注在不同标签空间下对照，不由专家样例对齐；Etsy 则先用精选样例、推理式提示和自洽推断将 LLM 标注器对齐到专家相关性判断，再进行可扩展标注。",
+      "quote1": "we contrast human expert annotations against zero-shot LLM labelling (Gemma 3, Phi-4)",
+      "quote2": "We first align an LLM annotator to expert relevance judgments",
+      "note": ""
+    },
+    "P2R36C006": {
+      "pid": "P2R36C006",
+      "usable": true,
+      "query": "ColPali 的 k-means 质心压缩与语言模型的 Lloyd-Max 量化、主成分降维在比特精度和向量数量或维度的权衡上有何不同？",
+      "answer": "在等字节预算下，ColPali 用更多 1–2 比特质心替代更少 bf16 质心可在 4 KB 以内取得更好结果，说明低精度保留更多向量更有利；语言模型方面，MSE 不能预测功能损伤，压缩误差分为自身状态擦除与噪声，丢弃维度相当于 100% 擦除，而 1 比特和 3 比特量化分别为 36% 与 3%，模型更耐受噪声而非擦除，因此降维的伤害远大于相应量化噪声。",
+      "quote1": "storing more centroids at 1-2 bits per dimension beats storing fewer centroids in bf16",
+      "quote2": "3-bit quantization is 3% erasure, 1-bit is 36%, and dropping a dimension is 100%",
+      "note": ""
+    },
+    "P2R36C007": {
+      "pid": "P2R36C007",
+      "usable": true,
+      "query": "历史照片地点检索中的倒数排名融合与 MetaCAM++ 的类激活图聚合在跨模型或跨数据集的增益稳定性上有何不同？",
+      "answer": "倒数排名融合在四个历史照片档案基准上均优于最强单模型，提升 1.6 至 2.7 mAP，其中两个显著；MetaCAM++ 的类激活图聚合没有在所有分类器上稳定提升解释忠实度，在 ImageNetV2 仅 7 个骨干中的 1 个胜出、其余 6 个落后，在胎儿超声中则为 5 个胜出、1 个持平、1 个落后，因此增益一致性不同。",
+      "quote1": "improves over the strongest single model on all four benchmarks by 1.6 to 2.7 mAP points",
+      "quote2": "MetaCAM++ did not consistently improve explanation faithfulness across classifiers",
+      "note": ""
+    },
+    "P2R36C009": {
+      "pid": "P2R36C009",
+      "usable": true,
+      "query": "Archi与EEG-Council在兼顾准确性与成本的核心设计上有何不同？",
+      "answer": "Archi的评测显示，最佳设置能陈述81–90%的参考事实，关键在于以知识库和实时服务接地；五种检索接口之间召回无一致差异，而模型选择可造成6–16个百分点的召回差，最佳开放权重模型除最大商用模型外可匹配或超过商用模型，但错误更多。EEG-Council则把人工知识写成可测试规则，并用两次环内审计和一次发布时审计追踪每次运行；在不做表示预训练、仅用单CPU轻量模型的条件下，它在多数EEG任务上排名居首或接近榜首，大致可比大型预训练基础模型，但在罕见事件等任务上仍有差距。因此，Archi强调知识和服务接地，并显示模型选择影响显著；EEG-Council强调规则化与审计的轻量流程，二者以不同方式在准确性、可靠性与成本之间取舍。",
+      "quote1": "Model choice matters more: even without the two smallest models",
+      "quote2": "performs no representation pretraining and relies on lightweight models",
+      "note": ""
+    }
+  }
+}

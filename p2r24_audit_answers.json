@@ -1,0 +1,95 @@
+{
+  "n": 10,
+  "answers": {
+    "P2R24C003": {
+      "pid": "P2R24C003",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较EB与Muon变体缓解遗忘的机制，两篇文本均必需；query未泄漏答案；两者均涉及持续学习与灾难性遗忘，关系真实；两条quote逐字来自对应文本并支撑answer。"
+    },
+    "P2R24C004": {
+      "pid": "P2R24C004",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较LPPA与MAFALDA-SGD的隐私噪声机制，两篇文本均必需；未泄漏答案；两者同属去中心化学习隐私保护，关系真实；quote1、quote2均逐字出自对应文本并支撑answer。"
+    },
+    "P2R24C009": {
+      "pid": "P2R24C009",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较3DINO-ViT与Hybrid Tuning的医学影像泛化设计路径，两篇均必需；未泄漏答案；两者均涉及多模态医学影像模型泛化，关系真实；两条quote逐字对应文本并支撑answer。"
+    },
+    "P2R24C010": {
+      "pid": "P2R24C010",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较EMoE与MoSE推理阶段精度—算力调节机制，两篇均必需；未泄漏答案；两者均属MoE推理自适应扩展，关系真实；两条quote逐字来自对应文本并支撑answer。"
+    },
+    "P2R24C011": {
+      "pid": "P2R24C011",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较SyRe与ProFound、ProViCNet应对临床影像跨任务迁移的做法，两篇均必需；未泄漏答案；两者均讨论临床影像基础模型的泛化与迁移，关系真实；两条quote逐字出自对应文本并支撑answer。"
+    },
+    "P2R24C012": {
+      "pid": "P2R24C012",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一比较问句，须结合两篇论文才能说明机制差异；未泄漏答案，具身规划可靠性机制可比，引文逐字且分别支撑双方核心机制。"
+    },
+    "P2R24C013": {
+      "pid": "P2R24C013",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一比较问句，答案必须同时涉及 task arithmetic 与 OTMF；比较关系真实，引文逐字来自两文并支撑任务向量操作差异。"
+    },
+    "P2R24C014": {
+      "pid": "P2R24C014",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一自然比较问句，须用两篇论文分别说明社交图与正交约束的侧重点；未泄漏答案，比较对象均涉及 MoE 专家关系与路由，引文逐字且支撑答案。"
+    },
+    "P2R24C015": {
+      "pid": "P2R24C015",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一差异问句，需两篇分别说明策略价值紧界与反事实区间覆盖的有效性保证；比较关系成立，引文逐字来自对应文本并支撑答案。"
+    },
+    "P2R24C016": {
+      "pid": "P2R24C016",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "查询为单一自然问句并明确要求两篇共同揭示关系；未直接泄漏结论，两项工作均检验视频语言模型是否依赖视觉证据而非先验或记忆，引文逐字且支撑相应方法。"
+    }
+  }
+}

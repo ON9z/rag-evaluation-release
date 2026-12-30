@@ -1,0 +1,953 @@
+[
+  {
+    "pid": "HP02",
+    "usable": true,
+    "query": "基因疾病关联预测中链接预测与节点对分类的比较，同知识图谱链接预测中GCAT与规则方法及神经嵌入模型的比较，在结论侧重点上有何不同？",
+    "answer": "基因疾病关联预测框架比较发现，节点对分类能识别所有真阳性，但链接预测方法整体表现更优且更能利用知识图谱语义；GCAT在知识图谱链接预测中持续优于规则方法，并与现有神经嵌入模型相比具竞争力或更优。因此，前者的比较结论侧重任务形式化与语义利用的整体取舍，后者侧重注意力架构相对规则和神经嵌入模型的性能优势。",
+    "quote1": "link prediction methods outperform overall",
+    "quote2": "GCAT not only consistently outperforms rule-based methods",
+    "note": "",
+    "A_doc": "arxiv:2504.08445",
+    "B_doc": "arxiv:2507.03947",
+    "acc1": [
+      884
+    ],
+    "acc2": [
+      872
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 4,
+    "max_token_run": 0,
+    "masked_spans": [
+      "GCAT"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇各自的任务形式比较与GCAT对比结论均为承重事实；问句仅点比较对象与结论侧重点，未泄漏谁更优的方向。",
+      "source": "p2r6b_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "HP03",
+    "usable": true,
+    "query": "长链推理中的奖励塑形与可验证奖励信号，同 Think When You Need 方法，在平衡推理准确性与链长时采用的奖励设计有何不同？",
+    "answer": "长链推理研究强调奖励塑形对稳定 CoT 长度增长很关键，并把缩放可验证奖励信号视为强化学习的关键；Think When You Need 则通过长度和质量比较构造奖励，在保持答案正确性的同时鼓励更简洁的解释。两者的奖励设计差异在于：前者关注长链推理能否出现并稳定增长，后者关注按问题需要抑制过度思考、兼顾简洁与质量。",
+    "quote1": "reward shaping crucial for stabilizing CoT length growth",
+    "quote2": "constructs rewards through length and quality comparisons",
+    "note": "",
+    "A_doc": "arxiv:2502.03373",
+    "B_doc": "arxiv:2504.03234",
+    "acc1": [
+      630
+    ],
+    "acc2": [
+      590
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 16,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Think When You Need",
+      "Think",
+      "Need",
+      "When"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "需合并text1奖励塑形与可验证奖励、text2长度质量比较奖励；问句只列主题与维度，无结论或数字泄漏。",
+      "source": "p2r6b_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "HP04",
+    "usable": true,
+    "query": "XIFBench 与 MCBench 在指令跟随评估的可验证方式上有何不同？",
+    "answer": "XIFBench 通过文化可访问性标注、约束级翻译验证以及以英文需求为语义锚点的需求式评估，支持跨语言一致评估；MCBench 提供客观、确定且代码可验证的评估，并用并行参考代码检查输出。差异在于前者侧重跨语言约束的语义锚定与翻译验证，后者侧重逐步执行结果的代码化客观核验。",
+    "quote1": "cultural accessibility annotation, constraint-level translation validation",
+    "quote2": "offers an objective, deterministic and codeverifiable evaluation",
+    "note": "",
+    "A_doc": "arxiv:2503.07539",
+    "B_doc": "arxiv:2510.07892",
+    "acc1": [
+      272
+    ],
+    "acc2": [
+      268
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 8,
+    "max_token_run": 0,
+    "masked_spans": [
+      "XIFBench",
+      "MCBench"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单问句比较两基准可验证方式，各篇仅提供一方事实，必须合读；仅点比较维度，未透露翻译验证或代码核验结论。",
+      "source": "p2r6b_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "HP06",
+    "usable": true,
+    "query": "LMT 的 Strategic Downsampling 与 Parallel Multilingual Prompting 同 HY-MT1.5 的训练框架在多语言翻译能力提升策略上有何不同？",
+    "answer": "LMT 用 Strategic Downsampling 缓解对称多向微调导致的方向退化，并用 Parallel Multilingual Prompting 借助类型学相关辅助语言增强跨语言迁移；HY-MT1.5 的训练框架整合通用与面向机器翻译的预训练、监督微调、on-policy 蒸馏和强化学习。差异在于 LMT 侧重数据采样与提示层面的多语言迁移策略，HY-MT1.5 侧重多阶段训练流程的组合。",
+    "quote1": "leverages typologically related auxiliary languages to enhance cross-lingual transfer",
+    "quote2": "general and MT-oriented pre-training, supervised fine-tuning, on-policy distillation",
+    "note": "",
+    "A_doc": "arxiv:2511.07003",
+    "B_doc": "arxiv:2512.24092",
+    "acc1": [
+      495
+    ],
+    "acc2": [
+      488
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 29,
+    "max_token_run": 1,
+    "masked_spans": [
+      "Downsampling",
+      "Multilingual",
+      "Strategic",
+      "Prompting",
+      "Parallel",
+      "HY-MT1"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别给出LMT采样与提示策略、HY-MT1.5多阶段流程，缺一不可；仅点方法名与比较维度，未泄机制结论。",
+      "source": "p2r6b_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "HP07",
+    "usable": true,
+    "query": "Multilingual Vision-Language Models, A Survey 与 MSTS 的发现相结合，对多语言视觉语言模型评估应关注的核心问题有何启示？",
+    "answer": "MSTS 发现非英语提示会提高不安全模型响应率，并显示多模态组合可揭示纯文本不显现的安全风险；多语言视觉语言模型综述则指出跨语言能力差异、翻译式评估占主导以及语言中立与文化意识之间的张力。两者结合说明，多语言视觉语言模型评估不能只看英语或纯文本，也不能仅依赖翻译式基准，而需纳入非英语文化情境和多模态安全测试。",
+    "quote1": "non-English prompts to increase the rate of unsafe model responses",
+    "quote2": "translation-based approaches prioritizing semantic consistency",
+    "note": "",
+    "A_doc": "arxiv:2501.10057",
+    "B_doc": "arxiv:2509.22123",
+    "acc1": [
+      1283
+    ],
+    "acc2": [
+      1202
+    ],
+    "max_lcs": 2,
+    "raw_lcs": 41,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Vision-Language",
+      "Multilingual",
+      "Survey",
+      "Models",
+      "MSTS"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "要求结合两篇推导评估启示，缺任一篇均不完整；仅给综合推断框架，未说出非英语风险或翻译式基准等发现。",
+      "source": "p2r6b_semantic_reply_6.md"
+    }
+  },
+  {
+    "pid": "HP08",
+    "usable": true,
+    "query": "面向短答案评分的自适应RAG框架与Zero-RAG，在处理外部检索知识与模型内部知识关系上有何不同？",
+    "answer": "面向短答案评分的自适应RAG根据问题和学生答案动态检索并纳入领域知识，以弥补模型领域知识不足并提高评分准确性；Zero-RAG 则用 Mastery-Score 剪枝 RAG 语料中的冗余知识，并通过 Query Router 和 Noise-Tolerant Tuning 让已掌握问题主要依赖模型内部知识。前者侧重补充外部领域知识，后者侧重削减外部冗余并更好利用内部知识。",
+    "quote1": "dynamically retrieves and incorporates domain-specific knowledge",
+    "quote2": "Mastery-Score metric to identify redundant knowledge in the RAG corpus to prune it",
+    "note": "",
+    "A_doc": "arxiv:2504.05276",
+    "B_doc": "arxiv:2511.00505",
+    "acc1": [
+      77
+    ],
+    "acc2": [
+      39
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 8,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Zero-RAG"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单问句比较两框架对内外知识的处理，双方事实均承重；仅给比较维度，未泄漏动态检索或剪枝冗余等机制。",
+      "source": "p2r6b_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "HP09",
+    "usable": true,
+    "query": "MULTITAT与m3TQA在构建多语言表格问答数据时使用的原始数据来源有何不同？",
+    "answer": "MULTITAT从3个主流TATQA数据集中采样数据；m3TQA则先整理50张中英文真实世界表格作为源数据。",
+    "quote1": "we sample data from 3 mainstream TATQA datasets and translate it into 10 diverse languages.",
+    "quote2": "We construct m3TQA by curating 50 real-world tables in Chinese and English",
+    "note": "",
+    "A_doc": "arxiv:2502.17253",
+    "B_doc": "arxiv:2508.16265",
+    "acc1": [
+      219
+    ],
+    "acc2": [
+      246
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 8,
+    "max_token_run": 0,
+    "masked_spans": [
+      "MULTITAT",
+      "M3TQA"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一对比问句聚焦原始数据来源，需3个TATQA数据集与50张中英真实表格两侧事实；只给比较维度，无数字或结论泄露。",
+      "source": "p2r6b_semantic_reply_1.md"
+    }
+  },
+  {
+    "pid": "HP10",
+    "usable": true,
+    "query": "GRIT和面向BERT的表示塑造方法在获得句子嵌入时对预训练模型做了什么不同处理？",
+    "answer": "GRIT训练一个大语言模型，通过指令区分并同时处理生成与嵌入任务；面向BERT的表示塑造方法则针对预训练模型测试token聚合和表示后处理等技术来提取句子嵌入。",
+    "quote1": "a large language model is trained to handle both generative and embedding tasks",
+    "quote2": "We test various token aggregation and representation post-processing techniques.",
+    "note": "",
+    "A_doc": "arxiv:2402.09906",
+    "B_doc": "arxiv:2408.08073",
+    "acc1": [
+      1473
+    ],
+    "acc2": [
+      1478
+    ],
+    "max_lcs": 1,
+    "raw_lcs": 4,
+    "max_token_run": 0,
+    "masked_spans": [
+      "BERT",
+      "GRIT"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "对比GRIT训练与BERT表示后处理，两篇均必需；只点对象与维度，未泄漏具体机制。",
+      "source": "p2r6b_semantic_reply_7.md"
+    }
+  },
+  {
+    "pid": "HP12",
+    "usable": true,
+    "query": "Think When You Need与多位乘法和动态规划任务上的CoT token作用分析在减少CoT冗余时分别依赖什么信号或结构？",
+    "answer": "Think When You Need通过长度与质量比较构造奖励来约束推理链，使模型在保持正确性的同时生成更简洁解释；多位乘法和动态规划任务上的分析则发现只保留存储中间结果的token即可获得相当性能，且中间结果以潜在形式保存也不影响表现。",
+    "quote1": "Our approach constructs rewards through length and quality comparisons",
+    "quote2": "tokens that store intermediate results would achieve comparable performance",
+    "note": "",
+    "A_doc": "arxiv:2504.03234",
+    "B_doc": "arxiv:2505.04955",
+    "acc1": [
+      590
+    ],
+    "acc2": [
+      625
+    ],
+    "max_lcs": 8,
+    "raw_lcs": 16,
+    "max_token_run": 2,
+    "masked_spans": [
+      "Think When You Need",
+      "Think",
+      "Need",
+      "When"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别提供奖励信号与中间结果token结构，共同回答；问句只给比较维度，未泄露具体机制断言。",
+      "source": "p2r6b_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "HP13",
+    "usable": true,
+    "query": "Imit-MNMT与关于多语言翻译灾难性遗忘条件的实证研究在缓解灾难性遗忘时分别侧重哪些机制或条件？",
+    "answer": "Imit-MNMT借助专家模型生成伪平行语料，并用语言特定加权和翻译行为模仿来扩展新语言且减轻遗忘；灾难性遗忘条件研究发现模型与数据规模的相对比例是主要决定因素，指令遵循能力比架构更关键，跨语言对齐也可缓解遗忘。",
+    "quote1": "we leverage an expert model to generate pseudo-parallel corpora",
+    "quote2": "the relative scale between model and data size is a primary determinant of forgetting",
+    "note": "",
+    "A_doc": "arxiv:2311.08538",
+    "B_doc": "arxiv:2510.19546",
+    "acc1": [
+      479,
+      480
+    ],
+    "acc2": [
+      470
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 9,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Imit-MNMT"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一对比问句询问各自侧重机制/条件，两篇互补且不可缺；仅以主题指称，未泄露伪平行语料或模型数据相对规模等结论。",
+      "source": "p2r6b_semantic_reply_1.md"
+    }
+  },
+  {
+    "pid": "HP15",
+    "usable": true,
+    "query": "零样本长度可控摘要方法与Progress Ratio Embeddings在实现长度控制时分别采用什么途径？",
+    "answer": "零样本长度可控摘要策略通过长度近似、目标调整、样本过滤和自动修订等推理期方法改善长度遵循，无需微调模型或改动架构；PRE则把与三角不耐烦信号相连的连续进度比例嵌入集成进标准Transformer架构来实现稳定的长度控制。",
+    "quote1": "without the need for model fine-tuning or architectural changes",
+    "quote2": "PRE integrates seamlessly into standard Transformer architectures",
+    "note": "",
+    "A_doc": "arxiv:2501.00233",
+    "B_doc": "arxiv:2512.06938",
+    "acc1": [
+      521
+    ],
+    "acc2": [
+      573
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 23,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Progress Ratio Embeddings",
+      "Embeddings",
+      "Progress",
+      "Ratio"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "同维度对比两篇长度控制途径，各需一篇事实；仅点方法与维度，未给出机制结论或数字。",
+      "source": "p2r6b_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "HP17",
+    "usable": true,
+    "query": "TREC Deep Learning 2019 的重标注结果与 NeuCLIRBench 的多语种集合设计在检索评测资源构建上如何互补？",
+    "answer": "TREC Deep Learning 2019 的重标注显示，判断者分歧未改变系统排名，但新相关性判断会使部分模型明显退化，因此测试集需经受重复使用后的有效性检验；NeuCLIRBench 则以大规模判断、单语/跨语言/多语言场景和强神经检索融合基线来增强区分力并减少对 BM25 的依赖。二者分别从失效风险与覆盖和基线设计两方面互补。",
+    "quote1": "some models substantially degrade with our new relevance judgments",
+    "quote2": "provide strong statistical discriminatory power to distinguish retrieval approaches",
+    "note": "",
+    "A_doc": "arxiv:2502.20937",
+    "B_doc": "arxiv:2511.14758",
+    "acc1": [
+      1399
+    ],
+    "acc2": [
+      1377
+    ],
+    "max_lcs": 4,
+    "raw_lcs": 16,
+    "max_token_run": 0,
+    "masked_spans": [
+      "NeuCLIRBench",
+      "Learning",
+      "TREC",
+      "Deep"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "text1重标注失效风险与text2集合场景及基线共同支撑互补；仅点对象与关系维度，未说出quote命题。",
+      "source": "p2r6b_semantic_reply_2.md"
+    }
+  },
+  {
+    "pid": "HP18",
+    "usable": true,
+    "query": "MMOA-RAG 与 Finetune-RAG 在提升检索增强生成表现时采用的训练机制有何不同？",
+    "answer": "MMOA-RAG 把查询重写、文档检索、文档过滤和答案生成等模块视作多智能体，以多智能体强化学习围绕最终答案的 F1 等统一奖励协调各模块；Finetune-RAG 则微调语言模型，并用模拟真实检索缺陷的 RAG 训练数据增强其抗幻觉能力。",
+    "quote1": "multi-agent reinforcement learning to harmonize all agents' goals toward a unified reward",
+    "quote2": "RAG training dataset constructed to mimic real-world imperfections",
+    "note": "",
+    "A_doc": "arxiv:2501.15228",
+    "B_doc": "arxiv:2505.10792",
+    "acc1": [
+      57
+    ],
+    "acc2": [
+      34
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 12,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Finetune-RAG",
+      "MMOA-RAG"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "对称比较两篇训练机制，缺任一篇均不完整；仅问机制维度，未泄漏多智能体强化学习或缺陷数据等断言。",
+      "source": "p2r6b_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "HP19",
+    "usable": true,
+    "query": "ZIP 与心理学构念识别的五项提示策略评估，在提示成分如何影响模型表现上有何异同？",
+    "answer": "ZIP 在词级零样本指令提示中发现任务相关词的重要性层级，名词常占显著词多数，且词重要性与模型表现反向；心理学构念识别的提示策略实验则发现构念定义、任务框架和示例比 persona、思维链等更能影响分类效果。两者都表明提示的具体构成会影响 LLM，但前者聚焦单个词跨任务规律，后者聚焦分类提示要素和策略选择。",
+    "quote1": "consistently representing the majority of significant words",
+    "quote2": "the most influential features of a prompt are the construct definition, task framing",
+    "note": "",
+    "A_doc": "arxiv:2502.03418",
+    "B_doc": "arxiv:2512.03818",
+    "acc1": [
+      778
+    ],
+    "acc2": [
+      800
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "需两篇分别提供词级重要性规律与五项提示策略结论方能比较；问句仅点提示成分与表现维度，未泄漏名词占多数等结论。",
+      "source": "p2r6b_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "HP20",
+    "usable": true,
+    "query": "对 RAG 而言，查询级扰动实验与不同 LLM 能力条件下检索贡献的分析在判断系统适用性时如何互补？",
+    "answer": "查询级扰动分析表明，常用检索器在轻微查询变化下也可能显著退化，需在通用和领域数据及端到端问答中检查各模块鲁棒性；关于检索作用的分析则指出，随着 LLM 规模与能力提升，传统 RAG 的相对优势会减弱，但在信息快速演化或领域特定而 LLM 单独不足时 RAG 仍能带来明显提升。因此判断适用性要同时权衡查询端可靠性与 LLM 自身能力缺口。",
+    "quote1": "retrievers can degrade significantly even under minor query variations",
+    "quote2": "relative advantages of traditional RAG frameworks have become less pronounced",
+    "note": "",
+    "A_doc": "arxiv:2507.06956",
+    "B_doc": "arxiv:2510.09106",
+    "acc1": [
+      16
+    ],
+    "acc2": [
+      7
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "须合并查询扰动与LLM能力下检索作用两类事实才能谈互补；仅点比较维度，未露退化或优势减弱结论。",
+      "source": "p2r6b_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "HP21",
+    "usable": true,
+    "query": "长上下文和 RAG 在长临床记录摘要与预测上的表现与长文档摘要中的幻觉位置分布共同揭示了哪些长回应忠实性改进方向？",
+    "answer": "长上下文窗口能改善输入整合，却不稳定增强临床推理，RAG 只在部分情形改善幻觉且不能完全解决局限，模型在时间进展和罕见病预测上仍困难；长文档摘要则显示幻觉更集中于生成回应后段。改善长回应忠实性因此既要强化时间推理与检索使用，也要针对结尾段设计缓解和评估机制。",
+    "quote1": "do not consistently enhance clinical reasoning",
+    "quote2": "hallucinations tend to concentrate disproportionately in the latter parts",
+    "note": "",
+    "A_doc": "arxiv:2501.18724",
+    "B_doc": "arxiv:2505.15291",
+    "acc1": [
+      555
+    ],
+    "acc2": [
+      551
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 3,
+    "max_token_run": 1,
+    "masked_spans": [],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "跨两篇综合推断改进方向，缺任一篇均不完整；只点主题与位置分布维度，未说出临床推理不稳定或后段集中结论。",
+      "source": "p2r6b_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "HP23",
+    "usable": true,
+    "query": "GLoSS 与 IntuRec 在利用用户历史改进 LLM 推荐时的核心机制有何不同？",
+    "answer": "GLoSS 先用基于 4-bit 量化并采用 LoRA 微调的 LLaMA-3 生成查询，再以语义搜索检索超出词面匹配的相关物品；IntuRec 先从用户历史生成候选集合作为推荐直觉，再经自注意力和交叉注意力转化为偏好对齐的直觉嵌入，用作潜在推理起点。",
+    "quote1": "GLoSS uses semantic search to retrieve relevant items beyond lexical matching",
+    "quote2": "the candidate set is transformed into a preference-aligned intuition embedding",
+    "note": "",
+    "A_doc": "arxiv:2506.01910",
+    "B_doc": "arxiv:2606.27684",
+    "acc1": [
+      676
+    ],
+    "acc2": [
+      764
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 7,
+    "max_token_run": 1,
+    "masked_spans": [
+      "IntuRec",
+      "GLoSS"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一比较焦点，需同时掌握语义检索与直觉嵌入机制才能答差异；只点比较维度，无机制结论或数字泄漏。",
+      "source": "p2r6b_semantic_reply_6.md"
+    }
+  },
+  {
+    "pid": "HP25",
+    "usable": true,
+    "query": "DualSpec与CVGR^2在弥补物品表示压缩造成的推荐信息缺失方面有何关键差异？",
+    "answer": "DualSpec在压缩前学习有向物品关系，并用一个线性教师同时预测下一物品和重建原始语言嵌入，再把教师分数蒸馏给能依据上下文调整物品影响的神经学生。CVGR^2则保留多个独立构造的SID视图并加入稠密表示，以补回量化损失，同时用LBF先建立互补预测能力再引入更易利用的信号，避免联合训练偏向单一路径。因此关键差异是前者在压缩前建模关系并蒸馏，后者以多视图、稠密细化和分阶段融合来保留互补信息。",
+    "quote1": "We introduce DualSpec, which learns directed item relations before compression.",
+    "quote2": "dense representations to supplement information lost during quantization.",
+    "note": "",
+    "A_doc": "arxiv:2612.34193",
+    "B_doc": "arxiv:2612.35385",
+    "acc1": [
+      704
+    ],
+    "acc2": [
+      710
+    ],
+    "max_lcs": 2,
+    "raw_lcs": 8,
+    "max_token_run": 0,
+    "masked_spans": [
+      "DualSpec",
+      "CVGR"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单问句比较两方法应对压缩信息缺失的差异，两篇缺一不可；压缩致缺失是共同动机，未泄漏压缩前关系学习或稠密表示机制。",
+      "source": "p2r6b_semantic_reply_3.md"
+    }
+  },
+  {
+    "pid": "HP26",
+    "usable": true,
+    "query": "Argument-Based Comparative Question Answering Evaluation Benchmark与CUS-QA在检验LLM自动评价与人工判断一致性方面有何异同？",
+    "answer": "Argument-Based Comparative Question Answering Evaluation Benchmark围绕比较型问答答案建立15项评价标准，用人工标注与6个LLM标注并在多种设置下检验若干LLM和人工评价，报告两种评价具有一致性，还发现Llama-3 70B Instruct在摘要评价最好、GPT-4在回答比较问题最好。CUS-QA则用人工正确性判断检验自动指标，发现LLM-based评价指标与人工判断强相关，而传统字符串重叠指标因答案中命名实体多也表现意外地好。二者的共同点是都对照人工判断检验自动评价，差异在于前者聚焦比较型问答摘要及不同LLM的评价分工，后者覆盖文本和视觉开放问答并比较传统与LLM指标。",
+    "quote1": "demonstrate the constituency of both evaluations.",
+    "quote2": "LLM-based evaluation metrics show strong correlation with human judgment",
+    "note": "",
+    "A_doc": "arxiv:2502.14476",
+    "B_doc": "arxiv:2507.22752",
+    "acc1": [
+      183
+    ],
+    "acc2": [
+      193
+    ],
+    "max_lcs": 3,
+    "raw_lcs": 61,
+    "max_token_run": 1,
+    "masked_spans": [
+      "Argument-Based",
+      "Comparative",
+      "Evaluation",
+      "Answering",
+      "Benchmark",
+      "Question",
+      "CUS-QA"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别报告自动与人工评价一致性及LLM指标相关性，缺一不可；问句以一致性为比较维度，未断言一致或强相关结论。",
+      "source": "p2r6b_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "HP28",
+    "usable": true,
+    "query": "TaciTree与Memory-T1在多会话长对话中定位相关历史的机制有何关键差异？",
+    "answer": "TaciTree把对话历史组织成多层级摘要树，不穷举全部数据，而是让模型逐层筛选相关细节来检索。Memory-T1先用时间和相关性过滤把长历史剪成候选集，再由强化学习代理选择精确证据会话，并以答案准确性、证据支撑和时间一致性多层奖励训练。两者都做由粗到细的历史筛选，差异在于TaciTree依赖层级摘要式检索，Memory-T1依赖过滤加RL证据选择并显式优化时间一致性。",
+    "quote1": "structures conversation history into multiple levels of summarization.",
+    "quote2": "first pruning the dialogue history into a candidate set using temporal and relevance filters",
+    "note": "",
+    "A_doc": "arxiv:2503.07018",
+    "B_doc": "arxiv:2512.20092",
+    "acc1": [
+      960
+    ],
+    "acc2": [
+      1007
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 9,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Memory-T1",
+      "TaciTree"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "问句自然单一，比较两篇机制差异，须同时用两篇事实；仅点比较维度，未泄露层级摘要或过滤+RL等机制结论。",
+      "source": "p2r6b_semantic_reply_9.md"
+    }
+  },
+  {
+    "pid": "HP31",
+    "usable": true,
+    "query": "DocBlocks与You Are What You Train在改善文档翻译上下文利用的训练路径上有何关键差异？",
+    "answer": "DocBlocks侧重整理高质量文档级数据并对LLM做定向微调，还把带或不带周边上下文的指令用于直接文档到文档和分块翻译等多种范式，以抓住跨句依赖并保持句级翻译表现。You Are What You Train则用不同比例的上下文相关样本构造训练数据，验证上下文样本稀疏是瓶颈，并提出两种利用现有数据的训练策略来改善上下文利用。两者都从训练数据或训练范式入手，差异是前者提供文档级语料与多范式指令微调，后者通过数据构成控制和训练策略提升上下文利用。",
+    "quote1": "targeted fine-tuning on high-quality document-level data",
+    "quote2": "with a controlled proportions of contextually relevant examples",
+    "note": "",
+    "A_doc": "arxiv:2504.12140",
+    "B_doc": "arxiv:2509.14031",
+    "acc1": [
+      427
+    ],
+    "acc2": [
+      423,
+      424
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 18,
+    "max_token_run": 0,
+    "masked_spans": [
+      "You Are What You Train",
+      "DocBlocks",
+      "Train",
+      "What"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "两篇分别给出文档级微调多范式与样本比例控制训练策略，均需用于对比；问句只点训练路径维度，未泄漏具体机制或结论。",
+      "source": "p2r6b_semantic_reply_5.md"
+    }
+  },
+  {
+    "pid": "HP32",
+    "usable": true,
+    "query": "KEEP与基于基因表达知识图谱的多数据集迁移学习方法在融合患者数据的方式上有何关键差异？",
+    "answer": "基于基因表达知识图谱的方法把多个基因表达数据集与领域知识通过知识图谱整合，再用知识图谱嵌入向量输入图神经网络和多层感知机，在三类设置下改善患者诊断。KEEP先从知识图谱生成嵌入，再用患者记录的带正则化训练自适应融入经验模式并保留本体关系，最终嵌入无需任务特定辅助训练或端到端训练，可服务多个下游应用。差异在于前者把跨数据集知识嵌入直接送入GNN或MLP完成患者诊断，后者在KG嵌入后用临床记录正则化适配并生成通用临床代码嵌入。",
+    "quote1": "integrating multiple gene expression datasets and domain-specific knowledge",
+    "quote2": "combining knowledge graph embeddings with adaptive learning from clinical data.",
+    "note": "",
+    "A_doc": "arxiv:2503.20400",
+    "B_doc": "arxiv:2510.05049",
+    "acc1": [
+      876
+    ],
+    "acc2": [
+      891
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 4,
+    "max_token_run": 0,
+    "masked_spans": [
+      "KEEP"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "比较两种知识/临床数据融合路径，两篇事实缺一不可；仅点比较维度，无结论泄漏。",
+      "source": "p2r6b_semantic_reply_7.md"
+    }
+  },
+  {
+    "pid": "HP37",
+    "usable": true,
+    "query": "UniRec与UniMixer-V2分别采用什么模型结构组织方式来实现联合优化？",
+    "answer": "UniRec让预排序与排序两个融合代理共享部分输入嵌入并在同一计算图中传递梯度，再以双轴偏好对齐和属性组相对正则协调两阶段；UniMixer-V2通过nUniMixer-Seq在单一模块内共同缩放特征交互与序列建模，并以UI-nUniMixer-Seq共享用户侧计算。",
+    "quote1": "the two fusion agents partially share input embeddings in a single computation graph",
+    "quote2": "co-scaling of feature interaction and sequence modeling within a single module",
+    "note": "",
+    "A_doc": "arxiv:2609.11052",
+    "B_doc": "arxiv:2612.34300",
+    "acc1": [
+      726
+    ],
+    "acc2": [
+      746
+    ],
+    "max_lcs": 0,
+    "raw_lcs": 11,
+    "max_token_run": 0,
+    "masked_spans": [
+      "UniMixer-V2",
+      "UniRec"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "同维度对比两篇联合优化的结构组织，两篇均必需；仅点维度，未泄漏共享嵌入或单模块共缩放结论。",
+      "source": "p2r6b_semantic_reply_4.md"
+    }
+  },
+  {
+    "pid": "HP39",
+    "usable": true,
+    "query": "Demystifying Long Chain-of-Thought Reasoning in LLMs与CoT-Evo分别采用什么处理流程来获得可用于训练的长链思维推理轨迹？",
+    "answer": "Demystifying Long Chain-of-Thought Reasoning in LLMs强调可验证奖励信号与奖励塑造，并显示对含噪网页抽取答案施加过滤机制在OOD STEM等任务上有潜力；CoT-Evo从多个LLM thinkers构建推理轨迹池，加入自动检索的领域知识，并用新颖性驱动选择、反思重组和变异迭代精炼，以答案正确性、连贯性和知识利用度作适应度筛选。",
+    "quote1": "noisy, web-extracted solutions with filtering mechanisms shows strong potential",
+    "quote2": "novelty-driven selection, reflective recombination and mutation",
+    "note": "",
+    "A_doc": "arxiv:2502.03373",
+    "B_doc": "arxiv:2510.13166",
+    "acc1": [
+      630
+    ],
+    "acc2": [
+      602
+    ],
+    "max_lcs": 2,
+    "raw_lcs": 47,
+    "max_token_run": 0,
+    "masked_spans": [
+      "Chain-of-Thought",
+      "Demystifying",
+      "Reasoning",
+      "CoT-Evo",
+      "Long",
+      "LLMs"
+    ],
+    "flags": [],
+    "audit": {
+      "natural": true,
+      "one_question": true,
+      "mechanical_parallel": false,
+      "text1_only_can_answer": false,
+      "text2_only_can_answer": false,
+      "other_text_role": "required_fact",
+      "both_required": true,
+      "leakage": false,
+      "leakage_type": "none",
+      "leakage_evidence": "",
+      "reason": "单一对比问句询问两篇获取长CoT轨迹的流程，两篇事实均承重；未点出噪声网页过滤或新颖性选择等答案性机制。",
+      "source": "p2r6b_semantic_reply_1.md"
+    }
+  }
+]

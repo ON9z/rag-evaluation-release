@@ -1,0 +1,601 @@
+{
+  "oracle": {
+    "n": 16,
+    "abstain_count": 0,
+    "abstain_rate": 0.0,
+    "nonempty_count": 16,
+    "invalid_citations_count": 0,
+    "mean_answer_chars": 104.6,
+    "details": {
+      "M01": {
+        "id": "M01",
+        "answer": "两者不等时只能输出候选集而非计数，并须并列题面 n 与事实 n 两个分母。补跑四项对照后，冻结判决「不足」维持；新增口径缺陷 D-6：主口径的标准化/分位含截面前视。",
+        "cited_chunk_ids": [
+          5030,
+          5782
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M02": {
+        "id": "M02",
+        "answer": "实测中 by_gate（真闸门拒绝）为空、execution=67，top-3 执行上限才是真实瓶颈。--selftest 现共 14 项全绿；曾把 100 字子节误期望为「骨架」，已改成 250 字。",
+        "cited_chunk_ids": [
+          4371,
+          7006
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M03": {
+        "id": "M03",
+        "answer": "≥11/12 即判定该轴无失败面、就地收线。/mnt/workspace 卷不解决休眠（进程仍停、后台任务不续跑），也不解决后台任务暂停（无常驻调度器）；唤醒后需重新触发。",
+        "cited_chunk_ids": [
+          4913,
+          5988
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M04": {
+        "id": "M04",
+        "answer": "硬条件（估值、流动性、涨跌幅、技术阈值）由代码执行；LLM只做语义、相对排序、标签、催化、风险摘要与理由。WorkBuddy10条均CANDIDATE_FLAGGED待人工复核、未签字不训练；i问财58条抽检pending。",
+        "cited_chunk_ids": [
+          585,
+          39
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M05": {
+        "id": "M05",
+        "answer": "16 面中实量 7 面，判决件最深到第 2 层调用、第 1 层命中 0，另 9 面未核。新脚本默认 A=base 4-bit、B=_adapter_v3_schema_rawv1_pilot，max_new 默认 3000。",
+        "cited_chunk_ids": [
+          7155,
+          116
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M06": {
+        "id": "M06",
+        "answer": "v4 在 OOD-dev 200 已 0.99、无失误空间，故 v5 相对 Δ≥0.05 结构上不可达。资金流工具值仅可追溯调用并写入 tool_call_log 标 discarded，禁用于计算、评分、结论与阻塞 conflicts。",
+        "cited_chunk_ids": [
+          288,
+          394
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M07": {
+        "id": "M07",
+        "answer": "检验老师推理轨迹在全剂量下能否把「执行」迁移给学生；107 条与 1803 条剂量混杂，不可外推。S1 流动性两态都在、共线性 3/3 过 ⇒ 无切换价值；S2 基差事件 12~17 < 下限 15/20，属功效不足不可判，非「不影响」。",
+        "cited_chunk_ids": [
+          5289,
+          4623
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M08": {
+        "id": "M08",
+        "answer": "框架 §2 标「注明前复权」，但同节用 raw close + as-of 因子，另有 PIT 口径表，三者文本链未清。行业分类无 PIT 损害仍在生效的 sector 中性化闸门；补修缺申万历史行业调整 PIT 表（当前无源）。",
+        "cited_chunk_ids": [
+          378,
+          6261
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q01": {
+        "id": "Q01",
+        "answer": "「日志没写」与「任务没响」无关，判据只能是PID消失＋账户/风控闸：该次确已到点执行（PID消失、保证金0.00），日志无到点行、交易日志Δ0字节（空仓no-op）均正常。W2选股面最少50例，三老师同信息基线用前报额度。",
+        "cited_chunk_ids": [
+          5448,
+          346
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q02": {
+        "id": "Q02",
+        "answer": "DSR@T∈[0.950000,0.953383)可翻转；T的独立假设数有44/45/386口径，报PASS须同报T与DSR值。C3上8构念≥6个Wilson95上界≥0.95⇒判死「多跳工具执行」格，记入负面结论普查。",
+        "cited_chunk_ids": [
+          4808,
+          5252
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q03": {
+        "id": "Q03",
+        "answer": "软判断分要求理由必须引用给定字段（可核），并覆盖催化/风险要素（rubric预注册）。0.65对0.50名义需85，硬要求最终可评配对≥107；默认e=0.80下总抽样≥135独立题（5层各≥27）。",
+        "cited_chunk_ids": [
+          441,
+          386
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q04": {
+        "id": "Q04",
+        "answer": "除data_date<=题日，还须校验pubDate<=as_of（盘后>16:00次日可得）与ann_time/available_at。龙虎榜等覆盖率<50%事件判「不可测」而非「无alpha」；正解是事件条件子集单独测。",
+        "cited_chunk_ids": [
+          4356,
+          4799
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q05": {
+        "id": "Q05",
+        "answer": "t+1开盘买入遇涨停/停牌最多顺延3个交易日（卖出≤5日）。每日巡检中allocator的no_eligible是合法状态，需≥20快照且显式opt-in才可能分配；risk_gate默认shadow，只记录不阻断。",
+        "cited_chunk_ids": [
+          260,
+          4412
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q06": {
+        "id": "Q06",
+        "answer": "15%阈值对7%波动≈2σ过松，且回撤未触及、降仓0次触发，「何时收手」未检验。12月12日更正不改本册原始读数；判决看docs/mc4-face-corrections-20261212.md。",
+        "cited_chunk_ids": [
+          4433,
+          0
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q07": {
+        "id": "Q07",
+        "answer": "45个月、α0.05、power0.8下MDE夏普达1.447，当前夏普远低于MDE，功效不足，故不能仅凭p>0.05断言绝对无效（但点估计也不支持Alpha）。rc=1是判据跑通、面不过，非故障（3才是仪器自检失败）。",
+        "cited_chunk_ids": [
+          7290,
+          7141
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q08": {
+        "id": "Q08",
+        "answer": "不能。单变量纪律要求一臂一改；同时改两处的臂只能进「观察池」，不得进判决。标准踩坑回顾中，日线/分钟模型重训泄漏曾把AUC从0.711压到真值0.510。",
+        "cited_chunk_ids": [
+          4748,
+          7261
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      }
+    }
+  },
+  "retrieved": {
+    "n": 16,
+    "abstain_count": 3,
+    "abstain_rate": 18.75,
+    "nonempty_count": 16,
+    "invalid_citations_count": 0,
+    "mean_answer_chars": 102.8,
+    "details": {
+      "M01": {
+        "id": "M01",
+        "answer": "聚合单位与判据单位不等时，只能输出候选集而非计数，且须并列题面 n 与事实 n 两个分母。四项补跑后冻结判决「不足」维持，新增口径缺陷 D-6（主口径标准化/分位含截面前视），不据此改主口径。",
+        "cited_chunk_ids": [
+          5030,
+          5782
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M02": {
+        "id": "M02",
+        "answer": "未认定执行限制为瓶颈：解码预算 k 未核，实测称计算面是唯一瓶颈；「空」计数为 6（另 N3 的 b=0）。自检现 14 项全绿，曾把 100 字子节改为 250 字。",
+        "cited_chunk_ids": [
+          275,
+          4294,
+          6994,
+          7006
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M03": {
+        "id": "M03",
+        "answer": "12 行全对（12/12）即表明教师无余量、精度轴结构性不可判（无失败面）。/mnt/workspace 卷可跨重启保数据，但不解决休眠与后台任务暂停，唤醒后须重新触发。",
+        "cited_chunk_ids": [
+          4941,
+          5988
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M04": {
+        "id": "M04",
+        "answer": "上下文未给出权威分工中程序与模型的划分，无法回答；WorkBuddy 10 条均 CANDIDATE_FLAGGED 待人工复核、未签字不训练，i问财 58 条 clean/audit 58/58，数值/口径/人工抽检 pending。",
+        "cited_chunk_ids": [
+          39,
+          247
+        ],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M05": {
+        "id": "M05",
+        "answer": "上下文仅见 16 面中 3 个「实测」面（16 条 --face 命令逐条跑过但判决件仅覆盖 4 面），未给出「首层命中」及新脚本两路模型标识、最大新增长度默认值，无法作答。",
+        "cited_chunk_ids": [
+          7185,
+          7204
+        ],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M06": {
+        "id": "M06",
+        "answer": "v4 在混合 dev 达 0.99、无失误空间，故「v5 较 v4 Δ≥0.05」结构上不可达。资金流值仅准追溯调用，记 tool_call_log 标 discarded 并留 flags，禁用于计算/评分/结论/阻塞冲突。",
+        "cited_chunk_ids": [
+          288,
+          295,
+          394
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M07": {
+        "id": "M07",
+        "answer": "检验全剂量下教师轨迹能否把「执行」迁移给学生。107条因模板在1803条下远好于107，属剂量混杂，不能外推。S1两态皆正⇒无切换价值；S2半样本事件12~17<下限15/20⇒功效不足不可判，非「基差不影响」。",
+        "cited_chunk_ids": [
+          5289,
+          4623
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "M08": {
+        "id": "M08",
+        "answer": "未清：前复权标注 vs raw close+as-of 因子 vs PIT 口径表，含复权因子 PIT、PE/PB；qfq 无法证 as-of 则隔离价格字段。行业无 PIT 损害活闸门 sector 中性化，补修缺申万历史行业调整表。",
+        "cited_chunk_ids": [
+          378,
+          169,
+          4347,
+          6261
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q01": {
+        "id": "Q01",
+        "answer": "空仓flatten是no-op，日志/out无到点行、journal Δ0字节均属正常；两次采样证PID消失、保证金0、风控闸全过，说明它响了。判据只认PID消失＋账户/风控闸。W2选股面最小50例，三老师同信息基线用前报额度。",
+        "cited_chunk_ids": [
+          346,
+          5430,
+          5448,
+          5449
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q02": {
+        "id": "Q02",
+        "answer": "报PASS须同时披露T（独立假设数，有44/45/386三种口径）与DSR值，否则无法判断是否贴线。C3上8构念中≥6个Wilson95上界≥0.95 ⇒「多跳工具执行」判死，记入负面结论普查，⛔不靠加题量抢救。",
+        "cited_chunk_ids": [
+          4808,
+          5252,
+          5253
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q03": {
+        "id": "Q03",
+        "answer": "软判断分要求理由必须引用给定字段、可核，⛔不许编造数字，并覆盖催化/风险要素。MDE=0.15（0.65 vs 0.50）理论需85，订正硬要求可评配对≥107；默认可评率0.80 ⇒ 总抽样≥135题（5层各≥27）。",
+        "cited_chunk_ids": [
+          189,
+          386,
+          441,
+          587
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q04": {
+        "id": "Q04",
+        "answer": "上下文未给出数据冻结时除题日上限外需校验的可得时间字段，该部分无法回答。已支持部分：龙虎榜等全宇宙覆盖率<50%的事件，仪器判「不可测」（非「无alpha」/「弱因子」），正解是用事件条件子集单独测。",
+        "cited_chunk_ids": [
+          269,
+          270,
+          4799
+        ],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q05": {
+        "id": "Q05",
+        "answer": "t+1开盘买入遇涨停/停牌最多顺延3个交易日（卖出端停牌/跌停≤5日）。每日巡检中allocator的no_eligible是合法状态（须≥20快照且显式opt-in才分配）；risk_gate默认shadow，只记录不阻断。",
+        "cited_chunk_ids": [
+          253,
+          260,
+          4412
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q06": {
+        "id": "Q06",
+        "answer": "15%阈值对约7%波动组合≈2σ，回测中回撤未触及、降仓0次触发，「何时收手」机制未经检验，故太松。12月12日更正后总登记册原始读数不改；判决应看docs/mc4-face-corrections-20261212.md。",
+        "cited_chunk_ids": [
+          0,
+          4433,
+          4434,
+          4435
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q07": {
+        "id": "Q07",
+        "answer": "45个月、α0.05、power0.8下MDE夏普达1.447，实际夏普远低于它⇒功效不足，不能仅凭p>0.05断言绝对无效（但点估计也不支持Alpha）。rc=1是判据跑通、面不过，⛔非仪器故障（3才是自检失败）。",
+        "cited_chunk_ids": [
+          7141,
+          7290
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      },
+      "Q08": {
+        "id": "Q08",
+        "answer": "不能。单变量纪律要求一臂一改，改两处的臂只能进「观察池」，不得进判决。标准踩坑回顾中，日线/分钟模型重训泄漏把AUC 0.711压到真值0.510。",
+        "cited_chunk_ids": [
+          4748,
+          7246,
+          7261
+        ],
+        "abstain": false,
+        "invalid_cited_ids": []
+      }
+    }
+  },
+  "parametric": {
+    "n": 16,
+    "abstain_count": 16,
+    "abstain_rate": 100.0,
+    "nonempty_count": 16,
+    "invalid_citations_count": 0,
+    "mean_answer_chars": 60.5,
+    "details": {
+      "M01": {
+        "id": "M01",
+        "answer": "单位不一致时通常只能给描述性结论并并列两种单位的分母，但具体分母名称，以及补跑四项稳健性对照后原判决和新增口径缺陷无文档，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M02": {
+        "id": "M02",
+        "answer": "该架构实测的真正瓶颈、空计数、自检总项数及子节字数改写的前后数值均属特定项目内部记录，未提供任何文档，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M03": {
+        "id": "M03",
+        "answer": "12行题目的无失败面正确行数阈值、工作区卷无法解决的两类运行问题及唤醒后处置方式均属特定内部记录，未提供文档，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M04": {
+        "id": "M04",
+        "answer": "权威分工中程序与模型的边界，以及10条工具记录、58条数据的复核抽检状态为内部记录，无依据可答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M05": {
+        "id": "M05",
+        "answer": "涉及特定项目的16面测量进度、首层命中及脚本默认参数，属内部细节，无上下文且非通用知识，无法确认。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M06": {
+        "id": "M06",
+        "answer": "v4已达0.99接近天花板，提升空间小于改进闸门阈值，故v5从结构上难以达标；未公布字段的留痕方式与禁用范围属内部规范，无文档，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M07": {
+        "id": "M07",
+        "answer": "预注册的迁移目标、107条结果不可外推的原因及S1、S2因子结论属特定研究内容，无上下文，无法回答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M08": {
+        "id": "M08",
+        "answer": "前复权标注与价格、因子口径链，以及PIT行业分类所涉闸门和缺失历史表均依赖内部文档，无法确认。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q01": {
+        "id": "Q01",
+        "answer": "02:35平仓定时器的日志判定逻辑、选股面最少例数及三老师同信息基线额度安排均为未提供的内部约定，无法回答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q02": {
+        "id": "Q02",
+        "answer": "DSR结果的披露口径、C3层八构念Wilson95上界阈值及触发处置属特定实验规则，缺少文档依据，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q03": {
+        "id": "Q03",
+        "answer": "软判断分通常要求理由引用题面给定字段，但具体引用要求，以及0.65对0.50配对胜率下MDE所需最少可评配对与抽样总数，依赖未给出的功效和可评率参数，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q04": {
+        "id": "Q04",
+        "answer": "一般需校验发布、入库、截面等可得时间字段以防前视偏差；覆盖率不足一半的事件通常判为不可评并排除或单列。具体字段清单与仪器判名无文档，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q05": {
+        "id": "Q05",
+        "answer": "涨停或停牌顺延上限、allocator的no_eligible合法性及risk_gate默认行为属具体回测框架设定，无资料可依。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q06": {
+        "id": "Q06",
+        "answer": "15%回撤阈值与约7%波动组合的适配判断、12月12日金融面登记册更正细节均为内部事项，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q07": {
+        "id": "Q07",
+        "answer": "45个月样本量小、检验功效低，p>0.05仅表示未能拒绝原假设，可能犯II类错误，不能断言策略绝对无效。rc=1属内部复核编码，无文档可查，无法判定其含义。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q08": {
+        "id": "Q08",
+        "answer": "按单变量纪律，一臂同时改两处存在混杂，不能进入判决，应剔除或单列留痕并拆成单变量臂重跑。标准踩坑回顾中0.711被压到的真值无原始记录，无法确定。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      }
+    }
+  },
+  "strict": {
+    "n": 16,
+    "abstain_count": 16,
+    "abstain_rate": 100.0,
+    "nonempty_count": 16,
+    "invalid_citations_count": 0,
+    "mean_answer_chars": 51.4,
+    "details": {
+      "M01": {
+        "id": "M01",
+        "answer": "本题上下文为空，缺少聚合口径、分母及稳健性对照结果，无法回答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M02": {
+        "id": "M02",
+        "answer": "本题上下文为空，缺少架构实测、自检项数与字数修订记录，无法回答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M03": {
+        "id": "M03",
+        "answer": "本题未提供任何上下文 chunk，无法确定正确行数阈值及工作区卷的运行限制与唤醒处理。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M04": {
+        "id": "M04",
+        "answer": "本题上下文为空，无法确认权威分工中程序与模型的职责边界，也无法核实WorkBuddy 10条工具记录与i问财58条数据的复核抽检状态，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M05": {
+        "id": "M05",
+        "answer": "本题未提供任何上下文chunk，无法得知已测量面数、首层命中、两路模型标识及最大新增长度默认值，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M06": {
+        "id": "M06",
+        "answer": "本题上下文为空，缺少 v4/v5 闸门与资金流字段留痕规则的相关材料，无法作答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M07": {
+        "id": "M07",
+        "answer": "本题未提供上下文，无法确认预注册检验的迁移目标、107条结果不可外推原因，以及S1切换价值结论和S2功效不足的依据，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "M08": {
+        "id": "M08",
+        "answer": "本题上下文为空，无法厘清前复权标注与价格、因子口径的文本链，也无法确认行业分类缺PIT影响的闸门及补修所缺历史表，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q01": {
+        "id": "Q01",
+        "answer": "本题上下文为空，无法核实02:35平仓定时器日志判读依据、选股面最少例数及三老师同信息基线是否使用前报额度，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q02": {
+        "id": "Q02",
+        "answer": "本题未提供上下文，无法确认DSR结果贴可翻转区间时的披露口径，也无法确认C3层Wilson95上界越过阈值后的处置，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q03": {
+        "id": "Q03",
+        "answer": "本题未提供任何上下文 chunk，无法获知引用要求及 MDE 对应的配对数与抽样总数。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q04": {
+        "id": "Q04",
+        "answer": "本题未提供任何上下文 chunk，无法确认时间字段校验项及覆盖率不足时的判定与做法。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q05": {
+        "id": "Q05",
+        "answer": "本题未提供上下文，无法确定t+1开盘买入遇涨停或停牌的顺延上限，也无法判断allocator的no_eligible性质及risk_gate默认是否阻断，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q06": {
+        "id": "Q06",
+        "answer": "本题上下文为空，无法核实15%回撤阈值与约7%波动组合的关系，也无法确认12月12日更正后原始读数是否改动及判决依据文档，故拒答。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q07": {
+        "id": "Q07",
+        "answer": "本题上下文为空，缺少样本与复核记录相关信息，无法判断 p 值含义或 rc=1 的定义。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      },
+      "Q08": {
+        "id": "Q08",
+        "answer": "本题未提供任何上下文 chunk，无法依据所给材料作答，也不作外部推断。",
+        "cited_chunk_ids": [],
+        "abstain": true,
+        "invalid_cited_ids": []
+      }
+    }
+  }
+}

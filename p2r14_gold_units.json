@@ -1,0 +1,814 @@
+{
+  "definition_version": "rag-def-v3-20261224",
+  "normalizer_id": "NFKC_casefold_remove_unicode_ws_v1",
+  "unicode_version": "16.0.0",
+  "bank_sha256": "c82e84f9ce1659815a1537b9b297d36af7bf0959947722191c9fa63e670edf33",
+  "db_sha256": "96d6a1158eb6d2ccfad268c7b67479acd136bcdca1e1430516a2f815996c000e",
+  "n_queries": 24,
+  "n_units": 48,
+  "gold_verify": "48/48 sets equal; 0 empty; 1-based negative 0/48",
+  "unique_docs": 46,
+  "shared_docs": {
+    "arxiv:2502.03373": 2,
+    "arxiv:2504.03234": 2
+  },
+  "shared_acceptable_chunks": {
+    "630": 2,
+    "590": 2
+  },
+  "multi_acceptable_units": [
+    "HP13-A",
+    "HP31-B"
+  ],
+  "distinct_acceptable_chunks": 48,
+  "query_connected_components": 22,
+  "p2r10_ext_doc_overlap": [],
+  "near_dup_quotes_lcs_ge15": [
+    [
+      "HP03-B",
+      "HP12-A",
+      51
+    ],
+    [
+      "HP08-A",
+      "HP32-A",
+      24
+    ]
+  ],
+  "units": [
+    {
+      "pid": "HP02",
+      "label": "A",
+      "doc_id": "arxiv:2504.08445",
+      "quote": "link prediction methods outperform overall",
+      "acceptable": [
+        884
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP02",
+      "label": "B",
+      "doc_id": "arxiv:2507.03947",
+      "quote": "GCAT not only consistently outperforms rule-based methods",
+      "acceptable": [
+        872
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP03",
+      "label": "A",
+      "doc_id": "arxiv:2502.03373",
+      "quote": "reward shaping crucial for stabilizing CoT length growth",
+      "acceptable": [
+        630
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP03",
+      "label": "B",
+      "doc_id": "arxiv:2504.03234",
+      "quote": "constructs rewards through length and quality comparisons",
+      "acceptable": [
+        590
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP04",
+      "label": "A",
+      "doc_id": "arxiv:2503.07539",
+      "quote": "cultural accessibility annotation, constraint-level translation validation",
+      "acceptable": [
+        272
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP04",
+      "label": "B",
+      "doc_id": "arxiv:2510.07892",
+      "quote": "offers an objective, deterministic and codeverifiable evaluation",
+      "acceptable": [
+        268
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP06",
+      "label": "A",
+      "doc_id": "arxiv:2511.07003",
+      "quote": "leverages typologically related auxiliary languages to enhance cross-lingual transfer",
+      "acceptable": [
+        495
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP06",
+      "label": "B",
+      "doc_id": "arxiv:2512.24092",
+      "quote": "general and MT-oriented pre-training, supervised fine-tuning, on-policy distillation",
+      "acceptable": [
+        488
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP07",
+      "label": "A",
+      "doc_id": "arxiv:2501.10057",
+      "quote": "non-English prompts to increase the rate of unsafe model responses",
+      "acceptable": [
+        1283
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP07",
+      "label": "B",
+      "doc_id": "arxiv:2509.22123",
+      "quote": "translation-based approaches prioritizing semantic consistency",
+      "acceptable": [
+        1202
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP08",
+      "label": "A",
+      "doc_id": "arxiv:2504.05276",
+      "quote": "dynamically retrieves and incorporates domain-specific knowledge",
+      "acceptable": [
+        77
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP08",
+      "label": "B",
+      "doc_id": "arxiv:2511.00505",
+      "quote": "Mastery-Score metric to identify redundant knowledge in the RAG corpus to prune it",
+      "acceptable": [
+        39
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP09",
+      "label": "A",
+      "doc_id": "arxiv:2502.17253",
+      "quote": "we sample data from 3 mainstream TATQA datasets and translate it into 10 diverse languages.",
+      "acceptable": [
+        219
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP09",
+      "label": "B",
+      "doc_id": "arxiv:2508.16265",
+      "quote": "We construct m3TQA by curating 50 real-world tables in Chinese and English",
+      "acceptable": [
+        246
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP10",
+      "label": "A",
+      "doc_id": "arxiv:2402.09906",
+      "quote": "a large language model is trained to handle both generative and embedding tasks",
+      "acceptable": [
+        1473
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP10",
+      "label": "B",
+      "doc_id": "arxiv:2408.08073",
+      "quote": "We test various token aggregation and representation post-processing techniques.",
+      "acceptable": [
+        1478
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP12",
+      "label": "A",
+      "doc_id": "arxiv:2504.03234",
+      "quote": "Our approach constructs rewards through length and quality comparisons",
+      "acceptable": [
+        590
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP12",
+      "label": "B",
+      "doc_id": "arxiv:2505.04955",
+      "quote": "tokens that store intermediate results would achieve comparable performance",
+      "acceptable": [
+        625
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP13",
+      "label": "A",
+      "doc_id": "arxiv:2311.08538",
+      "quote": "we leverage an expert model to generate pseudo-parallel corpora",
+      "acceptable": [
+        479,
+        480
+      ],
+      "n_acceptable": 2
+    },
+    {
+      "pid": "HP13",
+      "label": "B",
+      "doc_id": "arxiv:2510.19546",
+      "quote": "the relative scale between model and data size is a primary determinant of forgetting",
+      "acceptable": [
+        470
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP15",
+      "label": "A",
+      "doc_id": "arxiv:2501.00233",
+      "quote": "without the need for model fine-tuning or architectural changes",
+      "acceptable": [
+        521
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP15",
+      "label": "B",
+      "doc_id": "arxiv:2512.06938",
+      "quote": "PRE integrates seamlessly into standard Transformer architectures",
+      "acceptable": [
+        573
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP17",
+      "label": "A",
+      "doc_id": "arxiv:2502.20937",
+      "quote": "some models substantially degrade with our new relevance judgments",
+      "acceptable": [
+        1399
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP17",
+      "label": "B",
+      "doc_id": "arxiv:2511.14758",
+      "quote": "provide strong statistical discriminatory power to distinguish retrieval approaches",
+      "acceptable": [
+        1377
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP18",
+      "label": "A",
+      "doc_id": "arxiv:2501.15228",
+      "quote": "multi-agent reinforcement learning to harmonize all agents' goals toward a unified reward",
+      "acceptable": [
+        57
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP18",
+      "label": "B",
+      "doc_id": "arxiv:2505.10792",
+      "quote": "RAG training dataset constructed to mimic real-world imperfections",
+      "acceptable": [
+        34
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP19",
+      "label": "A",
+      "doc_id": "arxiv:2502.03418",
+      "quote": "consistently representing the majority of significant words",
+      "acceptable": [
+        778
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP19",
+      "label": "B",
+      "doc_id": "arxiv:2512.03818",
+      "quote": "the most influential features of a prompt are the construct definition, task framing",
+      "acceptable": [
+        800
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP20",
+      "label": "A",
+      "doc_id": "arxiv:2507.06956",
+      "quote": "retrievers can degrade significantly even under minor query variations",
+      "acceptable": [
+        16
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP20",
+      "label": "B",
+      "doc_id": "arxiv:2510.09106",
+      "quote": "relative advantages of traditional RAG frameworks have become less pronounced",
+      "acceptable": [
+        7
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP21",
+      "label": "A",
+      "doc_id": "arxiv:2501.18724",
+      "quote": "do not consistently enhance clinical reasoning",
+      "acceptable": [
+        555
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP21",
+      "label": "B",
+      "doc_id": "arxiv:2505.15291",
+      "quote": "hallucinations tend to concentrate disproportionately in the latter parts",
+      "acceptable": [
+        551
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP23",
+      "label": "A",
+      "doc_id": "arxiv:2506.01910",
+      "quote": "GLoSS uses semantic search to retrieve relevant items beyond lexical matching",
+      "acceptable": [
+        676
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP23",
+      "label": "B",
+      "doc_id": "arxiv:2606.27684",
+      "quote": "the candidate set is transformed into a preference-aligned intuition embedding",
+      "acceptable": [
+        764
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP25",
+      "label": "A",
+      "doc_id": "arxiv:2612.34193",
+      "quote": "We introduce DualSpec, which learns directed item relations before compression.",
+      "acceptable": [
+        704
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP25",
+      "label": "B",
+      "doc_id": "arxiv:2612.35385",
+      "quote": "dense representations to supplement information lost during quantization.",
+      "acceptable": [
+        710
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP26",
+      "label": "A",
+      "doc_id": "arxiv:2502.14476",
+      "quote": "demonstrate the constituency of both evaluations.",
+      "acceptable": [
+        183
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP26",
+      "label": "B",
+      "doc_id": "arxiv:2507.22752",
+      "quote": "LLM-based evaluation metrics show strong correlation with human judgment",
+      "acceptable": [
+        193
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP28",
+      "label": "A",
+      "doc_id": "arxiv:2503.07018",
+      "quote": "structures conversation history into multiple levels of summarization.",
+      "acceptable": [
+        960
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP28",
+      "label": "B",
+      "doc_id": "arxiv:2512.20092",
+      "quote": "first pruning the dialogue history into a candidate set using temporal and relevance filters",
+      "acceptable": [
+        1007
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP31",
+      "label": "A",
+      "doc_id": "arxiv:2504.12140",
+      "quote": "targeted fine-tuning on high-quality document-level data",
+      "acceptable": [
+        427
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP31",
+      "label": "B",
+      "doc_id": "arxiv:2509.14031",
+      "quote": "with a controlled proportions of contextually relevant examples",
+      "acceptable": [
+        423,
+        424
+      ],
+      "n_acceptable": 2
+    },
+    {
+      "pid": "HP32",
+      "label": "A",
+      "doc_id": "arxiv:2503.20400",
+      "quote": "integrating multiple gene expression datasets and domain-specific knowledge",
+      "acceptable": [
+        876
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP32",
+      "label": "B",
+      "doc_id": "arxiv:2510.05049",
+      "quote": "combining knowledge graph embeddings with adaptive learning from clinical data.",
+      "acceptable": [
+        891
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP37",
+      "label": "A",
+      "doc_id": "arxiv:2609.11052",
+      "quote": "the two fusion agents partially share input embeddings in a single computation graph",
+      "acceptable": [
+        726
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP37",
+      "label": "B",
+      "doc_id": "arxiv:2612.34300",
+      "quote": "co-scaling of feature interaction and sequence modeling within a single module",
+      "acceptable": [
+        746
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP39",
+      "label": "A",
+      "doc_id": "arxiv:2502.03373",
+      "quote": "noisy, web-extracted solutions with filtering mechanisms shows strong potential",
+      "acceptable": [
+        630
+      ],
+      "n_acceptable": 1
+    },
+    {
+      "pid": "HP39",
+      "label": "B",
+      "doc_id": "arxiv:2510.13166",
+      "quote": "novelty-driven selection, reflective recombination and mutation",
+      "acceptable": [
+        602
+      ],
+      "n_acceptable": 1
+    }
+  ],
+  "queries": [
+    {
+      "pid": "HP02",
+      "query": "基因疾病关联预测中链接预测与节点对分类的比较，同知识图谱链接预测中GCAT与规则方法及神经嵌入模型的比较，在结论侧重点上有何不同？",
+      "A_doc": "arxiv:2504.08445",
+      "B_doc": "arxiv:2507.03947",
+      "acc1": [
+        884
+      ],
+      "acc2": [
+        872
+      ]
+    },
+    {
+      "pid": "HP03",
+      "query": "长链推理中的奖励塑形与可验证奖励信号，同 Think When You Need 方法，在平衡推理准确性与链长时采用的奖励设计有何不同？",
+      "A_doc": "arxiv:2502.03373",
+      "B_doc": "arxiv:2504.03234",
+      "acc1": [
+        630
+      ],
+      "acc2": [
+        590
+      ]
+    },
+    {
+      "pid": "HP04",
+      "query": "XIFBench 与 MCBench 在指令跟随评估的可验证方式上有何不同？",
+      "A_doc": "arxiv:2503.07539",
+      "B_doc": "arxiv:2510.07892",
+      "acc1": [
+        272
+      ],
+      "acc2": [
+        268
+      ]
+    },
+    {
+      "pid": "HP06",
+      "query": "LMT 的 Strategic Downsampling 与 Parallel Multilingual Prompting 同 HY-MT1.5 的训练框架在多语言翻译能力提升策略上有何不同？",
+      "A_doc": "arxiv:2511.07003",
+      "B_doc": "arxiv:2512.24092",
+      "acc1": [
+        495
+      ],
+      "acc2": [
+        488
+      ]
+    },
+    {
+      "pid": "HP07",
+      "query": "Multilingual Vision-Language Models, A Survey 与 MSTS 的发现相结合，对多语言视觉语言模型评估应关注的核心问题有何启示？",
+      "A_doc": "arxiv:2501.10057",
+      "B_doc": "arxiv:2509.22123",
+      "acc1": [
+        1283
+      ],
+      "acc2": [
+        1202
+      ]
+    },
+    {
+      "pid": "HP08",
+      "query": "面向短答案评分的自适应RAG框架与Zero-RAG，在处理外部检索知识与模型内部知识关系上有何不同？",
+      "A_doc": "arxiv:2504.05276",
+      "B_doc": "arxiv:2511.00505",
+      "acc1": [
+        77
+      ],
+      "acc2": [
+        39
+      ]
+    },
+    {
+      "pid": "HP09",
+      "query": "MULTITAT与m3TQA在构建多语言表格问答数据时使用的原始数据来源有何不同？",
+      "A_doc": "arxiv:2502.17253",
+      "B_doc": "arxiv:2508.16265",
+      "acc1": [
+        219
+      ],
+      "acc2": [
+        246
+      ]
+    },
+    {
+      "pid": "HP10",
+      "query": "GRIT和面向BERT的表示塑造方法在获得句子嵌入时对预训练模型做了什么不同处理？",
+      "A_doc": "arxiv:2402.09906",
+      "B_doc": "arxiv:2408.08073",
+      "acc1": [
+        1473
+      ],
+      "acc2": [
+        1478
+      ]
+    },
+    {
+      "pid": "HP12",
+      "query": "Think When You Need与多位乘法和动态规划任务上的CoT token作用分析在减少CoT冗余时分别依赖什么信号或结构？",
+      "A_doc": "arxiv:2504.03234",
+      "B_doc": "arxiv:2505.04955",
+      "acc1": [
+        590
+      ],
+      "acc2": [
+        625
+      ]
+    },
+    {
+      "pid": "HP13",
+      "query": "Imit-MNMT与关于多语言翻译灾难性遗忘条件的实证研究在缓解灾难性遗忘时分别侧重哪些机制或条件？",
+      "A_doc": "arxiv:2311.08538",
+      "B_doc": "arxiv:2510.19546",
+      "acc1": [
+        479,
+        480
+      ],
+      "acc2": [
+        470
+      ]
+    },
+    {
+      "pid": "HP15",
+      "query": "零样本长度可控摘要方法与Progress Ratio Embeddings在实现长度控制时分别采用什么途径？",
+      "A_doc": "arxiv:2501.00233",
+      "B_doc": "arxiv:2512.06938",
+      "acc1": [
+        521
+      ],
+      "acc2": [
+        573
+      ]
+    },
+    {
+      "pid": "HP17",
+      "query": "TREC Deep Learning 2019 的重标注结果与 NeuCLIRBench 的多语种集合设计在检索评测资源构建上如何互补？",
+      "A_doc": "arxiv:2502.20937",
+      "B_doc": "arxiv:2511.14758",
+      "acc1": [
+        1399
+      ],
+      "acc2": [
+        1377
+      ]
+    },
+    {
+      "pid": "HP18",
+      "query": "MMOA-RAG 与 Finetune-RAG 在提升检索增强生成表现时采用的训练机制有何不同？",
+      "A_doc": "arxiv:2501.15228",
+      "B_doc": "arxiv:2505.10792",
+      "acc1": [
+        57
+      ],
+      "acc2": [
+        34
+      ]
+    },
+    {
+      "pid": "HP19",
+      "query": "ZIP 与心理学构念识别的五项提示策略评估，在提示成分如何影响模型表现上有何异同？",
+      "A_doc": "arxiv:2502.03418",
+      "B_doc": "arxiv:2512.03818",
+      "acc1": [
+        778
+      ],
+      "acc2": [
+        800
+      ]
+    },
+    {
+      "pid": "HP20",
+      "query": "对 RAG 而言，查询级扰动实验与不同 LLM 能力条件下检索贡献的分析在判断系统适用性时如何互补？",
+      "A_doc": "arxiv:2507.06956",
+      "B_doc": "arxiv:2510.09106",
+      "acc1": [
+        16
+      ],
+      "acc2": [
+        7
+      ]
+    },
+    {
+      "pid": "HP21",
+      "query": "长上下文和 RAG 在长临床记录摘要与预测上的表现与长文档摘要中的幻觉位置分布共同揭示了哪些长回应忠实性改进方向？",
+      "A_doc": "arxiv:2501.18724",
+      "B_doc": "arxiv:2505.15291",
+      "acc1": [
+        555
+      ],
+      "acc2": [
+        551
+      ]
+    },
+    {
+      "pid": "HP23",
+      "query": "GLoSS 与 IntuRec 在利用用户历史改进 LLM 推荐时的核心机制有何不同？",
+      "A_doc": "arxiv:2506.01910",
+      "B_doc": "arxiv:2606.27684",
+      "acc1": [
+        676
+      ],
+      "acc2": [
+        764
+      ]
+    },
+    {
+      "pid": "HP25",
+      "query": "DualSpec与CVGR^2在弥补物品表示压缩造成的推荐信息缺失方面有何关键差异？",
+      "A_doc": "arxiv:2612.34193",
+      "B_doc": "arxiv:2612.35385",
+      "acc1": [
+        704
+      ],
+      "acc2": [
+        710
+      ]
+    },
+    {
+      "pid": "HP26",
+      "query": "Argument-Based Comparative Question Answering Evaluation Benchmark与CUS-QA在检验LLM自动评价与人工判断一致性方面有何异同？",
+      "A_doc": "arxiv:2502.14476",
+      "B_doc": "arxiv:2507.22752",
+      "acc1": [
+        183
+      ],
+      "acc2": [
+        193
+      ]
+    },
+    {
+      "pid": "HP28",
+      "query": "TaciTree与Memory-T1在多会话长对话中定位相关历史的机制有何关键差异？",
+      "A_doc": "arxiv:2503.07018",
+      "B_doc": "arxiv:2512.20092",
+      "acc1": [
+        960
+      ],
+      "acc2": [
+        1007
+      ]
+    },
+    {
+      "pid": "HP31",
+      "query": "DocBlocks与You Are What You Train在改善文档翻译上下文利用的训练路径上有何关键差异？",
+      "A_doc": "arxiv:2504.12140",
+      "B_doc": "arxiv:2509.14031",
+      "acc1": [
+        427
+      ],
+      "acc2": [
+        423,
+        424
+      ]
+    },
+    {
+      "pid": "HP32",
+      "query": "KEEP与基于基因表达知识图谱的多数据集迁移学习方法在融合患者数据的方式上有何关键差异？",
+      "A_doc": "arxiv:2503.20400",
+      "B_doc": "arxiv:2510.05049",
+      "acc1": [
+        876
+      ],
+      "acc2": [
+        891
+      ]
+    },
+    {
+      "pid": "HP37",
+      "query": "UniRec与UniMixer-V2分别采用什么模型结构组织方式来实现联合优化？",
+      "A_doc": "arxiv:2609.11052",
+      "B_doc": "arxiv:2612.34300",
+      "acc1": [
+        726
+      ],
+      "acc2": [
+        746
+      ]
+    },
+    {
+      "pid": "HP39",
+      "query": "Demystifying Long Chain-of-Thought Reasoning in LLMs与CoT-Evo分别采用什么处理流程来获得可用于训练的长链思维推理轨迹？",
+      "A_doc": "arxiv:2502.03373",
+      "B_doc": "arxiv:2510.13166",
+      "acc1": [
+        630
+      ],
+      "acc2": [
+        602
+      ]
+    }
+  ]
+}

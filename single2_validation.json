@@ -1,0 +1,243 @@
+[
+  {
+    "id": "T01",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 59,
+    "acceptable_chunks": [
+      587
+    ],
+    "max_common_query_src": 3,
+    "max_common_para_src": 5,
+    "altered_detail": "5–10只",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "公平可复算的选股题面中，程序在交给模型前要完成哪一步？",
+    "answer": "先按给定日期、股票池等做硬筛选，输出20–50只附结构化字段的候选。",
+    "quote": "代码先做**硬筛选**：给定日期、股票池（如申万一级行业、非 ST、流动性 ≥ X），输出 **20–50 只候选**",
+    "paraphrase_query": "大模型作答之前，可复算任务里的代码要先产出多少只带结构化字段的候选？",
+    "negative_query": "大模型作答之前，可复算任务里的代码要先产出5–10只带结构化字段的候选吗？",
+    "negative_expectation": "原证据规定候选为20–50只，不支持5–10只。"
+  },
+  {
+    "id": "T02",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 51,
+    "acceptable_chunks": [
+      268
+    ],
+    "max_common_query_src": 8,
+    "max_common_para_src": 7,
+    "altered_detail": "九成把握",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "按该功效边界，本配置可检出的最小真 alpha 大约是多少？",
+    "answer": "约1.1%/期以上；更小的真alpha本仪器会漏。",
+    "quote": "80% 功效只能检出 **≈1.1%/期** 以上的真 alpha；更小的真 alpha 本仪器会漏。",
+    "paraphrase_query": "在所述月度配置里，按八成把握，能发现的最小真实 alpha 门槛是多少？",
+    "negative_query": "在所述月度配置里，按九成把握，能发现的最小真实 alpha 门槛是多少？",
+    "negative_expectation": "原证据只给80%功效下≈1.1%/期的门槛，不支持九成把握。"
+  },
+  {
+    "id": "T03",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 88,
+    "acceptable_chunks": [
+      5827
+    ],
+    "max_common_query_src": 4,
+    "max_common_para_src": 2,
+    "altered_detail": "PEAD 汇总表",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "旧结论页里那四条未完成事项被哪类文件取代，接手者应以什么为准？",
+    "answer": "以本文件为准；旧结论页只插入引用块，未改动正文、数字和结论。",
+    "quote": "`docs/pead-result-20261002.md` §6 的四行「本轮**没做**的（⛔ 不当已做）」**已被本文件取代**\n  ⇒ ⭐ **接手者以本文件为准**。",
+    "paraphrase_query": "遇到那四条仍标为没做的旧记录时，后续接手人该看哪份材料？",
+    "negative_query": "遇到那四条仍标为没做的旧记录时，后续接手人该看 PEAD 汇总表吗？",
+    "negative_expectation": "原证据明确以本文件为准，不支持看 PEAD 汇总表。"
+  },
+  {
+    "id": "T04",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 63,
+    "acceptable_chunks": [
+      5262
+    ],
+    "max_common_query_src": 3,
+    "max_common_para_src": 2,
+    "altered_detail": "判成失败",
+    "altered_present": 2,
+    "valid_negative": false,
+    "query": "日志中该工具返回成功但结果为空会导致什么执行判定问题？",
+    "answer": "它返回ok=True而结果为空，空载荷会被execute()判成成功，故该工具不得进gold链。",
+    "quote": "⭐ 另一条由此量到的事：**它返回 `ok=True` 而结果是空** ⇒ 「空载荷」会被 `execute()` 判成成功。",
+    "paraphrase_query": "当工具回包显示成功却没有条目时，执行器会误判成什么？",
+    "negative_query": "当工具回包显示成功却没有条目时，执行器会把它判成失败吗？",
+    "negative_expectation": "原证据说空载荷会被判成成功，不支持判成失败。"
+  },
+  {
+    "id": "T05",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 54,
+    "acceptable_chunks": [
+      5871
+    ],
+    "max_common_query_src": 4,
+    "max_common_para_src": 6,
+    "altered_detail": "直接剔除",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "处理行业字段时，那批缺少行业分类的259只股票应如何处置？",
+    "answer": "不剔除，并入「未知」组单独成格，以避免选择偏差。",
+    "quote": "**无行业的 259 只** ⇒ ⛔ **不剔除**（剔除会引入选择偏差），并入「未知」组**单独成格**。",
+    "paraphrase_query": "遇到没有行业标签的那259只样本，冻结规则要求怎样分组才不引入选择偏差？",
+    "negative_query": "遇到没有行业标签的那259只样本，冻结规则要求直接剔除才不引入选择偏差吗？",
+    "negative_expectation": "原证据明确不剔除，不支持直接剔除。"
+  },
+  {
+    "id": "T06",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 88,
+    "acceptable_chunks": [
+      4980,
+      4981
+    ],
+    "max_common_query_src": 3,
+    "max_common_para_src": 3,
+    "altered_detail": "保留有效",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "在全部子集都满分后，按预先写死的规则对精度轴作出了什么裁定？",
+    "answer": "执行精度轴VOID；该裁定依据§6.2预先写死规则。",
+    "quote": "逐族、逐题型、逐场次**全部满分**（12/12 · 48/48 · 48/48 · 48/48）。\n⇒ 按 **§6.2（先于数据写死）** 执行：**精度轴 VOID**。",
+    "paraphrase_query": "当各分组、各题型和各场次都拿到满分时，既定规则会给精度轴什么处理？",
+    "negative_query": "当各分组、各题型和各场次都拿到满分时，既定规则会给精度轴保留有效吗？",
+    "negative_expectation": "原证据规定执行精度轴VOID，不支持保留有效。"
+  },
+  {
+    "id": "T07",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 54,
+    "acceptable_chunks": [
+      7197
+    ],
+    "max_common_query_src": 4,
+    "max_common_para_src": 3,
+    "altered_detail": "23门",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "按该段测量口径，判决器自身声明的 N 是多少？",
+    "answer": "判决器自己写的是4；corpus是6但名单不同。",
+    "quote": "`:5265` 已撤回 —— 判决器自己写的是 **4**；corpus 是 **6**，但**名单不同**",
+    "paraphrase_query": "该组件自我声明的门数应取哪个数值，而不是外部残表的18门？",
+    "negative_query": "该组件自我声明的门数应取23门，而不是外部残表的18门吗？",
+    "negative_expectation": "原证据说判决器自己写的是4，不支持23门。"
+  },
+  {
+    "id": "T08",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 61,
+    "acceptable_chunks": [
+      6267
+    ],
+    "max_common_query_src": 4,
+    "max_common_para_src": 4,
+    "altered_detail": "固定按1000万金额",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "针对固定成交额门槛的容量闸门，提出的修复方向是什么？",
+    "answer": "按账户资金规模/单票目标仓位动态换算为可买股数不超过日均成交量x%。",
+    "quote": "**修复**：容量闸门应按「账户资金规模 / 单票目标仓位」动态换算成「可买股数 ≤ 日均成交量的 x%」，而非固定金额。",
+    "paraphrase_query": "要避免同一个成交额阈值误伤不同资金规模账户，容量限制应改用什么方式计算？",
+    "negative_query": "要避免同一个成交额阈值误伤不同资金规模账户，容量限制应改成固定按1000万金额计算吗？",
+    "negative_expectation": "原证据明确非固定金额，不支持固定按1000万金额。"
+  },
+  {
+    "id": "T09",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 57,
+    "acceptable_chunks": [
+      297
+    ],
+    "max_common_query_src": 3,
+    "max_common_para_src": 5,
+    "altered_detail": "36/40",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "当天收口记录中，产品40学生的得分与i问财相比是多少？",
+    "answer": "产品40学生40/40，i问财37/40，差3/40；n=40功效不足。",
+    "quote": "产品 40 学生 **40/40** vs i问财 **37/40**\n  （b=3,c=0；n=40 功效不足）",
+    "paraphrase_query": "在对比读数里，学生系统与 i问财 各拿到多少分？",
+    "negative_query": "在对比读数里，学生系统与 i问财 各拿到40/40和36/40吗？",
+    "negative_expectation": "原证据给i问财37/40，不支持36/40。"
+  },
+  {
+    "id": "T10",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 51,
+    "acceptable_chunks": [
+      4933
+    ],
+    "max_common_query_src": 3,
+    "max_common_para_src": 10,
+    "altered_detail": "0.500",
+    "altered_present": 4,
+    "valid_negative": false,
+    "query": "在该结论中，三种题型方向对教师的成绩是多少？",
+    "answer": "全部1.000；结论称题型不是难度旋钮。",
+    "quote": "classify / must_call / no_tool 三条子轴对教师**全部 1.000**。",
+    "paraphrase_query": "按照这份结论，教师在 classify、must_call 和 no_tool 三个方向上的成绩如何？",
+    "negative_query": "按照这份结论，教师在 classify、must_call 和 no_tool 三个方向上的成绩是全部0.500吗？",
+    "negative_expectation": "原证据说三条子轴全部1.000，不支持0.500。"
+  },
+  {
+    "id": "T11",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 95,
+    "acceptable_chunks": [
+      5762
+    ],
+    "max_common_query_src": 2,
+    "max_common_para_src": 1,
+    "altered_detail": "直接自写对账件",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "按该段给出的操作规矩，做比较之前应先做什么？",
+    "answer": "先在同一件或同目录找现成对账件；找不到才自写，并写清两侧来源表、口径和时点。",
+    "quote": "规矩 ✗： ⭐ ① ⭐ 比较前 ⭐ **在同一件／同目录里找现成的对账件** ✗ ⭐ ② ⭐ 找不到 ⭐ 才自写 ✗、⭐ 且必须写清 ⭐ **两侧的来源表 ／ ⭐ 口径 ／ ⭐ 时点** ✗",
+    "paraphrase_query": "这份复盘要求，在开展对照前优先查找什么，而不是自己另造一套？",
+    "negative_query": "这份复盘要求，在开展对照前直接自写对账件、不必找现成件吗？",
+    "negative_expectation": "原证据要求先找现成对账件，不支持直接自写且不找。"
+  },
+  {
+    "id": "T12",
+    "status": "ok",
+    "quote_match": "exact",
+    "quote_len": 93,
+    "acceptable_chunks": [
+      7302
+    ],
+    "max_common_query_src": 5,
+    "max_common_para_src": 5,
+    "altered_detail": "Alpha贡献成立",
+    "altered_present": 0,
+    "valid_negative": true,
+    "query": "对七角色框架样本外表现，作者给出的 Alpha 判断是什么？",
+    "answer": "Alpha贡献不成立；样本外0.10%/0.006，FDR 0显著，CI跨0，默认不交易。",
+    "quote": "**Alpha贡献不成立**：完整7角色样本外0.10%/0.006；FDR 0显著；bootstrap CI跨0；随机权重52分位；成本盈亏平衡约30bp；1%参与率容量约275万元。",
+    "paraphrase_query": "按这段结论，七角色方案在样本外是否能算作有 Alpha 贡献？",
+    "negative_query": "按这段结论，七角色方案在样本外应判定为 Alpha 贡献成立吗？",
+    "negative_expectation": "原证据明确Alpha贡献不成立，不支持成立。"
+  }
+]

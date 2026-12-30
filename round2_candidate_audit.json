@@ -1,0 +1,498 @@
+[
+  {
+    "id": "q01",
+    "query": "FinAgent 的只读研究网关默认绑定哪个地址和端口？",
+    "kw": "127.0.0.1:8900",
+    "gold_chunks": [
+      4414
+    ],
+    "n_kw_chunks": 2,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": 3,
+    "gold_chunk_rank_hybrid": 7,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": false,
+    "bm25_in50": true
+  },
+  {
+    "id": "q02",
+    "query": "FinAgent 只读网关的程序化 API 用什么鉴权？",
+    "kw": "Bearer key",
+    "gold_chunks": [
+      4414
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 11,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": false,
+    "bm25_in50": true,
+    "gold_chunk_detail": [
+      {
+        "id": 4414,
+        "heading": "## 入口",
+        "chars": 370,
+        "text": "## 入口\n\n操作者在本机启动（本期默认 loopback；不装 Tailscale/Cloudflare）：\n\n```bash\npy -3.11 -m scripts.beta_gateway --host 127.0.0.1 --port 8900\n```\n\n- 默认只绑 `127.0.0.1:8900`；⛔ 不绑 `0.0.0.0`。\n- `8888` 必须被防火墙挡在非 loopback 之外；网关不替代这道边界。\n- ⚠ 防火墙不阻止**本机浏览器**访问 `127.0.0.1:8888/api/run_daily`；\n  网关页面/API 不链接、不代理 8888。\n- 邀请码由操作者生成；只存 SHA256，不写入日志。\n- 程序化 API 用 Bearer key；见 `docs/research-api.md`。"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "query": "FinAgent 的 /factors 页面显示多少个原子因子？",
+    "kw": "61 个原子因子",
+    "gold_chunks": [
+      4415,
+      4416
+    ],
+    "n_kw_chunks": 2,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q04",
+    "query": "FinAgent 的三个账户/脑分别叫什么？",
+    "kw": "猎豹 Hunter",
+    "gold_chunks": [
+      4370
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": null,
+    "gold_chunk_rank_hybrid": 8,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": false
+  },
+  {
+    "id": "q05",
+    "query": "FinAgent 的架构有多少层、约多少模块？",
+    "kw": "230",
+    "gold_chunks": [
+      4366,
+      4384,
+      4407
+    ],
+    "n_kw_chunks": 46,
+    "gold_chunk_rank_dense": 2,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q06",
+    "query": "多智能体毕业设计里用了哪四类 Agent？",
+    "kw": "信息提取 Agent",
+    "gold_chunks": [
+      4773,
+      4792
+    ],
+    "n_kw_chunks": 2,
+    "gold_chunk_rank_dense": 12,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 9,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q07",
+    "query": "多智能体毕设在开发集上的完成率是多少？",
+    "kw": "1.0000",
+    "gold_chunks": [
+      4807,
+      4808,
+      4809,
+      4810,
+      4811,
+      4812,
+      4813,
+      4814,
+      4815
+    ],
+    "n_kw_chunks": 20,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 3,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q08",
+    "query": "MC4 的金融面总登记册覆盖哪些类别的面？",
+    "kw": "金融面总登记册",
+    "gold_chunks": [
+      0
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q09",
+    "query": "MC4 能力矩阵里的三值是怎么定义的？",
+    "kw": "必须超",
+    "gold_chunks": [
+      9,
+      10,
+      11
+    ],
+    "n_kw_chunks": 6,
+    "gold_chunk_rank_dense": 2,
+    "gold_chunk_rank_bm25": 3,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q10",
+    "query": "MC4 601 题评测里底模、T1 和老师分别得多少？",
+    "kw": "43/601",
+    "gold_chunks": [
+      23
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 5,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": false,
+    "bm25_in50": true
+  },
+  {
+    "id": "q11",
+    "query": "i问财 deep 58 条回答切出了多少 step_records？",
+    "kw": "665",
+    "gold_chunks": [
+      32,
+      39,
+      41
+    ],
+    "n_kw_chunks": 7,
+    "gold_chunk_rank_dense": 13,
+    "gold_chunk_rank_bm25": 2,
+    "gold_chunk_rank_hybrid": 2,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q12",
+    "query": "Windows 下修复 SDPA/GQA 后单微批耗时从多少秒降到多少秒？",
+    "kw": "314 s/微批",
+    "gold_chunks": [
+      62,
+      69
+    ],
+    "n_kw_chunks": 2,
+    "gold_chunk_rank_dense": 3,
+    "gold_chunk_rank_bm25": 3,
+    "gold_chunk_rank_hybrid": 3,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q13",
+    "query": "计算面 300 题里 trace 和 answer 两组通过数分别是多少？",
+    "kw": "201 vs 47",
+    "gold_chunks": [
+      4429,
+      4432,
+      4433
+    ],
+    "n_kw_chunks": 5,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": 9,
+    "gold_chunk_rank_hybrid": 19,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": false,
+    "bm25_in50": true
+  },
+  {
+    "id": "q14",
+    "query": "12 题探针里答案首 token 主要出现在第几层？",
+    "kw": "L26",
+    "gold_chunks": [
+      297,
+      298,
+      299
+    ],
+    "n_kw_chunks": 4,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q15",
+    "query": "确认集 150 题上 DeepSeek 代理和学生各答对多少？",
+    "kw": "150/150",
+    "gold_chunks": [
+      273
+    ],
+    "n_kw_chunks": 2,
+    "gold_chunk_rank_dense": 10,
+    "gold_chunk_rank_bm25": 3,
+    "gold_chunk_rank_hybrid": 4,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q16",
+    "query": "LLM 多智能体商品期货 Alpha 研究有哪七个角色？",
+    "kw": "七个角色",
+    "gold_chunks": [
+      5735
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": 13,
+    "gold_chunk_rank_bm25": 11,
+    "gold_chunk_rank_hybrid": 8,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true,
+    "gold_chunk_detail": [
+      {
+        "id": 5735,
+        "heading": "### 4.1 七个角色",
+        "chars": 376,
+        "text": "### 4.1 七个角色\n**表2 七角色分工**\n| 角色 | 职责 | 关键约束 |\n|---|---|---|\n| Coordinator | 状态机、轮次/预算、冲突仲裁、测试集锁 | 测试集只在结束后解锁一次 |\n| DataSteward | PIT/字段白名单/缺失审计 | 缺失>50% 因子剔除 |\n| SignalAgent | 生成表达式+权重+经济逻辑 | 仅白名单因子 |\n| ReviewAgent | 冗余/集中度/训练IC/泄露检查 | 确定性规则，LLM 仅给理由 |\n| BacktestAgent | 训练/验证回测 | 不接触测试集 |\n| RiskAgent | 保证金/杠杆/涨跌停/集中度 | veto 或降仓 |\n| MemoryAgent | 短期实验记忆、长期因子/失败库 | 版本化 JSONL |"
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "query": "LLM 多智能体期货 Alpha 研究用了多少品种、什么区间和多少因子？",
+    "kw": "20 个商品期货品种",
+    "gold_chunks": [
+      5720
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q18",
+    "query": "期货 Alpha 完整 7 角色的样本外年化和夏普是多少？",
+    "kw": "0.10%",
+    "gold_chunks": [
+      5767
+    ],
+    "n_kw_chunks": 10,
+    "gold_chunk_rank_dense": 3,
+    "gold_chunk_rank_bm25": 2,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q19",
+    "query": "E10 事件窗在 8 个流动品种和全池口径下的 p 值各自是多少？",
+    "kw": "0.0072",
+    "gold_chunks": [
+      4608,
+      4610,
+      4611,
+      4621
+    ],
+    "n_kw_chunks": 5,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q20",
+    "query": "夜盘 RV 对次日日盘 RV 的预测在多少品种上成立、外部复现怎样？",
+    "kw": "7/7",
+    "gold_chunks": [
+      4639
+    ],
+    "n_kw_chunks": 37,
+    "gold_chunk_rank_dense": 2,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q21",
+    "query": "被动限价相对对手价省多少 bps，挂单可见和撤单清空分别多久？",
+    "kw": "1.38",
+    "gold_chunks": [
+      4639,
+      4664
+    ],
+    "n_kw_chunks": 5,
+    "gold_chunk_rank_dense": 23,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 3,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q22",
+    "query": "配置引擎完整期回测年化、波动、Sharpe 和最大回撤是多少？",
+    "kw": "10.71%",
+    "gold_chunks": [
+      4439,
+      4440
+    ],
+    "n_kw_chunks": 2,
+    "gold_chunk_rank_dense": 50,
+    "gold_chunk_rank_bm25": 7,
+    "gold_chunk_rank_hybrid": 7,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q23",
+    "query": "PEAD 事件研究的事件数、+20 日 V3 扣费价差是多少？",
+    "kw": "163,826",
+    "gold_chunks": [
+      4458,
+      4474,
+      4475,
+      4476,
+      4525,
+      4530,
+      4531,
+      4550,
+      4551,
+      4559,
+      4560,
+      4561,
+      4564,
+      4570
+    ],
+    "n_kw_chunks": 14,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 3,
+    "gold_chunk_rank_hybrid": 4,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q24",
+    "query": "A 股因子证伪的 10 道闸门和 42 组测试最后几组存活？",
+    "kw": "0 / 42",
+    "gold_chunks": [
+      5698
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": 1,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 1,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q25",
+    "query": "因子证伪的动态成本模型公式是什么？",
+    "kw": "BASE_COST",
+    "gold_chunks": [
+      5715
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": 7,
+    "gold_chunk_rank_hybrid": 19,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": false,
+    "bm25_in50": true
+  },
+  {
+    "id": "q26",
+    "query": "LLM 生命周期框架有多少面，包含哪些阶段？",
+    "kw": "16 面",
+    "gold_chunks": [
+      4725,
+      4752,
+      4767
+    ],
+    "n_kw_chunks": 19,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": null,
+    "gold_chunk_rank_hybrid": null,
+    "gold_in_top50_hybrid": false,
+    "dense_in50": false,
+    "bm25_in50": false
+  },
+  {
+    "id": "q27",
+    "query": "LLM 生命周期论文草稿有多少节、多少条证据行？",
+    "kw": "137",
+    "gold_chunks": [
+      5443,
+      5444,
+      5476,
+      5498,
+      5499,
+      5509,
+      5519,
+      5520,
+      5527,
+      5532,
+      5533,
+      5534
+    ],
+    "n_kw_chunks": 81,
+    "gold_chunk_rank_dense": 4,
+    "gold_chunk_rank_bm25": 1,
+    "gold_chunk_rank_hybrid": 3,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": true,
+    "bm25_in50": true
+  },
+  {
+    "id": "q28",
+    "query": "FinAgent 对标里多 Agent 有多少角色？",
+    "kw": "15 角色",
+    "gold_chunks": [
+      4424
+    ],
+    "n_kw_chunks": 1,
+    "gold_chunk_rank_dense": null,
+    "gold_chunk_rank_bm25": 12,
+    "gold_chunk_rank_hybrid": 25,
+    "gold_in_top50_hybrid": true,
+    "dense_in50": false,
+    "bm25_in50": true,
+    "gold_chunk_detail": [
+      {
+        "id": 4424,
+        "heading": "# 量化投研平台对标矩阵（2026-12-09）",
+        "chars": 499,
+        "text": "| 策略库 | — | — | `/strategies` 版本/对比 | 补 spec diff |\n| 回测摩擦 | 仿真盘 | 回测/风险 | — | PIT/费用/滑点/T+1 | — | — | 回测展示 + 纸面 + PIT | 已有；不宣称 alpha |\n| 实盘通道 | 有（授权） | — | — | 券商 API | — | — | **不做**（纸面/只读） | 明确边界 |\n| 多 Agent | Qube Skills / A2A 办公室 | Agent 协作 | 办公室/制衡 | — | 多 Agent 工具 | — | `/agents` 15 角色、shadow | 补泳道/工作流页 |\n| 调度 | 定时任务 | — | — | — | — | — | 主机任务 + `/status` | 补只读时刻表 |\n| 通知/IM | IM | — | 协作 | — | — | — | `notify.py` 后端，未暴露 | P1 状态显示 |\n| 社区/课程 | 有 | 课程 | — | 社区 | 内容 | — | 无 | 不做 |\n| 实时行情 Q&A"
+      }
+    ]
+  }
+]

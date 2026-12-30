@@ -1,0 +1,813 @@
+{
+  "stats": {
+    "single24": {
+      "n": 24,
+      "k_dist": {
+        "1": 18,
+        "2": 6
+      },
+      "k2_n": 6,
+      "baseline_hit": 100.0,
+      "decomp_hit": 100.0,
+      "k2_baseline_hit": 100.0,
+      "k2_decomp_hit": 100.0,
+      "changed": []
+    },
+    "para24": {
+      "n": 24,
+      "k_dist": {
+        "1": 18,
+        "2": 6
+      },
+      "k2_n": 6,
+      "baseline_hit": 79.17,
+      "decomp_hit": 79.17,
+      "k2_baseline_hit": 66.67,
+      "k2_decomp_hit": 66.67,
+      "changed": []
+    },
+    "ALL": {
+      "n": 48,
+      "k_dist": {
+        "1": 36,
+        "2": 12
+      },
+      "k2_n": 12,
+      "baseline_hit": 89.58,
+      "decomp_hit": 89.58,
+      "k2_baseline_hit": 83.33,
+      "k2_decomp_hit": 83.33,
+      "changed": []
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        2746,
+        2702,
+        2714,
+        2755,
+        2713
+      ]
+    },
+    {
+      "id": "A02",
+      "set": "single24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        1747,
+        235,
+        776,
+        4704,
+        1534
+      ]
+    },
+    {
+      "id": "A03",
+      "set": "single24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        549,
+        5532,
+        548,
+        2606,
+        493
+      ]
+    },
+    {
+      "id": "A04",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5315,
+        2940,
+        5713,
+        3701,
+        5723
+      ]
+    },
+    {
+      "id": "A05",
+      "set": "single24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        6189,
+        6186,
+        6179,
+        4506,
+        6178
+      ]
+    },
+    {
+      "id": "A06",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4327,
+        4279,
+        4332,
+        4272,
+        4322
+      ]
+    },
+    {
+      "id": "A07",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4847,
+        4848,
+        4846,
+        4958,
+        5260
+      ]
+    },
+    {
+      "id": "A08",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4600,
+        4599,
+        4472,
+        859,
+        4991
+      ]
+    },
+    {
+      "id": "A09",
+      "set": "single24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        6280,
+        6334,
+        6279,
+        6344,
+        6378
+      ]
+    },
+    {
+      "id": "A10",
+      "set": "single24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5285,
+        192,
+        2668,
+        5853,
+        1988
+      ]
+    },
+    {
+      "id": "A11",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5942,
+        4434,
+        4433,
+        5958,
+        5914
+      ]
+    },
+    {
+      "id": "A12",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        398,
+        162,
+        122,
+        224,
+        198
+      ]
+    },
+    {
+      "id": "T01",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        587,
+        459,
+        4524,
+        583,
+        1447
+      ]
+    },
+    {
+      "id": "T02",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        268,
+        4774,
+        4643,
+        267,
+        4659
+      ]
+    },
+    {
+      "id": "T03",
+      "set": "single24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5827,
+        6219,
+        2085,
+        5775,
+        2097
+      ]
+    },
+    {
+      "id": "T04",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5262,
+        972,
+        5261,
+        3652,
+        3183
+      ]
+    },
+    {
+      "id": "T05",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5871,
+        5870,
+        263,
+        6261,
+        665
+      ]
+    },
+    {
+      "id": "T06",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4981,
+        4980,
+        4995,
+        5292,
+        4963
+      ]
+    },
+    {
+      "id": "T07",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        7197,
+        1684,
+        3764,
+        5156,
+        5050
+      ]
+    },
+    {
+      "id": "T08",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        6267,
+        4819,
+        6272,
+        4286,
+        4767
+      ]
+    },
+    {
+      "id": "T09",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        325,
+        297,
+        283,
+        329,
+        276
+      ]
+    },
+    {
+      "id": "T10",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4933,
+        1800,
+        3384,
+        4929,
+        5115
+      ]
+    },
+    {
+      "id": "T11",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        1491,
+        7015,
+        5762,
+        3779,
+        2771
+      ]
+    },
+    {
+      "id": "T12",
+      "set": "single24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        7302,
+        7309,
+        7262,
+        7263,
+        7286
+      ]
+    },
+    {
+      "id": "PL01",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        2746,
+        3354,
+        1758,
+        2755,
+        2682
+      ]
+    },
+    {
+      "id": "PL02",
+      "set": "para24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 0,
+      "decomp_hit": 0,
+      "baseline_kw": 0,
+      "decomp_top5": [
+        5550,
+        5716,
+        3181,
+        1739,
+        7096
+      ]
+    },
+    {
+      "id": "PL03",
+      "set": "para24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        549,
+        548,
+        522,
+        553,
+        590
+      ]
+    },
+    {
+      "id": "PL04",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5315,
+        3009,
+        1105,
+        882,
+        5034
+      ]
+    },
+    {
+      "id": "PL05",
+      "set": "para24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        6189,
+        3749,
+        6190,
+        999,
+        6178
+      ]
+    },
+    {
+      "id": "PL06",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4327,
+        4279,
+        4272,
+        4291,
+        4332
+      ]
+    },
+    {
+      "id": "PL07",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 0,
+      "decomp_hit": 0,
+      "baseline_kw": 0,
+      "decomp_top5": [
+        4854,
+        5260,
+        6831,
+        5266,
+        2650
+      ]
+    },
+    {
+      "id": "PL08",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4599,
+        5833,
+        7100,
+        7247,
+        4508
+      ]
+    },
+    {
+      "id": "PL09",
+      "set": "para24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        6280,
+        6334,
+        6364,
+        7264,
+        6279
+      ]
+    },
+    {
+      "id": "PL10",
+      "set": "para24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 0,
+      "decomp_hit": 0,
+      "baseline_kw": 0,
+      "decomp_top5": [
+        841,
+        5874,
+        308,
+        7258,
+        535
+      ]
+    },
+    {
+      "id": "PL11",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5942,
+        4434,
+        4433,
+        5953,
+        984
+      ]
+    },
+    {
+      "id": "PL12",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        398,
+        224,
+        162,
+        161,
+        61
+      ]
+    },
+    {
+      "id": "PT01",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        587,
+        1424,
+        7121,
+        470,
+        273
+      ]
+    },
+    {
+      "id": "PT02",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4774,
+        268,
+        4643,
+        535,
+        4654
+      ]
+    },
+    {
+      "id": "PT03",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5827,
+        4472,
+        2889,
+        5776,
+        691
+      ]
+    },
+    {
+      "id": "PT04",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 0,
+      "decomp_hit": 0,
+      "baseline_kw": 0,
+      "decomp_top5": [
+        2998,
+        4587,
+        3605,
+        1929,
+        1295
+      ]
+    },
+    {
+      "id": "PT05",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        5871,
+        344,
+        5870,
+        2248,
+        1320
+      ]
+    },
+    {
+      "id": "PT06",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4981,
+        4953,
+        4960,
+        4980,
+        5037
+      ]
+    },
+    {
+      "id": "PT07",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        7197,
+        2747,
+        2683,
+        3515,
+        842
+      ]
+    },
+    {
+      "id": "PT08",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        6267,
+        6272,
+        5498,
+        5496,
+        6266
+      ]
+    },
+    {
+      "id": "PT09",
+      "set": "para24",
+      "k": 2,
+      "rule": "k=2_round_robin_merge",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        297,
+        144,
+        275,
+        296,
+        4841
+      ]
+    },
+    {
+      "id": "PT10",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        4933,
+        4931,
+        3022,
+        4975,
+        2816
+      ]
+    },
+    {
+      "id": "PT11",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 0,
+      "decomp_hit": 0,
+      "baseline_kw": 0,
+      "decomp_top5": [
+        5832,
+        2340,
+        5359,
+        3552,
+        2152
+      ]
+    },
+    {
+      "id": "PT12",
+      "set": "para24",
+      "k": 1,
+      "rule": "k=1_original_query_equiv",
+      "baseline_hit": 1,
+      "decomp_hit": 1,
+      "baseline_kw": 1,
+      "decomp_top5": [
+        7309,
+        7302,
+        7263,
+        7262,
+        5573
+      ]
+    }
+  ]
+}

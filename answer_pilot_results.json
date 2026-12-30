@@ -1,0 +1,404 @@
+{
+  "oracle": {
+    "n": 8,
+    "abstain_count": 0,
+    "abstain_rate": 0.0,
+    "context_all_evidence_rate": 100.0,
+    "cites_any_unit_rate": 100.0,
+    "cites_all_units_rate": 100.0,
+    "unit_citation_recall_mean": 100.0,
+    "gold_evidence_citation_precision_mean": 100.0,
+    "invalid_cited_ids_count": 0,
+    "details": [
+      {
+        "id": "M01",
+        "answer": "单位不一致时只能输出候选集而非计数，并同时列题面n与事实n。补跑四项后，「不足」判决维持，新增口径缺陷D-6：主口径标准化/分位含截面前视。",
+        "cited_chunk_ids": [
+          5030,
+          5782
+        ],
+        "abstain": false,
+        "context_ids": [
+          5030,
+          5782
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M02",
+        "answer": "真实瓶颈是top-3执行上限截断，by_gate真闸门拒绝计数为空。自检14项全绿；曾把子节期望从100字改成250字。",
+        "cited_chunk_ids": [
+          4371,
+          7006
+        ],
+        "abstain": false,
+        "context_ids": [
+          4371,
+          7006
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M03",
+        "answer": "≥11/12即可判该轴无失败面。该卷不能解决休眠和后台任务暂停；唤醒后需重新触发。",
+        "cited_chunk_ids": [
+          4913,
+          5988
+        ],
+        "abstain": false,
+        "context_ids": [
+          4913,
+          5988
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M04",
+        "answer": "可验证硬条件（估值、流动性、涨跌幅、技术阈值）由代码执行；LLM只做软判断（新闻语义、相对排序、标签、催化、风险摘要及排序理由）。WorkBuddy 10条待人工复核；i问财58条数值/口径/人工抽检pending。",
+        "cited_chunk_ids": [
+          585,
+          39
+        ],
+        "abstain": false,
+        "context_ids": [
+          585,
+          39
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M05",
+        "answer": "16面中已量7面，第1层命中0；其余9面未核。新脚本默认A=base 4-bit、B=_adapter_v3_schema_rawv1_pilot，最大新增长度默认3000。",
+        "cited_chunk_ids": [
+          7155,
+          116
+        ],
+        "abstain": false,
+        "context_ids": [
+          7155,
+          116
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M06",
+        "answer": "混合OOD-dev上v4已达0.99，无失误空间，故v5相对v4 Δ≥0.05结构上不可达。资金流工具值可追溯调用但只在tool_call_log标discarded；禁止用于计算、评分、结论、阻塞conflicts。",
+        "cited_chunk_ids": [
+          288,
+          394
+        ],
+        "abstain": false,
+        "context_ids": [
+          288,
+          394
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M07",
+        "answer": "预注册检验老师推理轨迹在全剂量下能否把「执行」迁移给学生。107条因剂量混杂不能外推（模板1803条远好于107）。S1两态都在，无切换价值；S2因半样本事件<下限，属功效不足而不可判。",
+        "cited_chunk_ids": [
+          5289,
+          4623
+        ],
+        "abstain": false,
+        "context_ids": [
+          5289,
+          4623
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M08",
+        "answer": "文本链未清：框架§2「注明前复权」与同节raw close+as-of因子及PIT口径表之间未厘清。行业分类缺PIT会使sector中性化（活闸门）有偏；补修缺申万历史行业调整PIT表（当前无源）。",
+        "cited_chunk_ids": [
+          378,
+          6261
+        ],
+        "abstain": false,
+        "context_ids": [
+          378,
+          6261
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      }
+    ]
+  },
+  "retrieved_bge_top5": {
+    "n": 8,
+    "abstain_count": 2,
+    "abstain_rate": 25.0,
+    "context_all_evidence_rate": 50.0,
+    "cites_any_unit_rate": 87.5,
+    "cites_all_units_rate": 50.0,
+    "unit_citation_recall_mean": 68.75,
+    "gold_evidence_citation_precision_mean": 72.92,
+    "invalid_cited_ids_count": 0,
+    "details": [
+      {
+        "id": "M01",
+        "answer": "单位不一致时只能给候选集、不是计数，并须并列题面 n 与事实 n 两个分母。补跑四项后原判决“不足”维持，新增口径缺陷 D-6（主口径标准化/分位含截面前视）。",
+        "cited_chunk_ids": [
+          5030,
+          5782
+        ],
+        "abstain": false,
+        "context_ids": [
+          5782,
+          5030,
+          4958,
+          5019,
+          5784
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M02",
+        "answer": "计算面为唯一瓶颈；N3 的 b=0（无误杀题）。自检现 14 项全绿；曾因期望值误把 100 字子节当骨架，已改为 250 字。",
+        "cited_chunk_ids": [
+          275,
+          4294,
+          7006
+        ],
+        "abstain": false,
+        "context_ids": [
+          7006,
+          4294,
+          275,
+          5914,
+          6994
+        ],
+        "context_all_evidence": false,
+        "unit_cited": [
+          false,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": false,
+        "gold_evidence_citation_precision": 0.3333333333333333,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M03",
+        "answer": "12 行全对（12/12）可判定该轴无失败面；/mnt/workspace 保留数据，但不解决休眠与后台任务暂停，唤醒后须重新触发。",
+        "cited_chunk_ids": [
+          4941,
+          5988
+        ],
+        "abstain": false,
+        "context_ids": [
+          4941,
+          5988,
+          637,
+          707,
+          5987
+        ],
+        "context_all_evidence": false,
+        "unit_cited": [
+          false,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": false,
+        "gold_evidence_citation_precision": 0.5,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M04",
+        "answer": "上下文未说明可验证逻辑与软判断的权威分工；WorkBuddy 10 条均 CANDIDATE_FLAGGED、待人工复核，未签字不训练；i问财 58 条 clean/audit 58/58，但数值/口径/人工抽检 pending。",
+        "cited_chunk_ids": [
+          39
+        ],
+        "abstain": true,
+        "context_ids": [
+          39,
+          247,
+          144,
+          147,
+          403
+        ],
+        "context_all_evidence": false,
+        "unit_cited": [
+          false,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": false,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M05",
+        "answer": "上下文仅称 16 面中有 3 个“实测”面（另设计部分准入）；未见首层命中数，也未载新脚本两路模型标识与最大新增长度默认值。",
+        "cited_chunk_ids": [
+          7185,
+          7204
+        ],
+        "abstain": true,
+        "context_ids": [
+          7185,
+          7204,
+          4983,
+          3350,
+          2989
+        ],
+        "context_all_evidence": false,
+        "unit_cited": [
+          false,
+          false
+        ],
+        "cites_any_unit": false,
+        "cites_all_units": false,
+        "gold_evidence_citation_precision": 0.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M06",
+        "answer": "混合 OOD-dev 200 上 v4 为 0.99（dupont 0.95），无失误空间，故 v5 相对 v4 Δ≥0.05 的闸门结构上不可达。官方字段/分档未公布的资金流值仅可留痕 tool_call_log 标 discarded，禁用于计算、评分、结论及阻塞 conflicts。",
+        "cited_chunk_ids": [
+          288,
+          394
+        ],
+        "abstain": false,
+        "context_ids": [
+          288,
+          295,
+          394,
+          4884,
+          133
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M07",
+        "answer": "预注册检验老师推理轨迹在全剂量下能否把“执行”迁移给学生；此前仅 107 条，与模板 1803 条剂量不同属剂量混杂，不能外推。S1 两态均在有值⇒无切换价值；S2 因半样本事件 12~17<15/20，仅功效不足、不可判“无影响”。",
+        "cited_chunk_ids": [
+          5289,
+          4623
+        ],
+        "abstain": false,
+        "context_ids": [
+          5289,
+          5295,
+          4623,
+          4428,
+          787
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      },
+      {
+        "id": "M08",
+        "answer": "未清口径是“注明前复权”、同节 raw close+as-of 因子与 PIT 口径表之间的文本链。行业分类无 PIT 会损害仍在生效的 sector 中性化闸门；补修缺申万历史行业调整 PIT 表（当前无源）。",
+        "cited_chunk_ids": [
+          378,
+          6261
+        ],
+        "abstain": false,
+        "context_ids": [
+          6261,
+          378,
+          169,
+          168,
+          4347
+        ],
+        "context_all_evidence": true,
+        "unit_cited": [
+          true,
+          true
+        ],
+        "cites_any_unit": true,
+        "cites_all_units": true,
+        "gold_evidence_citation_precision": 1.0,
+        "invalid_cited_ids": []
+      }
+    ]
+  }
+}

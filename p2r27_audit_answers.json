@@ -1,0 +1,113 @@
+{
+  "n": 12,
+  "answers": {
+    "P2R27C001": {
+      "pid": "P2R27C001",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，需结合两篇论文才能比较客户端选择与FedDAPL的核心机制；未泄漏答案或逐字引文，两篇同属联邦学习异质性问题且具可比性，quote1、quote2均逐字来自对应文本并支撑答案要点。"
+    },
+    "P2R27C003": {
+      "pid": "P2R27C003",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较ACI与APPDRE需两篇内容；未泄漏具体策略，两篇均涉及因果推断及高维可扩展性，具有真实可比关系，两条引文均逐字来自对应文本并支撑答案中的核心策略。"
+    },
+    "P2R27C004": {
+      "pid": "P2R27C004",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，需两篇分别说明FUSED与Ssiuu的更新或正则化方式；未泄漏答案，两篇均属于知识遗忘方法且可比较参数处理差异，quote1、quote2均逐字出现于对应文本并支撑答案。"
+    },
+    "P2R27C005": {
+      "pid": "P2R27C005",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，回答需同时涉及CONEC-LoRA与RETROFIT的持续学习机制；未泄漏答案或引文，两篇均围绕持续学习中的知识迁移与遗忘控制，quote1、quote2均逐字来自对应文本并支撑各自机制描述。"
+    },
+    "P2R27C007": {
+      "pid": "P2R27C007",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较WISE与PTE在遗忘任务中的目标状态，必须结合两篇文本；未泄漏答案；两文均涉及LLM遗忘与知识编辑，具有真实可比性；两句quote逐字来自对应文本并支撑各自目标状态的回答。"
+    },
+    "P2R27C009": {
+      "pid": "P2R27C009",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较IoT僵尸网络检测联邦学习方案与FIRMA的聚合隐私机制，两篇均必需；未泄漏答案；两文均涉及联邦学习与隐私保护聚合，具有可比性；quote1和quote2逐字来自对应文本并支撑回答。"
+    },
+    "P2R27C012": {
+      "pid": "P2R27C012",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较MoE-Spec与验证成本模型选树方法控制MoE推测解码验证开销的差异，两篇均必需；未泄漏答案；两文均针对MoE推测解码的验证成本问题，关系真实；两句quote逐字来自文本并支撑回答核心。"
+    },
+    "P2R27C014": {
+      "pid": "P2R27C014",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较Disentangled360与360-GeoGS对360度场景质量的关注重点，两篇均必需；未泄漏答案；两文均涉及360度场景重建或视图生成，关系真实；两句quote逐字来自对应文本并支撑各自关注重点。"
+    },
+    "P2R27C016": {
+      "pid": "P2R27C016",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，要求分别说明TreeFlash与AdaTree的机制，两篇均必需；未泄漏答案或引文；二者均面向树状推测解码效率提升，具有真实可比性；两条引文均逐字出自对应文本并支撑答案。"
+    },
+    "P2R27C018": {
+      "pid": "P2R27C018",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query是单一自然问句，比较MACF与CollabSim围绕LLM多智能体协作的核心设计，需两篇共同回答；未泄漏答案或引文；二者确有围绕LLM多智能体协作设计的可比性；引文逐字来自对应文本并支撑答案。"
+    },
+    "P2R27C019": {
+      "pid": "P2R27C019",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，询问两模型评测任务覆盖范围差异，两篇均必需；未泄漏答案或引文；二者均为医学影像基础模型且提供评测基准，具有真实可比性；两条引文均逐字来自对应文本并支撑答案。"
+    },
+    "P2R27C020": {
+      "pid": "P2R27C020",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query是单一自然问句，要求比较MINGLE与NUFILT利用零空间机制平衡新旧任务的差异，两篇均必需；未泄漏答案或引文；二者均研究持续模型合并且使用零空间机制，关系真实；引文逐字出自对应文本并支撑答案。"
+    }
+  }
+}

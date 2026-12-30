@@ -1,0 +1,37 @@
+# P2R-13 预注册：固定 top100 候选池的 cross-encoder reranking 对 top5 多证据覆盖的检验（P2R-10 frozen bank；same-bank exploratory follow-up；2026-12-27）
+
+> 依据：`advisor_reply_p2r13.md`、`worker_p2r13_design_audit.md`（Worker20）、`worker_p2r13_stats_audit.md`（Worker21）。**本文件写于任何 P2R-13 重排打分前**；不修改 `p2r10_bank.json`、`p2r11_gold_units.json`、`p2r11_queries_en.json`、`p2r12_retrieval_raw.json`、`p2r12_retrieval_results.json`、旧结果/定义。**`confirmatory_supported=0`；`inference_status=exploratory_only`。**
+
+## 0. 机器可读标签与披露
+- `design_label = "same_bank_exploratory_followup"`；`same_bank_exploration_index = 3`（P2R-11 → P2R-12 → P2R-13）；`blind_to_trigger_evidence = false`；`prior_same_bank_families = [P2R-11, P2R-12]`；`selection_policy = "fixed_single_primary_all_pregistered_reported"`
+- `design_origin = "post_hoc_after_p2r12_and_p2r11_results"`；`researcher_df = "unaccounted_post_hoc_design_selection"`
+- `p2r11_baseline_reused = true`；`p2r12_baseline_reused = true`；`bank_sha256 = "310ee0b0…e64dc87"`
+- `inference_status = "exploratory_only"`；`mcnemar_p = null`；`mcnemar_reason = "not_computed_by_design"`；`confirmatory_supported = 0`
+- 同 bank 依赖：24 queries / 48 units / 43 docs / 13 topics / 19 doc-connected components；5 shared docs/10 queries；4 shared acceptable chunks/8 queries；HQ10/HQ21 同 doc 同 chunk、quote N-LCS=30；nearest-old 分层（touch≥.85 18/24、both≥.85 10/24、touch≥.90 2/24、touch≥.80 24/24、both≥.80 22/24）。P2R-11/12/13 并列报告、不互相验证。
+- 角色：无新 LLM 调用；复用 DeepSeek/Hy4.1 的翻译/审计/角色披露（cross-family guardrail，非独立人工）；reranker 是本地开源模型，不是 LLM 审计者。`author_batch_dependence_unidentifiable`、`human_blind=false`、`human_certified=false`。
+
+## 1. 唯一 primary 与干预
+- **primary_family = {P1}**：`EN_RRF_rerank_B100 − EN_RRF_B100` on `all_required_units@5;B=100`（n=24；paired）。**不做 ZH rerank 臂**（按 advisor Q1：删 ZH 对称 secondary，保持最小多重性/最少事后选择空间）。
+- 固定候选池：`EN_RRF_B100` top100 来自 `p2r12_retrieval_raw.json`（每 query 100 unique、0-based、id∈[0,1240]）；逐位一致断言（24/24）。**唯一干预**：对该 100 个候选用本地 `models/bge-reranker-base`（CrossEncoder，CUDA，float32，离线 `local_files_only=True`）打分并按 `(-score, chunk_id)` 排序；输入固定 `(query_en, chunk body text)`（英文翻译 query + DB `text` body，不含 heading；与 P2R-5 E 输入配方相同，但候选深度 100 vs 旧 50、新 DB/新翻译，不能称同一实验）；`max_length=512`、`batch_size=32`、不归一化/不融合/不调阈值/不换模型/不换候选深度。重排输出必须是原 top100 候选集的 permutation（24/24），`candidate_all@100`、`doc_coverage@100`、candidate recall 恒等；只允许 top5/top10/top50 顺序指标改变。
+- **Family registry（全报、不选 best、无 p）**：`F0_P2R11_same_bank`（只读并列）、`F0_P2R12_same_bank`（只读并列）、`F1_P2R13_primary`（唯一 primary：EN_RRF_rerank_B100 − EN_RRF_B100）、`B0_P2R13_base_EN_RRF_B100`（base 复现/描述）、`S_P2R13_sensitivity`（posthoc）。**无 ZH rerank 臂**。
+- 模型冻结：`models/bge-reranker-base`（revision metadata `2cfc18c9415c912f9d8155881c133215df768a70`；config sha `289adf7ada1eb6b4afa7589a48a032d45a076cf2e46dcdb3b4cabc33be14f708`；model.safetensors sha `ced967c45fd1902eb92716c9ceeca7c95a936770ea9db611f5a841b926e33fbd`；tokenizer.json sha `9eb652ac4e40cc093272bbbe0f55d521cf67570060227109b5cdc20945a4489e`；tokenizer_config sha `a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b`）。
+- 只读资产：`p2r12_retrieval_raw.json` sha `7919b0d2b4a04e7957901cec5098724e85d976f22c5f58717d313fbab86dd61b`；`p2r12_retrieval_results.json` sha `4790823b5ba70ea8846796e61666ad57e2257dd7a0e37f8d126af10ba068a765`；`p2r10_bank.json` `310ee0b0…`；`p2r11_gold_units.json` `8d888976…`；`p2r11_queries_en.json` `899fee5b…`；`rag_p2_arxiv_ext_bge_b.db` `eb31ae65…`；`definitions_spec.md`/`metric_registry.md`/`definitions_v3.py`；输出仅 `p2r13_*`，不覆盖任何旧文件。
+
+## 2. 预检（fail-closed；运行前打印并落盘；任一失败 → Stop）
+- **C01 候选池（非自比）**：从 `p2r12_retrieval_raw.json` 的 `dense_en_top100`/`bm25_top100` 独立静态 RRF 重算 `EN_RRF_B100`，断言与 raw `EN_RRF_B100` 24/24 逐位一致（从 raw 复制后再比不算）；24×100 unique、ID∈[0,1240]；从 raw+gold 复算 P2R-12 EN 基臂全部已报值（all@5 6/24、all@10 16/24、candidate_all 24/24 等）一致；ZH 池只只读核对不进入本轮；protected 文件 hash 前后不变。
+- **C02 模型/离线**：设置 `os.environ["HF_HUB_OFFLINE"]="1"`、`["TRANSFORMERS_OFFLINE"]="1"`；`CrossEncoder(local path, device='cuda', local_files_only=True)` 加载；校验 config/model/tokenizer/tokenizer_config sha 与 revision 元数据；打印库版本/device；加载失败/OOM/hash 不符 → Stop。
+- **C03 截断（先于打分）**：用 reranker tokenizer 对全部 24×100 个 `(query_en, chunk body text)` pair 以该 CrossEncoder 的配对模板（含 special tokens；`truncation=False`）计 token 长度；报 `n_pairs=2400`、max/med/p95、`n_gt512`、`unique_chunks_gt512`、逐 query max；**`n_gt512>0` → Stop（不继续打分/报告）**；合成 >512 长文本负控必须计为 >512（否则测量 Bug → Stop）。记录 body text only（不含 heading）。
+- **C04 排序/permutation**：对每个 query，重排输出 `set(rerank_top100)==set(EN_RRF_B100)`、len=100、unique、id∈[0,1240]；top5/top10/top50 为同一重排列表前缀；candidate_all@100 / candidate recall / doc_coverage@100 与 base 完全相同（24/24）；否则 Stop。
+- **C05 重复评分/确定性**：完整流程重复运行两次（同 batch=32；第二次把每个 query 的候选输入顺序打乱后再打分，按原 chunk id 对齐排序；全部 24×100 pairs），报两次分数 `max_abs_diff`、NaN/Inf 数、top5 是否逐位一致；若 NaN/Inf 或 top5 不稳定或 max_abs_diff >1e-4 → Stop；记录预测 activation（CrossEncoder 默认，如 sigmoid）与饱和/并列数；另做负控：常数分数下 tie-break 必须严格 `(-score, chunk_id)`（小 chunk_id 先）且候选顺序打乱不改 top5；OOM 立即 Stop（不改 batch/精度/device）。
+- **C06 无操作/自检**：base 列表明细直接来自 raw 并复核；gold 48/48；bootstrap 同 seed 跨调用一致/换 seed 合成非零向量变化；LODO doc 43/topic 13 完整（n_rem 与 sign_flip/hit_zero）；报告标签/禁词扫描（注入坏样本必红；缺 `confirmatory_supported=0` 必红）；全部 registry contrast 存在（缺一或事后加臂必红）；指标 `definition_version/name/k/B` 齐全。
+
+## 3. 指标与统计（definitions v3 / stats v3.1；全部 exploratory_only）
+- Primary：`all_required_units@5;rerankB=100`（重排臂）vs `all_required_units@5;B=100`（base 臂），EN_RRF_rerank_B100 vs EN_RRF_B100。
+- Secondary：all@10、unit_recall_micro/macro@5（m=2 全 24，micro=macro，说明 48 units 非独立 n）、any@5、doc_represented@5、candidate_all@100（permutation 不变量，仅护栏）、candidate_unit_recall、doc_coverage@100（恒等）、`unit_first_rank@top50` 与 `unit_first_rank@top100` 分列（None 报数）、top5_unique_docs、repeat_slot_rate、gold_acceptable_slots、non_gold_doc_slots；**top5_set_churn** = |set(rerank_top5) \ set(base_top5)|（0–5，描述被替换槽数）；**top5_order_churn** = 两 top5 序列逐位不同的位置数；**unit rank changes** = 每 unit 在 base/rerank top100 中首次 rank 差（None 另报）；reranker 分数范围、distinct 分数数、并列数、activation 名/饱和情况。所有这些仅描述，不做因果中介检验。
+- 统计：n=24 描述性；2×2 a,b,c,d/b_queries/c_queries/tie/Δ/per_query_delta；`mcnemar_p=null`；query bootstrap B=5000 seed=20261241 `unclustered_display`（全零标 all_zero）；doc two-way pigeonhole（support 43 docs；W_A/W_B 各 43 次 iid 有放回；`Δ*=ΣW_A(A_q)W_B(B_q)d_q / ΣW_A(A_q)W_B(B_q)`，禁固定 /24；报 weighted_diff_pp/ci95_pp/frac_positive/zero_weight_draws/denom_min_med_max）；node single-weight；topic cluster（13）post-hoc；LODO doc 43/topic 13 范围/n_rem/sign_flip/hit_zero；discordant unique docs/doc components/topic components、effective_clusters<10 → exploratory_only；全部对比 `exploratory_only` 标签。
+- 敏感性（post-hoc，全报）：排除 shared-doc queries（10→n=14）、shared-chunk queries（8→n=16）、leave-one-shared-doc-out 5 个、leave-one-shared-chunk-pair-out 4 个、drop HQ10/QH21/both（23/23/22）；nearest-old 分层/排除：touch≥.85 (18)、not touch≥.85 (6)、both≥.85 (10)、not both≥.85 (14)、touch≥.90 (2)、not touch≥.90 (22)、exclude touch≥.85 (6)、exclude both≥.85 (14)、exclude touch≥.90 (22)、exclude both≥.80 (2)、exclude touch≥.80 (0，空式→不可评估)；逐 topic 13 行表；所有敏感性只描述、不替代 primary。
+- 全部结果附 same-bank/reuse 标签；不选 best、不改 threshold/候选/模型。
+
+## 4. Stop 线与不能说的话
+- Stop：C01–C06 任一失败；截断>0；模型 hash/离线/加载失败或 OOM；候选池≠100/permutation 失败；重复评分不稳定/NaN/Inf；gold/资产不符；受保护文件被改；任何事后改 reranker/max_length/batch/候选深度/查询/翻译/阈值；日志不完整/未记录偏离；任何需融合/权重/阈值/翻译改动的步骤。
+- 不能说的话：confirmatory/独立验证/对 P2R-11/P2R-12 的验证/可泛化；纯语言因果；**reranker 有效/提升/优于/显著/证明**（只可写“该固定池/配置下 all@5 的探索性点估计/描述性变化”）；把 candidate_all 恒等部分当 rerank 增益；把 all@5 当 answer accuracy；把 48 units 当独立 n；把 effective clusters/LODO/CI 当确认性；把旧结果翻案；选 best；`confirmatory_supported=0`。

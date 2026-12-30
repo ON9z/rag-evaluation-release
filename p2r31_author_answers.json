@@ -1,0 +1,185 @@
+{
+  "n": 20,
+  "answers": {
+    "P2R31C011": {
+      "pid": "P2R31C011",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇仅有检索与嵌入领域的宽泛重合，缺乏共同评价维度或可验证互补关系。"
+    },
+    "P2R31C001": {
+      "pid": "P2R31C001",
+      "usable": true,
+      "query": "Inspect 环境中的 oracle 评估器与证据携带评测框架衡量代理表现的核心依据有何不同？",
+      "answer": "oracle 评估器按多轮工具调用循环逐步报告成功，并可定位流水线中的具体失败步骤；证据携带评测框架把每次交付视为补丁与声明的配对，并将报告决策与补丁生成及支持结果的证据分开审查。前者关注代理执行步骤是否成功，后者关注完成声明是否可信及证据从何而来。",
+      "quote1": "deterministic oracle-based evaluator, reporting per-step success in the agentic loop",
+      "quote2": "separates the reporting decision from patch generation and from the evidence supporting each",
+      "note": ""
+    },
+    "P2R31C016": {
+      "pid": "P2R31C016",
+      "usable": true,
+      "query": "DNA 存储中的按链分组解码器所掌握的信息与 Beezy 恢复链顺序所依赖的信息有何不同？",
+      "answer": "按链分组的解码器额外获知哪些读段来自同一条链，但不知道各链的索引；Beezy 则利用负载序列特征和短头恢复链顺序，并把完整位置映射数字化保存，使短头不必随存储规模增长。前者依赖读段的分组归属，后者依赖序列特征、短头与数字位置映射。",
+      "quote1": "The grouped decoder also knows which reads come from the same strand",
+      "quote2": "uses payload sequence features and short headers to recover strand order",
+      "note": ""
+    },
+    "P2R31C005": {
+      "pid": "P2R31C005",
+      "usable": true,
+      "query": "OmniEnv360 与 RHCD 在利用模型注意力信号方面有何不同？",
+      "answer": "OmniEnv360 读取模型视频到文本的注意力并聚合到球面，从而得到发声对象掩码，再让对象音频支路只关注对应的视频 token；RHCD 根据查询条件引起的视觉注意力变化动态识别检索头，并在抑制这些头视觉读出的反事实分支中与正常解码对比。前者把注意力用于建立声画对象对应，后者用于筛选并强化有视觉证据支持的预测。",
+      "quote1": "We read the video-to-text attention of the model and aggregate it on the sphere",
+      "quote2": "a counterfactual branch that suppresses the visual readout of these heads",
+      "note": ""
+    },
+    "P2R31C006": {
+      "pid": "P2R31C006",
+      "usable": true,
+      "query": "CARE的自适应校准与高维高斯少样本检索中的信源权重选择在返回结果的取舍上有何不同？",
+      "answer": "CARE通过损失监测触发重校准，并在线重加权候选集预测器，在提供有限样本效用风险保证的同时追求紧凑推荐集；高维高斯少样本检索则显示，信源权重可能在估计上最优却损害检索精度，且随返回列表长度与竞争阈值而变，处于两个阈值之间时较小的权重反而优于两个输入。因此 CARE 侧重在风险保证下控制推荐集紧凑度，而少样本检索需在估计收益与竞争造成的检索精度损失之间取舍。",
+      "quote1": "promotes compact recommendation sets by dynamically reweighting candidate set predictors",
+      "quote2": "In between, that weight hurts retrieval, yet a smaller one beats both inputs.",
+      "note": ""
+    },
+    "P2R31C003": {
+      "pid": "P2R31C003",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究内容来源视觉标识与3D人-物交互重建，缺少共同比较维度或互补关系"
+    },
+    "P2R31C012": {
+      "pid": "P2R31C012",
+      "usable": true,
+      "query": "Sensemaker的层级能力模块化与经冻结仿射变换嫁接的LLM供体和受体在任务分工结构上有什么不同？",
+      "answer": "Sensemaker把MDocAQA分为任务层、能力层和工具层，由任务层智能体动态协调五个能力模块，每个模块实例化为配备专用工具的专门智能体；经冻结仿射变换嫁接的LLM则让供体先完成有意义的预处理，由受体接续问题并加入自身贡献，二者在单次前向中承担不同且任务必需的计算。前者体现为显式、可检查的层级化模块协调，后者体现为供体与受体在融合模型内部的计算接续。",
+      "quote1": "the task-layer agent dynamically coordinates these modules",
+      "quote2": "both contributed distinct, task-essential computations in one forward pass",
+      "note": ""
+    },
+    "P2R31C009": {
+      "pid": "P2R31C009",
+      "usable": true,
+      "query": "Audio-LLM的匹配重合成审计与Ref-AVS中的CATI反事实增强在诊断声学模态依赖的实验设计上有何不同？",
+      "answer": "匹配重合成审计并列比较纯文本、原始音频、保留韵律的重合成和压平音高与能量的重合成，并控制重合成伪影和标签顺序，以区分模型的口头解释与对声学干预的敏感性；CATI则隔离声源、干预音量等声学属性，再与匹配表达重组为反事实训练样本，配合MISA对齐声学表征与语言指令，并用C-Ref-AVSBench的Audio-Centric等子集诊断模态依赖。因此前者侧重以匹配干预核验解释，后者侧重以反事实数据和分项基准减少视觉—文本捷径。",
+      "quote1": "prosody-preserving resynthesis, and pitch- and energy-flattened resynthesis",
+      "quote2": "isolating sound sources, intervening on acoustic attributes (e.g., volume)",
+      "note": ""
+    },
+    "P2R31C010": {
+      "pid": "P2R31C010",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇为语言行间标注智能体，一篇为点云补全智能体，仅“智能体”主题泛重，缺少共同评价维度或互补事实。"
+    },
+    "P2R31C019": {
+      "pid": "P2R31C019",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇关注医学大模型遗忘与指令遵循评测，一篇研究高光谱与语义多对多关系，主题与任务无交集。"
+    },
+    "P2R31C014": {
+      "pid": "P2R31C014",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇压缩自回归视频扩散的KV缓存，一篇做双向神经视频编解码，任务与指标不同，仅视频泛主题重合。"
+    },
+    "P2R31C007": {
+      "pid": "P2R31C007",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇研究科学问答中的证据使用与CI方法，一篇评估复杂度预测的词元归因，仅AI评估泛主题重合。"
+    },
+    "P2R31C020": {
+      "pid": "P2R31C020",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇评测计算问答工具效应，一篇评估软件开发环境成熟度，缺乏共同评价维度。"
+    },
+    "P2R31C008": {
+      "pid": "P2R31C008",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇研究在线测试时参数适应，一篇学习费米子到量子比特映射，主题无实质关联。"
+    },
+    "P2R31C018": {
+      "pid": "P2R31C018",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "一篇提出AI文本检测审计框架，一篇检验代理基准验证器接受率，仅共享宽泛审计主题。"
+    },
+    "P2R31C004": {
+      "pid": "P2R31C004",
+      "usable": true,
+      "query": "Super-Mem与MemVista在确定记忆保留内容时分别采用什么机制？",
+      "answer": "两者都面对压缩记忆可能丢掉有用历史证据的问题。Super-Mem先融合重叠文本形成记忆单元，以不确定性感知的重叠分配把有歧义记忆保留在少量相关簇中，并通过受限簇整合保存上下文与证据，检索不足时再自适应补充；MemVista则把应保留哪些历史区分作为记忆分面，从推荐错误中学习这些分面，用其配置证据抽取与画像合成，而推荐提示不接收分面。",
+      "quote1": "Super-Mem first fuses overlapping text regions into coherent memory units.",
+      "quote2": "We introduce MemVista to learn memory facets automatically from recommendation errors.",
+      "note": ""
+    },
+    "P2R31C017": {
+      "pid": "P2R31C017",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别涉及推荐标识符量化与自动驾驶几何表征，仅有宽泛表征主题，缺乏共同评价问题或可验证关系"
+    },
+    "P2R31C015": {
+      "pid": "P2R31C015",
+      "usable": false,
+      "query": "",
+      "answer": "",
+      "quote1": "",
+      "quote2": "",
+      "note": "两篇分别研究智能体长时记忆检索与人机复核分配，研究对象和评价维度均无交集"
+    },
+    "P2R31C013": {
+      "pid": "P2R31C013",
+      "usable": true,
+      "query": "GridOPA与A-GRC各自要核验的关键问题有什么不同？",
+      "answer": "GridOPA在探索候选电气与控制修改后，核验潮流、模态阻尼和时域稳定等电力系统运行要求是否满足；A-GRC则通过主动视觉证据探针暴露错误先验，并将其转化为可测量的几何违背，以识别冻结视觉语言模型的静默定位失效。两者分别针对运行稳定约束和视觉定位证据可靠性。",
+      "quote1": "verifies whether power-flow, modal-damping, and time-domain stability requirements",
+      "quote2": "expose erroneous priors as measurable geometric violations",
+      "note": ""
+    },
+    "P2R31C002": {
+      "pid": "P2R31C002",
+      "usable": true,
+      "query": "视觉语言模型处理机器人顺序取物指令与语言模型规划需区分国家的人形机器人礼仪动作时，各自会呈现怎样的选择倾向？",
+      "answer": "视觉语言模型在含先后顺序的机器人取物指令中倾向标记紧随“select”的对象，而不是按指令顺序稳定区分两个目标；语言模型在人形机器人礼仪规划中则有92%的场景对全部75个国家选择同一动作，表现出忽视国家差异的默认倾向。",
+      "quote1": "they tend to mark the object that follows \"select\"",
+      "quote2": "In 92% of the scenes, a model selects the same action for all 75 countries",
+      "note": ""
+    }
+  }
+}

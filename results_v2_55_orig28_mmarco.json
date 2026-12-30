@@ -1,0 +1,2412 @@
+{
+  "dense": {
+    "metrics": {
+      "name": "dense",
+      "n": 28,
+      "doc_hit@1": 50.0,
+      "doc_hit@5": 78.57,
+      "doc_hit@10": 89.29,
+      "mrr@10": 0.6226,
+      "keyword_in_topk@1": 42.86,
+      "keyword_in_topk@5": 67.86,
+      "latency_ms": 1.1
+    },
+    "details": [
+      {
+        "id": "q01",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 4,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5726,
+          4419,
+          2241,
+          4405,
+          1682
+        ],
+        "top5_docs": [
+          "finagent/README.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/README.md"
+      },
+      {
+        "id": "q02",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 4,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5726,
+          4419,
+          3199,
+          5719,
+          1922
+        ],
+        "top5_docs": [
+          "finagent/README.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md"
+        ],
+        "top1_chunk": "finagent/README.md"
+      },
+      {
+        "id": "q03",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4409,
+          5739,
+          589,
+          264,
+          5740
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q04",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4361,
+          4405,
+          4364,
+          4363,
+          4798
+        ],
+        "top5_docs": [
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/ARCHITECTURE.md"
+      },
+      {
+        "id": "q05",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          421,
+          4375,
+          4357,
+          448,
+          4387
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/README.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-framework-20261212.md"
+      },
+      {
+        "id": "q06",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4787,
+          4776,
+          4773,
+          5767,
+          4387
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/thesis/requirements-trace.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q07",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4809,
+          4808,
+          4810,
+          4811,
+          4773
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q08",
+        "gold_doc": "finagent/docs/mc4-face-register-20261210.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          0,
+          3,
+          4678,
+          2,
+          1167
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-face-register-20261210.md",
+          "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md",
+          "finagent/docs/mc4-pit-calibre-map-20261216.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-face-register-20261210.md"
+      },
+      {
+        "id": "q09",
+        "gold_doc": "finagent/docs/mc4-capability-matrix.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          3268,
+          3271,
+          10,
+          3148,
+          3273
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-capability-matrix.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q10",
+        "gold_doc": "finagent/docs/adaptation-path-decision-20261130.md",
+        "first_gold_rank": 0,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          1800,
+          1197,
+          2699,
+          2861,
+          3130
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-anatomy-r-20261212.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q11",
+        "gold_doc": "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+        "first_gold_rank": 8,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          296,
+          232,
+          397,
+          246,
+          490
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/mc4-dirty-data-report-20261217.md",
+          "finagent/docs/mc4-local-model-training-plan.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-round-20261213.md"
+      },
+      {
+        "id": "q12",
+        "gold_doc": "finagent/docs/mc4-distill-e2e-20261215.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          68,
+          69,
+          71,
+          1987,
+          1986
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-local-model-training-plan.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-distill-e2e-20261215.md"
+      },
+      {
+        "id": "q13",
+        "gold_doc": "finagent/docs/anatomy-verdict-20261212.md",
+        "first_gold_rank": 0,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          2457,
+          2793,
+          275,
+          3088,
+          3090
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q14",
+        "gold_doc": "finagent/docs/mc4-anatomy-r-20261212.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          305,
+          314,
+          310,
+          3452,
+          1741
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-anatomy-r-20261212.md"
+      },
+      {
+        "id": "q15",
+        "gold_doc": "finagent/docs/mc4-surpass-round-20261213.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          276,
+          3691,
+          275,
+          296,
+          294
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-round-20261213.md"
+      },
+      {
+        "id": "q16",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5758,
+          5759,
+          5762,
+          5760,
+          5805
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/README.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q17",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5758,
+          5762,
+          5759,
+          5760,
+          5767
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q18",
+        "gold_doc": "futures_thesis/FINAL_README.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5788,
+          5792,
+          5805,
+          5776,
+          4439
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/allocation-backtest-report.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q19",
+        "gold_doc": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4605,
+          4606,
+          5769,
+          4675,
+          4227
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md"
+      },
+      {
+        "id": "q20",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4692,
+          4634,
+          4691,
+          4593,
+          4532
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/pead-result-20261002.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-STRATEGY-20261014.md"
+      },
+      {
+        "id": "q21",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 8,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4701,
+          4697,
+          4694,
+          5781,
+          4434
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/allocation-engine-riskbudget.md",
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-STRATEGY-20261014.md"
+      },
+      {
+        "id": "q22",
+        "gold_doc": "finagent/docs/allocation-engine-riskbudget.md",
+        "first_gold_rank": 3,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4440,
+          4379,
+          4429,
+          5544,
+          4437
+        ],
+        "top5_docs": [
+          "finagent/docs/allocation-backtest-report.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/allocation-engine-riskbudget.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md"
+        ],
+        "top1_chunk": "finagent/docs/allocation-backtest-report.md"
+      },
+      {
+        "id": "q23",
+        "gold_doc": "finagent/docs/pead-result-20261002.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4546,
+          4647,
+          4509,
+          4205,
+          1576
+        ],
+        "top5_docs": [
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-ROUNDTRIPS-20261014.md"
+        ],
+        "top1_chunk": "finagent/docs/pead-result-20261002.md"
+      },
+      {
+        "id": "q24",
+        "gold_doc": "factor-falsification/README.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5734,
+          271,
+          5733,
+          4452,
+          252
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/mc4-conclusion-ledger-20261214.md",
+          "finagent/docs/mc4-audit-20261214.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q25",
+        "gold_doc": "factor-falsification/validation-standard.md",
+        "first_gold_rank": 0,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5740,
+          259,
+          5733,
+          3318,
+          3308
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q26",
+        "gold_doc": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+        "first_gold_rank": 4,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4299,
+          5640,
+          1581,
+          4304,
+          4719
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "futures_thesis/thesis_paper.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-experiment-ledger-20261027.md"
+      },
+      {
+        "id": "q27",
+        "gold_doc": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5465,
+          5466,
+          1550,
+          917,
+          5463
+        ],
+        "top5_docs": [
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+      },
+      {
+        "id": "q28",
+        "gold_doc": "finagent/docs/benchmark-20261209.md",
+        "first_gold_rank": 10,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4815,
+          4819,
+          4386,
+          4776,
+          4387
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/README.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      }
+    ]
+  },
+  "bm25": {
+    "metrics": {
+      "name": "bm25",
+      "n": 28,
+      "doc_hit@1": 67.86,
+      "doc_hit@5": 96.43,
+      "doc_hit@10": 100.0,
+      "mrr@10": 0.7929,
+      "keyword_in_topk@1": 53.57,
+      "keyword_in_topk@5": 75.0,
+      "latency_ms": 15.3
+    },
+    "details": [
+      {
+        "id": "q01",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4405,
+          4414,
+          4407,
+          5726,
+          5719
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "finagent/README.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/ARCHITECTURE.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q02",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4407,
+          5726,
+          4414,
+          4405,
+          1764
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "finagent/README.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-local-model-training-plan.md",
+          "finagent/docs/benchmark-20261209.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q03",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4409,
+          5737,
+          4408,
+          4416,
+          4415
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "factor-falsification/README.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/README.md",
+          "factor-falsification/validation-standard.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q04",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4405,
+          4357,
+          887,
+          4365,
+          1284
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q05",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4357,
+          4375,
+          440,
+          488,
+          499
+        ],
+        "top5_docs": [
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-local-model-training-plan.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/ARCHITECTURE.md"
+      },
+      {
+        "id": "q06",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4774,
+          4776,
+          4785,
+          4787,
+          5763
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/README.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q07",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4820,
+          4821,
+          4811,
+          4784,
+          4808
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/README.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q08",
+        "gold_doc": "finagent/docs/mc4-face-register-20261210.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          0,
+          334,
+          965,
+          152,
+          4292
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-face-register-20261210.md",
+          "finagent/docs/mc4-audit-20261214.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-face-register-20261210.md"
+      },
+      {
+        "id": "q09",
+        "gold_doc": "finagent/docs/mc4-capability-matrix.md",
+        "first_gold_rank": 3,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5621,
+          4725,
+          10,
+          423,
+          582
+        ],
+        "top5_docs": [
+          "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "finagent/docs/mc4-capability-matrix.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md"
+        ],
+        "top1_chunk": "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md"
+      },
+      {
+        "id": "q10",
+        "gold_doc": "finagent/docs/adaptation-path-decision-20261130.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          23,
+          775,
+          1013,
+          2486,
+          4784
+        ],
+        "top5_docs": [
+          "finagent/docs/adaptation-path-decision-20261130.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+        ],
+        "top1_chunk": "finagent/docs/adaptation-path-decision-20261130.md"
+      },
+      {
+        "id": "q11",
+        "gold_doc": "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          246,
+          41,
+          39,
+          38,
+          31
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-dirty-data-report-20261217.md",
+          "finagent/docs/mc4-face-register-20261210.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-distill-training-framework-20261215.md"
+      },
+      {
+        "id": "q12",
+        "gold_doc": "finagent/docs/mc4-distill-e2e-20261215.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          68,
+          69,
+          64,
+          488,
+          499
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-local-model-training-plan.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-distill-e2e-20261215.md"
+      },
+      {
+        "id": "q13",
+        "gold_doc": "finagent/docs/anatomy-verdict-20261212.md",
+        "first_gold_rank": 6,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          310,
+          308,
+          304,
+          317,
+          321
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-anatomy-r-20261212.md"
+      },
+      {
+        "id": "q14",
+        "gold_doc": "finagent/docs/mc4-anatomy-r-20261212.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          305,
+          314,
+          956,
+          1832,
+          307
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/adaptation-path-decision-20261130.md",
+          "finagent/docs/pead-result-20261002.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-anatomy-r-20261212.md"
+      },
+      {
+        "id": "q15",
+        "gold_doc": "finagent/docs/mc4-surpass-round-20261213.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          275,
+          287,
+          281,
+          296,
+          1800
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-framework-20261212.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-round-20261213.md"
+      },
+      {
+        "id": "q16",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5758,
+          5759,
+          5762,
+          5805,
+          5763
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/thesis/FinAgent_thesis.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q17",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5758,
+          5759,
+          5762,
+          5763,
+          4405
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "futures_thesis/FINAL_README.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q18",
+        "gold_doc": "futures_thesis/FINAL_README.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5758,
+          5805,
+          5759,
+          5798,
+          5764
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/thesis/FinAgent_thesis.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q19",
+        "gold_doc": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4605,
+          4603,
+          4624,
+          4616,
+          4607
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md"
+      },
+      {
+        "id": "q20",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4634,
+          4692,
+          4691,
+          4614,
+          4615
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md"
+      },
+      {
+        "id": "q21",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4634,
+          4697,
+          4698,
+          775,
+          4784
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md"
+      },
+      {
+        "id": "q22",
+        "gold_doc": "finagent/docs/allocation-engine-riskbudget.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4440,
+          4439,
+          4437,
+          4435,
+          272
+        ],
+        "top5_docs": [
+          "finagent/docs/allocation-backtest-report.md",
+          "finagent/docs/allocation-engine-riskbudget.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "futures_thesis/thesis_paper.md"
+        ],
+        "top1_chunk": "finagent/docs/allocation-backtest-report.md"
+      },
+      {
+        "id": "q23",
+        "gold_doc": "finagent/docs/pead-result-20261002.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4449,
+          4453,
+          4468,
+          4469,
+          4511
+        ],
+        "top5_docs": [
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/ARCHITECTURE.md"
+        ],
+        "top1_chunk": "finagent/docs/pead-result-20261002.md"
+      },
+      {
+        "id": "q24",
+        "gold_doc": "factor-falsification/README.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5734,
+          5733,
+          5737,
+          251,
+          256
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "factor-falsification/validation-standard.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "futures_thesis/thesis_paper.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q25",
+        "gold_doc": "factor-falsification/validation-standard.md",
+        "first_gold_rank": 4,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5743,
+          5786,
+          5784,
+          256,
+          5758
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "factor-falsification/validation-standard.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q26",
+        "gold_doc": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+        "first_gold_rank": 5,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          1581,
+          2613,
+          3399,
+          4829,
+          3491
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q27",
+        "gold_doc": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5496,
+          4784,
+          5495,
+          4861,
+          1581
+        ],
+        "top5_docs": [
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-framework-20261212.md"
+        ],
+        "top1_chunk": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+      },
+      {
+        "id": "q28",
+        "gold_doc": "finagent/docs/benchmark-20261209.md",
+        "first_gold_rank": 4,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4784,
+          4861,
+          4864,
+          4802,
+          4787
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/README.md",
+          "finagent/docs/benchmark-20261209.md",
+          "futures_thesis/thesis_paper.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      }
+    ]
+  },
+  "hybrid_rrf": {
+    "metrics": {
+      "name": "hybrid_rrf",
+      "n": 28,
+      "doc_hit@1": 60.71,
+      "doc_hit@5": 89.29,
+      "doc_hit@10": 100.0,
+      "mrr@10": 0.7485,
+      "keyword_in_topk@1": 42.86,
+      "keyword_in_topk@5": 71.43,
+      "latency_ms": 16.3
+    },
+    "details": [
+      {
+        "id": "q01",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4405,
+          5726,
+          4419,
+          5719,
+          4414
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "finagent/README.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q02",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 3,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5726,
+          3199,
+          4405,
+          4419,
+          1764
+        ],
+        "top5_docs": [
+          "finagent/README.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md"
+        ],
+        "top1_chunk": "finagent/README.md"
+      },
+      {
+        "id": "q03",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4409,
+          4405,
+          4415,
+          5733,
+          5737
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/benchmark-20261209.md",
+          "factor-falsification/README.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-true-test-20261212.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q04",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4405,
+          4365,
+          4357,
+          4363,
+          5724
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/README.md",
+          "finagent/docs/thesis/README.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q05",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4357,
+          4375,
+          4798,
+          1914,
+          4793
+        ],
+        "top5_docs": [
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "top1_chunk": "finagent/docs/ARCHITECTURE.md"
+      },
+      {
+        "id": "q06",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4776,
+          4787,
+          4785,
+          5767,
+          5760
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/README.md",
+          "finagent/docs/thesis/requirements-trace.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q07",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4808,
+          4811,
+          4787,
+          5767,
+          4821
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/README.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q08",
+        "gold_doc": "finagent/docs/mc4-face-register-20261210.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          0,
+          334,
+          583,
+          335,
+          3
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-face-register-20261210.md",
+          "finagent/docs/mc4-audit-20261214.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-face-register-20261210.md"
+      },
+      {
+        "id": "q09",
+        "gold_doc": "finagent/docs/mc4-capability-matrix.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          10,
+          5621,
+          9,
+          438,
+          4415
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-capability-matrix.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-capability-matrix.md"
+      },
+      {
+        "id": "q10",
+        "gold_doc": "finagent/docs/adaptation-path-decision-20261130.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          3684,
+          3686,
+          2861,
+          2683,
+          23
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/adaptation-path-decision-20261130.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q11",
+        "gold_doc": "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          246,
+          41,
+          232,
+          397,
+          121
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+          "finagent/docs/mc4-dirty-data-report-20261217.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-distill-training-framework-20261215.md"
+      },
+      {
+        "id": "q12",
+        "gold_doc": "finagent/docs/mc4-distill-e2e-20261215.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          68,
+          69,
+          64,
+          71,
+          70
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-local-model-training-plan.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-distill-e2e-20261215.md"
+      },
+      {
+        "id": "q13",
+        "gold_doc": "finagent/docs/anatomy-verdict-20261212.md",
+        "first_gold_rank": 8,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          1947,
+          310,
+          2457,
+          308,
+          2793
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q14",
+        "gold_doc": "finagent/docs/mc4-anatomy-r-20261212.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          305,
+          314,
+          310,
+          959,
+          3555
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-anatomy-r-20261212.md"
+      },
+      {
+        "id": "q15",
+        "gold_doc": "finagent/docs/mc4-surpass-round-20261213.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          275,
+          296,
+          276,
+          281,
+          1800
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-round-20261213.md"
+      },
+      {
+        "id": "q16",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5758,
+          5759,
+          5762,
+          5805,
+          5767
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/beta-guide.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q17",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5758,
+          5759,
+          5762,
+          5763,
+          4405
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q18",
+        "gold_doc": "futures_thesis/FINAL_README.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5805,
+          5758,
+          5788,
+          5791,
+          5782
+        ],
+        "top5_docs": [
+          "futures_thesis/FINAL_README.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/allocation-backtest-report.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md"
+        ],
+        "top1_chunk": "futures_thesis/FINAL_README.md"
+      },
+      {
+        "id": "q19",
+        "gold_doc": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4605,
+          4606,
+          4615,
+          4616,
+          4657
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md"
+      },
+      {
+        "id": "q20",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4634,
+          4692,
+          4691,
+          4635,
+          4702
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/pead-result-20261002.md",
+          "futures_thesis/thesis_paper.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md"
+      },
+      {
+        "id": "q21",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4697,
+          4701,
+          4634,
+          4698,
+          4700
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/allocation-backtest-report.md",
+          "finagent/docs/futures-cup-ROUNDTRIPS-20261014.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-STRATEGY-20261014.md"
+      },
+      {
+        "id": "q22",
+        "gold_doc": "finagent/docs/allocation-engine-riskbudget.md",
+        "first_gold_rank": 3,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4440,
+          4437,
+          4693,
+          4429,
+          4790
+        ],
+        "top5_docs": [
+          "finagent/docs/allocation-backtest-report.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/allocation-engine-riskbudget.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "factor-falsification/validation-standard.md"
+        ],
+        "top1_chunk": "finagent/docs/allocation-backtest-report.md"
+      },
+      {
+        "id": "q23",
+        "gold_doc": "finagent/docs/pead-result-20261002.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4509,
+          4510,
+          4453,
+          4451,
+          4469
+        ],
+        "top5_docs": [
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-ROUNDTRIPS-20261014.md"
+        ],
+        "top1_chunk": "finagent/docs/pead-result-20261002.md"
+      },
+      {
+        "id": "q24",
+        "gold_doc": "factor-falsification/README.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5734,
+          5733,
+          271,
+          5737,
+          252
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "factor-falsification/validation-standard.md",
+          "finagent/docs/mc4-conclusion-ledger-20261214.md",
+          "finagent/docs/pead-result-20261002.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q25",
+        "gold_doc": "factor-falsification/validation-standard.md",
+        "first_gold_rank": 6,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5733,
+          5743,
+          271,
+          251,
+          2574
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q26",
+        "gold_doc": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+        "first_gold_rank": 3,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          1581,
+          5640,
+          4719,
+          5758,
+          4773
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/thesis/FinAgent_thesis.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q27",
+        "gold_doc": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          3225,
+          5465,
+          5496,
+          4784,
+          5466
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/mc4-framework-20261212.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+      },
+      {
+        "id": "q28",
+        "gold_doc": "finagent/docs/benchmark-20261209.md",
+        "first_gold_rank": 6,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4787,
+          4861,
+          4798,
+          5724,
+          4784
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/README.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/thesis/requirements-trace.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      }
+    ]
+  },
+  "hybrid_rerank": {
+    "metrics": {
+      "name": "hybrid_rerank",
+      "n": 28,
+      "doc_hit@1": 71.43,
+      "doc_hit@5": 96.43,
+      "doc_hit@10": 100.0,
+      "mrr@10": 0.8196,
+      "keyword_in_topk@1": 67.86,
+      "keyword_in_topk@5": 89.29,
+      "latency_ms": 2460.3
+    },
+    "details": [
+      {
+        "id": "q01",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5726,
+          4414,
+          4407,
+          5725,
+          4405
+        ],
+        "top5_docs": [
+          "finagent/README.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/thesis/FinAgent_thesis.md"
+        ],
+        "top1_chunk": "finagent/README.md"
+      },
+      {
+        "id": "q02",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5726,
+          4414,
+          4419,
+          4405,
+          4415
+        ],
+        "top5_docs": [
+          "finagent/README.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/docs/benchmark-20261209.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+        ],
+        "top1_chunk": "finagent/README.md"
+      },
+      {
+        "id": "q03",
+        "gold_doc": "finagent/docs/beta-guide.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4409,
+          5737,
+          4408,
+          5739,
+          5733
+        ],
+        "top5_docs": [
+          "finagent/docs/beta-guide.md",
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/benchmark-20261209.md",
+          "futures_thesis/thesis_paper.md"
+        ],
+        "top1_chunk": "finagent/docs/beta-guide.md"
+      },
+      {
+        "id": "q04",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4357,
+          4405,
+          4361,
+          5711,
+          4783
+        ],
+        "top5_docs": [
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/beta-guide.md",
+          "finagent/README.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/benchmark-20261209.md"
+        ],
+        "top1_chunk": "finagent/docs/ARCHITECTURE.md"
+      },
+      {
+        "id": "q05",
+        "gold_doc": "finagent/docs/ARCHITECTURE.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4375,
+          4357,
+          421,
+          3683,
+          756
+        ],
+        "top5_docs": [
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md"
+        ],
+        "top1_chunk": "finagent/docs/ARCHITECTURE.md"
+      },
+      {
+        "id": "q06",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4774,
+          4787,
+          4800,
+          4876,
+          4864
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/requirements-trace.md",
+          "finagent/docs/thesis/prereg.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/ARCHITECTURE.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q07",
+        "gold_doc": "finagent/docs/thesis/FinAgent_thesis.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4811,
+          4815,
+          4819,
+          4820,
+          5789
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      },
+      {
+        "id": "q08",
+        "gold_doc": "finagent/docs/mc4-face-register-20261210.md",
+        "first_gold_rank": 4,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          335,
+          583,
+          3246,
+          0,
+          4184
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-audit-20261214.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-face-register-20261210.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-audit-20261214.md"
+      },
+      {
+        "id": "q09",
+        "gold_doc": "finagent/docs/mc4-capability-matrix.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4725,
+          9,
+          360,
+          10,
+          5621
+        ],
+        "top5_docs": [
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "finagent/docs/mc4-capability-matrix.md",
+          "finagent/docs/mc4-master-index-20261216.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/FACES-COVERAGE-MATRIX-20261101.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md"
+        ],
+        "top1_chunk": "finagent/docs/llm-lifecycle-marathon-20261028.md"
+      },
+      {
+        "id": "q10",
+        "gold_doc": "finagent/docs/adaptation-path-decision-20261130.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          23,
+          2861,
+          1197,
+          3352,
+          4
+        ],
+        "top5_docs": [
+          "finagent/docs/adaptation-path-decision-20261130.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-face-register-20261210.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md"
+        ],
+        "top1_chunk": "finagent/docs/adaptation-path-decision-20261130.md"
+      },
+      {
+        "id": "q11",
+        "gold_doc": "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          41,
+          39,
+          246,
+          145,
+          32
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-data-pipeline-sources-20261217.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-dirty-data-report-20261217.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-data-pipeline-sources-20261217.md"
+      },
+      {
+        "id": "q12",
+        "gold_doc": "finagent/docs/mc4-distill-e2e-20261215.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          68,
+          69,
+          64,
+          71,
+          70
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-distill-e2e-20261215.md",
+          "finagent/docs/mc4-master-index-20261216.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-local-model-training-plan.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-distill-e2e-20261215.md"
+      },
+      {
+        "id": "q13",
+        "gold_doc": "finagent/docs/anatomy-verdict-20261212.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4422,
+          2839,
+          3090,
+          837,
+          321
+        ],
+        "top5_docs": [
+          "finagent/docs/anatomy-verdict-20261212.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-surpass-round-20261213.md"
+        ],
+        "top1_chunk": "finagent/docs/anatomy-verdict-20261212.md"
+      },
+      {
+        "id": "q14",
+        "gold_doc": "finagent/docs/mc4-anatomy-r-20261212.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          305,
+          314,
+          307,
+          310,
+          1982
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-anatomy-r-20261212.md",
+          "finagent/docs/mc4-anatomy-causal-20261209.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/mc4-distill-e2e-20261215.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-anatomy-r-20261212.md"
+      },
+      {
+        "id": "q15",
+        "gold_doc": "finagent/docs/mc4-surpass-round-20261213.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          281,
+          275,
+          287,
+          276,
+          277
+        ],
+        "top5_docs": [
+          "finagent/docs/mc4-surpass-round-20261213.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md"
+        ],
+        "top1_chunk": "finagent/docs/mc4-surpass-round-20261213.md"
+      },
+      {
+        "id": "q16",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          5758,
+          5805,
+          5759,
+          5762,
+          5798
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q17",
+        "gold_doc": "futures_thesis/thesis_paper.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5758,
+          5762,
+          5759,
+          5805,
+          5763
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/mc4-selection-definition-audit-20261212.md",
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/ARCHITECTURE.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q18",
+        "gold_doc": "futures_thesis/FINAL_README.md",
+        "first_gold_rank": 2,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5758,
+          5805,
+          5798,
+          5791,
+          5788
+        ],
+        "top5_docs": [
+          "futures_thesis/thesis_paper.md",
+          "futures_thesis/FINAL_README.md",
+          "finagent/docs/mc4-distill-training-framework-20261215.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/allocation-engine-riskbudget.md"
+        ],
+        "top1_chunk": "futures_thesis/thesis_paper.md"
+      },
+      {
+        "id": "q19",
+        "gold_doc": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4605,
+          4603,
+          4616,
+          4607,
+          4626
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/pead-result-20261002.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md"
+      },
+      {
+        "id": "q20",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4634,
+          4692,
+          4615,
+          4691,
+          4660
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/futures-cup-STATE-OF-LINE-20261016.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md"
+      },
+      {
+        "id": "q21",
+        "gold_doc": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4634,
+          4697,
+          4698,
+          4621,
+          4702
+        ],
+        "top5_docs": [
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md",
+          "finagent/docs/futures-cup-STRATEGY-20261014.md",
+          "finagent/docs/futures-cup-RESULT-SUMMARY-20261013.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md"
+      },
+      {
+        "id": "q22",
+        "gold_doc": "finagent/docs/allocation-engine-riskbudget.md",
+        "first_gold_rank": 3,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4440,
+          4439,
+          5758,
+          4432,
+          4437
+        ],
+        "top5_docs": [
+          "finagent/docs/allocation-backtest-report.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/allocation-engine-riskbudget.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "finagent/docs/futures-cup-RESEARCH-ESSENCE-20261014.md"
+        ],
+        "top1_chunk": "finagent/docs/allocation-backtest-report.md"
+      },
+      {
+        "id": "q23",
+        "gold_doc": "finagent/docs/pead-result-20261002.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          4453,
+          4509,
+          4451,
+          4469,
+          4464
+        ],
+        "top5_docs": [
+          "finagent/docs/pead-result-20261002.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/mc4-framework-20261212.md",
+          "finagent/docs/mc4-pit-calibre-map-20261216.md"
+        ],
+        "top1_chunk": "finagent/docs/pead-result-20261002.md"
+      },
+      {
+        "id": "q24",
+        "gold_doc": "factor-falsification/README.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5734,
+          5733,
+          5737,
+          271,
+          251
+        ],
+        "top5_docs": [
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "factor-falsification/validation-standard.md",
+          "finagent/docs/ARCHITECTURE.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "factor-falsification/README.md"
+      },
+      {
+        "id": "q25",
+        "gold_doc": "factor-falsification/validation-standard.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5753,
+          5743,
+          256,
+          5786,
+          3742
+        ],
+        "top5_docs": [
+          "factor-falsification/validation-standard.md",
+          "factor-falsification/README.md",
+          "finagent/docs/mc4-true-test-20261212.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md"
+        ],
+        "top1_chunk": "factor-falsification/validation-standard.md"
+      },
+      {
+        "id": "q26",
+        "gold_doc": "finagent/docs/llm-lifecycle-marathon-20261028.md",
+        "first_gold_rank": 6,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5704,
+          5640,
+          1581,
+          4299,
+          4902
+        ],
+        "top5_docs": [
+          "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/mc4-experiment-ledger-20261027.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md",
+          "finagent/docs/thesis/FinAgent_thesis.md"
+        ],
+        "top1_chunk": "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md"
+      },
+      {
+        "id": "q27",
+        "gold_doc": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+        "first_gold_rank": 1,
+        "keyword_in_top5": true,
+        "top5_ids": [
+          5465,
+          5463,
+          5640,
+          4766,
+          1581
+        ],
+        "top5_docs": [
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/LIFECYCLE-FACES.md",
+          "finagent/docs/llm-lifecycle-marathon-20261028.md",
+          "finagent/docs/mc4-surpass-teacher-caliber-20261019.md",
+          "finagent/docs/llm-lifecycle-paper-20261029/PAPER-DRAFT.md"
+        ],
+        "top1_chunk": "finagent/docs/llm-lifecycle-paper-20261029/PAPER-STATUS-20261031.md"
+      },
+      {
+        "id": "q28",
+        "gold_doc": "finagent/docs/benchmark-20261209.md",
+        "first_gold_rank": 5,
+        "keyword_in_top5": false,
+        "top5_ids": [
+          4830,
+          4876,
+          4840,
+          5782,
+          4798
+        ],
+        "top5_docs": [
+          "finagent/docs/thesis/FinAgent_thesis.md",
+          "finagent/docs/thesis/requirements-trace.md",
+          "futures_thesis/thesis_paper.md",
+          "finagent/docs/thesis/prereg.md",
+          "finagent/docs/benchmark-20261209.md"
+        ],
+        "top1_chunk": "finagent/docs/thesis/FinAgent_thesis.md"
+      }
+    ]
+  }
+}

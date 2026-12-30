@@ -1,0 +1,122 @@
+{
+  "n": 13,
+  "answers": {
+    "P2R28C001": {
+      "pid": "P2R28C001",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "Query为单一自然问句，要求综合两篇论文关于低数据视觉学习中模型自由度约束必要性的不同证据；回答需两篇内容，query未泄漏答案，两文存在真实可比较关系，两条quote均逐字来自对应文本并支撑回答。"
+    },
+    "P2R28C003": {
+      "pid": "P2R28C003",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "Query询问固定搜索预算下两个系统所处理不确定性来源的差异，需两篇共同回答；问题未泄漏答案，两文均涉及固定搜索预算下的不确定性，quote逐字对应并支撑用户意图歧义与答案翻转风险的区别。"
+    },
+    "P2R28C006": {
+      "pid": "P2R28C006",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "Query为单一自然问句，比较两类系统限制代理行动范围的控制机制，回答必须涵盖两篇；未泄漏答案，两文确有代理行为边界与安全控制的可比较关系，两条quote均逐字来自文本并支撑回答。"
+    },
+    "P2R28C008": {
+      "pid": "P2R28C008",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "Query询问两种广告图像生成方法利用点击表现信号的差异，需两篇共同回答；问题未泄漏具体答案，两文存在真实可比较关系，quote1和quote2逐字对应并支撑直接CTR反馈与CTR排序转奖励的对比。"
+    },
+    "P2R28C009": {
+      "pid": "P2R28C009",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "Query比较CodeVFX与Code2Pref将可执行程序表示用于生成流程时的目标差异，需综合两篇；未泄漏答案，两文确有程序化表示与视觉生成的可比较关系，两条quote均逐字来自对应文本并支撑各自目标。"
+    },
+    "P2R28C010": {
+      "pid": "P2R28C010",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query是单一自然问句，要求分别说明两篇审计工作的机制，两篇均为必需；未泄漏答案，二者在建立审计结论可信度方面具有真实可比性，两条quote均逐字来自对应文本并支撑answer。"
+    },
+    "P2R28C011": {
+      "pid": "P2R28C011",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query询问ESPOT与DGA训练优化策略差异，是单一自然问句且需两篇共同回答；未泄漏结论，两者同属基于能量函数的对齐训练策略，具有可比性；quote1和quote2均逐字引用并支撑核心差异。"
+    },
+    "P2R28C013": {
+      "pid": "P2R28C013",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query要求比较两类架构相对于指令或提示控制的共同结论，表述为单一自然问句且需两篇证据；未泄漏具体结论，二者均比较强制/可执行规则与较弱控制方式；两条quote逐字来自对应文本并支撑answer。"
+    },
+    "P2R28C014": {
+      "pid": "P2R28C014",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query询问两系统在运行表现与计算资源代价关系上的不同，是单一自然问句，须结合两篇回答；未泄漏答案，二者均提供性能吞吐/准确率与延迟、成本或资源压力之间的比较；quote1与quote2均逐字来自对应文本并支撑answer的核心对比。"
+    },
+    "P2R28C015": {
+      "pid": "P2R28C015",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query询问GIFGen-Bench与variety debt在评价指标和质量属性关系上的共同发现，是单一自然问句且两篇均必需；未泄漏具体结论，两者都揭示常规指标遗漏运动控制或多样性等关键质量维度；两条quote逐字来自对应文本并直接支撑answer。"
+    },
+    "P2R28C016": {
+      "pid": "P2R28C016",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，要求比较两篇论文中利用目标模型KV缓存的不同机制；回答需两篇内容，未泄漏答案；两文均涉及长上下文并行投机解码且可比较；两条quote逐字来自对应文本并分别支撑LEND与DSparse的机制描述。"
+    },
+    "P2R28C019": {
+      "pid": "P2R28C019",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，比较两类链接价值判别方式；回答必须结合两文，query未泄漏具体答案；两文均讨论网页链接的相关性或价值判断，具有真实可比关系；两条quote均逐字出自对应文本并支撑answer中的差异。"
+    },
+    "P2R28C020": {
+      "pid": "P2R28C020",
+      "verdict": "PASS",
+      "both_required": true,
+      "no_leak": true,
+      "relation_real": true,
+      "quotes_support": true,
+      "reason": "query为单一自然问句，询问两框架以程序或代码约束视频生成的机制差异；回答需两文共同支撑且未泄漏答案；两文均使用程序化场景与代理视频连接视频生成模型，关系真实；quote1、quote2逐字来自对应文本并分别支撑两者机制。"
+    }
+  }
+}

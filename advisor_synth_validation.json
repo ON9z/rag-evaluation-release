@@ -1,0 +1,197 @@
+[
+  {
+    "sid": "S01",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A01",
+    "source_chunk_0": 2746,
+    "quote_len": 35,
+    "acceptable_chunks": [
+      2746
+    ],
+    "query": "把 61.18% 逐格拆开后，底模在“口语名到申万一级名”上的真实映射有几格？",
+    "answer": "只有 2 格，且两条都是“地产 → 房地产”。",
+    "quote": "逐格拆开后底模真正的「口语名 → 申万一级名」映射只有 **2 格**",
+    "max_common_substring_query_source": 8,
+    "query_type": "numeric"
+  },
+  {
+    "sid": "S02",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A02",
+    "source_chunk_0": 235,
+    "quote_len": 39,
+    "acceptable_chunks": [
+      235
+    ],
+    "query": "遇到旧研究有错误时，应怎样分类处理？能否因为一处错误就全盘否定？",
+    "answer": "应保留、限定、重算、降级、隔离或撤回；不能因一处错全盘否定。",
+    "quote": "旧研究有错分类处置（保留/限定/重算/降级/隔离/撤回），不因一处错全盘否定。",
+    "max_common_substring_query_source": 5,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S03",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A03",
+    "source_chunk_0": 548,
+    "quote_len": 39,
+    "acceptable_chunks": [
+      548,
+      549
+    ],
+    "query": "顾问第九轮的第5问要求裁清：首轮没达标时，是马上回滚停止，还是允许一次预先登记的配方调整？为何必须二选一？",
+    "answer": "两种选项是立即回滚停或允许一次预注册的配方修正；它与 D5 的 stop_when 互斥，须裁一个。",
+    "quote": "第一轮不达线 ⇒ 「⛔ 立即回滚停」还是「允许一次**预注册**的配方修正」？",
+    "max_common_substring_query_source": 5,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S04",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A04",
+    "source_chunk_0": 5315,
+    "quote_len": 64,
+    "acceptable_chunks": [
+      5315
+    ],
+    "query": "实测拟合里，每步耗时的幂指数、系数和相对误差各是多少？",
+    "answer": "p=3.0，b=3.44e-8；相对误差中位 8.2%、均值 39.2%、最大 128%。",
+    "quote": "**p = 3.0 · b = 3.44e-8**，相对误差 **中位 8.2%** / 均值 39.2% / 最大 128%。",
+    "max_common_substring_query_source": 4,
+    "query_type": "numeric"
+  },
+  {
+    "sid": "S05",
+    "status": "ok",
+    "quote_match_mode": "whitespace_stripped",
+    "qid": "A05",
+    "source_chunk_0": 6189,
+    "quote_len": 84,
+    "acceptable_chunks": [
+      6189
+    ],
+    "query": "撤销窗口等副作用在什么条件下才真正发生？未武装窗口的人工运行会如何处理？",
+    "answer": "只在 live 且武装时发生；未武装窗口的人工 --confirm-live 运行会直接跳过两条检查，影子运行不读窗口。",
+    "quote": "**副作用只在 live + 武装时发生**：没有武装窗口的人工 `--confirm-live` 运行（包括 C1/P5 的既有用法）没有可降级对象，两条检查直接跳过",
+    "max_common_substring_query_source": 7,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S06",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A06",
+    "source_chunk_0": 4327,
+    "quote_len": 45,
+    "acceptable_chunks": [
+      4327
+    ],
+    "query": "对 D2 的候选字段“公告类型”，裁决建议是什么？",
+    "answer": "从 D2 候选里剔除，不论 §20.1 算出的 only_F 是多少。",
+    "quote": "**公告类型 从 D2 候选里剔除**，无论 §20.1 算出 `only_F` 是多少。",
+    "max_common_substring_query_source": 6,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S07",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A07",
+    "source_chunk_0": 4847,
+    "quote_len": 52,
+    "acceptable_chunks": [
+      4847
+    ],
+    "query": "一个构念面要满足什么条件才进入主判决？",
+    "answer": "只有当老师不是全对（k<n）时才进入主判决。",
+    "quote": "**准入 —— 参照不得饱和**：一个构念面只有当老师**不是全对**（`k < n`）时，才进主判决。",
+    "max_common_substring_query_source": 5,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S08",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A08",
+    "source_chunk_0": 4599,
+    "quote_len": 43,
+    "acceptable_chunks": [
+      4599,
+      4600
+    ],
+    "query": "本轮为何没有把探针记录进 `routes` 这个字段？",
+    "answer": "因为那会改动既有不变式，等于改判据；改判据归用户，授权边界是做事可、关记录/改判据不可。",
+    "quote": "**改那条不变式 = 改判据 ⇒ 归用户**（授权边界：做事可、关记录/改判据不可）。",
+    "max_common_substring_query_source": 10,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S09",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A09",
+    "source_chunk_0": 6279,
+    "quote_len": 53,
+    "acceptable_chunks": [
+      6279,
+      6280
+    ],
+    "query": "v3 的稀疏 pilot 是否支持“多 Agent 一定强于单 Agent”？真正能识别的提升源自哪项机制？",
+    "answer": "不支持；在本 pilot 上该说法不成立，可识别的增益来自是否执行反馈修复。",
+    "quote": "在本 pilot 上“多 Agent 一定优于单 Agent”并不成立，可识别的增益来自是否执行反馈修复。",
+    "max_common_substring_query_source": 11,
+    "query_type": "comparison"
+  },
+  {
+    "sid": "S10",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A10",
+    "source_chunk_0": 5285,
+    "quote_len": 67,
+    "acceptable_chunks": [
+      5285
+    ],
+    "query": "思考样本达到什么长度条件会被硬过滤？理由是什么？",
+    "answer": "思考超过 2000 token 或超过 3× 答案长度即剔除；8GB/seq 2048 装不下，截断会制造假样本。",
+    "quote": "5. **超长**：思考 > 2000 token 或 > 3× 答案长度（8GB / seq 2048 装不下，截断会制造假样本）。",
+    "max_common_substring_query_source": 3,
+    "query_type": "rule"
+  },
+  {
+    "sid": "S11",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A11",
+    "source_chunk_0": 5942,
+    "quote_len": 32,
+    "acceptable_chunks": [
+      5942
+    ],
+    "query": "三个结构性结论里，哪种资产被看作唯一真正能分散风险的品种？",
+    "answer": "国债是唯一真正的分散器。",
+    "quote": "**国债是唯一真分散器**：与 A 股日收益 -0.23 负相关",
+    "max_common_substring_query_source": 7,
+    "query_type": "definition"
+  },
+  {
+    "sid": "S12",
+    "status": "ok",
+    "quote_match_mode": "exact",
+    "qid": "A12",
+    "source_chunk_0": 398,
+    "quote_len": 80,
+    "acceptable_chunks": [
+      398
+    ],
+    "query": "桌面端冒烟测试的那条样本为何被隔离，而没进入 D1 训练？",
+    "answer": "因存在未解决价格冲突：工具 close 1420.66 与台账 raw 1555.0 不一致，qfq 参数疑似未生效。",
+    "quote": "存在 **unresolved price conflict**（工具 close 1420.66 vs 台账 raw 1555.0，qfq 参数疑似未生效）；",
+    "max_common_substring_query_source": 6,
+    "query_type": "other"
+  }
+]

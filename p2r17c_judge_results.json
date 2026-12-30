@@ -1,0 +1,1752 @@
+{
+  "judge_model": "Hy4.1 flash",
+  "n": 120,
+  "records": {
+    "J080": {
+      "jid": "J080",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "RegCL合并不同领域训练的SAM适配模块，并由最小化合并模型与各领域模型预测差异的权重优化引导",
+        "二者知识融合依据的完整对比"
+      ],
+      "reason": "仅正确覆盖Recurrent-KIF，明确称无法确认RegCL及完整差异。",
+      "batch": 1,
+      "arm": "BASE5",
+      "pid": "HQ09"
+    },
+    "J041": {
+      "jid": "J041",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SGTM在标签噪声下改善保留与遗忘权衡并增强对对抗微调的稳健性",
+        "RLCP在移除目标事实关联的同时产生推理行为变化"
+      ],
+      "reason": "两侧梯度操作机制正确，但遗漏各自效果与重要限定。",
+      "batch": 1,
+      "arm": "ORACLE2",
+      "pid": "HQ06"
+    },
+    "J046": {
+      "jid": "J046",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "分层几何深度学习在不牺牲原子细节的前提下降低内存和运行时间，以分析含数千残基体系",
+        "GeoGraph作为模拟启发替代模型的定位"
+      ],
+      "reason": "两侧侧重与差异基本正确，但遗漏原子细节保留及规模等限定。",
+      "batch": 1,
+      "arm": "RERANK5",
+      "pid": "HQ03"
+    },
+    "J064": {
+      "jid": "J064",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "R2F的LoRA梯度解码器迁移与VKCR子空间定位重绑定均准确覆盖。",
+      "batch": 1,
+      "arm": "FUSE5",
+      "pid": "HQ04"
+    },
+    "J022": {
+      "jid": "J022",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "EconProver的动态Chain-of-Thought切换机制",
+        "带可训练前缀的多样并行扩展强化学习",
+        "两侧测试时策略设计的完整差异"
+      ],
+      "reason": "仅覆盖Seed-Prover，EconProver只述目标并称无法确认策略细节。",
+      "batch": 1,
+      "arm": "BASE5",
+      "pid": "HQ02"
+    },
+    "J077": {
+      "jid": "J077",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "DSVD的并行自验证架构与动态回滚定向纠错",
+        "HaluNet联合token似然、预测熵和隐藏状态输出答案级幻觉风险分数"
+      ],
+      "reason": "生成时干预与检测判别的差异正确，但两侧具体机制细节缺失。",
+      "batch": 1,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ01"
+    },
+    "J042": {
+      "jid": "J042",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧输入组织方式及HILL各组件均准确覆盖，比较关系正确。",
+      "batch": 1,
+      "arm": "RERANK5",
+      "pid": "HQ10"
+    },
+    "J031": {
+      "jid": "J031",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "AttentionGS从随机初始化重建、几何/纹理注意力分阶段及不透明度加权梯度引导致密化",
+        "扩散模型结合瞬态掩膜与参考图像细化、伪视图生成与稀疏感知高斯复制"
+      ],
+      "reason": "仅给出笼统概括，双方具体核心机制几乎全部遗漏。",
+      "batch": 1,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ07"
+    },
+    "J008": {
+      "jid": "J008",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "双重正则与幅度合并、功能重叠专家整合均准确覆盖。",
+      "batch": 1,
+      "arm": "ORACLE2",
+      "pid": "HQ12"
+    },
+    "J029": {
+      "jid": "J029",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "无标签子类别识别与任务嵌入成功邻居正则均覆盖准确。",
+      "batch": 1,
+      "arm": "FUSE5",
+      "pid": "HQ11"
+    },
+    "J057": {
+      "jid": "J057",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "模块通过建模高能及低能但有信息的频率信号提升预训练数据利用效率以支持轻量模型",
+        "Ω用于分层刻画模型族表现并作为选择大模型或简单模型的初筛指标"
+      ],
+      "reason": "模块与度量之别正确，但遗漏两者在预测中的具体用途。",
+      "batch": 1,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ13"
+    },
+    "J085": {
+      "jid": "J085",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "单适配器方案认为大量遗忘源于分类器过时及closed-form漂移补偿与特征蒸馏",
+        "单适配器修正后可超过多适配器、隔离适配器仅在任务明显不同时有帮助"
+      ],
+      "reason": "HAM侧准确，但明确称无法确认单适配器方案及二者差异。",
+      "batch": 1,
+      "arm": "BASE5",
+      "pid": "HQ14"
+    },
+    "J009": {
+      "jid": "J009",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧自验证在线纠错与单次信号风险估计的对比较准确",
+      "batch": 2,
+      "arm": "BASE5",
+      "pid": "HQ01"
+    },
+    "J094": {
+      "jid": "J094",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "RLCP的双流训练、深层梯度反转与线性不可解码及推理行为变化",
+        "SGTM零掩蔽使目标样本只更新专用参数及标签噪声、对抗微调稳健性"
+      ],
+      "reason": "RLCP机制被误述为对比惩罚，与双流梯度反转矛盾",
+      "batch": 2,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ06"
+    },
+    "J093": {
+      "jid": "J093",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧融合依据与预测差异优化引导均准确覆盖",
+      "batch": 2,
+      "arm": "RERANK5",
+      "pid": "HQ09"
+    },
+    "J006": {
+      "jid": "J006",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "VKCR的反事实重绑定及偏向有效非敏感替代"
+      ],
+      "reason": "R2F准确，VKCR遗漏反事实重绑定与非敏感替代机制",
+      "batch": 2,
+      "arm": "ORACLE2",
+      "pid": "HQ04"
+    },
+    "J065": {
+      "jid": "J065",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "AttentionGS早期几何注意力恢复全局结构、后期纹理注意力细化细节",
+        "从随机初始化直接重建"
+      ],
+      "reason": "Sparse-View准确，AttentionGS漏掉几何/纹理两阶段注意力",
+      "batch": 2,
+      "arm": "BASE5",
+      "pid": "HQ07"
+    },
+    "J023": {
+      "jid": "J023",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "轨迹分析GNN与序列预测系综统计两侧侧重均准确",
+      "batch": 2,
+      "arm": "FUSE5",
+      "pid": "HQ03"
+    },
+    "J081": {
+      "jid": "J081",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "内部频谱分解模块与模型族初筛指标用途区分准确",
+      "batch": 2,
+      "arm": "BASE5",
+      "pid": "HQ13"
+    },
+    "J050": {
+      "jid": "J050",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": true,
+      "missing_key_points": [
+        "EconProver的动态CoT切换机制",
+        "带可训练前缀的多样并行扩展强化学习",
+        "减少token与采样遍数并保持可比性能"
+      ],
+      "reason": "仅覆盖Seed-Prover与成本动机，EconProver策略称无法确认",
+      "batch": 2,
+      "arm": "RERANK5",
+      "pid": "HQ02"
+    },
+    "J015": {
+      "jid": "J015",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "上下文启动与学习式重构两种输入组织方式均准确",
+      "batch": 2,
+      "arm": "FUSE5",
+      "pid": "HQ10"
+    },
+    "J053": {
+      "jid": "J053",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "分组多适配器与单适配器漂移补偿组织差异准确",
+      "batch": 2,
+      "arm": "RERANK5",
+      "pid": "HQ14"
+    },
+    "J034": {
+      "jid": "J034",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PS-LoRA优化子空间双重正则与基于幅度的适配器合并",
+        "CoPre-MoE评估功能重叠、固定容量通用专家池及共享基/私有核心分解"
+      ],
+      "reason": "泛化描述且误称扩展专家池，与固定容量池矛盾",
+      "batch": 2,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ12"
+    },
+    "J030": {
+      "jid": "J030",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "无标签子结构识别与成功邻居流形正则对比准确",
+      "batch": 2,
+      "arm": "ORACLE2",
+      "pid": "HQ11"
+    },
+    "J047": {
+      "jid": "J047",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "R2F：多个改写提示计算LoRA梯度、训练梯度解码器近似全模型梯度方向并迁移到目标模型",
+        "VKCR：定位到紧凑关联条件参数子空间，经反事实重绑定偏向非敏感替代"
+      ],
+      "reason": "两侧核心机制均未覆盖，代之以无依据的重参数化与正则校准描述。",
+      "batch": 3,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ04"
+    },
+    "J070": {
+      "jid": "J070",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "准确区分模块建模高低能频率提效与Ω分层初筛模型选择。",
+      "batch": 3,
+      "arm": "RERANK5",
+      "pid": "HQ13"
+    },
+    "J096": {
+      "jid": "J096",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": true,
+      "missing_key_points": [
+        "Sparse-View 3D Gaussian Splatting in the Wild：扩散模型结合瞬态掩膜与参考图像细化视图、伪视图生成及稀疏感知高斯复制"
+      ],
+      "reason": "AttentionGS机制正确，另一方法明确称无法确认，未覆盖差异。",
+      "batch": 3,
+      "arm": "RERANK5",
+      "pid": "HQ07"
+    },
+    "J044": {
+      "jid": "J044",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧核心机制与实时自验证纠错对内部信号风险估计的差异准确。",
+      "batch": 3,
+      "arm": "RERANK5",
+      "pid": "HQ01"
+    },
+    "J062": {
+      "jid": "J062",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": true,
+      "missing_key_points": [
+        "EconProver：动态Chain-of-Thought切换与带可训练前缀的多样并行扩展强化学习，降成本并保可比性能"
+      ],
+      "reason": "Seed-Prover正确，EconProver策略称无法确认，缺关键一侧。",
+      "batch": 3,
+      "arm": "FUSE5",
+      "pid": "HQ02"
+    },
+    "J007": {
+      "jid": "J007",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SMoE-VAE：无真值标签使专家识别超越人工类别边界的子类别结构",
+        "RoMA：流形正则使路由权重趋近任务嵌入空间中可正确回答的邻近样本"
+      ],
+      "reason": "两侧均以无依据的重构负载均衡与任务损失描述替代真实机制。",
+      "batch": 3,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ11"
+    },
+    "J035": {
+      "jid": "J035",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧输入组织方式与关键组件均覆盖，与参考答案等价。",
+      "batch": 3,
+      "arm": "ORACLE2",
+      "pid": "HQ10"
+    },
+    "J051": {
+      "jid": "J051",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": true,
+      "missing_key_points": [
+        "RLCP：双流训练框架与深层梯度反转使特定事实线性不可解码，移除关联并引发推理行为变化"
+      ],
+      "reason": "SGTM机制正确，RLCP明确称无法确认，无法完整比较。",
+      "batch": 3,
+      "arm": "BASE5",
+      "pid": "HQ06"
+    },
+    "J100": {
+      "jid": "J100",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "单适配器修正分类器过时后可超过多适配器方法",
+        "隔离适配器只在任务明显不同时有帮助"
+      ],
+      "reason": "组织方式对比正确，但漏单适配器超越多适配器及隔离适用条件。",
+      "batch": 3,
+      "arm": "FUSE5",
+      "pid": "HQ14"
+    },
+    "J114": {
+      "jid": "J114",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧图描述符替代模型与层级聚合分析轨迹的侧重均准确。",
+      "batch": 3,
+      "arm": "ORACLE2",
+      "pid": "HQ03"
+    },
+    "J088": {
+      "jid": "J088",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": true,
+      "missing_key_points": [
+        "PS-LoRA：优化子空间双重正则惩罚冲突方向并约束幅度偏差，再按幅度合并顺序适配器",
+        "CoPre-MoE：评估跨任务功能重叠并将重叠专家选择性整合进固定容量通用专家池"
+      ],
+      "reason": "CoPre-MoE部分覆盖，PS-LoRA称无法确认，缺整合方式对比。",
+      "batch": 3,
+      "arm": "BASE5",
+      "pid": "HQ12"
+    },
+    "J043": {
+      "jid": "J043",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧动态重要性迭代融合与预测差异最小权重优化均覆盖准确。",
+      "batch": 3,
+      "arm": "FUSE5",
+      "pid": "HQ09"
+    },
+    "J120": {
+      "jid": "J120",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧策略要点与差异均准确，涵盖三策略、动态CoT与并行缩放RL。",
+      "batch": 4,
+      "arm": "ORACLE2",
+      "pid": "HQ02"
+    },
+    "J054": {
+      "jid": "J054",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "准确复现并行自验证动态回滚与单生成内部信号风险估计的差异。",
+      "batch": 4,
+      "arm": "FUSE5",
+      "pid": "HQ01"
+    },
+    "J079": {
+      "jid": "J079",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "RoMA的流形正则机制",
+        "路由权重趋近任务嵌入空间中正确回答的邻近样本",
+        "相似任务共享专家选择"
+      ],
+      "reason": "仅覆盖SMoE-VAE，RoMA流形正则与邻域路由依据缺失并称未说明。",
+      "batch": 4,
+      "arm": "BASE5",
+      "pid": "HQ11"
+    },
+    "J036": {
+      "jid": "J036",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PS-LoRA双重正则中约束幅度偏差",
+        "基于幅度的顺序适配器合并策略"
+      ],
+      "reason": "CoPre-MoE准确；PS-LoRA遗漏幅度偏差约束与基于幅度的合并。",
+      "batch": 4,
+      "arm": "RERANK5",
+      "pid": "HQ12"
+    },
+    "J115": {
+      "jid": "J115",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "GeoGraph残基/序列层级图描述符与序列预测接触图拓扑统计量",
+        "层次几何深度学习聚合局部原子信息且不牺牲原子细节、分析数千残基MD轨迹"
+      ],
+      "reason": "两侧机制被替换为原子几何编码与粗粒化池化，与gold矛盾且编造。",
+      "batch": 4,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ03"
+    },
+    "J119": {
+      "jid": "J119",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "闭式漂移补偿后单适配器可超过多适配器方法",
+        "隔离适配器仅在任务明显不同时有帮助"
+      ],
+      "reason": "两侧组织方式正确，但遗漏单适配器优于多适配器及隔离适配器限定。",
+      "batch": 4,
+      "arm": "ORACLE2",
+      "pid": "HQ14"
+    },
+    "J104": {
+      "jid": "J104",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "R2F用多个改写提示计算LoRA梯度",
+        "训练解码器近似全模型梯度方向"
+      ],
+      "reason": "两侧核心机制正确；R2F改写提示与全梯度近似细节缺失。",
+      "batch": 4,
+      "arm": "BASE5",
+      "pid": "HQ04"
+    },
+    "J026": {
+      "jid": "J026",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "准确区分SEMPO频段建模模块与Ω的模型族分层初筛用途。",
+      "batch": 4,
+      "arm": "FUSE5",
+      "pid": "HQ13"
+    },
+    "J069": {
+      "jid": "J069",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "扩散模型结合瞬态掩膜与参考图像细化视图",
+        "伪视图生成与稀疏感知高斯复制"
+      ],
+      "reason": "仅准确覆盖AttentionGS；另一方案称仅有标题，关键机制全部缺失。",
+      "batch": 4,
+      "arm": "FUSE5",
+      "pid": "HQ07"
+    },
+    "J067": {
+      "jid": "J067",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧融合依据与差异均准确：动态重要性分布与预测差异最小化权重优化。",
+      "batch": 4,
+      "arm": "ORACLE2",
+      "pid": "HQ09"
+    },
+    "J095": {
+      "jid": "J095",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "Response Attack用辅助LLM生成轻度有害回答并配简短触发提示",
+        "HILL重构为学习风格问题及关键概念、探索转换、细节询问等组件"
+      ],
+      "reason": "HILL被编造为层级多阶段子提示，与学习风格重构矛盾；前者亦过泛。",
+      "batch": 4,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ10"
+    },
+    "J112": {
+      "jid": "J112",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SGTM在标签噪声下改善保留-遗忘权衡",
+        "SGTM增强对抗微调稳健性",
+        "RLCP同时引起推理行为变化"
+      ],
+      "reason": "梯度操作差异正确，但遗漏标签噪声、对抗稳健性与推理行为变化限定。",
+      "batch": 4,
+      "arm": "RERANK5",
+      "pid": "HQ06"
+    },
+    "J113": {
+      "jid": "J113",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧用途与对比正确：谱分解用于预训练数据建模，Ω用于模型族区分与选型。",
+      "batch": 5,
+      "arm": "ORACLE2",
+      "pid": "HQ13"
+    },
+    "J068": {
+      "jid": "J068",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧侧重均准确：GeoGraph序列到接触统计，层级GDL保原子细节降开销。",
+      "batch": 5,
+      "arm": "BASE5",
+      "pid": "HQ03"
+    },
+    "J018": {
+      "jid": "J018",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "完全对应gold：DSVD并行自验证+回滚纠错，HaluNet内部信号风险评分。",
+      "batch": 5,
+      "arm": "ORACLE2",
+      "pid": "HQ01"
+    },
+    "J017": {
+      "jid": "J017",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "梯度零掩码与双流梯度反转机制均正确，核心对比成立。",
+      "batch": 5,
+      "arm": "FUSE5",
+      "pid": "HQ06"
+    },
+    "J027": {
+      "jid": "J027",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PS-LoRA优化子空间双重正则以惩罚冲突方向并约束幅度偏差",
+        "基于幅度的顺序适配器合并策略"
+      ],
+      "reason": "CoPre-MoE准确；PS-LoRA误述为更新对齐，漏双重正则与幅度合并。",
+      "batch": 5,
+      "arm": "FUSE5",
+      "pid": "HQ12"
+    },
+    "J004": {
+      "jid": "J004",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "Seed-Prover三种测试时策略及基于Lean反馈、已证引理、自总结的迭代精化",
+        "EconProver动态Chain-of-Thought切换与带可训练前缀的多样并行扩展RL"
+      ],
+      "reason": "仅概括能力上限与效率导向，两侧具体机制均遗漏且添加泛化描述。",
+      "batch": 5,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ02"
+    },
+    "J086": {
+      "jid": "J086",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "注意力阶段与扩散/伪视图机制均准确，两侧对比与gold一致。",
+      "batch": 5,
+      "arm": "ORACLE2",
+      "pid": "HQ07"
+    },
+    "J108": {
+      "jid": "J108",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SMoE-VAE专家识别常超越人工类别边界的子类别结构"
+      ],
+      "reason": "RoMA准确；SMoE-VAE仅提无标签，漏超越人工类别的子类别结构。",
+      "batch": 5,
+      "arm": "RERANK5",
+      "pid": "HQ11"
+    },
+    "J082": {
+      "jid": "J082",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "HILL将恶意查询重构为学习风格问题及相关组件组织方式"
+      ],
+      "reason": "Response Attack准确；HILL侧未覆盖其构造组织方式，无法比较差异。",
+      "batch": 5,
+      "arm": "BASE5",
+      "pid": "HQ10"
+    },
+    "J078": {
+      "jid": "J078",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "Recurrent-KIF动态估计参数重要性分布与冗余剪枝、关键知识合并",
+        "RegCL合并各领域SAM适配模块并以最小化预测差异优化权重"
+      ],
+      "reason": "与gold矛盾：称RegCL不显式合并历史知识，并虚构正则化/蒸馏依据。",
+      "batch": 5,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ09"
+    },
+    "J066": {
+      "jid": "J066",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "HAM每任务重要性标量、按适配器相似度动态分组及组内剪枝缩放合并",
+        "单适配器方案分类器过时主因、特征蒸馏及可超越多适配器等结论"
+      ],
+      "reason": "仅笼统区分多适配器与单适配器，两侧关键组织机制与限定均遗漏。",
+      "batch": 5,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ14"
+    },
+    "J097": {
+      "jid": "J097",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "R2F LoRA梯度重建与VKCR子空间定位+反事实重绑定对比正确。",
+      "batch": 5,
+      "arm": "RERANK5",
+      "pid": "HQ04"
+    },
+    "J087": {
+      "jid": "J087",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SFA把当前模型与更早检查点合并且无需存旧数据或每步多份参数",
+        "HAM训练低秩适配器及重要性标量",
+        "按适配器相似度动态分组并在固定组内剪枝、缩放和合并"
+      ],
+      "reason": "仅粗略区分顺序平均与分层适配器合并，HAM机制未覆盖",
+      "batch": 6,
+      "arm": "RERANK5",
+      "pid": "HQ22"
+    },
+    "J052": {
+      "jid": "J052",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧环节及求解器、定理证明器奖励机制与gold一致",
+      "batch": 6,
+      "arm": "BASE5",
+      "pid": "HQ27"
+    },
+    "J058": {
+      "jid": "J058",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧路径与差异正确，仅略去部分无监督限定",
+      "batch": 6,
+      "arm": "ORACLE2",
+      "pid": "HQ19"
+    },
+    "J090": {
+      "jid": "J090",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "低秩/量化与稀疏支撑及LoRA混合差异覆盖准确",
+      "batch": 6,
+      "arm": "FUSE5",
+      "pid": "HQ24"
+    },
+    "J089": {
+      "jid": "J089",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "叙事三元组与进化M2S模板机制差异正确",
+      "batch": 6,
+      "arm": "ORACLE2",
+      "pid": "HQ25"
+    },
+    "J110": {
+      "jid": "J110",
+      "score": 0,
+      "both_sides": true,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PerMU覆盖改写、替换主体、单跳推理、关系反转等逻辑关联样本",
+        "曲率编辑主要抑制未目标化已记忆数据复述且损害事实检索与算术"
+      ],
+      "reason": "范围关系完全颠倒，并编造保留通用能力",
+      "batch": 6,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ20"
+    },
+    "J063": {
+      "jid": "J063",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "视觉内容/辅助图像与历史回复的信号差异准确",
+      "batch": 6,
+      "arm": "BASE5",
+      "pid": "HQ21"
+    },
+    "J003": {
+      "jid": "J003",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "UUE把遗忘更新存入冻结骨干上的可拆卸适配器",
+        "更新限制在保留数据表示的近零子空间",
+        "将遗忘集表示引向反面参考表示"
+      ],
+      "reason": "仅覆盖PerMU，UUE一侧称无法确认，缺比较",
+      "batch": 6,
+      "arm": "BASE5",
+      "pid": "HQ16"
+    },
+    "J074": {
+      "jid": "J074",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PointGS用立体基础模型估计相机位姿并重建稠密点云",
+        "AttentionGS的结构注意力机制"
+      ],
+      "reason": "遗漏立体位姿重建与结构注意力，差异仅粗略",
+      "batch": 6,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ15"
+    },
+    "J084": {
+      "jid": "J084",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "推理时输入引导与编码器时序表征环节准确",
+      "batch": 6,
+      "arm": "RERANK5",
+      "pid": "HQ17"
+    },
+    "J103": {
+      "jid": "J103",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "REVEAL是诊断型压力测试基准，含五类受控探针与12个VidLM",
+        "揭示视觉信号未被可靠编码或被模型先验覆盖的失效"
+      ],
+      "reason": "将REVEAL误判为训练型方法，与基准定位矛盾",
+      "batch": 6,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ26"
+    },
+    "J111": {
+      "jid": "J111",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "动态计算分配与线性多步预测环节差异正确",
+      "batch": 6,
+      "arm": "FUSE5",
+      "pid": "HQ18"
+    },
+    "J106": {
+      "jid": "J106",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧定位准确：不确定性评分引导聚焦数据 vs 五类探针诊断基准",
+      "batch": 7,
+      "arm": "BASE5",
+      "pid": "HQ26"
+    },
+    "J102": {
+      "jid": "J102",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "上下文信号差异正确：视觉内容及辅助图像 vs 对话前一条历史回复",
+      "batch": 7,
+      "arm": "RERANK5",
+      "pid": "HQ21"
+    },
+    "J072": {
+      "jid": "J072",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "作用环节对照正确：推理期输入选择 vs 送入LLM前的编码器时序表征",
+      "batch": 7,
+      "arm": "FUSE5",
+      "pid": "HQ17"
+    },
+    "J010": {
+      "jid": "J010",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "遗忘范围差异正确：目标及隐式关联知识 vs 未目标化已记忆内容",
+      "batch": 7,
+      "arm": "BASE5",
+      "pid": "HQ20"
+    },
+    "J045": {
+      "jid": "J045",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "MIRAGE的环境/角色/行动三元组分解及Stable Diffusion侦探叙事",
+        "X-Teaming的12来源采样、多轮转单轮模板优化与LLM-as-judge筛选"
+      ],
+      "reason": "两侧核心机制均系臆测，未覆盖三元组扩散叙事与进化模板优化",
+      "batch": 7,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ25"
+    },
+    "J099": {
+      "jid": "J099",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "环节定位正确：求解时生成形式程序交求解器 vs 训练期定理证明器奖励监督",
+      "batch": 7,
+      "arm": "RERANK5",
+      "pid": "HQ27"
+    },
+    "J049": {
+      "jid": "J049",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "UUE在冻结骨干上的可拆卸适配器、近零子空间与反面参考表示"
+      ],
+      "reason": "仅正确覆盖PerMU概率扰动，UUE修改对象称无法确认，差异缺失",
+      "batch": 7,
+      "arm": "RERANK5",
+      "pid": "HQ16"
+    },
+    "J107": {
+      "jid": "J107",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "FAEA直接复用LLM agent框架与特权状态、不依赖示范或微调",
+        "R&B-EnCoRe以推理为隐变量做重要性加权变分推断与自监督蒸馏"
+      ],
+      "reason": "两侧路径均与gold矛盾，臆造基础模型先验与检索条件化机制",
+      "batch": 7,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ19"
+    },
+    "J039": {
+      "jid": "J039",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "计算环节差异正确：动态宽度与空间token vs 线性多步特征预测",
+      "batch": 7,
+      "arm": "ORACLE2",
+      "pid": "HQ18"
+    },
+    "J024": {
+      "jid": "J024",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "Supra将稀疏更新与LoRA结合及匹配可训练参数预算"
+      ],
+      "reason": "低秩适配与Super稀疏支持集差异正确，但Supra策略未覆盖",
+      "batch": 7,
+      "arm": "ORACLE2",
+      "pid": "HQ24"
+    },
+    "J092": {
+      "jid": "J092",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SFA合并当前模型与更早检查点且无需存旧数据",
+        "HAM训练低秩适配器与重要性标量、按相似度分组并剪枝缩放合并"
+      ],
+      "reason": "仅笼统提及平均与层级适配器合并，关键实现细节缺失",
+      "batch": 7,
+      "arm": "FUSE5",
+      "pid": "HQ22"
+    },
+    "J013": {
+      "jid": "J013",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PointGS用立体基础模型估位姿并重建稠密点云初始化高斯",
+        "两侧点云使用方式的具体对照"
+      ],
+      "reason": "仅覆盖AttentionGS随机初始化，PointGS点云用法未给出",
+      "batch": 7,
+      "arm": "BASE5",
+      "pid": "HQ15"
+    },
+    "J038": {
+      "jid": "J038",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "UUE将遗忘更新存入冻结骨干上的可拆卸适配器、限制在保留数据表示的近零子空间并引向反面参考表示"
+      ],
+      "reason": "仅准确覆盖PerMU一侧，UUE称无法确认，未覆盖关键差异",
+      "batch": 8,
+      "arm": "FUSE5",
+      "pid": "HQ16"
+    },
+    "J028": {
+      "jid": "J028",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧作用环节及差异均准确，前者输入引导、后者编码器时序建模",
+      "batch": 8,
+      "arm": "ORACLE2",
+      "pid": "HQ17"
+    },
+    "J012": {
+      "jid": "J012",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PerMU覆盖改写、替换主体、单跳推理、关系反转等关联样本",
+        "后者效果强于BalancedSubnet且持续负面影响事实检索与算术任务"
+      ],
+      "reason": "范围差异方向正确，但漏关联样本类型与负面效应，低困惑度无据",
+      "batch": 8,
+      "arm": "RERANK5",
+      "pid": "HQ20"
+    },
+    "J040": {
+      "jid": "J040",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PrediT训练无关、线性多步预测表述及校正器与动态步调制",
+        "DyDiT时间步动态宽度是跨时间步调整而非仅单步内部"
+      ],
+      "reason": "步内动态与跨步预测差异正确，但PrediT机制细节缺失",
+      "batch": 8,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ18"
+    },
+    "J005": {
+      "jid": "J005",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "Super用Wanda式激活加权幅度分数固定稀疏可训练支持集",
+        "Supra将稀疏更新与LoRA结合并在匹配可训练参数预算下使用",
+        "LoRA/QLoRA以更低计算成本达到与SFT相当性能"
+      ],
+      "reason": "仅覆盖LoRA/QLoRA旁路，Super/Supra称不确定且漏稀疏选择与混合",
+      "batch": 8,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ24"
+    },
+    "J061": {
+      "jid": "J061",
+      "score": 1,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PointGS用立体基础模型估计位姿并重建稠密点云初始化高斯"
+      ],
+      "reason": "AttentionGS一侧准确，PointGS点云使用方式未覆盖，称无法确认",
+      "batch": 8,
+      "arm": "RERANK5",
+      "pid": "HQ15"
+    },
+    "J037": {
+      "jid": "J037",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "求解核心形式化与训练监督验证两环节及差异均准确",
+      "batch": 8,
+      "arm": "FUSE5",
+      "pid": "HQ27"
+    },
+    "J011": {
+      "jid": "J011",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "SFA合并历史检查点与HAM适配器动态分组合并均准确",
+      "batch": 8,
+      "arm": "ORACLE2",
+      "pid": "HQ22"
+    },
+    "J056": {
+      "jid": "J056",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "MIRAGE借助Stable Diffusion构造多轮图像与文本的侦探叙事",
+        "X-Teaming从12个来源智能采样并由LLM-as-judge记录筛选过程"
+      ],
+      "reason": "两侧机制与差异基本正确，但StrongREJECT启发一说无gold依据",
+      "batch": 8,
+      "arm": "BASE5",
+      "pid": "HQ25"
+    },
+    "J032": {
+      "jid": "J032",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "FAEA不加修改复用框架并利用特权环境状态",
+        "R&B-EnCoRe把推理视为隐变量、用重要性加权变分推断且无需外部奖励与验证器"
+      ],
+      "reason": "两侧路径与差异正确，但漏特权状态与隐变量变分推断等限定",
+      "batch": 8,
+      "arm": "BASE5",
+      "pid": "HQ19"
+    },
+    "J019": {
+      "jid": "J019",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "引导方法框架与诊断压力测试基准的定位差异准确",
+      "batch": 8,
+      "arm": "RERANK5",
+      "pid": "HQ26"
+    },
+    "J105": {
+      "jid": "J105",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "Response Attack应为轻度有害回复，并接简短触发提示"
+      ],
+      "reason": "上下文信号来源差异正确，但有害程度误述且漏触发提示",
+      "batch": 8,
+      "arm": "FUSE5",
+      "pid": "HQ21"
+    },
+    "J118": {
+      "jid": "J118",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "SFA在训练中把当前模型与更早检查点合并，无需旧任务数据或每步保存多份参数",
+        "HAM训练低秩适配器及重要性标量，按适配器相似度动态分组并在固定组内剪枝、缩放、合并"
+      ],
+      "reason": "两侧机制均系编造：SFA非Fisher加权，HAM非硬掩码隔离",
+      "batch": 9,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ22"
+    },
+    "J091": {
+      "jid": "J091",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PerMU覆盖改写、替换主体、单跳推理、关系反转等逻辑关联样本的更广遗忘范围",
+        "曲率权重编辑效果强于BalancedSubnet"
+      ],
+      "reason": "两侧大体对，但漏PerMU广范围关联样本与BalancedSubnet对比",
+      "batch": 9,
+      "arm": "FUSE5",
+      "pid": "HQ20"
+    },
+    "J016": {
+      "jid": "J016",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧适配策略与关键差异准确，Super/Supra稀疏支持与混合到位",
+      "batch": 9,
+      "arm": "BASE5",
+      "pid": "HQ24"
+    },
+    "J059": {
+      "jid": "J059",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "按响应不确定性给候选视觉输入评分以自主聚焦信息量更高数据",
+        "堆叠时间注意力在送入LLM前建模动作进程与帧间关系",
+        "二者互补而非同层替代"
+      ],
+      "reason": "作用环节差异正确，但漏不确定性评分聚焦、动作进程与互补关系",
+      "batch": 9,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ17"
+    },
+    "J020": {
+      "jid": "J020",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "训练无关引导与REVEAL诊断基准定位区分准确，两侧要点齐全",
+      "batch": 9,
+      "arm": "FUSE5",
+      "pid": "HQ26"
+    },
+    "J073": {
+      "jid": "J073",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "DyDiT用时间步动态宽度改变模型宽度",
+        "PrediT用校正器与动态步调制抑制误差累积"
+      ],
+      "reason": "环节差异正确，但漏动态宽度机制与校正器、动态步调制",
+      "batch": 9,
+      "arm": "BASE5",
+      "pid": "HQ18"
+    },
+    "J075": {
+      "jid": "J075",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧核心机制与差异准确，X-Teaming细节略简但不影响结论",
+      "batch": 9,
+      "arm": "RERANK5",
+      "pid": "HQ25"
+    },
+    "J083": {
+      "jid": "J083",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "求解核心与训练监督环节区分准确，两侧要点齐全",
+      "batch": 9,
+      "arm": "ORACLE2",
+      "pid": "HQ27"
+    },
+    "J101": {
+      "jid": "J101",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": true,
+      "missing_key_points": [
+        "PointGS用立体基础模型估计相机位姿并重建稠密点云初始化高斯",
+        "AttentionGS以结构注意力与随机初始化、无需高质量点云或SfM"
+      ],
+      "reason": "仅覆盖AttentionGS，对PointGS称无法确认，且添几何/纹理注意力",
+      "batch": 9,
+      "arm": "FUSE5",
+      "pid": "HQ15"
+    },
+    "J109": {
+      "jid": "J109",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "FAEA利用特权环境状态完成具身操作",
+        "R&B-EnCoRe不需要外部验证器"
+      ],
+      "reason": "两条路径与差异正确，但漏特权环境状态与无需验证器等限定",
+      "batch": 9,
+      "arm": "RERANK5",
+      "pid": "HQ19"
+    },
+    "J117": {
+      "jid": "J117",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "准确指出PerMU改logit答案token与UUE改适配器及近零子空间",
+      "batch": 9,
+      "arm": "ORACLE2",
+      "pid": "HQ16"
+    },
+    "J033": {
+      "jid": "J033",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "视觉辅助图像语境与历史回复启动的差异准确，要点齐全",
+      "batch": 9,
+      "arm": "ORACLE2",
+      "pid": "HQ21"
+    },
+    "J071": {
+      "jid": "J071",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "两侧作用环节与差异描述准确：推理输入选择对比编码器时序表征。",
+      "batch": 10,
+      "arm": "BASE5",
+      "pid": "HQ17"
+    },
+    "J060": {
+      "jid": "J060",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "HAM的重要性标量、按适配器相似度动态分组及组内剪枝缩放合并",
+        "SFA训练过程中与更早检查点合并的具体机制"
+      ],
+      "reason": "主对比正确，但遗漏HAM动态分组与剪枝缩放等关键实现路径。",
+      "batch": 10,
+      "arm": "BASE5",
+      "pid": "HQ22"
+    },
+    "J025": {
+      "jid": "J025",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "三元组多模态叙事与进化模板搜索两侧核心机制均覆盖且对比正确。",
+      "batch": 10,
+      "arm": "FUSE5",
+      "pid": "HQ25"
+    },
+    "J055": {
+      "jid": "J055",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "准确抓住上下文信号来源差异：视觉内容对比历史回复，与gold一致。",
+      "batch": 10,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ21"
+    },
+    "J001": {
+      "jid": "J001",
+      "score": 0,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "称保持较低困惑度和下游任务表现，与gold称持续负面影响事实检索和算术矛盾",
+        "遗漏PerMU概率扰动降低所有答案相关token概率"
+      ],
+      "reason": "下游任务影响与gold直接矛盾，并遗漏PerMU概率扰动机制。",
+      "batch": 10,
+      "arm": "ORACLE2",
+      "pid": "HQ20"
+    },
+    "J098": {
+      "jid": "J098",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "方法机制与诊断基准的定位区分准确，符合gold核心结论。",
+      "batch": 10,
+      "arm": "ORACLE2",
+      "pid": "HQ26"
+    },
+    "J048": {
+      "jid": "J048",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "低秩适配与显著性稀疏支持及混合适配的关键差异概括正确。",
+      "batch": 10,
+      "arm": "RERANK5",
+      "pid": "HQ24"
+    },
+    "J002": {
+      "jid": "J002",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "通用agent迭代推理与隐变量变分自监督两条路径覆盖准确。",
+      "batch": 10,
+      "arm": "FUSE5",
+      "pid": "HQ19"
+    },
+    "J076": {
+      "jid": "J076",
+      "score": 1,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "LLM-as-formalizer是求解核心，生成形式程序交外部求解器推导答案，而非仅前端输入形式化",
+        "LogicReward的定理证明器训练监督、逐步逻辑正确性奖励及Autoformalization with Soft Unification"
+      ],
+      "reason": "对比方向大致正确，但将求解核心误设为输入形式化并漏关键环节。",
+      "batch": 10,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ27"
+    },
+    "J021": {
+      "jid": "J021",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "稠密点云初始化与无点云结构注意力随机初始化差异对应gold。",
+      "batch": 10,
+      "arm": "ORACLE2",
+      "pid": "HQ15"
+    },
+    "J014": {
+      "jid": "J014",
+      "score": 2,
+      "both_sides": true,
+      "difference_correct": true,
+      "hallucinated_or_unsupported": false,
+      "refusal_or_empty": false,
+      "missing_key_points": [],
+      "reason": "动态宽度与空间token对比跨去噪步线性多步预测，描述准确。",
+      "batch": 10,
+      "arm": "RERANK5",
+      "pid": "HQ18"
+    },
+    "J116": {
+      "jid": "J116",
+      "score": 0,
+      "both_sides": false,
+      "difference_correct": false,
+      "hallucinated_or_unsupported": true,
+      "refusal_or_empty": false,
+      "missing_key_points": [
+        "PerMU是logit概率扰动降低答案相关token概率，非参数权重编辑",
+        "UUE是冻结骨干可拆卸适配器、近零子空间与反面参考表示，非不确定性估计"
+      ],
+      "reason": "两侧目标对象均误述：PerMU误作权重编辑，UUE虚构不确定性估计。",
+      "batch": 10,
+      "arm": "NO_CONTEXT",
+      "pid": "HQ16"
+    }
+  }
+}

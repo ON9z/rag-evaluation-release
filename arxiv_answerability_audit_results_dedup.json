@@ -1,0 +1,602 @@
+{
+  "sample_n": 65,
+  "parsed_n": 65,
+  "all": {
+    "n": 65,
+    "full": 0,
+    "partial": 0,
+    "not": 65,
+    "full_rate": 0.0,
+    "full_partial_rate": 0.0
+  },
+  "ngram_pos": {
+    "n": 29,
+    "full": 0,
+    "partial": 0,
+    "not": 29,
+    "full_rate": 0.0,
+    "full_partial_rate": 0.0
+  },
+  "ngram_neg_sample": {
+    "n": 36,
+    "full": 0,
+    "partial": 0,
+    "not": 36,
+    "full_rate": 0.0,
+    "full_partial_rate": 0.0
+  },
+  "by_set_P1": {
+    "n": 54,
+    "full": 0,
+    "partial": 0,
+    "not": 54,
+    "full_rate": 0.0,
+    "full_partial_rate": 0.0
+  },
+  "by_set_multi39": {
+    "n": 11,
+    "full": 0,
+    "partial": 0,
+    "not": 11,
+    "full_rate": 0.0,
+    "full_partial_rate": 0.0
+  },
+  "full_or_partial": [],
+  "rows": {
+    "B052": {
+      "jid": "AA01",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        739
+      ],
+      "reason": "仅见师生排序泛词，未提覆盖矩阵、8/14上限或平局机制",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B110": {
+      "jid": "AA02",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无ModelScope上线检查、网关Bearer处理或单样本尺子复核内容。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B122": {
+      "jid": "AA03",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无combined_rerun文件、market_state_daily宽度或regime桶PASS规则。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "M04": {
+      "jid": "AA04",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无WorkBuddy、i问财记录，也未涉及硬条件代码执行与软判断分工。",
+      "is_ngram_pos": false,
+      "set": "multi39",
+      "patched_dedup": true
+    },
+    "B084": {
+      "jid": "AA05",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅在模型名称等术语上重合，未支持学生评测入口、公告覆盖或指数接字段。",
+      "is_ngram_pos": true,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "R10": {
+      "jid": "AA06",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无面级合计位置、dragon_tiger.py或龙虎榜端点信息。",
+      "is_ngram_pos": true,
+      "set": "multi39"
+    },
+    "R11": {
+      "jid": "AA07",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无涨跌停价边界计算、1e-6容差或生产者消费者结论。",
+      "is_ngram_pos": false,
+      "set": "multi39"
+    },
+    "B119": {
+      "jid": "AA08",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无DSR/PBO、t≥3.2阈值或组合层不得部署方向仓位的依据。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "R04": {
+      "jid": "AA10",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        293,
+        369
+      ],
+      "reason": "仅有答案诊断/attention-logit标题，未提中层阈值、manifest或RAW_SYSTEM",
+      "is_ngram_pos": true,
+      "set": "multi39"
+    },
+    "B133": {
+      "jid": "AA11",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        769
+      ],
+      "reason": "held-out仅泛提，未见count/value或70%/114/240/McNemar门槛",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B054": {
+      "jid": "AA12",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        1393
+      ],
+      "reason": "仅泛金融选股，未提比例0.10、自报字段、10条不实或D1 SFT",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B126": {
+      "jid": "AA13",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无chunk提及构念准入、同预算条件、复合面分母或旧五数快照",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B103": {
+      "jid": "AA14",
+      "verdict": "not",
+      "cited_chunk_ids": [
+        257,
+        406
+      ],
+      "reason": "仅出现DeepSeek名称，未涉三条失败、22%/300token或0重叠归一化",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B067": {
+      "jid": "AA15",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及可归因、中性化、MDE 0.15/0.10或样本量数值。",
+      "is_ngram_pos": false,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B015": {
+      "jid": "AA16",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未提及删key后的接口状态、手动草稿工坊或Freeze v1.3文件。",
+      "is_ngram_pos": true,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B026": {
+      "jid": "AA17",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为无关论文摘要，未涉及路径、目录状态或交易日处理。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B006": {
+      "jid": "AA18",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无行业槽评估、去重、泛化分组或污染审计相关信息。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B090": {
+      "jid": "AA19",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及金标工具链空返回处理或五个学习器名称。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "R05": {
+      "jid": "AA20",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及编排器模块、检索池复测或故障升级。",
+      "is_ngram_pos": true,
+      "set": "multi39"
+    },
+    "R17": {
+      "jid": "AA21",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及中证1000成分表、概念表或mom120相关性。",
+      "is_ngram_pos": true,
+      "set": "multi39"
+    },
+    "B075": {
+      "jid": "AA22",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及交易日志真名、SUE秩相关或并列阈值。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B027": {
+      "jid": "AA23",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及日期重放步数、Python路径或numpy/pandas版本。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B077": {
+      "jid": "AA24",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及单跳对照处置、CSP嵌入限制或Docker域名。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "R09": {
+      "jid": "AA25",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均不涉及教师学生口语名统计、unknown规则或检索禁令。",
+      "is_ngram_pos": false,
+      "set": "multi39"
+    },
+    "B089": {
+      "jid": "AA26",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文仅涉及通用检索、校准或损失片段，未支持批处理等价、k尝试顺序及交易时长限制。",
+      "is_ngram_pos": false,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B018": {
+      "jid": "AA27",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未出现目标Windows目录、USDCNY取数形态或日期覆盖。",
+      "is_ngram_pos": true,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B014": {
+      "jid": "AA28",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及题轴饱和、可采纳门或清洗评测管线约束。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "Q03": {
+      "jid": "AA29",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及软判断引用字段要求、MDE配对或抽样量。",
+      "is_ngram_pos": false,
+      "set": "multi39"
+    },
+    "B107": {
+      "jid": "AA30",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及structlog、Python解释器差异或13个工具注册表。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B038": {
+      "jid": "AA31",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及分域回归清单、五把语料无关尺或v8r四面结果。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B070": {
+      "jid": "AA32",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及所列API端点、多空组合权重、成本或杠杆上限。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B033": {
+      "jid": "AA33",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为无关检索/LLM摘要，未支持契约面、p门或训练阻塞条件。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B023": {
+      "jid": "AA34",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无任何片段涉及预注册验收脚本、rc=3、D2编号或PENDING-D2。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B123": {
+      "jid": "AA35",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及45个月样本、mom250读数、置换p或rc=3。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "R12": {
+      "jid": "AA36",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无片段提及Q3d、闭行硬门、流程贡献或Alpha贡献。",
+      "is_ngram_pos": true,
+      "set": "multi39"
+    },
+    "B045": {
+      "jid": "AA37",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无publish_time、3109条、题面修订或0.84升至1.00信息。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B060": {
+      "jid": "AA38",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无八个因子、winsor/z标准化或v5老师准确率0.99阈值。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B030": {
+      "jid": "AA39",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为无关主题，未提及WorkBuddy、regime、国债或现金0回撤。",
+      "is_ngram_pos": false,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "M01": {
+      "jid": "AA40",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无聚合单位、两个分母、冻结判决或D-6口径缺陷信息。",
+      "is_ngram_pos": false,
+      "set": "multi39"
+    },
+    "B105": {
+      "jid": "AA41",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为检索推荐类摘要，未涉及三臂、判分容差或memorized。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B049": {
+      "jid": "AA42",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无claim_id、未核、tc32或16/203相关记录。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B042": {
+      "jid": "AA43",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未提section_status判据、C115/C116或部署完成情况。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B112": {
+      "jid": "AA44",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及factor_backtester、beta API key及状态码。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B072": {
+      "jid": "AA45",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及PIT、DSR/PBO门槛、漏扫目录或复用复核数值。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B020": {
+      "jid": "AA46",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未提预注册检验、D1/D3记录、生命周期面或日志。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B097": {
+      "jid": "AA47",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未出现所述文档清单、审计条目或logits_to_keep的结构性依据。",
+      "is_ngram_pos": true,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "Q05": {
+      "jid": "AA48",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未提t+1顺延3日、no_eligible或risk_gate默认行为。",
+      "is_ngram_pos": false,
+      "set": "multi39"
+    },
+    "B068": {
+      "jid": "AA49",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为不相关检索摘要，未涉及闸门、重测或该脚本自测。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B001": {
+      "jid": "AA50",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及语料字段读取错误、旧副本或脚本引用检索。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B076": {
+      "jid": "AA51",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无 v4 试卷生成入口、FinAgent 任务或 PowerShell 计数内容。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B092": {
+      "jid": "AA52",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及前向收益平移、已实现损益或教师投票成本评测。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B048": {
+      "jid": "AA53",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文为事实核查检索论文，未提及C152/C153、退出码或COMEX数据。",
+      "is_ngram_pos": false,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B104": {
+      "jid": "AA54",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及 four_arm_verdict 调用路径、确认电池或算子瓶颈结论。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B081": {
+      "jid": "AA55",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "仅泛含数字 61，未涉及因子普查决策日、分组中性化或 h=1 偏差。",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B113": {
+      "jid": "AA56",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "无 deepseek-flash 配置、接口基址、Qwen 适配器或代码复算金标信息。",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B004": {
+      "jid": "AA57",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文均为无关检索摘要，未涉及8/8、六轴及蒸馏能力讨论",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B108": {
+      "jid": "AA58",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无覆盖率、缺失机制、数据契约或预注册版本条款",
+      "is_ngram_pos": true,
+      "set": "P1"
+    },
+    "B137": {
+      "jid": "AA59",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无审计字段往返校验、换手1.0或每日净结果年化",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B128": {
+      "jid": "AA60",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无判决检验门槛、登记方式或C0至C3契约阶梯",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B134": {
+      "jid": "AA61",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未涉及一阶矩形成期、外部数据接入或新旧输出契约并行机制。",
+      "is_ngram_pos": false,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B022": {
+      "jid": "AA62",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无金融域必查项、P10悬空或预注册勘误机制",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B044": {
+      "jid": "AA63",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无损坏训练器自检、C54等五条订正或量具读数",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B059": {
+      "jid": "AA64",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文无E10例外、条件准确率0.95或六session符号检验",
+      "is_ngram_pos": false,
+      "set": "P1"
+    },
+    "B102": {
+      "jid": "AA65",
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "未提及25因子、10闸门、计时器缺口或HTTP客户端位置。",
+      "is_ngram_pos": true,
+      "set": "P1",
+      "patched_dedup": true
+    },
+    "B088": {
+      "verdict": "not",
+      "cited_chunk_ids": [],
+      "reason": "上下文未涉及14构念、8个零值、6/14上界或平局条件。",
+      "patched_dedup": true
+    }
+  },
+  "ngram_pos_old_definition_note": "positive flags from FinAgent fresh sample; arxiv positives are B015,B084,B113",
+  "arxiv_positive_ids": [
+    "B015",
+    "B084",
+    "B113"
+  ],
+  "arxiv_positive_stats": {
+    "n": 3,
+    "full": 0,
+    "partial": 0,
+    "not": 3,
+    "full_rate": 0.0,
+    "full_partial_rate": 0.0
+  }
+}

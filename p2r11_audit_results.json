@@ -1,0 +1,186 @@
+{
+  "checks": {
+    "trans_full": {
+      "n": 24,
+      "critical_n": 0,
+      "noncritical_fail_n": 0,
+      "critical_ids": [],
+      "fail_ids": [],
+      "footer_models": [
+        "Hy4.1 flash",
+        "Hy4.1 flash"
+      ]
+    },
+    "trans_subq": {
+      "n": 48,
+      "critical_n": 0,
+      "noncritical_fail_n": 0,
+      "critical_ids": [],
+      "fail_ids": [],
+      "footer_models": [
+        "Hy4.1 flash",
+        "Hy4.1 flash",
+        "Hy4.1 flash",
+        "Hy4.1 flash"
+      ]
+    },
+    "decomp_fidelity": {
+      "n": 24,
+      "critical_n": 0,
+      "noncritical_fail_n": 0,
+      "critical_ids": [],
+      "fail_ids": [],
+      "model_family": "DeepSeek v4 flash (via _ask_advisor other)"
+    },
+    "decomp_leakage": {
+      "n": 24,
+      "leak_n": 0,
+      "leak_ids": [],
+      "model_family": "DeepSeek v4 flash (via _ask_advisor other)"
+    },
+    "decomp_det_8char_flags": {
+      "n_flagged": 17,
+      "flagged": {
+        "HQ02": [
+          [
+            "answer",
+            "seed-pro"
+          ]
+        ],
+        "HQ03": [
+          [
+            "answer",
+            "geograph"
+          ]
+        ],
+        "HQ07": [
+          [
+            "quote1",
+            "attentio"
+          ],
+          [
+            "answer",
+            "attentio"
+          ]
+        ],
+        "HQ09": [
+          [
+            "answer",
+            "recurren"
+          ]
+        ],
+        "HQ10": [
+          [
+            "quote1",
+            "response"
+          ],
+          [
+            "answer",
+            "response"
+          ]
+        ],
+        "HQ11": [
+          [
+            "answer",
+            "smoe-vae"
+          ]
+        ],
+        "HQ12": [
+          [
+            "answer",
+            "copre-mo"
+          ]
+        ],
+        "HQ13": [
+          [
+            "answer",
+            "sempo的en"
+          ]
+        ],
+        "HQ14": [
+          [
+            "answer",
+            "采用closed"
+          ]
+        ],
+        "HQ15": [
+          [
+            "answer",
+            "attentio"
+          ]
+        ],
+        "HQ17": [
+          [
+            "answer",
+            "训练无关的不确定"
+          ]
+        ],
+        "HQ19": [
+          [
+            "answer",
+            "r&b-enco"
+          ]
+        ],
+        "HQ20": [
+          [
+            "answer",
+            "基于损失曲率分解"
+          ]
+        ],
+        "HQ21": [
+          [
+            "quote2",
+            "response"
+          ],
+          [
+            "answer",
+            "response"
+          ]
+        ],
+        "HQ25": [
+          [
+            "quote2",
+            "evolutio"
+          ],
+          [
+            "answer",
+            "x-teamin"
+          ]
+        ],
+        "HQ26": [
+          [
+            "answer",
+            "训练无关不确定性"
+          ]
+        ],
+        "HQ27": [
+          [
+            "answer",
+            "llm-as-f"
+          ]
+        ]
+      },
+      "audit_leak_ids": []
+    },
+    "decomp_probe_hard_bad": []
+  },
+  "stopped": false,
+  "stop_reasons": [],
+  "thresholds": {
+    "trans_full_critical_any_stop": true,
+    "trans_subq_critical_any_stop": true,
+    "decomp_critical_any_stop": true,
+    "decomp_leak_any_stop": true,
+    "noncritical_fail_ge3_stop": {
+      "trans_full": "3/24",
+      "trans_subq": "3/48",
+      "decomp_fidelity": "3/24"
+    }
+  },
+  "roles": {
+    "DeepSeek": "bank author + translator + decomp fidelity/leakage auditor (weak fidelity check; no gold)",
+    "Hy4.1": "bank clean-gate + decomp generator + translation auditor (cross-family guardrail; not independent human)",
+    "human_blind": false,
+    "human_certified": false
+  }
+}

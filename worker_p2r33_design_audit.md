@@ -1,0 +1,2 @@
+# Worker/专家设计审计（运行前；由本会话子代理返回，2026-12-30）
+1) 陷阱：①prompt冻结原文（保留0/1/2定义/D3/空context规则），删JSON示例（"score":2锚向2）；记hash/模板/贪心参数。②context上游已中途截断（如"…prompt for"，见p2r25_judge_1.md），勿再截；报token min/med/max，溢出预定义NA/停；空保空；顺序同原不洗牌；jid匿名无泄漏。③6.17GB<fp16权重6.18GB+KV，装不下（实际探针fp16已成功加载6.17GB并生成；本实验用fp16，OOM即Stop，不改用量化）；量峰值并报位宽；batch=1。④strip后^[012]$整匹配，存raw，不抽散文数字。⑤单次无重测噪声；逐项单数字vs D1/H1十二项批八字段属格式混淆，勿归因家族。2) Stop：有效<90%（分集+总）、溢出/截断/解析失败/缺raw/泄漏即停；仅完整配对算exact/adjacent/direction/QWK，报3×3阵/边际/score2；NA不插补；不pool无p/CI。3) 禁语：验证/证明/替代human/共识/一致性高/泛化/稳健/显著/无偏/填补缺口/accuracy/家族效应；称"描述性跨家族粗判探针"。

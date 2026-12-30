@@ -1,0 +1,235 @@
+{
+  "summary": {
+    "pass": 3,
+    "excluded_unusable": 17,
+    "excluded_deterministic": 0
+  },
+  "pass_pids": [
+    "P2R35C007",
+    "P2R35C008",
+    "P2R35C016"
+  ],
+  "items": {
+    "P2R35C001": {
+      "pid": "P2R35C001",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究技能培训推荐与生理自适应语言模型，个人化交集过宽且不存在直接对照或互补关系。"
+    },
+    "P2R35C002": {
+      "pid": "P2R35C002",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别关注多用户共享检索的隐私与覆盖权衡和长时对话记忆的稀有标识召回，缺少共同评价维度。"
+    },
+    "P2R35C003": {
+      "pid": "P2R35C003",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究固态电解质数据库检索和中尺度对流系统预测，主题无关且无共享问题或互补关系。"
+    },
+    "P2R35C004": {
+      "pid": "P2R35C004",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究视觉文档检索与视觉事实组合，仅有视觉语言模型这一宽泛交集，无法形成共同承重关系。"
+    },
+    "P2R35C005": {
+      "pid": "P2R35C005",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "生成式推荐与LLM职业偏见评估仅同属AI领域，无共享问题或可验证关系"
+    },
+    "P2R35C006": {
+      "pid": "P2R35C006",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "LLM评估方差缩减与语音去混响方法无共同问题或可验证关系"
+    },
+    "P2R35C007": {
+      "pid": "P2R35C007",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 50,
+          "nonwhite": 43,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 86,
+          "nonwhite": 76,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 73,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 6,
+        "lcs_q_q2": 9
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R35C008": {
+      "pid": "P2R35C008",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 70,
+          "nonwhite": 62,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 43,
+          "nonwhite": 38,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 43,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 5,
+        "lcs_q_q2": 8
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R35C009": {
+      "pid": "P2R35C009",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅共享无训练标签，扩散数据集蒸馏与CLIP异常检测无共同问题、评价维度或互补关系"
+    },
+    "P2R35C010": {
+      "pid": "P2R35C010",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "深度学习教材概览与PPG基础模型研究仅领域宽泛相关，缺少共同可比较事实，无法构成单一问题"
+    },
+    "P2R35C011": {
+      "pid": "P2R35C011",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究POI序列推荐与有损图像特征重放，无共同问题或对照维度"
+    },
+    "P2R35C012": {
+      "pid": "P2R35C012",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅共享LLM宽泛主题，Engram推理机制与VRP求解器模型合并无共同评价维度或可验证关系"
+    },
+    "P2R35C013": {
+      "pid": "P2R35C013",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "多模态LLM视觉令牌路由与LLM代理运行时异常检测无直接对照或互补"
+    },
+    "P2R35C014": {
+      "pid": "P2R35C014",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "人工语言预预训练研究与多语言情感校准研究的问题、任务和评价维度不同，仅共享多语言主题"
+    },
+    "P2R35C015": {
+      "pid": "P2R35C015",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇分别研究视觉质量评估与持续学习优化，没有共享问题或可对照的实质维度"
+    },
+    "P2R35C016": {
+      "pid": "P2R35C016",
+      "usable": true,
+      "checks": {
+        "quote1_len": {
+          "raw": 90,
+          "nonwhite": 76,
+          "ok": true
+        },
+        "quote2_len": {
+          "raw": 92,
+          "nonwhite": 77,
+          "ok": true
+        },
+        "quote1_in_A": true,
+        "quote2_in_B": true,
+        "quote1_in_abstract": true,
+        "quote2_in_abstract": true,
+        "query": {
+          "qmarks": 1,
+          "endq": true,
+          "oneq": true,
+          "badchars": [],
+          "len": 43,
+          "len_ok": true
+        },
+        "query_labels": [],
+        "answer_labels": [],
+        "lcs_q_q1": 2,
+        "lcs_q_q2": 2
+      },
+      "reasons": [],
+      "status": "pass"
+    },
+    "P2R35C017": {
+      "pid": "P2R35C017",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅共享查询相关性这一宽泛信息检索主题，tQL估计与长输入截断证据召回无共同任务或直接对照"
+    },
+    "P2R35C018": {
+      "pid": "P2R35C018",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "数据代理规则发现与多机器人定向发射源搜索无共同维度，无法共同作答"
+    },
+    "P2R35C019": {
+      "pid": "P2R35C019",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "生成式推荐与低轨卫星协同推理的问题、对象和评价维度不同，仅协作一词表面重合"
+    },
+    "P2R35C020": {
+      "pid": "P2R35C020",
+      "usable": false,
+      "checks": {},
+      "status": "excluded_unusable",
+      "note": "两篇仅“设计”词面重合，分别研究视觉设计与在线实验设计，无真实关联"
+    }
+  }
+}
