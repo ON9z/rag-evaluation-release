@@ -14,6 +14,8 @@
 - `doc_represented@5` は title-only chunk だけで満たせます（BASE 2/76、RERANK 5/76、FUSE 3/76）。title-only chunk を索引から除くと、バンクによって `all@5` が上がったり下がったりします。
 - judge スコアは judge ファミリ、文脈が見えるかどうか、rubric、再実行で変わります。同じプロンプトの再測定で 17/48 件が変わりました。
 
+ファイルは種類別に整理しています。Markdown は `docs/`、JSON/JSONL は `results/`、Python/shell は `scripts/`、プロンプト集は `prompts/` に置き、主要な定義ファイルはルートに残しています。
+
 ## 中身
 - 定義とチェック：`definitions_v3.py`、`definitions_spec.md`、指標レジストリ、監査・再計算スクリプト。
 - 凍結結果：P2R-2〜P2R-38 の JSON/Markdown、自己チェック、manifest。

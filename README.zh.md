@@ -14,6 +14,8 @@
 - `doc_represented@5` 可以被 title-only chunk 单独满足：BASE 2/76、RERANK 5/76、FUSE 3/76。从索引里去掉 title-only chunk 后，不同 bank 的 `all@5` 有升有降。
 - judge 分数会随 judge 家族、是否看见上下文、rubric 和重复运行而变；同 prompt 重测一次就改了 17/48 条。
 
+文件按类型整理：Markdown 笔记在 `docs/`，JSON/JSONL 结果在 `results/`，Python/shell 脚本在 `scripts/`，prompt 集在 `prompts/`；关键定义文件留在根目录。
+
 ## 仓库里有什么
 - 定义与检查：`definitions_v3.py`、`definitions_spec.md`、指标注册表、审计与重算脚本。
 - 冻结结果：P2R-2 到 P2R-38 的 JSON/Markdown、自检和 manifest。

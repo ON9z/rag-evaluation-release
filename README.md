@@ -14,6 +14,8 @@ The corpora are frozen document snapshots of 77–255 arXiv-style documents (the
 - `doc_represented@5` can be satisfied by a title-only chunk: BASE 2/76, RERANK 5/76, FUSE 3/76. Removing title-only chunks from the index moves `all@5` up in some banks and down in others.
 - Judge scores move with the judge family, whether context is visible, the rubric, and repeated runs; one same-prompt repeat changed 17/48 items.
 
+Files are grouped by type: Markdown notes in `docs/`, JSON/JSONL results in `results/`, Python/shell scripts in `scripts/`, prompt sets in `prompts/`, with key definitions left at the root.
+
 ## What is inside
 - Definitions and checks: `definitions_v3.py`, `definitions_spec.md`, the metric registry, audit and recompute scripts.
 - Frozen results: JSON and Markdown for P2R-2 through P2R-38, self-checks, and manifests.
