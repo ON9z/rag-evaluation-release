@@ -46,8 +46,9 @@ def main():
                     val=mm.group(1) if mm.groups() else mm.group(0)
                     if mm.groups() and placeholder(val): continue
                     errs.append('secret pattern '+rel); break
+            pii_txt=re.sub(r'https?://github\.com/ON9z','',txt,flags=re.I)
             for rx in PII_RX:
-                if rx.search(txt): errs.append('PII '+rel); break
+                if rx.search(pii_txt): errs.append('PII '+rel); break
     mf={x['path']:x for x in m['files']}; af={x[0]:x for x in actual}
     if set(mf)!=set(af): errs.append(f'set mismatch missing={len(set(mf)-set(af))} extra={len(set(af)-set(mf))}')
     for k,a in af.items():

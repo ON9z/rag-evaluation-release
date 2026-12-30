@@ -1,7 +1,7 @@
 {
   "package": "rag",
   "generated_at_utc": "2026-12-31",
-  "policy": "GitHub-ready sanitized release; includes .github workflow and setup doc",
+  "policy": "GitHub-ready sanitized release; includes trilingual README, .github workflow and setup doc",
   "files": [
     {
       "path": "CITATION.cff",
@@ -34,9 +34,19 @@
       "sha256": "3480d191121839dfd93cdcaff265edf4d2fd2b5c99c267ca3f467405563992cd"
     },
     {
+      "path": "README.ja.md",
+      "bytes": 4194,
+      "sha256": "cc4f3e16bc56d37b4f9fae71eb2d29b29113ee55992962857043465e4e6fe333"
+    },
+    {
       "path": "README.md",
-      "bytes": 760,
-      "sha256": "e89023e9be294cdd7beef0b707f0ea43aa9c127435d27cf138ccdab07c4da510"
+      "bytes": 3594,
+      "sha256": "1fa925533e58acf7c256bce12049932e5ea60c05b3a80455769e931c837c8832"
+    },
+    {
+      "path": "README.zh.md",
+      "bytes": 3311,
+      "sha256": "ce8821ef63237cece9ec4772763fa716f5acf26b83d806b82b915464334b66c0"
     },
     {
       "path": "REDACTION_LOG.json",
@@ -12495,8 +12505,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 4208,
-      "sha256": "8ea1b7b4d753430b435a8208f08bd13c4c42ef9594c89af64caeb84ef056de83"
+      "bytes": 4288,
+      "sha256": "b93e3f02e3de3eb5764aac46690b5c935d5eba19d2e47f508a67ef39dcb6301a"
     },
     {
       "path": "verify_annotations.py",
@@ -15964,6 +15974,6 @@
       "sha256": "a0f06f4c000e584277a82109545382bda249c28a0fcb40288f457ca74d3e009c"
     }
   ],
-  "total_files": 3192,
-  "total_bytes": 86115879
+  "total_files": 3194,
+  "total_bytes": 86126298
 }
