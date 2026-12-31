@@ -1,3 +1,3 @@
 # Data Availability
 
-Raw A-share/futures market data, per-stock dumps, frozen financial task suites, generated factors, and market-derived embeddings are excluded. Reproduction of numeric results that depend on those data requires licensed data and external model/API access not distributed here.
+The document corpora (SQLite/embedding databases: 22 files, about 407 MB), model weights (about 1.7 GB), screenshots, logs, and judge/LLM credentials are excluded from this release. Corpora must be rebuilt from the original arXiv sources under their terms. The release contains no A-share or futures market data. Only the frozen definitions, aggregate result files, prompt sets, reports, and package verifier are shipped.
