@@ -54,6 +54,6 @@ def main():
     for k,a in af.items():
         b=mf.get(k)
         if b and (b['bytes']!=a[1] or b['sha256']!=a[2]): errs.append('hash mismatch '+k)
-    print(json.dumps({'ok':not errs,'package':ROOT.name,'files':len(actual),'bytes':sum(x[1] for x in actual),'errors':errs[:30],'error_count':len(errs)},ensure_ascii=False,indent=2))
+    print(json.dumps({'ok':not errs,'package':m.get('package') or ROOT.name,'files':len(actual),'bytes':sum(x[1] for x in actual),'errors':errs[:30],'error_count':len(errs)},ensure_ascii=False,indent=2))
     return 0 if not errs else 1
 if __name__=='__main__': sys.exit(main())

@@ -4,16 +4,18 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.2-blue)
+![Release](https://img.shields.io/badge/release-v0.2.3-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-ライフサイクル： 研究リリース v0.2.2（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
+ライフサイクル： 研究リリース v0.2.3（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
 
 > この研究が問うこと。 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」、たとえば上位 k 件のチャンクに必須の根拠ユニット（回答に必要な引用やキーワード）が含まれるか、を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
 
 このデータが示す短い答え： カバレッジが揃うと判定者の合格点は付きやすくなりますが、カバレッジは合格の必要条件でも十分条件でもありません。文書の存在だけを見る指標は、タイトルのみのチャンク（title-only chunk：文書見出しだけで本文を含まないチャンク）一つで満たされてしまうことさえあります。さらに判定者自身のスコアは、判定モデルの系列、ルーブリック、生成時の文脈を見せるかどうか、同じプロンプトの再実行によって動きます。
 
 このリポジトリは、そうした反例を中心に据えた小規模・探索的 RAG 評価の公開版です。厳密な指標定義、ラウンド P2R-2〜P2R-38 の凍結済み結果、停止・破損した実行の記録、パッケージ検証スクリプトを収録しています。
+
+対象読者：検索カバレッジ指標がどこまで信頼できるかを確認したい人、小規模な LLM 判定評価を設計する人。リポジトリサイズは展開後約 85 MB（3,194 ファイル）。
 
 ## 要点
 
@@ -129,8 +131,8 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "rag",
-  "files": 3194,
-  "bytes": 84870276,
+  "files": 3196,
+  "bytes": 84889447,
   "errors": [],
   "error_count": 0
 }
@@ -243,7 +245,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.2},
+  version = {0.2.3},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -253,9 +255,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
 
 ## ライセンス
 
-コードは MIT License、文書は CC BY 4.0 です。詳細は `LICENSE` を参照してください。
-
-GitHub のサイドバーでライセンスが Other と表示されるのは、コード MIT・文書 CC BY 4.0 の二重ライセンスで、単一ライセンス検出器がこの組み合わせを分類できないためです。
+コードは MIT License（`LICENSE`）、文書は CC BY 4.0（`LICENSE-CC-BY-4.0`）です。適用範囲・除外物・免責事項は `LICENSING.md` を参照。GitHub はルートの `LICENSE` を MIT として認識します。
 
 ## 関連リリース
 

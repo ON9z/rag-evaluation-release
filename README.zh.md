@@ -4,16 +4,18 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.2-blue)
+![Release](https://img.shields.io/badge/release-v0.2.3-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-生命周期： 研究发布 v0.2.2（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
+生命周期： 研究发布 v0.2.3（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
 
 > 它想回答的问题。 检索增强生成（RAG）系统先从文档库里取回若干片段，再交给语言模型回答问题。很多 RAG 评测会报告“该检索到的证据检索到了多少”，比如 top-k 片段里有没有包含必需的证据单元（回答所需的引文或关键词），然后把这个分数当成答案质量的代理指标。这项研究检验的正是这种解读是否成立：当覆盖完整时，LLM 评审（judge）会不会给答案打“合格”？当覆盖不完整时，评审会不会扣分？
 
 这份数据给出的短答案： 覆盖完整会让评审给出合格分的可能性更高，但覆盖既不是合格分的必要条件，也不是充分条件。只看“文档有没有被检索到”的指标，甚至能被一个纯标题片段（title-only chunk，只含文档标题、不含正文）单独满足。而且评审自己的打分也会随评审模型家族、评分量表（rubric）、是否看见生成时的上下文、以及同一 prompt 重跑一次而改变。
 
 这个仓库是一次小型探索性 RAG 评测的公开版本：包含精确的指标定义、P2R-2 至 P2R-38 各轮冻结结果、被中止与出错的运行记录，以及一个包完整性检查脚本。
+
+适合谁：想核对检索覆盖类指标能信到几分的人，以及做小型 LLM 评审评测的人。仓库体积约 85 MB（解压后 3,194 个文件）。
 
 ## 先看结论
 
@@ -129,8 +131,8 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "rag",
-  "files": 3194,
-  "bytes": 84870276,
+  "files": 3196,
+  "bytes": 84889447,
   "errors": [],
   "error_count": 0
 }
@@ -243,7 +245,7 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.2},
+  version = {0.2.3},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -253,9 +255,7 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
 
 ## 许可
 
-代码采用 MIT License；文档采用 CC BY 4.0。详见 `LICENSE`。
-
-GitHub 侧栏把这个仓库的许可证显示为 Other，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
+代码采用 MIT License（`LICENSE`）；文档采用 CC BY 4.0（`LICENSE-CC-BY-4.0`）。适用范围、排除项与免责声明见 `LICENSING.md`。GitHub 会把根目录 `LICENSE` 识别为 MIT。
 
 ## 相关发布
 
