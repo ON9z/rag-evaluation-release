@@ -7,6 +7,8 @@
 ![Release](https://img.shields.io/badge/release-v0.2.0-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
+**生命周期：** 研究发布 v0.2.0（2026-12-31）—— 已冻结；除勘误外不再计划更新。**作者：** Jiadong Lin（林嘉栋），独立研究者 —— 勘误请走 GitHub issues。
+
 > **它想回答的问题。** 检索增强生成（RAG）系统先从文档库里取回若干片段，再交给语言模型回答问题。很多 RAG 评测会报告“该检索到的证据检索到了多少”——比如 top-k 片段里有没有包含必需的**证据单元**（回答所需的引文或关键词）——然后把这个分数当成答案质量的代理指标。这项研究检验的正是这种解读是否成立：当覆盖完整时，LLM 评审（judge）会不会给答案打“合格”？当覆盖不完整时，评审会不会扣分？
 
 **这份数据给出的短答案：** 覆盖完整会让评审给出合格分的可能性更高，但覆盖既不是合格分的**必要条件**，也不是**充分条件**。只看“文档有没有被检索到”的指标，甚至能被一个纯标题片段（title-only chunk，只含文档标题、不含正文）单独满足。而且评审自己的打分也会随评审模型家族、评分量表（rubric）、是否看见生成时的上下文、以及同一 prompt 重跑一次而改变。
@@ -104,7 +106,7 @@ flowchart LR
 | 路径 | 放了什么 | 适合谁先看 |
 |---|---|---|
 | `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md` | 操作定义、v3 归一化器、指标注册表 | 想看精确公式的人 |
-| `results/`（715 个条目、762 个文件） | 冻结的 JSON/JSONL 结果、各轮 manifest/preflight/self-check；`p2r32_results.json` 存 228 行与 126 行的表；`p2r38_claims_audit.json` 把 96 个汇总数字链到源字段 | 想从源文件复算上面数字的人 |
+| `results/`（顶层 715 个条目 = 709 个文件 + 6 个子目录；共 762 个文件） | 冻结的 JSON/JSONL 结果、各轮 manifest/preflight/self-check；`p2r32_results.json` 存 228 行与 126 行的表；`p2r38_claims_audit.json` 把 96 个汇总数字链到源字段 | 想从源文件复算上面数字的人 |
 | `docs/`（1,413 个文件，多为 Markdown） | 各轮报告、预注册、停止报告、审计、顾问提问/答复，以及冻结的主张台账 `claims_ledger_v3_1.md` 和结项报告 `p2r38_closure_report.md` | 想看叙述、边界和被撤回内容的人 |
 | `scripts/`（448 个文件） | 提示词构造、校验器、检索/重排评测脚本、judge 运行器、manifest/preflight/self-check 脚本 | 想看某一轮怎么跑出来的人 |
 | `prompts/`（560 个文件、62 个目录） | 各轮的 author、audit、judge、翻译提示词集 | 想看原始提示词的人 |
@@ -127,7 +129,7 @@ python -X utf8 verify.py
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84861794,
+  "bytes": 84868904,
   "errors": [],
   "error_count": 0
 }
@@ -151,7 +153,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | 阅读每一条停止记录和主张台账 | 加载模型权重（约 1.7 GB）或调用 judge API——已排除 |
 | 运行 `verify.py` 确认包完整性 | 把 `verify.py` 通过当作科学结论的复现 |
 
-语料需要按原始 arXiv 来源的条款自行重建。
+语料需要按原始 arXiv 来源的条款自行重建。构建脚本已随仓放在 `scripts/`：`scripts/build_arxiv_public_corpus.py` 读取随仓发布的原始摘要 `results/arxiv_public_corpus_raw.json`（运行时把它放在当前目录并命名为 `arxiv_public_corpus_raw.json`），按 500 字符 / 100 重叠 / 最少 10 字符切块（跳过纯标题块）并编码写入 SQLite 库；更早的语料由 `scripts/build_corpus.py`、`scripts/build_chunkmatched.py`、`scripts/build_p2_fresh_corpus.py` 构建（部分需要本地源码检出中的文件）。这些脚本都需要自行提供 sentence-transformers 权重（约 1.7 GB，未随仓），建议用 GPU；被排除的 22 个数据库合计约 407 MB。
 
 ## 范围与非主张
 
@@ -175,9 +177,13 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | `candidate_all@100` | 两个必需单元都在深度 100 候选池内 |
 | 纯标题片段（title-only chunk） | 归一化文本等于归一化文档标题的片段 |
 | `score 2` | LLM 评审量表里“在量表下合格”的标签，不是准确率 |
-| H1 / D1 | 答案层使用的评审设置（Hy4.1 flash / DeepSeek v4 flash） |
+| H1 / D1 | 答案层使用的评审设置（Hy4.1 flash / DeepSeek v4 flash）；标签照冻结结果文件原样记录 |
 | `ORACLE2` | 人工构造、含两个必需单元可接受片段的上下文（2 个片段；不是等预算上界） |
 | P2R | 轮次编号前缀（P2R-2 … P2R-38）；仓库未展开缩写 |
+| BM25 | 词面关键词排序（按词项匹配）；BASE 融合的两个排名之一 |
+| Cross-encoder（交叉编码器） | 把查询–片段作为一个对联合打分并重排候选的模型（RERANK 方案）；比双塔编码慢 |
+| 稠密双塔编码器（dense bi-encoder） | 分别把查询和片段编码成向量、按相似度检索（BASE 的稠密一侧） |
+| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`，构建脚本（`scripts/build_corpus.py`）默认的嵌入模型；权重与嵌入库不随仓 |
 
 ## 常见问题
 
@@ -248,6 +254,8 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
 
 代码采用 MIT License；文档采用 CC BY 4.0。详见 `LICENSE`。
 
+GitHub 侧栏把这个仓库的许可证显示为 **Other**，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
+
 ## 相关发布
 
 这四个仓库是同一个研究计划的独立发布；数字不能跨仓库合并。
@@ -258,3 +266,5 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
 | **RAG 评测**（本仓库） | 检索覆盖不等于答案正确：一次小型 RAG 评测 | LLM 评测与测量 |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | 42 个预设 A 股因子单元的十道闸门验证：0 个存活 | 因子研究 |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI 因子挖掘探索：五因子池，不声称 alpha | 因子研究 |
+
+`-release` 后缀表示本研究计划的脱敏、带版本的公开发布。Factor Falsification 的更早快照（2026-09-05）已归档于[遗留快照仓库](https://github.com/ON9z/factor-falsification)，已被 `-release` 仓库取代。同一作者的其他工作：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 长程 AI Agent 协作的失效模式与工程准则（活跃维护）。

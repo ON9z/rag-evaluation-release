@@ -7,6 +7,8 @@
 ![Release](https://img.shields.io/badge/release-v0.2.0-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
+**ライフサイクル：** 研究リリース v0.2.0（2026-12-31）—— 凍結済み。正誤表（errata）以外の更新は予定していません。**著者：** Jiadong Lin（林嘉栋）、独立研究者 —— ご指摘は GitHub issues へ。
+
 > **この研究が問うこと。** 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」——たとえば上位 k 件のチャンクに必須の**根拠ユニット**（回答に必要な引用やキーワード）が含まれるか——を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
 
 **このデータが示す短い答え：** カバレッジが揃うと判定者の合格点は付きやすくなりますが、カバレッジは合格の**必要条件でも十分条件でもありません**。文書の存在だけを見る指標は、タイトルのみのチャンク（title-only chunk：文書見出しだけで本文を含まないチャンク）一つで満たされてしまうことさえあります。さらに判定者自身のスコアは、判定モデルの系列、ルーブリック、生成時の文脈を見せるかどうか、同じプロンプトの再実行によって動きます。
@@ -104,7 +106,7 @@ flowchart LR
 | パス | 収録内容 | 最初に開く人 |
 |---|---|---|
 | `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md` | 操作定義、v3 正規化器、指標レジストリ | 正確な数式を見たい人 |
-| `results/`（715 エントリ、762 ファイル） | 凍結済み JSON/JSONL 結果、各ラウンドの manifest/preflight/self-check。`p2r32_results.json` に 228 行・126 行の表、`p2r38_claims_audit.json` に 96 個の要約数値と元フィールドの対応 | 上の数値を元ファイルから再計算したい人 |
+| `results/`（トップレベル 715 エントリ = 709 ファイル + 6 サブフォルダ、合計 762 ファイル） | 凍結済み JSON/JSONL 結果、各ラウンドの manifest/preflight/self-check。`p2r32_results.json` に 228 行・126 行の表、`p2r38_claims_audit.json` に 96 個の要約数値と元フィールドの対応 | 上の数値を元ファイルから再計算したい人 |
 | `docs/`（1,413 ファイル、主に Markdown） | 各ラウンドの報告、事前登録、停止報告、監査、顧問の質問・回答、凍結済み主張台帳 `claims_ledger_v3_1.md`、最終監査報告 `p2r38_closure_report.md` | 経緯・限界・撤回内容を読みたい人 |
 | `scripts/`（448 ファイル） | プロンプト生成、検証器、検索・リランキング評価、判定実行、manifest/preflight/self-check | ラウンドの作り方を見たい人 |
 | `prompts/`（560 ファイル、62 フォルダ） | ラウンドごとの author / audit / judge / 翻訳プロンプト | 実際のプロンプトを見たい人 |
@@ -127,7 +129,7 @@ python -X utf8 verify.py
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84861794,
+  "bytes": 84868904,
   "errors": [],
   "error_count": 0
 }
@@ -151,7 +153,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | すべての停止記録と主張台帳を読む | モデル重み（約 1.7 GB）の読み込みや判定 API の呼び出し（除外済み） |
 | `verify.py` でパッケージの整合性を確認する | `verify.py` の合格を科学的再現とみなす |
 
-コーパスは元の arXiv 配信元の条件に従って再構築する必要があります。
+コーパスは元の arXiv 配信元の条件に従って再構築する必要があります。ビルドスクリプトは `scripts/` に同梱されています：`scripts/build_arxiv_public_corpus.py` は同梱の生アブストラクト `results/arxiv_public_corpus_raw.json` を読み（実行時はカレントディレクトリに `arxiv_public_corpus_raw.json` として置く）、500 文字・オーバーラップ 100・最小 10 文字でチャンク化（見出しのみのチャンクは除外）して SQLite ストアに埋め込みます。以前のコーパスは `scripts/build_corpus.py`、`scripts/build_chunkmatched.py`、`scripts/build_p2_fresh_corpus.py` で構築します（一部はローカルのソースチェックアウト内のファイルを前提）。いずれも sentence-transformers の重み（約 1.7 GB、非同梱）を別途用意する必要があり、GPU を推奨します。除外された 22 個の DB は合計約 407 MB です。
 
 ## 範囲と非主張
 
@@ -175,9 +177,13 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | `candidate_all@100` | 必須ユニット 2 つが深度 100 の候補プール内にある |
 | タイトルのみのチャンク | 正規化テキストが正規化済み文書見出しと一致するチャンク |
 | `score 2` | LLM 判定ルーブリックの「ルーブリック上で合格」というラベル。正確さではない |
-| H1 / D1 | 回答層で使う判定設定（Hy4.1 flash / DeepSeek v4 flash） |
+| H1 / D1 | 回答層で使う判定設定（Hy4.1 flash / DeepSeek v4 flash）。ラベルは凍結済み結果ファイルの記録どおり |
 | `ORACLE2` | 必須 2 ユニットの許容チャンクを含むよう構成した文脈（2 チャンク。等予算の上界ではない） |
 | P2R | ラウンド番号の接頭辞（P2R-2 … P2R-38）。リポジトリ内に略語の展開なし |
+| BM25 | 語彙的なキーワード順位付け（語の一致）。BASE で融合される 2 つの順位の 1 つ |
+| Cross-encoder（クロスエンコーダ） | クエリとチャンクのペアを同時にスコアリングして候補を再ランキングするモデル（RERANK アーム）。バイエンコーダより遅い |
+| 密ベクトル・バイエンコーダ | クエリとチャンクを別々にベクトル化し、類似度で検索する（BASE の密ベクトル側） |
+| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`。ビルドスクリプト（`scripts/build_corpus.py`）の既定埋め込みモデル。重みと埋め込み DB は含まれない |
 
 ## よくある質問
 
@@ -248,6 +254,8 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
 
 コードは MIT License、文書は CC BY 4.0 です。詳細は `LICENSE` を参照してください。
 
+GitHub のサイドバーでライセンスが **Other** と表示されるのは、コード MIT・文書 CC BY 4.0 の二重ライセンスで、単一ライセンス検出器がこの組み合わせを分類できないためです。
+
 ## 関連リリース
 
 この 4 つのリポジトリは 1 つの研究プログラムからの独立したリリースです。数値はリポジトリ間で合算しません。
@@ -258,3 +266,5 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
 | **RAG 評価**（本リポジトリ） | 検索カバレッジは回答の正しさではない：小規模 RAG 評価 | LLM 評価と測定 |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | A 株ファクター 42 事前指定セルの 10 ゲート検証：生存 0 | ファクター研究 |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI ファクター探索：5 ファクターのプール、alpha は主張しない | ファクター研究 |
+
+`-release` はこの研究プログラムの除染済み・バージョン付き公開リリースを表します。Factor Falsification の 2026-09-05 の旧スナップショットは[旧スナップショットリポジトリ](https://github.com/ON9z/factor-falsification)にアーカイブ済みで、`-release` リポジトリに置き換えられています。同著者の別プロジェクト：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 長期的な AI エージェント協働の失敗モードとエンジニアリングガイドライン（アクティブ）。

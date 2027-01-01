@@ -7,6 +7,8 @@
 ![Release](https://img.shields.io/badge/release-v0.2.0-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
+**Lifecycle:** research release v0.2.0 (2026-12-31) — frozen; no further updates are planned except errata. **Author:** Jiadong Lin (林嘉栋), independent researcher — please use GitHub issues for corrections.
+
 > **The question.** Retrieval-augmented generation (RAG) systems fetch document chunks and pass them to a language model to answer a question. RAG evaluations often report how much of the required evidence was retrieved — for example, whether the top-k chunks contain the required **evidence units** (quotes or keywords an answer needs) — and then read that score as if it measured answer quality. This study asks whether that reading holds up: when coverage is complete, does an LLM judge score the answer as adequate — and when coverage is missing, does the judge mark it down?
 
 **Short answer from these data:** coverage makes an adequate judge score more likely, but it is **neither necessary nor sufficient** for it. A document-presence metric can even be satisfied by a chunk that contains only the document title. And the judge itself moves with its model family, its rubric, whether it sees the generated context, and a plain repeat of the same prompt.
@@ -104,7 +106,7 @@ Files are grouped by type; key definitions stay at the root.
 | Path | What it holds | Start here if you… |
 |---|---|---|
 | `definitions_spec.md`, `definitions_v3.py`, `metric_registry.md` | Operational definitions, v3 normalizer, metric registry | want the exact metric formulas |
-| `results/` (715 entries, 762 files) | Frozen JSON/JSONL results, per-round manifests, preflights and self-checks; `p2r32_results.json` holds the 228-row and 126-row tables; `p2r38_claims_audit.json` links 96 summary numbers to source fields | want to re-derive the numbers above |
+| `results/` (715 top-level entries = 709 files + 6 subfolders; 762 files in total) | Frozen JSON/JSONL results, per-round manifests, preflights and self-checks; `p2r32_results.json` holds the 228-row and 126-row tables; `p2r38_claims_audit.json` links 96 summary numbers to source fields | want to re-derive the numbers above |
 | `docs/` (1,413 files, mostly Markdown) | Per-round reports, preregistrations, stop reports, audits, advisor prompts/replies, and the frozen claims ledger `claims_ledger_v3_1.md` + closure report `p2r38_closure_report.md` | want the narrative, the limits, and what was retracted |
 | `scripts/` (448 files) | Prompt builders, validators, retrieval/rerank evaluators, judge runners, manifest/preflight/self-check scripts | want to see how a round was produced |
 | `prompts/` (560 files, 62 folders) | Author, audit, judge, and translation prompt sets per round | want the exact prompts |
@@ -127,7 +129,7 @@ Expected output:
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84861794,
+  "bytes": 84868904,
   "errors": [],
   "error_count": 0
 }
@@ -151,7 +153,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | Read every stop record and the claims ledger | Load model weights (~1.7 GB) or call the judge APIs — excluded |
 | Run `verify.py` to confirm package integrity | Treat `verify.py` as a scientific replication |
 
-Corpora must be rebuilt from the original arXiv sources under their terms.
+Corpora must be rebuilt from the original arXiv sources under their terms. The builder scripts are published under `scripts/`: `scripts/build_arxiv_public_corpus.py` reads the raw abstracts shipped at `results/arxiv_public_corpus_raw.json` (run it from a directory containing that file named `arxiv_public_corpus_raw.json`), chunks them (500 chars, 100 overlap, min 10, heading-only chunks skipped) and embeds them into a SQLite store; `scripts/build_corpus.py`, `scripts/build_chunkmatched.py` and `scripts/build_p2_fresh_corpus.py` build the earlier corpora (some expect files under a local source checkout). All need sentence-transformers weights that are not shipped (~1.7 GB); a GPU is recommended; the 22 excluded databases total ~407 MB.
 
 ## Scope and non-claims
 
@@ -175,9 +177,13 @@ Corpora must be rebuilt from the original arXiv sources under their terms.
 | `candidate_all@100` | Both required units are inside the depth-100 candidate pool |
 | Title-only chunk | A chunk whose normalized text equals the normalized document heading |
 | `score 2` | LLM-judge rubric label for adequate-under-the-rubric; not accuracy |
-| H1 / D1 | Judge settings used in the answer-layer runs (Hy4.1 flash / DeepSeek v4 flash) |
+| H1 / D1 | Judge settings used in the answer-layer runs (Hy4.1 flash / DeepSeek v4 flash); labels are as recorded in the frozen result files |
 | `ORACLE2` | Constructed context with the acceptable chunks for both required units (2 chunks; not an equal-budget upper bound) |
 | P2R | Round label prefix (P2R-2 … P2R-38); not expanded in the repo |
+| BM25 | Lexical keyword ranking (term matching); one of the two rankings fused into BASE |
+| Cross-encoder | A model that scores a query–chunk pair jointly and re-ranks candidates (the RERANK arm); slower than a bi-encoder |
+| Dense bi-encoder | Embeds queries and chunks independently into vectors and retrieves by similarity (the dense side of BASE) |
+| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`, the default embedding model in the builder scripts (`scripts/build_corpus.py`); weights and embedding DBs are excluded |
 
 ## FAQ
 
@@ -248,6 +254,8 @@ The manuscript is titled *Retrieval Coverage Is Not Answer Correctness: Countere
 
 Code is released under the MIT License; documentation is released under CC BY 4.0. See `LICENSE`.
 
+GitHub's sidebar shows **Other** for this repository because it is a dual license: MIT for code, CC BY 4.0 for documentation (single-license detectors cannot classify the combination).
+
 ## Related releases
 
 These four repositories are independent releases from one research programme. Counts are not pooled across them.
@@ -258,3 +266,5 @@ These four repositories are independent releases from one research programme. Co
 | **RAG Evaluation** (this repo) | Coverage is not answer correctness: a small RAG evaluation | LLM evaluation & measurement |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | Ten-gate validation of 42 prespecified A-share factor cells: 0 survivors | Factor research |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI factor-mining exploration: five-factor pool, no alpha claim | Factor research |
+
+The `-release` suffix marks sanitized, versioned public releases of this research programme. An earlier 2026-09-05 snapshot of Factor Falsification is archived at [the legacy snapshot repository](https://github.com/ON9z/factor-falsification) and is superseded by the `-release` repository. Other work by the same author: [agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) — failure modes and engineering guidelines for long-horizon AI agent collaboration (active).
