@@ -1,33 +1,33 @@
 # RAG 评测：检索覆盖不等于答案正确
 
-[English](README.md) | **中文** | [日本語](README.ja.md)
+[English](README.md) | 中文 | [日本語](README.ja.md)
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.1-blue)
+![Release](https://img.shields.io/badge/release-v0.2.2-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**生命周期：** 研究发布 v0.2.1（2027-01-01；日期口径 UTC+8）—— 已冻结；除勘误外不再计划更新。**作者：** Jiadong Lin（林嘉栋），独立研究者 —— 勘误请走 GitHub issues。
+生命周期： 研究发布 v0.2.2（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
 
-> **它想回答的问题。** 检索增强生成（RAG）系统先从文档库里取回若干片段，再交给语言模型回答问题。很多 RAG 评测会报告“该检索到的证据检索到了多少”——比如 top-k 片段里有没有包含必需的**证据单元**（回答所需的引文或关键词）——然后把这个分数当成答案质量的代理指标。这项研究检验的正是这种解读是否成立：当覆盖完整时，LLM 评审（judge）会不会给答案打“合格”？当覆盖不完整时，评审会不会扣分？
+> 它想回答的问题。 检索增强生成（RAG）系统先从文档库里取回若干片段，再交给语言模型回答问题。很多 RAG 评测会报告“该检索到的证据检索到了多少”，比如 top-k 片段里有没有包含必需的证据单元（回答所需的引文或关键词），然后把这个分数当成答案质量的代理指标。这项研究检验的正是这种解读是否成立：当覆盖完整时，LLM 评审（judge）会不会给答案打“合格”？当覆盖不完整时，评审会不会扣分？
 
-**这份数据给出的短答案：** 覆盖完整会让评审给出合格分的可能性更高，但覆盖既不是合格分的**必要条件**，也不是**充分条件**。只看“文档有没有被检索到”的指标，甚至能被一个纯标题片段（title-only chunk，只含文档标题、不含正文）单独满足。而且评审自己的打分也会随评审模型家族、评分量表（rubric）、是否看见生成时的上下文、以及同一 prompt 重跑一次而改变。
+这份数据给出的短答案： 覆盖完整会让评审给出合格分的可能性更高，但覆盖既不是合格分的必要条件，也不是充分条件。只看“文档有没有被检索到”的指标，甚至能被一个纯标题片段（title-only chunk，只含文档标题、不含正文）单独满足。而且评审自己的打分也会随评审模型家族、评分量表（rubric）、是否看见生成时的上下文、以及同一 prompt 重跑一次而改变。
 
 这个仓库是一次小型探索性 RAG 评测的公开版本：包含精确的指标定义、P2R-2 至 P2R-38 各轮冻结结果、被中止与出错的运行记录，以及一个包完整性检查脚本。
 
 ## 先看结论
 
-- **测了什么。** 228 行检索记录（6 个文档库共 76 道题 × 3 种检索方案）和 126 行 LLM 评审记录（头条 2×2 的子集：42 道题 × 3 种方案；评审为 H1，即 Hy4.1 flash）；本发布还包含其他用于变异性检查的评审运行。三种检索方案是：**BASE**（稠密 MiniLM 与 BM25 的倒数排名融合）、**RERANK**（用 BGE cross-encoder 对 BASE 候选重排）、**FUSE**（对 BASE 排序与 RERANK 排序再做一次倒数排名融合）。报告轮次里的文档库是 77–255 篇 arXiv 风格文档的快照（经过审计的六库组合使用的是 150–255 篇文档的快照）。
+- **测了什么。** 228 行检索记录（6 个文档库共 76 道题 × 3 种检索方案）和 126 行 LLM 评审记录（头条 2×2 的子集：42 道题 × 3 种方案；评审为 H1，即 Hy4.1 flash）；本发布还包含其他用于变异性检查的评审运行。三种检索方案是：BASE（稠密 MiniLM 与 BM25 的倒数排名融合）、RERANK（用 BGE cross-encoder 对 BASE 候选重排）、FUSE（对 BASE 排序与 RERANK 排序再做一次倒数排名融合）。报告轮次里的文档库是 77–255 篇 arXiv 风格文档的快照（经过审计的六库组合使用的是 150–255 篇文档的快照）。
 - **发现了什么。**
   - 覆盖与评审标签有关联，但不是确定关系（H1，126 行）：完全覆盖的 47 行里，44 行得 2 分、3 行低于 2 分（44/47）；未完全覆盖的 79 行里，31 行得 2 分、48 行低于 2 分（31/79）。人工构造的 oracle 上下文（`ORACLE2`）也有 6/42 行低于 2 分。
   - `doc_represented@5` 可以被一个纯标题片段（title-only chunk）单独满足：BASE 2/76、RERANK 5/76、FUSE 3/76。
   - 评审分数会随评审模型家族、是否看见上下文、评分量表和重复运行而变；同一 prompt 重测一次就改了 17/48 条。
-  - 三条关于覆盖指标的“隐含关系”是**由定义直接成立**的（属于实现检查，不能当作检索器好坏的证据）：`all_required_units@5 ⇒ doc_represented@5`（前提成立 80 行 / 反例 0）、`all_required_units@5 ⇒ candidate_all@100`（80/0）、`any_unit@5 = 0 ⇒ all_required_units@5 = 0`（27/0）。
+  - 三条关于覆盖指标的“隐含关系”是由定义直接成立的（属于实现检查，不能当作检索器好坏的证据）：`all_required_units@5 ⇒ doc_represented@5`（前提成立 80 行 / 反例 0）、`all_required_units@5 ⇒ candidate_all@100`（80/0）、`any_unit@5 = 0 ⇒ all_required_units@5 = 0`（27/0）。
 - **它不能说明什么。** 不能说明任何检索器或 RAG 系统“已被验证有效”；不能用覆盖代替答案正确性；这里的任何计数都不是确认性的。所有结果都是探索性的，全程 `confirmatory_supported = 0`。
 
 ## 为什么重要
 
-一次 RAG 评测通常会给出两类数字：检索指标（top-k 片段里有没有金标文档或必需的证据单元）和生成指标（答案是否被判定为合格）。这两类数字常被并排报告，读者也就容易把前者的分数当成对后者的支持。这项研究只问一个更窄的问题：检索指标的定义到底蕴含什么、不蕴含什么？被拿来对照的答案侧标签本身又有多稳定？这项研究规模小、按轮次递进——每个库只有 8–24 道题，好几个库还复用文档和事实——因此结果适合做定义层面的账目核对、适合定位失败模式，但不足以对检索器或生成器下确认性结论。
+一次 RAG 评测通常会给出两类数字：检索指标（top-k 片段里有没有金标文档或必需的证据单元）和生成指标（答案是否被判定为合格）。这两类数字常被并排报告，读者也就容易把前者的分数当成对后者的支持。这项研究只问一个更窄的问题：检索指标的定义到底蕴含什么、不蕴含什么？被拿来对照的答案侧标签本身又有多稳定？这项研究规模小、按轮次递进，每个库只有 8–24 道题，好几个库还复用文档和事实，因此结果适合做定义层面的账目核对、适合定位失败模式，但不足以对检索器或生成器下确认性结论。
 
 ## 关键发现
 
@@ -88,17 +88,17 @@ flowchart LR
     J --> T[对比覆盖与 2 分]
 ```
 
-1. **文档与题库。** 六个冻结题库（每个 8–24 道题；答案层 2×2 用的是其中三个库的 42 道题）。每道题带两个必需的证据单元，分别来自两篇文档。报告区间之外还有一些更早的探索性快照（例如 55、330、480 篇文档）；经过审计的六库组合用的是 255 篇和 150 篇快照。
-2. **证据单元。** 一个单元是一个锚点（必需引文或金标关键词）加上一个只允许单篇文档的集合。匹配使用 v3 归一化器：NFKC → casefold → 去掉全部 Unicode 空白。定义在 `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md`。
-3. **检索方案（候选深度 B = 100）。** 稠密候选来自 `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`（最大序列长度 256，余弦取 top-100）；BM25 对“标题 + 正文”做 jieba 分词（k1 = 1.5，b = 0.75，取 top-100）。
+1. 文档与题库。 六个冻结题库（每个 8–24 道题；答案层 2×2 用的是其中三个库的 42 道题）。每道题带两个必需的证据单元，分别来自两篇文档。报告区间之外还有一些更早的探索性快照（例如 55、330、480 篇文档）；经过审计的六库组合用的是 255 篇和 150 篇快照。
+2. 证据单元。 一个单元是一个锚点（必需引文或金标关键词）加上一个只允许单篇文档的集合。匹配使用 v3 归一化器：NFKC → casefold → 去掉全部 Unicode 空白。定义在 `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md`。
+3. 检索方案（候选深度 B = 100）。 稠密候选来自 `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`（最大序列长度 256，余弦取 top-100）；BM25 对“标题 + 正文”做 jieba 分词（k1 = 1.5，b = 0.75，取 top-100）。
    - **BASE** = 稠密与 BM25 两个 top-100 列表的倒数排名融合（RRF，k = 60）。
    - **RERANK** = 用 `BAAI/bge-reranker-base` cross-encoder（最大长度 512）给 BASE 候选打分并重排。
    - **FUSE** = 对 BASE 排序与 RERANK 排序再做一次 RRF（k = 60）。
    冻结的六库表格报告的就是这三种方案；仅稠密和仅 BM25 的列表只是中间输入。
    - **代际说明。** `definitions_spec.md` §2 的 `dense_B` 用 BGE-small-zh-v1.5，属早期 `rag_expanded_bge_v2.db` 一线；本报告轮次（P2R）改用 `paraphrase-multilingual-MiniLM-L12-v2`（最大序列长度 256），在检索时对 chunk 文本现场重编码（`scripts/eval_p2r28_retrieval.py:24-28`；查询–片段相似度计算见 `:57`）。构建脚本存进语料 SQLite 的 BGE embedding 不用于这些轮次。
-4. **指标。** `all_required_units@k`：两个必需单元都出现在 top-k 片段里。`any_unit@k`：至少出现一个。`doc_represented@k`：两篇金标文档都出现在 top-k 里（任意片段）。`candidate_all@B`：两个单元都在深度 B 的候选池里。
-5. **答案层。** 答案由 DeepSeek v4 flash 生成，用一份量表打分（`score` 取值 0/1/2，另有 both_sides、difference_correct、hallucinated_or_unsupported、refusal_or_empty、missing_key_points、reason 六个字段）；评审回复共 8 个 JSON 键（含 `jid`）。`score 2` 表示评审在量表下判定答案合格——它不是答案准确率或事实正确性。评审模型包括 Hy4.1 flash（H 系列）、DeepSeek v4 flash（D 系列，与生成器同族），以及一个本地 Qwen2.5-3B-Instruct 单数字探针（P2R-33）。
-6. **轮次。** 结果以 P2R-2 … P2R-38 编号（另有一次 pilot 和若干 pre-P2R 产物）；仓库没有给出 P2R 这个缩写的全称。被中止的运行和协议失败保留为记录（P2R-17、17B、18、23、23B、35、36）；P2R-38 是结项审计，把 96 个汇总字段与源文件重新核对（0 处不一致——这是转写一致性检查，不是复现）。
+4. 指标。 `all_required_units@k`：两个必需单元都出现在 top-k 片段里。`any_unit@k`：至少出现一个。`doc_represented@k`：两篇金标文档都出现在 top-k 里（任意片段）。`candidate_all@B`：两个单元都在深度 B 的候选池里。
+5. 答案层。 答案由 DeepSeek v4 flash 生成，用一份量表打分（`score` 取值 0/1/2，另有 both_sides、difference_correct、hallucinated_or_unsupported、refusal_or_empty、missing_key_points、reason 六个字段）；评审回复共 8 个 JSON 键（含 `jid`）。`score 2` 表示评审在量表下判定答案合格——它不是答案准确率或事实正确性。评审模型包括 Hy4.1 flash（H 系列）、DeepSeek v4 flash（D 系列，与生成器同族），以及一个本地 Qwen2.5-3B-Instruct 单数字探针（P2R-33）。
+6. 轮次。 结果以 P2R-2 … P2R-38 编号（另有一次 pilot 和若干 pre-P2R 产物）；仓库没有给出 P2R 这个缩写的全称。被中止的运行和协议失败保留为记录（P2R-17、17B、18、23、23B、35、36）；P2R-38 是结项审计，把 96 个汇总字段与源文件重新核对（0 处不一致——这是转写一致性检查，不是复现）。
 
 ## 仓库导览
 
@@ -130,13 +130,13 @@ python -X utf8 verify.py
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84870693,
+  "bytes": 84870276,
   "errors": [],
   "error_count": 0
 }
 ```
 
-它检查什么：逐文件对照 `MANIFEST.json`（SHA-256）、禁止的路径片段与文件类型、凭据与 PII 文本模式。它**不**做什么：不重算检索指标，也不重算 judge 分数。检查通过只表示这个包完整，不表示这项研究被独立复现过。
+它检查什么：逐文件对照 `MANIFEST.json`（SHA-256）、禁止的路径片段与文件类型、凭据与 PII 文本模式。它不做什么：不重算检索指标，也不重算 judge 分数。检查通过只表示这个包完整，不表示这项研究被独立复现过。
 
 想直接从冻结的源文件复算第一张表：
 
@@ -156,7 +156,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 
 语料需要按原始 arXiv 来源的条款自行重建。构建脚本已随仓放在 `scripts/`：`scripts/build_arxiv_public_corpus.py` 读取随仓发布的原始摘要 `results/arxiv_public_corpus_raw.json`（运行时把它放在当前目录并命名为 `arxiv_public_corpus_raw.json`），按 500 字符 / 100 重叠 / 最少 10 字符切块（跳过纯标题块）并编码写入 SQLite 库；更早的语料由 `scripts/build_corpus.py`、`scripts/build_chunkmatched.py`、`scripts/build_p2_fresh_corpus.py` 构建（部分需要本地源码检出中的文件）。这些脚本都需要自行提供 sentence-transformers 权重（约 1.7 GB，未随仓），建议用 GPU；被排除的 22 个数据库合计约 407 MB。
 
-## 范围与非主张
+## 范围与局限
 
 - **仅探索性。** 各轮是连续的，库很小且不独立，后面的选择受过前面结果影响。结果是描述性计数；主张台账记录状态为 `frozen_no_confirmatory`，结项报告记录 `confirmatory_supported = 0`。
 - **不是 benchmark，不是排行榜，也不是经过验证的 RAG 方法。** 那三条结构关系属于实现检查。
@@ -243,7 +243,7 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.1},
+  version = {0.2.2},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -255,7 +255,7 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
 
 代码采用 MIT License；文档采用 CC BY 4.0。详见 `LICENSE`。
 
-GitHub 侧栏把这个仓库的许可证显示为 **Other**，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
+GitHub 侧栏把这个仓库的许可证显示为 Other，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
 
 ## 相关发布
 
@@ -264,7 +264,7 @@ GitHub 侧栏把这个仓库的许可证显示为 **Other**，因为它是双许
 | 仓库 | 是什么 | 方向 |
 |---|---|---|
 | [FinAgent](https://github.com/ON9z/finagent-paper-release) | 中国金融市场的纸面交易研究原型 + 28 条主张台账 | LLM 智能体与评测治理 |
-| **RAG 评测**（本仓库） | 检索覆盖不等于答案正确：一次小型 RAG 评测 | LLM 评测与测量 |
+| RAG 评测（本仓库） | 检索覆盖不等于答案正确：一次小型 RAG 评测 | LLM 评测与测量 |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | 42 个预设 A 股因子单元的十道闸门验证：0 个存活 | 因子研究 |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI 因子挖掘探索：五因子池，不声称 alpha | 因子研究 |
 

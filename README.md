@@ -1,33 +1,33 @@
 # RAG Evaluation: Retrieval Coverage Is Not Answer Correctness
 
-**English** | [中文](README.zh.md) | [日本語](README.ja.md)
+English | [中文](README.zh.md) | [日本語](README.ja.md)
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#license)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.1-blue)
+![Release](https://img.shields.io/badge/release-v0.2.2-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**Lifecycle:** research release v0.2.1 (2027-01-01; dates in UTC+8) — frozen; no further updates are planned except errata. **Author:** Jiadong Lin (林嘉栋), independent researcher — please use GitHub issues for corrections.
+Lifecycle: research release v0.2.2 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
 
-> **The question.** Retrieval-augmented generation (RAG) systems fetch document chunks and pass them to a language model to answer a question. RAG evaluations often report how much of the required evidence was retrieved — for example, whether the top-k chunks contain the required **evidence units** (quotes or keywords an answer needs) — and then read that score as if it measured answer quality. This study asks whether that reading holds up: when coverage is complete, does an LLM judge score the answer as adequate — and when coverage is missing, does the judge mark it down?
+> The question. Retrieval-augmented generation (RAG) systems fetch document chunks and pass them to a language model to answer a question. RAG evaluations often report how much of the required evidence was retrieved, for example, whether the top-k chunks contain the required evidence units (quotes or keywords an answer needs), and then read that score as if it measured answer quality. This study asks whether that reading holds up: when coverage is complete, does an LLM judge score the answer as adequate, and when coverage is missing, does the judge mark it down?
 
-**Short answer from these data:** coverage makes an adequate judge score more likely, but it is **neither necessary nor sufficient** for it. A document-presence metric can even be satisfied by a chunk that contains only the document title. And the judge itself moves with its model family, its rubric, whether it sees the generated context, and a plain repeat of the same prompt.
+Short answer from these data: coverage makes an adequate judge score more likely, but it is neither necessary nor sufficient for it. A document-presence metric can even be satisfied by a chunk that contains only the document title. And the judge itself moves with its model family, its rubric, whether it sees the generated context, and a plain repeat of the same prompt.
 
-This repository is the public release of a small, exploratory RAG evaluation built around those counterexamples: exact metric definitions, frozen results for rounds P2R-2 through P2R-38, the stopped and corrupted runs, and a package verifier.
+The release packages a small exploratory RAG evaluation built around those counterexamples: exact metric definitions, frozen results for rounds P2R-2 through P2R-38, the stopped and corrupted runs, and a package verifier.
 
 ## TL;DR
 
-- **What was tested.** 228 retrieval rows (76 bank questions across six banks × 3 arms) and 126 LLM-judge rows in the headline 2×2 (42 questions × 3 arms; H1 judge, Hy4.1 flash); the release also ships other judge runs for variability checks. The three arms are **BASE** (reciprocal-rank fusion of dense MiniLM and BM25), **RERANK** (BGE cross-encoder re-ordering the BASE candidates), and **FUSE** (reciprocal-rank fusion of the BASE and RERANK rankings). The banks are arXiv-style document snapshots of 77–255 documents in the reported rounds (the audited six-bank stack uses 150–255-document snapshots).
+- **What was tested.** 228 retrieval rows (76 bank questions across six banks × 3 arms) and 126 LLM-judge rows in the headline 2×2 (42 questions × 3 arms; H1 judge, Hy4.1 flash); the release also ships other judge runs for variability checks. The three arms are BASE (reciprocal-rank fusion of dense MiniLM and BM25), RERANK (BGE cross-encoder re-ordering the BASE candidates), and FUSE (reciprocal-rank fusion of the BASE and RERANK rankings). The banks are arXiv-style document snapshots of 77–255 documents in the reported rounds (the audited six-bank stack uses 150–255-document snapshots).
 - **What we found.**
-  - Coverage and the judge label are associated but not deterministic (H1, 126 rows): fully covered — 44 scored 2, 3 scored below 2 (44/47); not fully covered — 31 scored 2, 48 scored below 2 (31/79). A constructed oracle context (`ORACLE2`) still scored below 2 on 6/42 rows.
+  - Coverage and the judge label are associated but not deterministic (H1, 126 rows): fully covered, 44 scored 2, 3 scored below 2 (44/47); not fully covered, 31 scored 2, 48 scored below 2 (31/79). A constructed oracle context (`ORACLE2`) still scored below 2 on 6/42 rows.
   - `doc_represented@5` can be satisfied by a title-only chunk (a chunk containing only the document title) alone: BASE 2/76, RERANK 5/76, FUSE 3/76.
   - Judge scores move with judge family, context visibility, rubric wording, and repetition; one same-prompt repeat changed 17/48 items.
-  - Three assumed links between coverage metrics hold **by definition** (implementation checks, not evidence about retriever quality): `all_required_units@5 ⇒ doc_represented@5` (80 premise-true rows / 0 counterexamples), `all_required_units@5 ⇒ candidate_all@100` (80/0), and `any_unit@5 = 0 ⇒ all_required_units@5 = 0` (27/0).
+  - Three assumed links between coverage metrics hold by definition (implementation checks, not evidence about retriever quality): `all_required_units@5 ⇒ doc_represented@5` (80 premise-true rows / 0 counterexamples), `all_required_units@5 ⇒ candidate_all@100` (80/0), and `any_unit@5 = 0 ⇒ all_required_units@5 = 0` (27/0).
 - **What this does not show.** That any retriever or RAG system is validated; that coverage can stand in for answer correctness; or that any count here is confirmatory. All results are exploratory, and `confirmatory_supported = 0` throughout.
 
 ## Why this matters
 
-A RAG evaluation usually produces two kinds of numbers: retrieval metrics (did the top-k chunks contain the gold document or the required evidence units?) and generation metrics (was the answer judged adequate?). They are reported side by side and often read as if the first supports the second. This study asks a narrower question: what do the retrieval definitions actually entail, what do they fail to entail, and how stable is the answer-side label? The programme is small and sequential — banks have 8–24 questions, and several banks reuse documents and facts — so the results are useful for definitional bookkeeping and for locating failure modes, not for confirmatory claims about retrievers or generators.
+A RAG evaluation usually produces two kinds of numbers: retrieval metrics (did the top-k chunks contain the gold document or the required evidence units?) and generation metrics (was the answer judged adequate?). They are reported side by side and often read as if the first supports the second. This study asks a narrower question: what do the retrieval definitions actually entail, what do they fail to entail, and how stable is the answer-side label? The programme is small and sequential, banks have 8–24 questions, and several banks reuse documents and facts, so the results are useful for definitional bookkeeping and for locating failure modes, not for confirmatory claims about retrievers or generators.
 
 ## Key findings
 
@@ -88,17 +88,17 @@ flowchart LR
     J --> T[Compare coverage vs score 2]
 ```
 
-1. **Document banks.** Six frozen question banks (8–24 questions each; the answer-layer 2×2 uses 42 questions from three banks). Each question carries two required evidence units drawn from two documents. Some earlier exploratory snapshots outside the reported range also exist (e.g. 55, 330, 480 documents); the audited six-bank stack uses the 255- and 150-document snapshots.
-2. **Evidence units.** A unit is an anchor (required quote or gold keyword) tied to a singleton allowed-document set. Matching uses the v3 normalizer: NFKC → casefold → remove all Unicode whitespace. Definitions live in `definitions_spec.md`, `definitions_v3.py`, and `metric_registry.md`.
-3. **Retrieval arms (candidate depth B = 100).** Dense candidates come from `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (max sequence length 256, cosine top-100); BM25 uses jieba tokens over heading + text (`k1 = 1.5`, `b = 0.75`, top-100).
+1. Document banks. Six frozen question banks (8–24 questions each; the answer-layer 2×2 uses 42 questions from three banks). Each question carries two required evidence units drawn from two documents. Some earlier exploratory snapshots outside the reported range also exist (e.g. 55, 330, 480 documents); the audited six-bank stack uses the 255- and 150-document snapshots.
+2. Evidence units. A unit is an anchor (required quote or gold keyword) tied to a singleton allowed-document set. Matching uses the v3 normalizer: NFKC → casefold → remove all Unicode whitespace. Definitions live in `definitions_spec.md`, `definitions_v3.py`, and `metric_registry.md`.
+3. Retrieval arms (candidate depth B = 100). Dense candidates come from `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (max sequence length 256, cosine top-100); BM25 uses jieba tokens over heading + text (`k1 = 1.5`, `b = 0.75`, top-100).
    - **BASE** = reciprocal rank fusion (RRF, k = 60) of the dense and BM25 top-100 lists.
    - **RERANK** = `BAAI/bge-reranker-base` cross-encoder (max length 512) scoring the BASE candidates and re-ordering them.
    - **FUSE** = RRF (k = 60) of the BASE ranking and the RERANK ranking.
    The frozen six-bank tables report these three arms; the dense-only and BM25-only lists are intermediate inputs.
    - **Generation note.** `definitions_spec.md` §2 defines `dense_B` with BGE-small-zh-v1.5 on the earlier `rag_expanded_bge_v2.db` line; the reported P2R rounds instead use `paraphrase-multilingual-MiniLM-L12-v2` (max sequence length 256) and re-encode the chunk texts at retrieval time (`scripts/eval_p2r28_retrieval.py:24-28`; query–chunk similarity at `:57`). The BGE embeddings stored in the corpus SQLite files by the builder scripts are not used by these runs.
-4. **Metrics.** `all_required_units@k`: both required units appear in the top-k chunks. `any_unit@k`: at least one does. `doc_represented@k`: both gold documents appear in the top k (any chunk). `candidate_all@B`: both units are within the depth-B candidate pool.
-5. **Answer layer.** Answers are generated by DeepSeek v4 flash and scored on a rubric with `score` 0/1/2 and six fields (both_sides, difference_correct, hallucinated_or_unsupported, refusal_or_empty, missing_key_points, reason); judge replies carry 8 JSON keys including `jid`. `score 2` means the judge found the answer adequate under the rubric — it is not answer accuracy or fact correctness. Judges include Hy4.1 flash (H-series), DeepSeek v4 flash (D-series; the same family as the generator), and a local Qwen2.5-3B-Instruct single-number probe (P2R-33).
-6. **Rounds.** Results are labelled P2R-2 … P2R-38 (plus a pilot and several pre-P2R artifacts); the repository does not expand the acronym P2R. Stopped runs and protocol failures are kept as records (P2R-17, 17B, 18, 23, 23B, 35, 36), and P2R-38 is a closure audit that re-checks 96 summary fields against their source files (0 mismatches — a transcription check, not a replication).
+4. Metrics. `all_required_units@k`: both required units appear in the top-k chunks. `any_unit@k`: at least one does. `doc_represented@k`: both gold documents appear in the top k (any chunk). `candidate_all@B`: both units are within the depth-B candidate pool.
+5. Answer layer. Answers are generated by DeepSeek v4 flash and scored on a rubric with `score` 0/1/2 and six fields (both_sides, difference_correct, hallucinated_or_unsupported, refusal_or_empty, missing_key_points, reason); judge replies carry 8 JSON keys including `jid`. `score 2` means the judge found the answer adequate under the rubric — it is not answer accuracy or fact correctness. Judges include Hy4.1 flash (H-series), DeepSeek v4 flash (D-series; the same family as the generator), and a local Qwen2.5-3B-Instruct single-number probe (P2R-33).
+6. Rounds. Results are labelled P2R-2 … P2R-38 (plus a pilot and several pre-P2R artifacts); the repository does not expand the acronym P2R. Stopped runs and protocol failures are kept as records (P2R-17, 17B, 18, 23, 23B, 35, 36), and P2R-38 is a closure audit that re-checks 96 summary fields against their source files (0 mismatches — a transcription check, not a replication).
 
 ## Repository map
 
@@ -130,13 +130,13 @@ Expected output:
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84870693,
+  "bytes": 84870276,
   "errors": [],
   "error_count": 0
 }
 ```
 
-What it checks: every file against `MANIFEST.json` (SHA-256), forbidden path fragments and file types, and credential/PII text patterns. What it does **not** do: it does not recompute retrieval metrics or judge scores. A passing check means the package is intact, not that the study has been independently replicated.
+What it checks: every file against `MANIFEST.json` (SHA-256), forbidden path fragments and file types, and credential/PII text patterns. What it does not do: it does not recompute retrieval metrics or judge scores. A passing check means the package is intact, not that the study has been independently replicated.
 
 To recompute the first table straight from the frozen source file:
 
@@ -156,7 +156,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 
 Corpora must be rebuilt from the original arXiv sources under their terms. The builder scripts are published under `scripts/`: `scripts/build_arxiv_public_corpus.py` reads the raw abstracts shipped at `results/arxiv_public_corpus_raw.json` (run it from a directory containing that file named `arxiv_public_corpus_raw.json`), chunks them (500 chars, 100 overlap, min 10, heading-only chunks skipped) and embeds them into a SQLite store; `scripts/build_corpus.py`, `scripts/build_chunkmatched.py` and `scripts/build_p2_fresh_corpus.py` build the earlier corpora (some expect files under a local source checkout). All need sentence-transformers weights that are not shipped (~1.7 GB); a GPU is recommended; the 22 excluded databases total ~407 MB.
 
-## Scope and non-claims
+## Scope and limitations
 
 - **Exploratory only.** Rounds are sequential, banks are small and non-independent, and later choices were informed by earlier results. Results are descriptive counts; the claims ledger records status `frozen_no_confirmatory`, and the closure report records `confirmatory_supported = 0`.
 - **Not a benchmark, not a leaderboard, not a validated RAG method.** The three structural implications are implementation checks.
@@ -243,7 +243,7 @@ Only that the files match `MANIFEST.json`, contain no forbidden file types or pa
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.1},
+  version = {0.2.2},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -255,7 +255,7 @@ The manuscript is titled *Retrieval Coverage Is Not Answer Correctness: Countere
 
 Code is released under the MIT License; documentation is released under CC BY 4.0. See `LICENSE`.
 
-GitHub's sidebar shows **Other** for this repository because it is a dual license: MIT for code, CC BY 4.0 for documentation (single-license detectors cannot classify the combination).
+GitHub's sidebar shows Other for this repository because it is a dual license: MIT for code, CC BY 4.0 for documentation (single-license detectors cannot classify the combination).
 
 ## Related releases
 
@@ -264,7 +264,7 @@ These four repositories are independent releases from one research programme. Co
 | Repository | What it is | Area |
 |---|---|---|
 | [FinAgent](https://github.com/ON9z/finagent-paper-release) | Paper-trading research prototype for Chinese markets + 28-claim ledger | LLM agents & evaluation governance |
-| **RAG Evaluation** (this repo) | Coverage is not answer correctness: a small RAG evaluation | LLM evaluation & measurement |
+| RAG Evaluation (this repo) | Coverage is not answer correctness: a small RAG evaluation | LLM evaluation & measurement |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | Ten-gate validation of 42 prespecified A-share factor cells: 0 survivors | Factor research |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI factor-mining exploration: five-factor pool, no alpha claim | Factor research |
 

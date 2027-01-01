@@ -1,28 +1,28 @@
 # RAG 評価：検索カバレッジは回答の正しさを意味しない
 
-[English](README.md) | [中文](README.zh.md) | **日本語**
+[English](README.md) | [中文](README.zh.md) | 日本語
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.1-blue)
+![Release](https://img.shields.io/badge/release-v0.2.2-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**ライフサイクル：** 研究リリース v0.2.1（2027-01-01、日付は UTC+8）—— 凍結済み。正誤表（errata）以外の更新は予定していません。**著者：** Jiadong Lin（林嘉栋）、独立研究者 —— ご指摘は GitHub issues へ。
+ライフサイクル： 研究リリース v0.2.2（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
 
-> **この研究が問うこと。** 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」——たとえば上位 k 件のチャンクに必須の**根拠ユニット**（回答に必要な引用やキーワード）が含まれるか——を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
+> この研究が問うこと。 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」、たとえば上位 k 件のチャンクに必須の根拠ユニット（回答に必要な引用やキーワード）が含まれるか、を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
 
-**このデータが示す短い答え：** カバレッジが揃うと判定者の合格点は付きやすくなりますが、カバレッジは合格の**必要条件でも十分条件でもありません**。文書の存在だけを見る指標は、タイトルのみのチャンク（title-only chunk：文書見出しだけで本文を含まないチャンク）一つで満たされてしまうことさえあります。さらに判定者自身のスコアは、判定モデルの系列、ルーブリック、生成時の文脈を見せるかどうか、同じプロンプトの再実行によって動きます。
+このデータが示す短い答え： カバレッジが揃うと判定者の合格点は付きやすくなりますが、カバレッジは合格の必要条件でも十分条件でもありません。文書の存在だけを見る指標は、タイトルのみのチャンク（title-only chunk：文書見出しだけで本文を含まないチャンク）一つで満たされてしまうことさえあります。さらに判定者自身のスコアは、判定モデルの系列、ルーブリック、生成時の文脈を見せるかどうか、同じプロンプトの再実行によって動きます。
 
 このリポジトリは、そうした反例を中心に据えた小規模・探索的 RAG 評価の公開版です。厳密な指標定義、ラウンド P2R-2〜P2R-38 の凍結済み結果、停止・破損した実行の記録、パッケージ検証スクリプトを収録しています。
 
 ## 要点
 
-- **何を測ったか。** 検索 228 行（6 バンク合計 76 問 × 3 アーム）と、LLM 判定 126 行（見出しの 2×2 用：42 問 × 3 アーム、判定は H1 = Hy4.1 flash）。ほかに変動性確認用の判定実行も収録しています。3 アームは **BASE**（密ベクトル MiniLM と BM25 の逆順位融合）、**RERANK**（BASE 候補を BGE cross-encoder でリランキング）、**FUSE**（BASE と RERANK の順位をさらに逆順位融合）です。報告ラウンドの文書バンクは 77〜255 本の arXiv 風文書のスナップショットです（監査済みの 6 バンク構成が使うのは 150〜255 本文書のスナップショット）。
+- **何を測ったか。** 検索 228 行（6 バンク合計 76 問 × 3 アーム）と、LLM 判定 126 行（見出しの 2×2 用：42 問 × 3 アーム、判定は H1 = Hy4.1 flash）。ほかに変動性確認用の判定実行も収録しています。3 アームは BASE（密ベクトル MiniLM と BM25 の逆順位融合）、RERANK（BASE 候補を BGE cross-encoder でリランキング）、FUSE（BASE と RERANK の順位をさらに逆順位融合）です。報告ラウンドの文書バンクは 77〜255 本の arXiv 風文書のスナップショットです（監査済みの 6 バンク構成が使うのは 150〜255 本文書のスナップショット）。
 - **何が分かったか。**
   - カバレッジと判定ラベルは関連しますが、決定的な関係ではありません（H1、126 行）：完全カバー 47 行のうち 44 行が 2 点、3 行が 2 点未満（44/47）。不完全カバー 79 行のうち 31 行が 2 点、48 行が 2 点未満（31/79）。人工的に構成した oracle 文脈（`ORACLE2`）でも 6/42 行が 2 点未満でした。
   - `doc_represented@5` はタイトルのみのチャンク 1 つで満たせます：BASE 2/76、RERANK 5/76、FUSE 3/76。
   - 判定スコアは判定モデルの系列、文脈の可視性、ルーブリック、再実行で動きます。同じプロンプトの再実行 1 回で 17/48 項目が変わりました。
-  - カバレッジ指標の間の 3 つの「含意」は**定義から直接に**成り立ちます（実装チェックであり、検索器の良さの証拠ではありません）：`all_required_units@5 ⇒ doc_represented@5`（前提が真の行 80 / 反例 0）、`all_required_units@5 ⇒ candidate_all@100`（80/0）、`any_unit@5 = 0 ⇒ all_required_units@5 = 0`（27/0）。
+  - カバレッジ指標の間の 3 つの「含意」は定義から直接に成り立ちます（実装チェックであり、検索器の良さの証拠ではありません）：`all_required_units@5 ⇒ doc_represented@5`（前提が真の行 80 / 反例 0）、`all_required_units@5 ⇒ candidate_all@100`（80/0）、`any_unit@5 = 0 ⇒ all_required_units@5 = 0`（27/0）。
 - **示さないこと。** どの検索器・RAG システムが検証済みだということ。カバレッジを回答の正しさの代理にできるということ。ここでのどの数も確認的だということ。結果はすべて探索的で、`confirmatory_supported = 0` です。
 
 ## なぜ重要か
@@ -88,17 +88,17 @@ flowchart LR
     J --> T[カバレッジと 2 点を比較]
 ```
 
-1. **文書と設問バンク。** 凍結済みの設問バンク 6 件（各 8〜24 問）。回答層の 2×2 は 3 バンクから 42 問を使います。各問には 2 文書から来た必須根拠ユニットが 2 つ付きます。報告範囲の外には、より初期の探索的スナップショット（例：55・330・480 本文書）もあります。監査済みの 6 バンク構成は 255 本と 150 本のスナップショットです。
-2. **根拠ユニット。** ユニットはアンカー（必須引用または正解キーワード）と、単一文書に限られた許可文書集合からなります。照合には v3 正規化器（NFKC → casefold → Unicode 空白の全削除）を使います。定義は `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md`。
-3. **検索アーム（候補深度 B = 100）。** 密ベクトル候補は `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`（最大系列長 256、コサイン上位 100 件）、BM25 は見出し＋本文を jieba でトークン化（k1 = 1.5、b = 0.75、上位 100 件）。
+1. 文書と設問バンク。 凍結済みの設問バンク 6 件（各 8〜24 問）。回答層の 2×2 は 3 バンクから 42 問を使います。各問には 2 文書から来た必須根拠ユニットが 2 つ付きます。報告範囲の外には、より初期の探索的スナップショット（例：55・330・480 本文書）もあります。監査済みの 6 バンク構成は 255 本と 150 本のスナップショットです。
+2. 根拠ユニット。 ユニットはアンカー（必須引用または正解キーワード）と、単一文書に限られた許可文書集合からなります。照合には v3 正規化器（NFKC → casefold → Unicode 空白の全削除）を使います。定義は `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md`。
+3. 検索アーム（候補深度 B = 100）。 密ベクトル候補は `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`（最大系列長 256、コサイン上位 100 件）、BM25 は見出し＋本文を jieba でトークン化（k1 = 1.5、b = 0.75、上位 100 件）。
    - **BASE** = 密ベクトルと BM25 の上位 100 件どうしの逆順位融合（RRF、k = 60）。
    - **RERANK** = `BAAI/bge-reranker-base` cross-encoder（最大長 512）で BASE 候補にスコアを付け、並べ替え。
    - **FUSE** = BASE の順位と RERANK の順位をさらに RRF（k = 60）で融合。
    凍結済みの 6 バンク表が報告するのはこの 3 アームです。密ベクトルのみ・BM25 のみのリストは中間入力です。
    - **世代の注記。** `definitions_spec.md` §2 の `dense_B` は BGE-small-zh-v1.5 で、以前の `rag_expanded_bge_v2.db` 系の定義です。報告ラウンド（P2R）では `paraphrase-multilingual-MiniLM-L12-v2`（最大系列長 256）を使い、検索時にチャンク本文をその場で再エンコードします（`scripts/eval_p2r28_retrieval.py:24-28`、クエリとチャンクの類似度は `:57`）。ビルドスクリプトがコーパス SQLite に保存した BGE 埋め込みは、これらのラウンドでは使われません。
-4. **指標。** `all_required_units@k`：必須 2 ユニットが上位 k 件に含まれる。`any_unit@k`：少なくとも 1 つ含まれる。`doc_represented@k`：正解 2 文書が上位 k 件に現れる（任意のチャンク）。`candidate_all@B`：両ユニットが深度 B の候補プール内にある。
-5. **回答層。** 回答は DeepSeek v4 flash が生成し、ルーブリック（`score` 0/1/2 と 6 フィールド：both_sides、difference_correct、hallucinated_or_unsupported、refusal_or_empty、missing_key_points、reason）で採点します。判定の返答は `jid` を含む 8 個の JSON キーを持ちます。`score 2` は判定者がルーブリック上で合格と判定したという意味で、回答の正確さや事実の正しさではありません。判定者には Hy4.1 flash（H 系列）、DeepSeek v4 flash（D 系列、生成器と同系列）、ローカルの Qwen2.5-3B-Instruct 単一数値プローブ（P2R-33）があります。
-6. **ラウンド。** 結果は P2R-2 … P2R-38 で番号付けされています（ほかに pilot と pre-P2R の成果物）。リポジトリは P2R という略語の展開を示していません。停止した実行やプロトコル違反は記録として残しています（P2R-17、17B、18、23、23B、35、36）。P2R-38 は 96 個の要約フィールドを元ファイルと照合する最終監査（closure audit）で、不一致 0 件です（転記の整合性チェックであり、再現ではありません）。
+4. 指標。 `all_required_units@k`：必須 2 ユニットが上位 k 件に含まれる。`any_unit@k`：少なくとも 1 つ含まれる。`doc_represented@k`：正解 2 文書が上位 k 件に現れる（任意のチャンク）。`candidate_all@B`：両ユニットが深度 B の候補プール内にある。
+5. 回答層。 回答は DeepSeek v4 flash が生成し、ルーブリック（`score` 0/1/2 と 6 フィールド：both_sides、difference_correct、hallucinated_or_unsupported、refusal_or_empty、missing_key_points、reason）で採点します。判定の返答は `jid` を含む 8 個の JSON キーを持ちます。`score 2` は判定者がルーブリック上で合格と判定したという意味で、回答の正確さや事実の正しさではありません。判定者には Hy4.1 flash（H 系列）、DeepSeek v4 flash（D 系列、生成器と同系列）、ローカルの Qwen2.5-3B-Instruct 単一数値プローブ（P2R-33）があります。
+6. ラウンド。 結果は P2R-2 … P2R-38 で番号付けされています（ほかに pilot と pre-P2R の成果物）。リポジトリは P2R という略語の展開を示していません。停止した実行やプロトコル違反は記録として残しています（P2R-17、17B、18、23、23B、35、36）。P2R-38 は 96 個の要約フィールドを元ファイルと照合する最終監査（closure audit）で、不一致 0 件です（転記の整合性チェックであり、再現ではありません）。
 
 ## リポジトリ案内
 
@@ -130,13 +130,13 @@ python -X utf8 verify.py
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84870693,
+  "bytes": 84870276,
   "errors": [],
   "error_count": 0
 }
 ```
 
-検査する内容：全ファイルの `MANIFEST.json` との照合（SHA-256）、禁止パス断片・禁止ファイル種別、認証情報・PII パターンのスキャン。検査**しない**内容：検索指標や判定スコアの再計算。合格はパッケージが無傷であることを意味するだけで、研究が独立に再現されたことを意味しません。
+検査する内容：全ファイルの `MANIFEST.json` との照合（SHA-256）、禁止パス断片・禁止ファイル種別、認証情報・PII パターンのスキャン。検査しない内容：検索指標や判定スコアの再計算。合格はパッケージが無傷であることを意味するだけで、研究が独立に再現されたことを意味しません。
 
 凍結済みの元ファイルから最初の表を再計算するには：
 
@@ -156,7 +156,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 
 コーパスは元の arXiv 配信元の条件に従って再構築する必要があります。ビルドスクリプトは `scripts/` に同梱されています：`scripts/build_arxiv_public_corpus.py` は同梱の生アブストラクト `results/arxiv_public_corpus_raw.json` を読み（実行時はカレントディレクトリに `arxiv_public_corpus_raw.json` として置く）、500 文字・オーバーラップ 100・最小 10 文字でチャンク化（見出しのみのチャンクは除外）して SQLite ストアに埋め込みます。以前のコーパスは `scripts/build_corpus.py`、`scripts/build_chunkmatched.py`、`scripts/build_p2_fresh_corpus.py` で構築します（一部はローカルのソースチェックアウト内のファイルを前提）。いずれも sentence-transformers の重み（約 1.7 GB、非同梱）を別途用意する必要があり、GPU を推奨します。除外された 22 個の DB は合計約 407 MB です。
 
-## 範囲と非主張
+## 範囲と限界
 
 - **探索的に限る。** ラウンドは連続的で、バンクは小さく独立ではなく、後の選択は前の結果の影響を受けています。結果は記述的な度数です。主張台帳は状態を `frozen_no_confirmatory` と記録し、最終監査報告は `confirmatory_supported = 0` と記録しています。
 - **ベンチマークでもリーダーボードでも、検証済みの RAG 手法でもない。** 3 つの構造的含意は実装チェックです。
@@ -243,7 +243,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.1},
+  version = {0.2.2},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -255,7 +255,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
 
 コードは MIT License、文書は CC BY 4.0 です。詳細は `LICENSE` を参照してください。
 
-GitHub のサイドバーでライセンスが **Other** と表示されるのは、コード MIT・文書 CC BY 4.0 の二重ライセンスで、単一ライセンス検出器がこの組み合わせを分類できないためです。
+GitHub のサイドバーでライセンスが Other と表示されるのは、コード MIT・文書 CC BY 4.0 の二重ライセンスで、単一ライセンス検出器がこの組み合わせを分類できないためです。
 
 ## 関連リリース
 
@@ -264,7 +264,7 @@ GitHub のサイドバーでライセンスが **Other** と表示されるの�
 | リポジトリ | 内容 | 領域 |
 |---|---|---|
 | [FinAgent](https://github.com/ON9z/finagent-paper-release) | 中国金融市場のペーパートレーディング研究用プロトタイプ + 28 件の主張台帳 | LLM エージェントと評価ガバナンス |
-| **RAG 評価**（本リポジトリ） | 検索カバレッジは回答の正しさではない：小規模 RAG 評価 | LLM 評価と測定 |
+| RAG 評価（本リポジトリ） | 検索カバレッジは回答の正しさではない：小規模 RAG 評価 | LLM 評価と測定 |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | A 株ファクター 42 事前指定セルの 10 ゲート検証：生存 0 | ファクター研究 |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI ファクター探索：5 ファクターのプール、alpha は主張しない | ファクター研究 |
 
