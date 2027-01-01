@@ -4,10 +4,10 @@ English | [中文](README.zh.md) | [日本語](README.ja.md)
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#license)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.3-blue)
+![Release](https://img.shields.io/badge/release-v0.2.4-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-Lifecycle: research release v0.2.3 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
+Lifecycle: research release v0.2.4 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
 
 > The question. Retrieval-augmented generation (RAG) systems fetch document chunks and pass them to a language model to answer a question. RAG evaluations often report how much of the required evidence was retrieved, for example, whether the top-k chunks contain the required evidence units (quotes or keywords an answer needs), and then read that score as if it measured answer quality. This study asks whether that reading holds up: when coverage is complete, does an LLM judge score the answer as adequate, and when coverage is missing, does the judge mark it down?
 
@@ -15,7 +15,9 @@ Short answer from these data: coverage makes an adequate judge score more likely
 
 The release packages a small exploratory RAG evaluation built around those counterexamples: exact metric definitions, frozen results for rounds P2R-2 through P2R-38, the stopped and corrupted runs, and a package verifier.
 
-Who this is for: readers checking how far retrieval-coverage metrics can be trusted, and people designing small LLM-judge evaluations. Repository size: about 85 MB unpacked (3,194 files).
+Who this is for: readers checking how far retrieval-coverage metrics can be trusted, and people designing small LLM-judge evaluations. Repository size: about 85 MB unpacked (3,174 files).
+
+![RAG evaluation counts overview](assets/overview.svg)
 
 ## TL;DR
 
@@ -110,7 +112,7 @@ Files are grouped by type; key definitions stay at the root.
 |---|---|---|
 | `definitions_spec.md`, `definitions_v3.py`, `metric_registry.md` | Operational definitions, v3 normalizer, metric registry | want the exact metric formulas |
 | `results/` (715 top-level entries = 709 files + 6 subfolders; 762 files in total) | Frozen JSON/JSONL results, per-round manifests, preflights and self-checks; `p2r32_results.json` holds the 228-row and 126-row tables; `p2r38_claims_audit.json` links 96 summary numbers to source fields | want to re-derive the numbers above |
-| `docs/` (1,413 files, mostly Markdown) | Per-round reports, preregistrations, stop reports, audits, advisor prompts/replies, and the frozen claims ledger `claims_ledger_v3_1.md` + closure report `p2r38_closure_report.md` | want the narrative, the limits, and what was retracted |
+| `docs/` (1,392 files, mostly Markdown) | Per-round reports, preregistrations, stop reports, audits, advisor prompts/replies, and the frozen claims ledger `claims_ledger_v3_1.md` + closure report `p2r38_closure_report.md`. The 21 external prompt/reply logs (`docs/ext_answerability_*`, three sealed-b author logs) are in the Release attachment `rag-eval-ext-logs.zip` | want the narrative, the limits, and what was retracted |
 | `scripts/` (448 files) | Prompt builders, validators, retrieval/rerank evaluators, judge runners, manifest/preflight/self-check scripts | want to see how a round was produced |
 | `prompts/` (560 files, 62 folders) | Author, audit, judge, and translation prompt sets per round | want the exact prompts |
 | `verify.py`, `MANIFEST.json` | Stdlib-only package integrity check and per-file SHA-256 manifest | want a one-command check |
@@ -131,8 +133,8 @@ Expected output:
 {
   "ok": true,
   "package": "rag",
-  "files": 3196,
-  "bytes": 84889447,
+  "files": 3176,
+  "bytes": 83883922,
   "errors": [],
   "error_count": 0
 }
@@ -245,7 +247,7 @@ Only that the files match `MANIFEST.json`, contain no forbidden file types or pa
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.3},
+  version = {0.2.4},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -268,4 +270,4 @@ These four repositories are independent releases from one research programme. Co
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | Ten-gate validation of 42 prespecified A-share factor cells: 0 survivors | Factor research |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI factor-mining exploration: five-factor pool, no alpha claim | Factor research |
 
-The `-release` suffix marks sanitized, versioned public releases of this research programme. An earlier 2026-09-05 snapshot of Factor Falsification is archived at [the legacy snapshot repository](https://github.com/ON9z/factor-falsification) and is superseded by the `-release` repository. Other work by the same author: [agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) — failure modes and engineering guidelines for long-horizon AI agent collaboration (active).
+The `-release` suffix marks sanitized, versioned public releases of this research programme. An earlier 2026-09-05 snapshot of Factor Falsification is archived at [the legacy snapshot repository](https://github.com/ON9z/factor-falsification-legacy) and is superseded by the `-release` repository. Other work by the same author: [agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) — failure modes and engineering guidelines for long-horizon AI agent collaboration (active).

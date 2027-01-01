@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230" role="img" aria-label="RAG evaluation counts: coverage versus judge score 44/47 and 31/79; ORACLE2 below 2 on 6/42; title-only doc represented 2, 5, 3 of 76">
+  <title>RAG Evaluation: coverage is not a deterministic judge label</title>
+  <rect width="720" height="230" fill="#ffffff"/>
+  <text x="24" y="34" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#111111">RAG Evaluation — coverage and judge labels (H1, 126 rows)</text>
+  <text x="24" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">Source: results/ (same 126 rows; judge H1)</text>
+
+  <text x="24" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#222222">Fully covered → scored 2 / below 2</text>
+  <rect x="300" y="74" width="340" height="16" rx="2" fill="#3d8a7a"/>
+  <rect x="640" y="74" width="23" height="16" rx="0" fill="#a33a3a"/>
+  <text x="672" y="87" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#111111">44 / 47 : 3</text>
+
+  <text x="24" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#222222">Not fully covered → scored 2 / below 2</text>
+  <rect x="300" y="100" width="240" height="16" rx="2" fill="#6b6b6b"/>
+  <rect x="540" y="100" width="371" height="16" rx="0" fill="#4a6fa5" opacity="0"/>
+  <text x="588" y="113" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#111111">31 / 79</text>
+
+  <text x="24" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#222222">ORACLE2 scored below 2</text>
+  <rect x="300" y="126" width="50" height="16" rx="2" fill="#b26a00"/>
+  <text x="362" y="139" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#111111">6 / 42</text>
+
+  <text x="24" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#222222">Title-only chunk satisfies doc_represented@5</text>
+  <rect x="300" y="152" width="100" height="16" rx="2" fill="#4a6fa5"/>
+  <text x="412" y="165" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#111111">BASE 2 / RERANK 5 / FUSE 3 (of 76)</text>
+
+  <line x1="24" y1="190" x2="696" y2="190" stroke="#dddddd"/>
+  <text x="24" y="212" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#444444">103/126 labels follow coverage; 23 rows disagree in both directions (3 false positives, 31 false negatives relative to coverage).</text>
+</svg>

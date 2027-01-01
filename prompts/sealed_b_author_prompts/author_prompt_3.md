@@ -219,7 +219,7 @@ rv_ratio` 抢**（复合算子名 vs 30 面 ratio/rel_change/diff 的语义相�
 ### 9.1 可复用流程
 数据审计→信号生成→确定性评审→回测→风险否决→记忆→条件规则；完整流程图见 `methodology_flow.md`/`methodology_flow.png`。
 
-![图1 方法论流程图](methodology_flow.png)
+图1 方法论流程图 (image not in package)
 
 **图1 方法论流程图：确定性闸门 + 可审计记忆**
 关键原则：LLM 只做文本与假设，数值与闸门由确定性代码执行；测试集锁；所有拒绝/失败入库。

@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.3-blue)
+![Release](https://img.shields.io/badge/release-v0.2.4-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-ライフサイクル： 研究リリース v0.2.3（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
+ライフサイクル： 研究リリース v0.2.4（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
 
 > この研究が問うこと。 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」、たとえば上位 k 件のチャンクに必須の根拠ユニット（回答に必要な引用やキーワード）が含まれるか、を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
 
@@ -15,7 +15,9 @@
 
 このリポジトリは、そうした反例を中心に据えた小規模・探索的 RAG 評価の公開版です。厳密な指標定義、ラウンド P2R-2〜P2R-38 の凍結済み結果、停止・破損した実行の記録、パッケージ検証スクリプトを収録しています。
 
-対象読者：検索カバレッジ指標がどこまで信頼できるかを確認したい人、小規模な LLM 判定評価を設計する人。リポジトリサイズは展開後約 85 MB（3,194 ファイル）。
+対象読者：検索カバレッジ指標がどこまで信頼できるかを確認したい人、小規模な LLM 判定評価を設計する人。リポジトリサイズは展開後約 85 MB（3,174 ファイル）。
+
+![RAG 評価カウントの概要](assets/overview.svg)
 
 ## 要点
 
@@ -110,7 +112,7 @@ flowchart LR
 |---|---|---|
 | `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md` | 操作定義、v3 正規化器、指標レジストリ | 正確な数式を見たい人 |
 | `results/`（トップレベル 715 エントリ = 709 ファイル + 6 サブフォルダ、合計 762 ファイル） | 凍結済み JSON/JSONL 結果、各ラウンドの manifest/preflight/self-check。`p2r32_results.json` に 228 行・126 行の表、`p2r38_claims_audit.json` に 96 個の要約数値と元フィールドの対応 | 上の数値を元ファイルから再計算したい人 |
-| `docs/`（1,413 ファイル、主に Markdown） | 各ラウンドの報告、事前登録、停止報告、監査、顧問の質問・回答、凍結済み主張台帳 `claims_ledger_v3_1.md`、最終監査報告 `p2r38_closure_report.md` | 経緯・限界・撤回内容を読みたい人 |
+| `docs/`（1,392 ファイル、主に Markdown） | 各ラウンドの報告、事前登録、停止報告、監査、顧問の質問・回答、凍結済み主張台帳 `claims_ledger_v3_1.md`、最終監査報告 `p2r38_closure_report.md`。21 本の外部プロンプト/返信ログ（`docs/ext_answerability_*` と sealed-b 著者ログ 3 本）は Release 添付 `rag-eval-ext-logs.zip` にあります | 経緯・限界・撤回内容を読みたい人 |
 | `scripts/`（448 ファイル） | プロンプト生成、検証器、検索・リランキング評価、判定実行、manifest/preflight/self-check | ラウンドの作り方を見たい人 |
 | `prompts/`（560 ファイル、62 フォルダ） | ラウンドごとの author / audit / judge / 翻訳プロンプト | 実際のプロンプトを見たい人 |
 | `verify.py`、`MANIFEST.json` | 標準ライブラリのみのパッケージ整合性チェックとファイル別 SHA-256 一覧 | 1 コマンドで確認したい人 |
@@ -131,8 +133,8 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "rag",
-  "files": 3196,
-  "bytes": 84889447,
+  "files": 3176,
+  "bytes": 83883922,
   "errors": [],
   "error_count": 0
 }
@@ -245,7 +247,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.3},
+  version = {0.2.4},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
@@ -268,4 +270,4 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | A 株ファクター 42 事前指定セルの 10 ゲート検証：生存 0 | ファクター研究 |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI ファクター探索：5 ファクターのプール、alpha は主張しない | ファクター研究 |
 
-`-release` はこの研究プログラムの除染済み・バージョン付き公開リリースを表します。Factor Falsification の 2026-09-05 の旧スナップショットは[旧スナップショットリポジトリ](https://github.com/ON9z/factor-falsification)にアーカイブ済みで、`-release` リポジトリに置き換えられています。同著者の別プロジェクト：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 長期的な AI エージェント協働の失敗モードとエンジニアリングガイドライン（アクティブ）。
+`-release` はこの研究プログラムの除染済み・バージョン付き公開リリースを表します。Factor Falsification の 2026-09-05 の旧スナップショットは[旧スナップショットリポジトリ](https://github.com/ON9z/factor-falsification-legacy)にアーカイブ済みで、`-release` リポジトリに置き換えられています。同著者の別プロジェクト：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 長期的な AI エージェント協働の失敗モードとエンジニアリングガイドライン（アクティブ）。

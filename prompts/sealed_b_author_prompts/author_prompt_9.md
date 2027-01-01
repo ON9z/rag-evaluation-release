@@ -204,11 +204,11 @@ _run.py --which slowband|mom120|mom250`
 [文本1]
 | 文件 | 内容 |
 |---|---|
-| [`README.md`](README.md) | 本文件：结论 + 总览 |
-| [`validation-standard.md`](validation-standard.md) | 10 道闸门的完整定义 + 防过拟合机器 |
-| [`factor-graveyard.md`](factor-graveyard.md) | 每个已证伪因子的「死因」逐条清单 |
-| [`factor_backtester.py`](factor_backtester.py) | 验证引擎源码（从 FinAgent 抽取） |
-| [`factor_library.py`](factor_library.py) | 28 个原子因子定义源码（从 FinAgent 抽取） |
+| `README.md` | 本文件：结论 + 总览 |
+| `validation-standard.md` | 10 道闸门的完整定义 + 防过拟合机器 |
+| `factor-graveyard.md` | 每个已证伪因子的「死因」逐条清单 |
+| `factor_backtester.py` | 验证引擎源码（从 FinAgent 抽取） |
+| `factor_library.py` | 28 个原子因子定义源码（从 FinAgent 抽取） |
 | `data/reverify_factors.json` | 42 组判决的完整原始数据（逐闸门） |
 | `data/combined_rerun_20260904.json` | `analyst_upside` buggy/fixed + 按年拆分 |
 | `data

@@ -70,7 +70,7 @@
 
 系统不追求“最优控制”，而追求**有界稳定**：在 K 轮内收敛到 0 违规，或明确失败；用收敛步数、触顶率、重复违规率衡量，而不是只看最终收益。
 
-![图 3-3 反馈控制回路](figures/control_loop.png)
+图 3-3 反馈控制回路 (image not in package)
 
 ===== H056 =====
 --- H056_A ---
@@ -213,7 +213,7 @@ $ MSYS_NO_PATHCONV=1 schtasks /query /fo CSV /v | wc -l
 
 Dev 2024-01–2025-06、Test 2025-07–2026-06、Holdout 2026-07–2026-11；PIT、固定种子、每 **30** 个交易日抽样 1 天 × 10 只（v3 稀疏 pilot）。股票池只取沪深 A 股（60/68/00/30 开头），排除 ETF/基金/债券/北交所，避免 ETF 的成交额挤占流动性排名。预注册见 `docs/thesis/prereg.md`，冻结哈希见 `docs/thesis/freeze-v3.md`。
 
-![图 5-1 实验流程与数据切分](figures/experiment_flow.png)
+图 5-1 实验流程与数据切分 (image not in package)
 --- H062_B ---
 ## 2026-12-17 23:5x 追加待办
 - i问财 deep 新增 18 条（raw 58）尚未跑 `_mc4_dirty_data_clean.py`/`_mc4_adapt_iw_deep.py`；旧 clean 仍 40，禁止把 58 当全部已清洗。
