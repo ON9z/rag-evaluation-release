@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.0-blue)
+![Release](https://img.shields.io/badge/release-v0.2.1-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**ライフサイクル：** 研究リリース v0.2.0（2026-12-31）—— 凍結済み。正誤表（errata）以外の更新は予定していません。**著者：** Jiadong Lin（林嘉栋）、独立研究者 —— ご指摘は GitHub issues へ。
+**ライフサイクル：** 研究リリース v0.2.1（2027-01-01、日付は UTC+8）—— 凍結済み。正誤表（errata）以外の更新は予定していません。**著者：** Jiadong Lin（林嘉栋）、独立研究者 —— ご指摘は GitHub issues へ。
 
 > **この研究が問うこと。** 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」——たとえば上位 k 件のチャンクに必須の**根拠ユニット**（回答に必要な引用やキーワード）が含まれるか——を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
 
@@ -95,6 +95,7 @@ flowchart LR
    - **RERANK** = `BAAI/bge-reranker-base` cross-encoder（最大長 512）で BASE 候補にスコアを付け、並べ替え。
    - **FUSE** = BASE の順位と RERANK の順位をさらに RRF（k = 60）で融合。
    凍結済みの 6 バンク表が報告するのはこの 3 アームです。密ベクトルのみ・BM25 のみのリストは中間入力です。
+   - **世代の注記。** `definitions_spec.md` §2 の `dense_B` は BGE-small-zh-v1.5 で、以前の `rag_expanded_bge_v2.db` 系の定義です。報告ラウンド（P2R）では `paraphrase-multilingual-MiniLM-L12-v2`（最大系列長 256）を使い、検索時にチャンク本文をその場で再エンコードします（`scripts/eval_p2r28_retrieval.py:24-28`、クエリとチャンクの類似度は `:57`）。ビルドスクリプトがコーパス SQLite に保存した BGE 埋め込みは、これらのラウンドでは使われません。
 4. **指標。** `all_required_units@k`：必須 2 ユニットが上位 k 件に含まれる。`any_unit@k`：少なくとも 1 つ含まれる。`doc_represented@k`：正解 2 文書が上位 k 件に現れる（任意のチャンク）。`candidate_all@B`：両ユニットが深度 B の候補プール内にある。
 5. **回答層。** 回答は DeepSeek v4 flash が生成し、ルーブリック（`score` 0/1/2 と 6 フィールド：both_sides、difference_correct、hallucinated_or_unsupported、refusal_or_empty、missing_key_points、reason）で採点します。判定の返答は `jid` を含む 8 個の JSON キーを持ちます。`score 2` は判定者がルーブリック上で合格と判定したという意味で、回答の正確さや事実の正しさではありません。判定者には Hy4.1 flash（H 系列）、DeepSeek v4 flash（D 系列、生成器と同系列）、ローカルの Qwen2.5-3B-Instruct 単一数値プローブ（P2R-33）があります。
 6. **ラウンド。** 結果は P2R-2 … P2R-38 で番号付けされています（ほかに pilot と pre-P2R の成果物）。リポジトリは P2R という略語の展開を示していません。停止した実行やプロトコル違反は記録として残しています（P2R-17、17B、18、23、23B、35、36）。P2R-38 は 96 個の要約フィールドを元ファイルと照合する最終監査（closure audit）で、不一致 0 件です（転記の整合性チェックであり、再現ではありません）。
@@ -129,7 +130,7 @@ python -X utf8 verify.py
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84868904,
+  "bytes": 84870693,
   "errors": [],
   "error_count": 0
 }
@@ -183,7 +184,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | BM25 | 語彙的なキーワード順位付け（語の一致）。BASE で融合される 2 つの順位の 1 つ |
 | Cross-encoder（クロスエンコーダ） | クエリとチャンクのペアを同時にスコアリングして候補を再ランキングするモデル（RERANK アーム）。バイエンコーダより遅い |
 | 密ベクトル・バイエンコーダ | クエリとチャンクを別々にベクトル化し、類似度で検索する（BASE の密ベクトル側） |
-| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`。ビルドスクリプト（`scripts/build_corpus.py`）の既定埋め込みモデル。重みと埋め込み DB は含まれない |
+| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`。報告ラウンド P2R の検索スクリプトがクエリ時に使う密ベクトル・エンコーダ（最大系列長 256）で、`scripts/build_corpus.py` の既定モデルでもある。重みと埋め込み DB は含まれない |
 
 ## よくある質問
 
@@ -242,7 +243,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.0},
+  version = {0.2.1},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }

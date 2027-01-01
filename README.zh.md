@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.0-blue)
+![Release](https://img.shields.io/badge/release-v0.2.1-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**生命周期：** 研究发布 v0.2.0（2026-12-31）—— 已冻结；除勘误外不再计划更新。**作者：** Jiadong Lin（林嘉栋），独立研究者 —— 勘误请走 GitHub issues。
+**生命周期：** 研究发布 v0.2.1（2027-01-01；日期口径 UTC+8）—— 已冻结；除勘误外不再计划更新。**作者：** Jiadong Lin（林嘉栋），独立研究者 —— 勘误请走 GitHub issues。
 
 > **它想回答的问题。** 检索增强生成（RAG）系统先从文档库里取回若干片段，再交给语言模型回答问题。很多 RAG 评测会报告“该检索到的证据检索到了多少”——比如 top-k 片段里有没有包含必需的**证据单元**（回答所需的引文或关键词）——然后把这个分数当成答案质量的代理指标。这项研究检验的正是这种解读是否成立：当覆盖完整时，LLM 评审（judge）会不会给答案打“合格”？当覆盖不完整时，评审会不会扣分？
 
@@ -95,6 +95,7 @@ flowchart LR
    - **RERANK** = 用 `BAAI/bge-reranker-base` cross-encoder（最大长度 512）给 BASE 候选打分并重排。
    - **FUSE** = 对 BASE 排序与 RERANK 排序再做一次 RRF（k = 60）。
    冻结的六库表格报告的就是这三种方案；仅稠密和仅 BM25 的列表只是中间输入。
+   - **代际说明。** `definitions_spec.md` §2 的 `dense_B` 用 BGE-small-zh-v1.5，属早期 `rag_expanded_bge_v2.db` 一线；本报告轮次（P2R）改用 `paraphrase-multilingual-MiniLM-L12-v2`（最大序列长度 256），在检索时对 chunk 文本现场重编码（`scripts/eval_p2r28_retrieval.py:24-28`；查询–片段相似度计算见 `:57`）。构建脚本存进语料 SQLite 的 BGE embedding 不用于这些轮次。
 4. **指标。** `all_required_units@k`：两个必需单元都出现在 top-k 片段里。`any_unit@k`：至少出现一个。`doc_represented@k`：两篇金标文档都出现在 top-k 里（任意片段）。`candidate_all@B`：两个单元都在深度 B 的候选池里。
 5. **答案层。** 答案由 DeepSeek v4 flash 生成，用一份量表打分（`score` 取值 0/1/2，另有 both_sides、difference_correct、hallucinated_or_unsupported、refusal_or_empty、missing_key_points、reason 六个字段）；评审回复共 8 个 JSON 键（含 `jid`）。`score 2` 表示评审在量表下判定答案合格——它不是答案准确率或事实正确性。评审模型包括 Hy4.1 flash（H 系列）、DeepSeek v4 flash（D 系列，与生成器同族），以及一个本地 Qwen2.5-3B-Instruct 单数字探针（P2R-33）。
 6. **轮次。** 结果以 P2R-2 … P2R-38 编号（另有一次 pilot 和若干 pre-P2R 产物）；仓库没有给出 P2R 这个缩写的全称。被中止的运行和协议失败保留为记录（P2R-17、17B、18、23、23B、35、36）；P2R-38 是结项审计，把 96 个汇总字段与源文件重新核对（0 处不一致——这是转写一致性检查，不是复现）。
@@ -129,7 +130,7 @@ python -X utf8 verify.py
   "ok": true,
   "package": "rag",
   "files": 3194,
-  "bytes": 84868904,
+  "bytes": 84870693,
   "errors": [],
   "error_count": 0
 }
@@ -183,7 +184,7 @@ python -X utf8 -c "import json; d=json.load(open('results/p2r32_results.json', e
 | BM25 | 词面关键词排序（按词项匹配）；BASE 融合的两个排名之一 |
 | Cross-encoder（交叉编码器） | 把查询–片段作为一个对联合打分并重排候选的模型（RERANK 方案）；比双塔编码慢 |
 | 稠密双塔编码器（dense bi-encoder） | 分别把查询和片段编码成向量、按相似度检索（BASE 的稠密一侧） |
-| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`，构建脚本（`scripts/build_corpus.py`）默认的嵌入模型；权重与嵌入库不随仓 |
+| MiniLM | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`，报告轮次 P2R 检索脚本在查询时使用的稠密编码器（最大序列长度 256），也是 `scripts/build_corpus.py` 的默认模型；权重与嵌入库不随仓 |
 
 ## 常见问题
 
@@ -242,7 +243,7 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.0},
+  version = {0.2.1},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }
