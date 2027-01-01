@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.4-blue)
+![Release](https://img.shields.io/badge/release-v0.2.5-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-生命周期： 研究发布 v0.2.4（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
+生命周期： 研究发布 v0.2.5（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
 
 > 它想回答的问题。 检索增强生成（RAG）系统先从文档库里取回若干片段，再交给语言模型回答问题。很多 RAG 评测会报告“该检索到的证据检索到了多少”，比如 top-k 片段里有没有包含必需的证据单元（回答所需的引文或关键词），然后把这个分数当成答案质量的代理指标。这项研究检验的正是这种解读是否成立：当覆盖完整时，LLM 评审（judge）会不会给答案打“合格”？当覆盖不完整时，评审会不会扣分？
 
@@ -15,7 +15,7 @@
 
 这个仓库是一次小型探索性 RAG 评测的公开版本：包含精确的指标定义、P2R-2 至 P2R-38 各轮冻结结果、被中止与出错的运行记录，以及一个包完整性检查脚本。
 
-适合谁：想核对检索覆盖类指标能信到几分的人，以及做小型 LLM 评审评测的人。仓库体积约 85 MB（解压后 3,174 个文件）。
+适合谁：想核对检索覆盖类指标能信到几分的人，以及做小型 LLM 评审评测的人。仓库体积约 85 MB（解压后 3,177 个文件）。
 
 ![RAG 评测计数总览](assets/overview.svg)
 
@@ -52,6 +52,7 @@
 | 全部必需单元被覆盖（`all_required_units@5 = 1`） | 44 | 3 | 47 |
 | 未完全覆盖（`all_required_units@5 = 0`） | 31 | 48 | 79 |
 
+- **一致性：** 126 行中 92 行与覆盖判断一致（44 行得 2 且有覆盖；48 行低于 2 且未覆盖），34 行不一致（3 + 31）。概览图脚注重复了这些计数。
 - **充分性反例：** 完全覆盖的 47 行里有 3 行低于 2 分（全部是 `HQ36`，P2R-23C 里每种方案各一行）。
 - **必要性反例：** 未完全覆盖的 79 行里仍有 31 行得 2 分。
 - **Oracle 检查：** `ORACLE2` 是人工构造、覆盖了两个必需单元的上下文；H1 下 36/42 行得 2 分，6/42 行低于 2 分。
@@ -113,7 +114,7 @@ flowchart LR
 | `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md` | 操作定义、v3 归一化器、指标注册表 | 想看精确公式的人 |
 | `results/`（顶层 715 个条目 = 709 个文件 + 6 个子目录；共 762 个文件） | 冻结的 JSON/JSONL 结果、各轮 manifest/preflight/self-check；`p2r32_results.json` 存 228 行与 126 行的表；`p2r38_claims_audit.json` 把 96 个汇总数字链到源字段 | 想从源文件复算上面数字的人 |
 | `docs/`（1,392 个文件，多为 Markdown） | 各轮报告、预注册、停止报告、审计、顾问提问/答复，以及冻结的主张台账 `claims_ledger_v3_1.md` 和结项报告 `p2r38_closure_report.md`。21 个外部提示/回复日志（`docs/ext_answerability_*` 与三份 sealed-b 作者日志）在 Release 附件 `rag-eval-ext-logs.zip` 中 | 想看叙述、边界和被撤回内容的人 |
-| `scripts/`（448 个文件） | 提示词构造、校验器、检索/重排评测脚本、judge 运行器、manifest/preflight/self-check 脚本 | 想看某一轮怎么跑出来的人 |
+| `scripts/`（449 个文件） | 提示词构造、校验器、检索/重排评测脚本、judge 运行器、manifest/preflight/self-check 脚本 | 想看某一轮怎么跑出来的人 |
 | `prompts/`（560 个文件、62 个目录） | 各轮的 author、audit、judge、翻译提示词集 | 想看原始提示词的人 |
 | `verify.py`、`MANIFEST.json` | 只用标准库的包完整性检查、逐文件 SHA-256 清单 | 想一条命令做自检的人 |
 
@@ -133,14 +134,14 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "rag",
-  "files": 3176,
-  "bytes": 83883922,
+  "files": 3177,
+  "bytes": 83887015,
   "errors": [],
   "error_count": 0
 }
 ```
 
-它检查什么：逐文件对照 `MANIFEST.json`（SHA-256）、禁止的路径片段与文件类型、凭据与 PII 文本模式。它不做什么：不重算检索指标，也不重算 judge 分数。检查通过只表示这个包完整，不表示这项研究被独立复现过。
+它检查什么：逐文件对照 `MANIFEST.json`（SHA-256）、禁止的路径片段与文件类型、凭据与 PII 文本模式。它不做什么：不重算检索指标，也不重算 judge 分数。检查通过只表示这个包完整，不表示这项研究被独立复现过。2027-01-01 审计机实测 3,177 个文件约 26 秒（耗时随机器变化）。辅助脚本 `scripts/check_overview_svg.py` 从冻结结果重算概览图数字，并在 CI 中运行。
 
 想直接从冻结的源文件复算第一张表：
 
@@ -247,7 +248,7 @@ LLM 评审量表（score 0/1/2 加六个字段）给出的标签，表示答案�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.4},
+  version = {0.2.5},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }

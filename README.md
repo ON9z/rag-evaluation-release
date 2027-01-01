@@ -4,10 +4,10 @@ English | [中文](README.zh.md) | [日本語](README.ja.md)
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#license)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.4-blue)
+![Release](https://img.shields.io/badge/release-v0.2.5-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-Lifecycle: research release v0.2.4 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
+Lifecycle: research release v0.2.5 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
 
 > The question. Retrieval-augmented generation (RAG) systems fetch document chunks and pass them to a language model to answer a question. RAG evaluations often report how much of the required evidence was retrieved, for example, whether the top-k chunks contain the required evidence units (quotes or keywords an answer needs), and then read that score as if it measured answer quality. This study asks whether that reading holds up: when coverage is complete, does an LLM judge score the answer as adequate, and when coverage is missing, does the judge mark it down?
 
@@ -15,7 +15,7 @@ Short answer from these data: coverage makes an adequate judge score more likely
 
 The release packages a small exploratory RAG evaluation built around those counterexamples: exact metric definitions, frozen results for rounds P2R-2 through P2R-38, the stopped and corrupted runs, and a package verifier.
 
-Who this is for: readers checking how far retrieval-coverage metrics can be trusted, and people designing small LLM-judge evaluations. Repository size: about 85 MB unpacked (3,174 files).
+Who this is for: readers checking how far retrieval-coverage metrics can be trusted, and people designing small LLM-judge evaluations. Repository size: about 85 MB unpacked (3,177 files).
 
 ![RAG evaluation counts overview](assets/overview.svg)
 
@@ -52,6 +52,7 @@ These follow from the metric definitions, not from retrievers being good. Source
 | All required units covered (`all_required_units@5 = 1`) | 44 | 3 | 47 |
 | Not fully covered (`all_required_units@5 = 0`) | 31 | 48 | 79 |
 
+- **Agreement:** 92 of 126 rows follow coverage (44 scored 2 and covered; 48 below 2 and not covered); 34 disagree (3 + 31). The overview chart footnote repeats these counts.
 - **Sufficiency counterexamples:** 3 of 47 fully covered rows scored below 2 (all `HQ36`, one per arm in P2R-23C).
 - **Necessity counterexamples:** 31 of 79 rows that were not fully covered still scored 2.
 - **Oracle check:** `ORACLE2`, a constructed context covering both required units, scored 2 on 36/42 rows and below 2 on 6/42 (H1).
@@ -113,7 +114,7 @@ Files are grouped by type; key definitions stay at the root.
 | `definitions_spec.md`, `definitions_v3.py`, `metric_registry.md` | Operational definitions, v3 normalizer, metric registry | want the exact metric formulas |
 | `results/` (715 top-level entries = 709 files + 6 subfolders; 762 files in total) | Frozen JSON/JSONL results, per-round manifests, preflights and self-checks; `p2r32_results.json` holds the 228-row and 126-row tables; `p2r38_claims_audit.json` links 96 summary numbers to source fields | want to re-derive the numbers above |
 | `docs/` (1,392 files, mostly Markdown) | Per-round reports, preregistrations, stop reports, audits, advisor prompts/replies, and the frozen claims ledger `claims_ledger_v3_1.md` + closure report `p2r38_closure_report.md`. The 21 external prompt/reply logs (`docs/ext_answerability_*`, three sealed-b author logs) are in the Release attachment `rag-eval-ext-logs.zip` | want the narrative, the limits, and what was retracted |
-| `scripts/` (448 files) | Prompt builders, validators, retrieval/rerank evaluators, judge runners, manifest/preflight/self-check scripts | want to see how a round was produced |
+| `scripts/` (449 files) | Prompt builders, validators, retrieval/rerank evaluators, judge runners, manifest/preflight/self-check scripts | want to see how a round was produced |
 | `prompts/` (560 files, 62 folders) | Author, audit, judge, and translation prompt sets per round | want the exact prompts |
 | `verify.py`, `MANIFEST.json` | Stdlib-only package integrity check and per-file SHA-256 manifest | want a one-command check |
 
@@ -133,14 +134,14 @@ Expected output:
 {
   "ok": true,
   "package": "rag",
-  "files": 3176,
-  "bytes": 83883922,
+  "files": 3177,
+  "bytes": 83887015,
   "errors": [],
   "error_count": 0
 }
 ```
 
-What it checks: every file against `MANIFEST.json` (SHA-256), forbidden path fragments and file types, and credential/PII text patterns. What it does not do: it does not recompute retrieval metrics or judge scores. A passing check means the package is intact, not that the study has been independently replicated.
+What it checks: every file against `MANIFEST.json` (SHA-256), forbidden path fragments and file types, and credential/PII text patterns. What it does not do: it does not recompute retrieval metrics or judge scores. A passing check means the package is intact, not that the study has been independently replicated. On the 2027-01-01 audit machine this took about 26 s for 3,177 files (time is machine-dependent). The helper `scripts/check_overview_svg.py` recomputes the chart numbers from the frozen results and is run in CI.
 
 To recompute the first table straight from the frozen source file:
 
@@ -247,7 +248,7 @@ Only that the files match `MANIFEST.json`, contain no forbidden file types or pa
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.4},
+  version = {0.2.5},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }

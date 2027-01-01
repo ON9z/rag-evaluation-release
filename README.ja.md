@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/rag-evaluation-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.4-blue)
+![Release](https://img.shields.io/badge/release-v0.2.5-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-ライフサイクル： 研究リリース v0.2.4（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
+ライフサイクル： 研究リリース v0.2.5（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
 
 > この研究が問うこと。 検索拡張生成（RAG）システムは文書チャンクを検索し、それを言語モデルに渡して質問に答えさせます。RAG の評価では「必要な根拠をどれだけ検索できたか」、たとえば上位 k 件のチャンクに必須の根拠ユニット（回答に必要な引用やキーワード）が含まれるか、を報告し、そのスコアを回答品質の代理として読むことがよくあります。この研究はその読み方を直接確かめます。カバレッジが揃うとき、LLM 判定者は回答を「合格」と採点するのか。揃わないとき、判定者は減点するのか。
 
@@ -15,7 +15,7 @@
 
 このリポジトリは、そうした反例を中心に据えた小規模・探索的 RAG 評価の公開版です。厳密な指標定義、ラウンド P2R-2〜P2R-38 の凍結済み結果、停止・破損した実行の記録、パッケージ検証スクリプトを収録しています。
 
-対象読者：検索カバレッジ指標がどこまで信頼できるかを確認したい人、小規模な LLM 判定評価を設計する人。リポジトリサイズは展開後約 85 MB（3,174 ファイル）。
+対象読者：検索カバレッジ指標がどこまで信頼できるかを確認したい人、小規模な LLM 判定評価を設計する人。リポジトリサイズは展開後約 85 MB（3,177 ファイル）。
 
 ![RAG 評価カウントの概要](assets/overview.svg)
 
@@ -52,6 +52,7 @@ RAG 評価は通常、2 種類の数値を出します。検索指標（上位 k
 | 必須ユニットをすべてカバー（`all_required_units@5 = 1`） | 44 | 3 | 47 |
 | 完全にはカバーしていない（`all_required_units@5 = 0`） | 31 | 48 | 79 |
 
+- **一致数：** 126 行のうち 92 行がカバレッジ判定と一致（44 行は 2 点かつカバー、48 行は 2 点未満かつ非カバー）、34 行が不一致（3 + 31）。概要図の脚注もこの数値を繰り返します。
 - **十分性の反例：** 完全カバー 47 行のうち 3 行が 2 点未満（すべて `HQ36`、P2R-23C の各アームに 1 行ずつ）。
 - **必要性の反例：** 不完全カバー 79 行のうち 31 行が 2 点でした。
 - **Oracle 検査：** 必須 2 ユニットを含むよう構成した `ORACLE2` は、H1 で 36/42 行が 2 点、6/42 行が 2 点未満でした。
@@ -113,7 +114,7 @@ flowchart LR
 | `definitions_spec.md`、`definitions_v3.py`、`metric_registry.md` | 操作定義、v3 正規化器、指標レジストリ | 正確な数式を見たい人 |
 | `results/`（トップレベル 715 エントリ = 709 ファイル + 6 サブフォルダ、合計 762 ファイル） | 凍結済み JSON/JSONL 結果、各ラウンドの manifest/preflight/self-check。`p2r32_results.json` に 228 行・126 行の表、`p2r38_claims_audit.json` に 96 個の要約数値と元フィールドの対応 | 上の数値を元ファイルから再計算したい人 |
 | `docs/`（1,392 ファイル、主に Markdown） | 各ラウンドの報告、事前登録、停止報告、監査、顧問の質問・回答、凍結済み主張台帳 `claims_ledger_v3_1.md`、最終監査報告 `p2r38_closure_report.md`。21 本の外部プロンプト/返信ログ（`docs/ext_answerability_*` と sealed-b 著者ログ 3 本）は Release 添付 `rag-eval-ext-logs.zip` にあります | 経緯・限界・撤回内容を読みたい人 |
-| `scripts/`（448 ファイル） | プロンプト生成、検証器、検索・リランキング評価、判定実行、manifest/preflight/self-check | ラウンドの作り方を見たい人 |
+| `scripts/`（449 ファイル） | プロンプト生成、検証器、検索・リランキング評価、判定実行、manifest/preflight/self-check | ラウンドの作り方を見たい人 |
 | `prompts/`（560 ファイル、62 フォルダ） | ラウンドごとの author / audit / judge / 翻訳プロンプト | 実際のプロンプトを見たい人 |
 | `verify.py`、`MANIFEST.json` | 標準ライブラリのみのパッケージ整合性チェックとファイル別 SHA-256 一覧 | 1 コマンドで確認したい人 |
 
@@ -133,14 +134,14 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "rag",
-  "files": 3176,
-  "bytes": 83883922,
+  "files": 3177,
+  "bytes": 83887015,
   "errors": [],
   "error_count": 0
 }
 ```
 
-検査する内容：全ファイルの `MANIFEST.json` との照合（SHA-256）、禁止パス断片・禁止ファイル種別、認証情報・PII パターンのスキャン。検査しない内容：検索指標や判定スコアの再計算。合格はパッケージが無傷であることを意味するだけで、研究が独立に再現されたことを意味しません。
+検査する内容：全ファイルの `MANIFEST.json` との照合（SHA-256）、禁止パス断片・禁止ファイル種別、認証情報・PII パターンのスキャン。検査しない内容：検索指標や判定スコアの再計算。合格はパッケージが無傷であることを意味するだけで、研究が独立に再現されたことを意味しません。2027-01-01 の監査マシンでは 3,177 ファイルで約 26 秒かかりました（時間はマシン依存）。補助スクリプト `scripts/check_overview_svg.py` が凍結結果から概要図の数値を再計算し、CI で実行されます。
 
 凍結済みの元ファイルから最初の表を再計算するには：
 
@@ -247,7 +248,7 @@ LLM 判定ルーブリック（score 0/1/2 と 6 フィールド）が付ける�
   author  = {Lin, Jiadong},
   title   = {RAG Evaluation Release: Retrieval Coverage Is Not Answer Correctness},
   year    = {2026},
-  version = {0.2.4},
+  version = {0.2.5},
   url     = {https://github.com/ON9z/rag-evaluation-release},
   note    = {Exploratory research release; confirmatory_supported = 0}
 }

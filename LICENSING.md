@@ -16,4 +16,4 @@ Such material remains under its original license and terms.
 ## No warranty / no investment advice
 
 The RAG Evaluation material describes an exploratory evaluation of retrieval coverage and LLM-judge scores.
-It is not investment advice, not a live trading system, and comes with no warranty of fitness for any use.
+It is not investment advice, not a benchmark claim about any retriever or generator, and comes with no warranty of fitness for any use.

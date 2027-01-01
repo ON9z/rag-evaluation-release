@@ -9,3 +9,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python verify.py
+      - run: python -X utf8 scripts/check_overview_svg.py
